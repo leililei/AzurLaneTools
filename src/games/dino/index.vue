@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { Application } from './pixi'
+import { Application } from 'pixi.js'
 </script>
 
 <template>

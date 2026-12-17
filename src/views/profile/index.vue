@@ -4,8 +4,8 @@ import controller from './controller.vue'
 import attribute from './attribute.vue'
 import face from './face.vue'
 import { load } from '@/axios/data'
-import { Application, Sprite, Container, Rectangle, Texture, Loader, RenderTexture, BaseTexture } from './pixi'
-import { Spine } from 'pixi-spine'
+import { Application, Container, FederatedPointerEvent, ImageSource, Rectangle, Sprite, Texture } from 'pixi.js'
+import { AtlasAttachmentLoader, SkeletonBinary, Spine, SpineTexture, TextureAtlas } from '@esotericsoftware/spine-pixi-v8'
 
 const cdn = import.meta.env.VITE_CDN
 const route = useRoute()
@@ -15,64 +15,96 @@ const ship = ref({}), skin = ref({}), attr = ref()
 const name = route.params.name as string
 const cur = ref(route.params.cur as string ?? name)
 const ex = ref(false)
-const option = ref([])
+const option = ref<string[]>([])
 const panel = ref('')
 const faceList = ref<number[]>([])
 const faceCur = ref(-1)
 const hasSpine = ref(false)
-const app = new Application({ resolution: 2 })
+const app = new Application()
 const spineContainer = new Container()
 const paintingContainer = new Container()
 const container = ref<HTMLDivElement>()
 let back: Sprite, spineBase: Sprite, paintingFace: Container | null = null
 let spineChar: Spine | null = null
+let spineAtlas: TextureAtlas | null = null
 let ro: ResizeObserver | undefined
+let loadId = 0
+let ready = false
+let destroyed = false
 
-const assetLoader = new Loader()
-const mediaLoader = new Loader()
+const destroyOptions = { children: true, texture: true, textureSource: true }
 
-const destroyOptions = { children: true, texture: true, baseTexture: true }
-
-const destroyChildren = (container: Container | null) => {
-  if (!container || container.destroyed) return
-  container.removeChildren().forEach(child => child.destroy(destroyOptions))
+const destroyChildren = (target: Container | null) => {
+  if (!target || target.destroyed) return
+  target.removeChildren().forEach(child => child.destroy(destroyOptions))
 }
 
-;(async () => {
-  const [s, k, a] = await Promise.all([load('ship'), load('skin'), load('ship-attr')])
-  ship.value = s[name]
-  skin.value = k[name]
-  attr.value = a[name]
-  const rarity = ship.value['rarity']
-  assetLoader.add(`${cdn}/shipbackground/${rarity}.png`, res => {
-    back = new Sprite(res.texture)
-    back.anchor.set(0.5)
-    back.scale.set(Math.max(app.screen.width / back.width, app.screen.height / back.height))
-    back.position.set(app.screen.width / 2, app.screen.height / 2)
-    app.stage.addChild(back)
-  }).add(`${cdn}/spinebase/${rarity > 6 ? rarity - 2 : rarity}.png`, res => {
-    spineBase = new Sprite(res.texture)
-    spineBase.position.set(spineContainer.width / 2, spineContainer.height)
-    spineContainer.addChild(spineBase)
-    spineContainer.position.set(200, app.screen.height - 100)
-  }).load(() => {
-    loading.value = false
-    handleChange(cur.value)
-  })
-})()
+const destroyAtlas = (atlas: TextureAtlas | null) => {
+  atlas?.pages.forEach(page => (page.texture as SpineTexture)?.texture.destroy(true))
+}
 
-const composeSprite = (texture: Texture, mesh: string[]) => {
+const destroySpine = () => {
+  spineChar?.destroy(destroyOptions)
+  spineChar = null
+  destroyAtlas(spineAtlas)
+  spineAtlas = null
+}
+
+const loadSource = async (url: string, pma = false) => {
+  const res = await fetch(url)
+  if (!res.ok) throw new Error(`${res.status}`)
+  const bitmap = await createImageBitmap(await res.blob(), pma ? { premultiplyAlpha: 'none' } : undefined)
+  const source = new ImageSource({
+    resource: bitmap,
+    alphaMode: pma ? 'premultiplied-alpha' : 'premultiply-alpha-on-upload'
+  })
+  source.once('destroy', () => bitmap.close())
+  return source
+}
+
+const loadSpine = async (target: string) => {
+  const base = `${cdn}/spine/${target}`
+  const [skelRes, atlasRes] = await Promise.all([
+    fetch(`${base}/${target}.skel`),
+    fetch(`${base}/${target}.atlas`)
+  ])
+  if (!skelRes.ok || !atlasRes.ok) return null
+  const [skelBuf, atlasText] = await Promise.all([
+    skelRes.arrayBuffer(),
+    atlasRes.text()
+  ])
+  const atlas = new TextureAtlas(atlasText)
+  try {
+    await Promise.all(atlas.pages.map(async page => {
+      page.setTexture(SpineTexture.from(await loadSource(`${base}/${page.name}`, page.pma)))
+    }))
+    const skeletonData = new SkeletonBinary(new AtlasAttachmentLoader(atlas)).readSkeletonData(new Uint8Array(skelBuf))
+    return { spine: new Spine(skeletonData), atlas }
+  } catch (err) {
+    destroyAtlas(atlas)
+    throw err
+  }
+}
+
+const setAnim = (anim: string) => {
+  if (!spineChar) return
+  const data = spineChar.skeleton.data
+  const target = data.findAnimation(anim) ?? data.animations[0]
+  if (target) spineChar.state.setAnimation(0, target.name, true)
+}
+
+const composeSprite = (source: ImageSource, mesh: string[]) => {
   const layer = new Container()
   const count = mesh.reduce((t, c) => t + (c[1] == 't' ? 1 : 0), 0)
   for (let i = 1; i <= count; i += 4) {
-    let v0: number[] = mesh[i].split(' ').slice(1).map(e => Number(e));
-    let v1: number[] = mesh[i + 2].split(' ').slice(1).map(e => Number(e));
-    let vt0: number[] = mesh[i + count].split(' ').slice(1).map(e => Number(e));
-    let vt1: number[] = mesh[i + count + 2].split(' ').slice(1).map(e => Number(e));
-    vt0 = [Math.round(vt0[0] * texture.width), Math.round(vt0[1] * texture.height)]
-    vt1 = [Math.round(vt1[0] * texture.width), Math.round(vt1[1] * texture.height)]
-    let rectangle = new Rectangle(vt0[0], texture.height - vt1[1], vt1[0] - vt0[0], vt1[1] - vt0[1])
-    let sprite = new Sprite(new Texture(texture.baseTexture, rectangle))
+    let v0: number[] = mesh[i].split(' ').slice(1).map(e => Number(e))
+    let v1: number[] = mesh[i + 2].split(' ').slice(1).map(e => Number(e))
+    let vt0: number[] = mesh[i + count].split(' ').slice(1).map(e => Number(e))
+    let vt1: number[] = mesh[i + count + 2].split(' ').slice(1).map(e => Number(e))
+    vt0 = [Math.round(vt0[0] * source.width), Math.round(vt0[1] * source.height)]
+    vt1 = [Math.round(vt1[0] * source.width), Math.round(vt1[1] * source.height)]
+    const rectangle = new Rectangle(vt0[0], source.height - vt1[1], vt1[0] - vt0[0], vt1[1] - vt0[1])
+    const sprite = new Sprite(new Texture({ source, frame: rectangle }))
     sprite.scale.set(1, -1)
     sprite.position.set(-v0[0], v1[1])
     layer.addChild(sprite)
@@ -80,49 +112,52 @@ const composeSprite = (texture: Texture, mesh: string[]) => {
   return layer
 }
 
-const loadPainting = async (name: string, json: {}) => {
-  const loader = new Loader()
+const loadPainting = async (target: string, json: Record<string, any>, id: number) => {
   const painting = new Container()
-  const baseSize = json[name]['size'], baseView = json[name]['view'], baseScale = app.screen.height / baseView[1] * 0.9
-  paintingFace = null
-  for (let file of Object.keys(json)) {
-    let size = json[file]['size'], rawSize = json[file]['rawSize'], pivot = json[file]['pivot'], position = json[file]['position']
-    let layer: Container
+  const baseSize = json[target]['size'], baseView = json[target]['view'], baseScale = app.screen.height / baseView[1] * 0.9
+  let faceLayer: Container | null = null
+  for (const file of Object.keys(json)) {
+    const size = json[file]['size'], rawSize = json[file]['rawSize'], pivot = json[file]['pivot'], position = json[file]['position']
     if (file === 'face') {
-      paintingFace = new Container()
-      paintingFace.scale.set(size[0] / rawSize[0], size[1] / rawSize[1])
-      paintingFace.position.set(baseSize[0] / 2 - size[0] * pivot[0] + position[0], baseSize[1] / 2 - size[1] * pivot[1] + position[1])
+      faceLayer = new Container()
+      faceLayer.scale.set(size[0] / rawSize[0], size[1] / rawSize[1])
+      faceLayer.position.set(baseSize[0] / 2 - size[0] * pivot[0] + position[0], baseSize[1] / 2 - size[1] * pivot[1] + position[1])
       continue
     }
-    const png: any = await new Promise(resolve => {
-      loader.add(`${cdn}/painting/${name}/${file}.png`, res => resolve(res)).load()
-    })
+    const source = await loadSource(`${cdn}/painting/${target}/${file}.png`)
+    if (id !== loadId || destroyed) {
+      source.destroy()
+      painting.destroy(destroyOptions)
+      return null
+    }
+    let layer: Container
     if (json[file]['raw'] === true) {
       layer = new Container()
-      let sprite = new Sprite(png.texture)
+      const sprite = new Sprite(new Texture({ source }))
       sprite.position.set(0, sprite.height)
       sprite.scale.set(1, -1)
       layer.addChild(sprite)
-    }
-    else {
-      const obj: any = await new Promise(resolve => {
-        loader.add(`${cdn}/painting/${name}/${file}-mesh.obj`, res => resolve(res)).load()
-      })
-      layer = composeSprite(png.texture, obj.data.split('\r\n'))
+    } else {
+      const obj = await fetch(`${cdn}/painting/${target}/${file}-mesh.obj`).then(r => r.text())
+      if (id !== loadId || destroyed) {
+        source.destroy()
+        painting.destroy(destroyOptions)
+        return null
+      }
+      layer = composeSprite(source, obj.split(/\r?\n/))
     }
     layer.scale.set(size[0] / rawSize[0], size[1] / rawSize[1])
-    if (file !== name) {
+    if (file !== target) {
       layer.position.set(baseSize[0] / 2 - size[0] * pivot[0] + position[0], baseSize[1] / 2 - size[1] * pivot[1] + position[1])
     }
     painting.addChild(layer)
   }
-  if (paintingFace) painting.addChild(paintingFace)
-  loader.destroy()
-  const basePos = json[name]['position']
+  if (faceLayer) painting.addChild(faceLayer)
+  const basePos = json[target]['position']
   painting.pivot.set(baseSize[0] / 2 + basePos[0] + baseView[0] / 2, baseSize[1] / 2 + basePos[1])
   painting.position.set(0)
   painting.scale.set(baseScale, -baseScale)
-  return painting
+  return { painting, face: faceLayer }
 }
 
 const changeFace = async (index: number) => {
@@ -132,49 +167,71 @@ const changeFace = async (index: number) => {
     destroyChildren(paintingFace)
     return
   }
-  const old = paintingFace.children[0] as Sprite | undefined
-  const oldBase = old?.texture?.baseTexture
-  if (oldBase) BaseTexture.removeFromCache(oldBase)
-  const url = `${cdn}/paintingface/${cur.value}/${index}.png`
-  const res: any = await new Promise(resolve => {
-    new Loader().add(url, res => resolve(res)).load()
-  })
-  if (!paintingFace || paintingFace.destroyed) return
-  let sprite = new Sprite(res.texture)
+  const targetFace = paintingFace
+  const source = await loadSource(`${cdn}/paintingface/${cur.value}/${index}.png`)
+  if (faceCur.value !== index || paintingFace !== targetFace || targetFace.destroyed || destroyed) {
+    source.destroy()
+    return
+  }
+  const sprite = new Sprite(new Texture({ source }))
   sprite.position.set(0, sprite.height)
   sprite.scale.set(1, -1)
-  destroyChildren(paintingFace)
-  paintingFace.addChild(sprite)
+  destroyChildren(targetFace)
+  targetFace.addChild(sprite)
 }
 
-const handleChange = (name: string) => {
+const handleChange = (target: string) => {
+  const id = ++loadId
   loading.value = true
   hasSpine.value = false
-  spineChar?.destroy(destroyOptions)
-  spineChar = null
-  mediaLoader.reset().add(`${cdn}/painting/${name}/${name}${ex.value ? '_ex' : ''}.json`,async res => {
-    faceList.value = res.data['face']?.['list'] ?? []
+  destroySpine()
+
+  ;(async () => {
+    const res = await fetch(`${cdn}/painting/${target}/${target}${ex.value ? '_ex' : ''}.json`)
+    if (!res.ok) return
+    const data = await res.json()
+    if (id !== loadId || destroyed) return
+    faceList.value = data['face']?.['list'] ?? []
     faceCur.value = -1
+    const result = await loadPainting(target, data, id)
+    if (!result) return
+    if (id !== loadId || destroyed) {
+      result.painting.destroy(destroyOptions)
+      return
+    }
     destroyChildren(paintingContainer)
-    paintingContainer.addChild(await loadPainting(name, res.data))
+    paintingFace = result.face
+    paintingContainer.addChild(result.painting)
     paintingContainer.pivot.set(0)
     paintingContainer.scale.set(1)
     paintingContainer.position.set(app.screen.width / 2, app.screen.height / 2)
     app.stage.addChild(paintingContainer)
     app.stage.addChild(spineContainer)
     loading.value = false
-  }).add(`${cdn}/spine/${name}/${name}.skel`, res => {
-    if (res.error) return
-    spineChar = new Spine(res.spineData)
+  })()
+
+  ;(async () => {
+    const loaded = await loadSpine(target).catch(() => null)
+    if (!loaded) return
+    if (id !== loadId || destroyed) {
+      loaded.spine.destroy(destroyOptions)
+      destroyAtlas(loaded.atlas)
+      return
+    }
+    destroySpine()
+    spineChar = loaded.spine
+    spineAtlas = loaded.atlas
     spineChar.scale.set(0.5)
-    spineChar.position.set(spineContainer.width / 2, spineContainer.height - 25)
+    spineChar.position.set(spineBase.width / 2, spineBase.height - 25)
     spineContainer.addChild(spineChar)
-    spineChar.state.setAnimation(0, 'stand', true)
+    setAnim('stand')
     hasSpine.value = true
-  }).load()
+  })()
 }
 
-watch([cur, ex], () => handleChange(cur.value))
+watch([cur, ex], () => {
+  if (ready) handleChange(cur.value)
+})
 
 const handleBack = () => {
   panel.value = ''
@@ -184,7 +241,7 @@ const handleBack = () => {
   if (!spineChar) return
   spineChar.scale.set(0.5)
   spineContainer.position.set(200, app.screen.height - 100)
-  spineChar.state.setAnimation(0, 'stand', true)
+  setAnim('stand')
 }
 
 const handleAction = (opt: string) => {
@@ -198,78 +255,107 @@ const showSpine = () => {
   spineBase.visible = false
   spineChar.scale.set(1)
   spineContainer.position.set(app.screen.width / 3 + spineContainer.width / 2, app.screen.height / 2 + spineContainer.height / 3)
-  spineChar.state.setAnimation(0, 'normal', true)
-  option.value = spineChar.state.data.skeletonData.animations.map(item => item.name)
+  setAnim('normal')
+  option.value = spineChar.skeleton.data.animations.map(item => item.name)
 }
 
-const handleDownload = () => {
-  const bounds = paintingContainer.getLocalBounds()
-  const originalPivot = paintingContainer.pivot.clone()
-  const originalPosition = paintingContainer.position.clone()
-  const originalScale = paintingContainer.scale.clone()
-  paintingContainer.pivot.set(bounds.x, bounds.y)
-  paintingContainer.position.set(0)
-  paintingContainer.scale.set(1)
-  paintingContainer.updateTransform()
-  const renderTexture = RenderTexture.create({
-    width: paintingContainer.width,
-    height: paintingContainer.height,
+const handleDownload = async () => {
+  const url = await app.renderer.extract.base64({
+    target: paintingContainer,
+    format: 'png',
+    quality: 1.0,
     resolution: app.renderer.resolution
   })
-  try {
-    app.renderer.render(paintingContainer, { renderTexture })
-    const img = app.renderer.plugins.extract.image(renderTexture, 'image/png', 1.0)
-
-    const a = document.createElement('a')
-    a.href = img.src
-    a.download = cur.value
-    a.click()
-    a.remove()
-  } finally {
-    renderTexture.destroy(true)
-    paintingContainer.pivot.copyFrom(originalPivot)
-    paintingContainer.position.copyFrom(originalPosition)
-    paintingContainer.scale.copyFrom(originalScale)
-    paintingContainer.updateTransform()
-  }
+  const a = document.createElement('a')
+  a.href = url
+  a.download = cur.value
+  a.click()
+  a.remove()
 }
 
-onMounted(() => {
-  container.value.appendChild(app.view)
-  app.renderer.resize(container.value.offsetWidth, container.value.offsetHeight)
+onMounted(async () => {
+  const el = container.value!
+  const [s, k, a] = await Promise.all([
+    load('ship'),
+    load('skin'),
+    load('ship-attr'),
+    app.init({ resolution: 2, width: el.offsetWidth, height: el.offsetHeight })
+  ])
+  if (destroyed) {
+    app.destroy(true, destroyOptions)
+    return
+  }
+  ready = true
+  el.appendChild(app.canvas)
 
   ro = new ResizeObserver(() => {
-    app.renderer.resize(container.value.offsetWidth, container.value.offsetHeight)
+    if (!destroyed && container.value) {
+      app.renderer.resize(container.value.offsetWidth, container.value.offsetHeight)
+    }
   })
-  ro.observe(container.value)
+  ro.observe(el)
 
-  container.value.onwheel = e => {
+  el.onwheel = e => {
     paintingContainer.pivot.x += (e.offsetX / 2 - paintingContainer.position.x) / paintingContainer.scale.x
     paintingContainer.pivot.y += (e.offsetY / 2 - paintingContainer.position.y) / paintingContainer.scale.y
     paintingContainer.position.set(e.offsetX / 2, e.offsetY / 2)
     paintingContainer.scale.set(Math.min(Math.max(paintingContainer.scale.x + e.deltaY * -0.005, 0.25), 4))
   }
 
-  paintingContainer.interactive = true
+  paintingContainer.eventMode = 'static'
   paintingContainer.on('pointerdown', e => {
-    let { x, y } = e.data.global
-    paintingContainer.on('pointermove', e => {
-      paintingContainer.position.x += e.data.global.x - x
-      paintingContainer.position.y += e.data.global.y - y
-      x = e.data.global.x, y = e.data.global.y
-    }).on('pointerup', () => {
-      paintingContainer.off('pointermove')
-    })
+    let { x, y } = e.global
+    const onMove = (e: FederatedPointerEvent) => {
+      paintingContainer.position.x += e.global.x - x
+      paintingContainer.position.y += e.global.y - y
+      x = e.global.x
+      y = e.global.y
+    }
+    const onUp = () => {
+      paintingContainer.off('globalpointermove', onMove)
+      paintingContainer.off('pointerup', onUp)
+      paintingContainer.off('pointerupoutside', onUp)
+    }
+    paintingContainer.on('globalpointermove', onMove)
+    paintingContainer.on('pointerup', onUp)
+    paintingContainer.on('pointerupoutside', onUp)
   })
+
+  ship.value = s[name]
+  skin.value = k[name]
+  attr.value = a[name]
+  const rarity = ship.value['rarity']
+  const [backSource, baseSource] = await Promise.all([
+    loadSource(`${cdn}/shipbackground/${rarity}.png`),
+    loadSource(`${cdn}/spinebase/${rarity > 6 ? rarity - 2 : rarity}.png`)
+  ])
+  if (destroyed) {
+    backSource.destroy()
+    baseSource.destroy()
+    return
+  }
+  back = new Sprite(new Texture({ source: backSource }))
+  back.anchor.set(0.5)
+  back.scale.set(Math.max(app.screen.width / back.width, app.screen.height / back.height))
+  back.position.set(app.screen.width / 2, app.screen.height / 2)
+  app.stage.addChild(back)
+
+  spineBase = new Sprite(new Texture({ source: baseSource }))
+  spineBase.position.set(spineContainer.width / 2, spineContainer.height)
+  spineContainer.addChild(spineBase)
+  spineContainer.position.set(200, app.screen.height - 100)
+
+  loading.value = false
+  handleChange(cur.value)
 })
 
 onUnmounted(() => {
+  destroyed = true
   ro?.disconnect()
+  destroySpine()
   destroyChildren(paintingContainer)
   destroyChildren(spineContainer)
-  assetLoader.destroy()
-  mediaLoader.destroy()
-  app.destroy(true, true)
+  if (ready) app.destroy(true, destroyOptions)
 })
 </script>
 
