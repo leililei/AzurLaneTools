@@ -105,7 +105,11 @@ const composeSprite = (source: ImageSource, mesh: string[]) => {
     vt1 = [Math.round(vt1[0] * source.width), Math.round(vt1[1] * source.height)]
     const rectangle = new Rectangle(vt0[0], source.height - vt1[1], vt1[0] - vt0[0], vt1[1] - vt0[1])
     const sprite = new Sprite(new Texture({ source, frame: rectangle }))
-    sprite.scale.set(1, -1)
+    const vw = v0[0] - v1[0], vh = v1[1] - v0[1]
+    sprite.scale.set(
+      vw > 0 && rectangle.width > 0 ? vw / rectangle.width : 1,
+      -(vh > 0 && rectangle.height > 0 ? vh / rectangle.height : 1)
+    )
     sprite.position.set(-v0[0], v1[1])
     layer.addChild(sprite)
   }
