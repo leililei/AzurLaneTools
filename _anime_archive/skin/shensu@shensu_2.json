@@ -5,8 +5,12 @@
   "id": "shensu@shensu_2",
   "links": [
     {
+      "id": "shensu",
       "category": "ship",
-      "id": "shensu"
+      "name_i18n": {
+        "zh-CN": "神速"
+      },
+      "thumbnail_uri": "shipicon/shensu.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "xingzuo@xingzuo",
   "links": [
     {
+      "id": "xingzuo",
       "category": "ship",
-      "id": "xingzuo"
+      "name_i18n": {
+        "zh-CN": "星座"
+      },
+      "thumbnail_uri": "shipicon/xingzuo.png"
     }
   ],
   "name_i18n": {

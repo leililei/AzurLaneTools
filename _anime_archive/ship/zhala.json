@@ -5,12 +5,20 @@
   "id": "zhala",
   "links": [
     {
+      "id": "zhala@zhala",
       "category": "skin",
-      "id": "zhala@zhala"
+      "name_i18n": {
+        "zh-CN": "扎拉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhala.png"
     },
     {
+      "id": "zhala@zhala_2",
       "category": "skin",
-      "id": "zhala@zhala_2"
+      "name_i18n": {
+        "zh-CN": "扎拉 · 泳池边的“偶遇”"
+      },
+      "thumbnail_uri": "shipicon/zhala_2.png"
     }
   ],
   "name_i18n": {

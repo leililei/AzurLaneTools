@@ -5,16 +5,28 @@
   "id": "feiyun",
   "links": [
     {
+      "id": "feiyun@feiyun",
       "category": "skin",
-      "id": "feiyun@feiyun"
+      "name_i18n": {
+        "zh-CN": "飞云 · 默认"
+      },
+      "thumbnail_uri": "shipicon/feiyun.png"
     },
     {
+      "id": "feiyun@feiyun_2",
       "category": "skin",
-      "id": "feiyun@feiyun_2"
+      "name_i18n": {
+        "zh-CN": "飞云 · 飞云在天"
+      },
+      "thumbnail_uri": "shipicon/feiyun_2.png"
     },
     {
+      "id": "feiyun@feiyun_3",
       "category": "skin",
-      "id": "feiyun@feiyun_3"
+      "name_i18n": {
+        "zh-CN": "飞云 · 飞云大人的糖衣炮弹"
+      },
+      "thumbnail_uri": "shipicon/feiyun_3.png"
     }
   ],
   "name_i18n": {

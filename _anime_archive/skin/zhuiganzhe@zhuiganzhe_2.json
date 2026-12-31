@@ -5,8 +5,12 @@
   "id": "zhuiganzhe@zhuiganzhe_2",
   "links": [
     {
+      "id": "zhuiganzhe",
       "category": "ship",
-      "id": "zhuiganzhe"
+      "name_i18n": {
+        "zh-CN": "追赶者"
+      },
+      "thumbnail_uri": "shipicon/zhuiganzhe.png"
     }
   ],
   "name_i18n": {

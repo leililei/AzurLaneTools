@@ -5,8 +5,12 @@
   "id": "genaisennao_alter@genaisennao_alter",
   "links": [
     {
+      "id": "genaisennao_alter",
       "category": "ship",
-      "id": "genaisennao_alter"
+      "name_i18n": {
+        "zh-CN": "格奈森瑙·META"
+      },
+      "thumbnail_uri": "shipicon/genaisennao_alter.png"
     }
   ],
   "name_i18n": {

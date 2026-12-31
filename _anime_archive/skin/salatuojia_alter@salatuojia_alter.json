@@ -5,8 +5,12 @@
   "id": "salatuojia_alter@salatuojia_alter",
   "links": [
     {
+      "id": "salatuojia_alter",
       "category": "ship",
-      "id": "salatuojia_alter"
+      "name_i18n": {
+        "zh-CN": "萨拉托加·META"
+      },
+      "thumbnail_uri": "shipicon/salatuojia_alter.png"
     }
   ],
   "name_i18n": {

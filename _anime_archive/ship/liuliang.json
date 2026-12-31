@@ -5,12 +5,20 @@
   "id": "liuliang",
   "links": [
     {
+      "id": "liuliang@liuliang",
       "category": "skin",
-      "id": "liuliang@liuliang"
+      "name_i18n": {
+        "zh-CN": "琉·璃昂 · 默认"
+      },
+      "thumbnail_uri": "shipicon/liuliang.png"
     },
     {
+      "id": "liuliang@liuliang_2",
       "category": "skin",
-      "id": "liuliang@liuliang_2"
+      "name_i18n": {
+        "zh-CN": "琉·璃昂 · 在夜晚的酒馆中"
+      },
+      "thumbnail_uri": "shipicon/liuliang_2.png"
     }
   ],
   "name_i18n": {

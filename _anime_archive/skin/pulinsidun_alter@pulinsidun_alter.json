@@ -5,8 +5,12 @@
   "id": "pulinsidun_alter@pulinsidun_alter",
   "links": [
     {
+      "id": "pulinsidun_alter",
       "category": "ship",
-      "id": "pulinsidun_alter"
+      "name_i18n": {
+        "zh-CN": "普林斯顿·META"
+      },
+      "thumbnail_uri": "shipicon/pulinsidun_alter.png"
     }
   ],
   "name_i18n": {

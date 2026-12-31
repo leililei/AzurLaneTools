@@ -5,8 +5,12 @@
   "id": "feiteliekaer@feiteliekaer_2",
   "links": [
     {
+      "id": "feiteliekaer",
       "category": "ship",
-      "id": "feiteliekaer"
+      "name_i18n": {
+        "zh-CN": "腓特烈·卡尔"
+      },
+      "thumbnail_uri": "shipicon/feiteliekaer.png"
     }
   ],
   "name_i18n": {

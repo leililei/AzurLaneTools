@@ -5,24 +5,44 @@
   "id": "wuzang",
   "links": [
     {
+      "id": "wuzang@wuzang",
       "category": "skin",
-      "id": "wuzang@wuzang"
+      "name_i18n": {
+        "zh-CN": "武藏 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wuzang.png"
     },
     {
+      "id": "wuzang@wuzang_2",
       "category": "skin",
-      "id": "wuzang@wuzang_2"
+      "name_i18n": {
+        "zh-CN": "武藏 · 堇色月影"
+      },
+      "thumbnail_uri": "shipicon/wuzang_2.png"
     },
     {
+      "id": "wuzang@wuzang_3",
       "category": "skin",
-      "id": "wuzang@wuzang_3"
+      "name_i18n": {
+        "zh-CN": "武藏 · 堇色兔的狙击游戏"
+      },
+      "thumbnail_uri": "shipicon/wuzang_3.png"
     },
     {
+      "id": "wuzang@wuzang_4",
       "category": "skin",
-      "id": "wuzang@wuzang_4"
+      "name_i18n": {
+        "zh-CN": "武藏 · 只为你献上的应援"
+      },
+      "thumbnail_uri": "shipicon/wuzang_4.png"
     },
     {
+      "id": "wuzang@wuzang_h",
       "category": "skin",
-      "id": "wuzang@wuzang_h"
+      "name_i18n": {
+        "zh-CN": "武藏 · 紫藤花的无瑕心意"
+      },
+      "thumbnail_uri": "shipicon/wuzang_h.png"
     }
   ],
   "name_i18n": {

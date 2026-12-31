@@ -5,12 +5,20 @@
   "id": "pangpeimagenuo",
   "links": [
     {
+      "id": "pangpeimagenuo@pangpeimagenuo",
       "category": "skin",
-      "id": "pangpeimagenuo@pangpeimagenuo"
+      "name_i18n": {
+        "zh-CN": "庞培·马格诺 · 默认"
+      },
+      "thumbnail_uri": "shipicon/pangpeimagenuo.png"
     },
     {
+      "id": "pangpeimagenuo@pangpeimagenuo_2",
       "category": "skin",
-      "id": "pangpeimagenuo@pangpeimagenuo_2"
+      "name_i18n": {
+        "zh-CN": "庞培·马格诺 · 八分音符的美梦"
+      },
+      "thumbnail_uri": "shipicon/pangpeimagenuo_2.png"
     }
   ],
   "name_i18n": {

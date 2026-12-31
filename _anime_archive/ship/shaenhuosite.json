@@ -5,12 +5,20 @@
   "id": "shaenhuosite",
   "links": [
     {
+      "id": "shaenhuosite@shaenhuosite",
       "category": "skin",
-      "id": "shaenhuosite@shaenhuosite"
+      "name_i18n": {
+        "zh-CN": "沙恩霍斯特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shaenhuosite.png"
     },
     {
+      "id": "shaenhuosite@shaenhuosite_2",
       "category": "skin",
-      "id": "shaenhuosite@shaenhuosite_2"
+      "name_i18n": {
+        "zh-CN": "沙恩霍斯特 · 雪豹与白梅"
+      },
+      "thumbnail_uri": "shipicon/shaenhuosite_2.png"
     }
   ],
   "name_i18n": {

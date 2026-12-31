@@ -5,16 +5,28 @@
   "id": "i26",
   "links": [
     {
+      "id": "i26@i26",
       "category": "skin",
-      "id": "i26@i26"
+      "name_i18n": {
+        "zh-CN": "伊26 · 默认"
+      },
+      "thumbnail_uri": "shipicon/i26.png"
     },
     {
+      "id": "i26@i26_2",
       "category": "skin",
-      "id": "i26@i26_2"
+      "name_i18n": {
+        "zh-CN": "伊26 · 深海少女"
+      },
+      "thumbnail_uri": "shipicon/i26_2.png"
     },
     {
+      "id": "i26@i26_3",
       "category": "skin",
-      "id": "i26@i26_3"
+      "name_i18n": {
+        "zh-CN": "伊26 · 烟火大会前"
+      },
+      "thumbnail_uri": "shipicon/i26_3.png"
     }
   ],
   "name_i18n": {

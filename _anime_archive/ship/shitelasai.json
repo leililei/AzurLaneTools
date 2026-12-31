@@ -5,20 +5,36 @@
   "id": "shitelasai",
   "links": [
     {
+      "id": "shitelasai@shitelasai",
       "category": "skin",
-      "id": "shitelasai@shitelasai"
+      "name_i18n": {
+        "zh-CN": "彼得·史特拉塞 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shitelasai.png"
     },
     {
+      "id": "shitelasai@shitelasai_2",
       "category": "skin",
-      "id": "shitelasai@shitelasai_2"
+      "name_i18n": {
+        "zh-CN": "彼得·史特拉塞 · 节庆的Chronos"
+      },
+      "thumbnail_uri": "shipicon/shitelasai_2.png"
     },
     {
+      "id": "shitelasai@shitelasai_3",
       "category": "skin",
-      "id": "shitelasai@shitelasai_3"
+      "name_i18n": {
+        "zh-CN": "彼得·史特拉塞 · Weiß Uhrzeiger"
+      },
+      "thumbnail_uri": "shipicon/shitelasai_3.png"
     },
     {
+      "id": "shitelasai@shitelasai_4",
       "category": "skin",
-      "id": "shitelasai@shitelasai_4"
+      "name_i18n": {
+        "zh-CN": "彼得·史特拉塞 · 书房的守护骑士"
+      },
+      "thumbnail_uri": "shipicon/shitelasai_4.png"
     }
   ],
   "name_i18n": {

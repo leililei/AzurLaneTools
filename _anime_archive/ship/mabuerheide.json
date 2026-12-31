@@ -5,24 +5,44 @@
   "id": "mabuerheide",
   "links": [
     {
+      "id": "mabuerheide@mabuerheide",
       "category": "skin",
-      "id": "mabuerheide@mabuerheide"
+      "name_i18n": {
+        "zh-CN": "马布尔黑德 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mabuerheide.png"
     },
     {
+      "id": "mabuerheide@mabuerheide_2",
       "category": "skin",
-      "id": "mabuerheide@mabuerheide_2"
+      "name_i18n": {
+        "zh-CN": "马布尔黑德 · Boxing Girl！"
+      },
+      "thumbnail_uri": "shipicon/mabuerheide_2.png"
     },
     {
+      "id": "mabuerheide@mabuerheide_3",
       "category": "skin",
-      "id": "mabuerheide@mabuerheide_3"
+      "name_i18n": {
+        "zh-CN": "马布尔黑德 · 魅惑的缤纷雪夜"
+      },
+      "thumbnail_uri": "shipicon/mabuerheide_3.png"
     },
     {
+      "id": "mabuerheide@mabuerheide_4",
       "category": "skin",
-      "id": "mabuerheide@mabuerheide_4"
+      "name_i18n": {
+        "zh-CN": "马布尔黑德 · 29.5日的赏月时间"
+      },
+      "thumbnail_uri": "shipicon/mabuerheide_4.png"
     },
     {
+      "id": "mabuerheide@mabuerheide_5",
       "category": "skin",
-      "id": "mabuerheide@mabuerheide_5"
+      "name_i18n": {
+        "zh-CN": "马布尔黑德 · 雨天的非偶然相遇?"
+      },
+      "thumbnail_uri": "shipicon/mabuerheide_5.png"
     }
   ],
   "name_i18n": {

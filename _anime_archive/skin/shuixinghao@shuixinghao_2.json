@@ -5,8 +5,12 @@
   "id": "shuixinghao@shuixinghao_2",
   "links": [
     {
+      "id": "shuixinghao",
       "category": "ship",
-      "id": "shuixinghao"
+      "name_i18n": {
+        "zh-CN": "水星号"
+      },
+      "thumbnail_uri": "shipicon/shuixinghao.png"
     }
   ],
   "name_i18n": {

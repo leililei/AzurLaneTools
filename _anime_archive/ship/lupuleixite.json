@@ -5,16 +5,28 @@
   "id": "lupuleixite",
   "links": [
     {
+      "id": "lupuleixite@lupuleixite",
       "category": "skin",
-      "id": "lupuleixite@lupuleixite"
+      "name_i18n": {
+        "zh-CN": "鲁普雷希特亲王 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lupuleixite.png"
     },
     {
+      "id": "lupuleixite@lupuleixite_2",
       "category": "skin",
-      "id": "lupuleixite@lupuleixite_2"
+      "name_i18n": {
+        "zh-CN": "鲁普雷希特亲王 · 腾龙戏春？"
+      },
+      "thumbnail_uri": "shipicon/lupuleixite_2.png"
     },
     {
+      "id": "lupuleixite@lupuleixite_3",
       "category": "skin",
-      "id": "lupuleixite@lupuleixite_3"
+      "name_i18n": {
+        "zh-CN": "鲁普雷希特亲王 · Midnight Pearl"
+      },
+      "thumbnail_uri": "shipicon/lupuleixite_3.png"
     }
   ],
   "name_i18n": {

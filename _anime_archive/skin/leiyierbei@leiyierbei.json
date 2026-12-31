@@ -5,8 +5,12 @@
   "id": "leiyierbei@leiyierbei",
   "links": [
     {
+      "id": "leiyierbei",
       "category": "ship",
-      "id": "leiyierbei"
+      "name_i18n": {
+        "zh-CN": "雷伊尔·贝号"
+      },
+      "thumbnail_uri": "shipicon/leiyierbei.png"
     }
   ],
   "name_i18n": {

@@ -5,32 +5,60 @@
   "id": "hude",
   "links": [
     {
+      "id": "hude@hude",
       "category": "skin",
-      "id": "hude@hude"
+      "name_i18n": {
+        "zh-CN": "胡德 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hude.png"
     },
     {
+      "id": "hude@hude_2",
       "category": "skin",
-      "id": "hude@hude_2"
+      "name_i18n": {
+        "zh-CN": "胡德 · 照耀太阳的淑女"
+      },
+      "thumbnail_uri": "shipicon/hude_2.png"
     },
     {
+      "id": "hude@hude_3",
       "category": "skin",
-      "id": "hude@hude_3"
+      "name_i18n": {
+        "zh-CN": "胡德 · 五彩的Glorius"
+      },
+      "thumbnail_uri": "shipicon/hude_3.png"
     },
     {
+      "id": "hude@hude_4",
       "category": "skin",
-      "id": "hude@hude_4"
+      "name_i18n": {
+        "zh-CN": "胡德 · 晨曦的淑女"
+      },
+      "thumbnail_uri": "shipicon/hude_4.png"
     },
     {
+      "id": "hude@hude_5",
       "category": "skin",
-      "id": "hude@hude_5"
+      "name_i18n": {
+        "zh-CN": "胡德 · 白马与皇家骑士"
+      },
+      "thumbnail_uri": "shipicon/hude_5.png"
     },
     {
+      "id": "hude@hude_6",
       "category": "skin",
-      "id": "hude@hude_6"
+      "name_i18n": {
+        "zh-CN": "胡德 · 仅予一人的华宴"
+      },
+      "thumbnail_uri": "shipicon/hude_6.png"
     },
     {
+      "id": "hude@hude_h",
       "category": "skin",
-      "id": "hude@hude_h"
+      "name_i18n": {
+        "zh-CN": "胡德 · 蔷薇恋诗"
+      },
+      "thumbnail_uri": "shipicon/hude_h.png"
     }
   ],
   "name_i18n": {

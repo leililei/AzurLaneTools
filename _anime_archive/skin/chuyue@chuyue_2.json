@@ -5,8 +5,12 @@
   "id": "chuyue@chuyue_2",
   "links": [
     {
+      "id": "chuyue",
       "category": "ship",
-      "id": "chuyue"
+      "name_i18n": {
+        "zh-CN": "初月"
+      },
+      "thumbnail_uri": "shipicon/chuyue.png"
     }
   ],
   "name_i18n": {

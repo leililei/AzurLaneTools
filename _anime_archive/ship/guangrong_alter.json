@@ -5,8 +5,12 @@
   "id": "guangrong_alter",
   "links": [
     {
+      "id": "guangrong_alter@guangrong_alter",
       "category": "skin",
-      "id": "guangrong_alter@guangrong_alter"
+      "name_i18n": {
+        "zh-CN": "光荣·META · 默认"
+      },
+      "thumbnail_uri": "shipicon/guangrong_alter.png"
     }
   ],
   "name_i18n": {

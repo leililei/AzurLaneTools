@@ -5,8 +5,12 @@
   "id": "zexi@zexi",
   "links": [
     {
+      "id": "zexi",
       "category": "ship",
-      "id": "zexi"
+      "name_i18n": {
+        "zh-CN": "泽西"
+      },
+      "thumbnail_uri": "shipicon/zexi.png"
     }
   ],
   "name_i18n": {

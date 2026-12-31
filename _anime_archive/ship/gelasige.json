@@ -5,12 +5,20 @@
   "id": "gelasige",
   "links": [
     {
+      "id": "gelasige@gelasige",
       "category": "skin",
-      "id": "gelasige@gelasige"
+      "name_i18n": {
+        "zh-CN": "格拉斯哥 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gelasige.png"
     },
     {
+      "id": "gelasige@gelasige_2",
       "category": "skin",
-      "id": "gelasige@gelasige_2"
+      "name_i18n": {
+        "zh-CN": "格拉斯哥 · 女仆小姐是同级生"
+      },
+      "thumbnail_uri": "shipicon/gelasige_2.png"
     }
   ],
   "name_i18n": {

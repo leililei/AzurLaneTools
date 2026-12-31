@@ -5,8 +5,12 @@
   "id": "mengfeisi@mengfeisi",
   "links": [
     {
+      "id": "mengfeisi",
       "category": "ship",
-      "id": "mengfeisi"
+      "name_i18n": {
+        "zh-CN": "孟菲斯"
+      },
+      "thumbnail_uri": "shipicon/mengfeisi.png"
     }
   ],
   "name_i18n": {

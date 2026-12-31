@@ -5,8 +5,12 @@
   "id": "bojiateli@bojiateli",
   "links": [
     {
+      "id": "bojiateli",
       "category": "ship",
-      "id": "bojiateli"
+      "name_i18n": {
+        "zh-CN": "博加特里"
+      },
+      "thumbnail_uri": "shipicon/bojiateli.png"
     }
   ],
   "name_i18n": {

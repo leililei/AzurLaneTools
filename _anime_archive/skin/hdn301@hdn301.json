@@ -5,8 +5,12 @@
   "id": "hdn301@hdn301",
   "links": [
     {
+      "id": "hdn301",
       "category": "ship",
-      "id": "hdn301"
+      "name_i18n": {
+        "zh-CN": "布兰"
+      },
+      "thumbnail_uri": "shipicon/hdn301.png"
     }
   ],
   "name_i18n": {

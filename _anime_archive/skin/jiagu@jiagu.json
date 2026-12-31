@@ -5,8 +5,12 @@
   "id": "jiagu@jiagu",
   "links": [
     {
+      "id": "jiagu",
       "category": "ship",
-      "id": "jiagu"
+      "name_i18n": {
+        "zh-CN": "加古"
+      },
+      "thumbnail_uri": "shipicon/jiagu.png"
     }
   ],
   "name_i18n": {

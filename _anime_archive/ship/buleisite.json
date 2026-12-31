@@ -5,16 +5,28 @@
   "id": "buleisite",
   "links": [
     {
+      "id": "buleisite@buleisite",
       "category": "skin",
-      "id": "buleisite@buleisite"
+      "name_i18n": {
+        "zh-CN": "布雷斯特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/buleisite.png"
     },
     {
+      "id": "buleisite@buleisite_2",
       "category": "skin",
-      "id": "buleisite@buleisite_2"
+      "name_i18n": {
+        "zh-CN": "布雷斯特 · 苍海织歌"
+      },
+      "thumbnail_uri": "shipicon/buleisite_2.png"
     },
     {
+      "id": "buleisite@buleisite_3",
       "category": "skin",
-      "id": "buleisite@buleisite_3"
+      "name_i18n": {
+        "zh-CN": "布雷斯特 · 良夜春景"
+      },
+      "thumbnail_uri": "shipicon/buleisite_3.png"
     }
   ],
   "name_i18n": {

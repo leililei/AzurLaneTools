@@ -5,20 +5,36 @@
   "id": "changchun",
   "links": [
     {
+      "id": "changchun@changchun",
       "category": "skin",
-      "id": "changchun@changchun"
+      "name_i18n": {
+        "zh-CN": "长春 · 默认"
+      },
+      "thumbnail_uri": "shipicon/changchun.png"
     },
     {
+      "id": "changchun@changchun_2",
       "category": "skin",
-      "id": "changchun@changchun_2"
+      "name_i18n": {
+        "zh-CN": "长春 · 春之嬉"
+      },
+      "thumbnail_uri": "shipicon/changchun_2.png"
     },
     {
+      "id": "changchun@changchun_3",
       "category": "skin",
-      "id": "changchun@changchun_3"
+      "name_i18n": {
+        "zh-CN": "长春 · “红”运当头"
+      },
+      "thumbnail_uri": "shipicon/changchun_3.png"
     },
     {
+      "id": "changchun@changchun_g",
       "category": "skin",
-      "id": "changchun@changchun_g"
+      "name_i18n": {
+        "zh-CN": "长春 · 长春.改"
+      },
+      "thumbnail_uri": "shipicon/changchun_g.png"
     }
   ],
   "name_i18n": {

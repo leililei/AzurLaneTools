@@ -5,8 +5,12 @@
   "id": "hailunna_alter",
   "links": [
     {
+      "id": "hailunna_alter@hailunna_alter",
       "category": "skin",
-      "id": "hailunna_alter@hailunna_alter"
+      "name_i18n": {
+        "zh-CN": "海伦娜·META · 默认"
+      },
+      "thumbnail_uri": "shipicon/hailunna_alter.png"
     }
   ],
   "name_i18n": {

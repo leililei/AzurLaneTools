@@ -5,8 +5,12 @@
   "id": "qinchao",
   "links": [
     {
+      "id": "qinchao@qinchao",
       "category": "skin",
-      "id": "qinchao@qinchao"
+      "name_i18n": {
+        "zh-CN": "亲潮 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qinchao.png"
     }
   ],
   "name_i18n": {

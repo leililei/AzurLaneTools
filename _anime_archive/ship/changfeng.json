@@ -5,16 +5,28 @@
   "id": "changfeng",
   "links": [
     {
+      "id": "changfeng@changfeng",
       "category": "skin",
-      "id": "changfeng@changfeng"
+      "name_i18n": {
+        "zh-CN": "长风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/changfeng.png"
     },
     {
+      "id": "changfeng@changfeng_2",
       "category": "skin",
-      "id": "changfeng@changfeng_2"
+      "name_i18n": {
+        "zh-CN": "长风 · 温馨的大扫除时间"
+      },
+      "thumbnail_uri": "shipicon/changfeng_2.png"
     },
     {
+      "id": "changfeng@changfeng_3",
       "category": "skin",
-      "id": "changfeng@changfeng_3"
+      "name_i18n": {
+        "zh-CN": "长风 · 天青胜玉"
+      },
+      "thumbnail_uri": "shipicon/changfeng_3.png"
     }
   ],
   "name_i18n": {

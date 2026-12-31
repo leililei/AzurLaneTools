@@ -5,12 +5,20 @@
   "id": "zhongjian",
   "links": [
     {
+      "id": "zhongjian@zhongjian",
       "category": "skin",
-      "id": "zhongjian@zhongjian"
+      "name_i18n": {
+        "zh-CN": "重剑 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhongjian.png"
     },
     {
+      "id": "zhongjian@zhongjian_2",
       "category": "skin",
-      "id": "zhongjian@zhongjian_2"
+      "name_i18n": {
+        "zh-CN": "重剑 · 角落的小小骑士"
+      },
+      "thumbnail_uri": "shipicon/zhongjian_2.png"
     }
   ],
   "name_i18n": {

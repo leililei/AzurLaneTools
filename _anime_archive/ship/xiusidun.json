@@ -5,8 +5,12 @@
   "id": "xiusidun",
   "links": [
     {
+      "id": "xiusidun@xiusidun",
       "category": "skin",
-      "id": "xiusidun@xiusidun"
+      "name_i18n": {
+        "zh-CN": "休斯敦 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiusidun.png"
     }
   ],
   "name_i18n": {

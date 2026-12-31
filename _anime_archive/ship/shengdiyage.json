@@ -5,20 +5,36 @@
   "id": "shengdiyage",
   "links": [
     {
+      "id": "shengdiyage@shengdiyage",
       "category": "skin",
-      "id": "shengdiyage@shengdiyage"
+      "name_i18n": {
+        "zh-CN": "圣地亚哥 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shengdiyage.png"
     },
     {
+      "id": "shengdiyage@shengdiyage_2",
       "category": "skin",
-      "id": "shengdiyage@shengdiyage_2"
+      "name_i18n": {
+        "zh-CN": "圣地亚哥 · 圣诞亚哥！"
+      },
+      "thumbnail_uri": "shipicon/shengdiyage_2.png"
     },
     {
+      "id": "shengdiyage@shengdiyage_h",
       "category": "skin",
-      "id": "shengdiyage@shengdiyage_g"
+      "name_i18n": {
+        "zh-CN": "圣地亚哥 · June Bride No.1！"
+      },
+      "thumbnail_uri": "shipicon/shengdiyage_h.png"
     },
     {
+      "id": "shengdiyage@shengdiyage_g",
       "category": "skin",
-      "id": "shengdiyage@shengdiyage_h"
+      "name_i18n": {
+        "zh-CN": "圣地亚哥 · 圣地亚哥.改"
+      },
+      "thumbnail_uri": "shipicon/shengdiyage_g.png"
     }
   ],
   "name_i18n": {

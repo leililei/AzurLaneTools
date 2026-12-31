@@ -5,12 +5,20 @@
   "id": "lingmin",
   "links": [
     {
+      "id": "lingmin@lingmin",
       "category": "skin",
-      "id": "lingmin@lingmin"
+      "name_i18n": {
+        "zh-CN": "灵敏 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lingmin.png"
     },
     {
+      "id": "lingmin@lingmin_2",
       "category": "skin",
-      "id": "lingmin@lingmin_2"
+      "name_i18n": {
+        "zh-CN": "灵敏 · 天才生物机械师？"
+      },
+      "thumbnail_uri": "shipicon/lingmin_2.png"
     }
   ],
   "name_i18n": {

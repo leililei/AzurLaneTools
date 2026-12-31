@@ -5,12 +5,20 @@
   "id": "keleiwen",
   "links": [
     {
+      "id": "keleiwen@keleiwen",
       "category": "skin",
-      "id": "keleiwen@keleiwen"
+      "name_i18n": {
+        "zh-CN": "克雷文 · 默认"
+      },
+      "thumbnail_uri": "shipicon/keleiwen.png"
     },
     {
+      "id": "keleiwen@keleiwen_2",
       "category": "skin",
-      "id": "keleiwen@keleiwen_2"
+      "name_i18n": {
+        "zh-CN": "克雷文 · 操场边的拉拉队长"
+      },
+      "thumbnail_uri": "shipicon/keleiwen_2.png"
     }
   ],
   "name_i18n": {

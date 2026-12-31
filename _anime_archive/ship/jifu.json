@@ -5,16 +5,28 @@
   "id": "jifu",
   "links": [
     {
+      "id": "jifu@jifu",
       "category": "skin",
-      "id": "jifu@jifu"
+      "name_i18n": {
+        "zh-CN": "基辅 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jifu.png"
     },
     {
+      "id": "jifu@jifu_2",
       "category": "skin",
-      "id": "jifu@jifu_2"
+      "name_i18n": {
+        "zh-CN": "基辅 · 夜巷的银色奏鸣曲"
+      },
+      "thumbnail_uri": "shipicon/jifu_2.png"
     },
     {
+      "id": "jifu@jifu_3",
       "category": "skin",
-      "id": "jifu@jifu_3"
+      "name_i18n": {
+        "zh-CN": "基辅 · 冰上的精灵"
+      },
+      "thumbnail_uri": "shipicon/jifu_3.png"
     }
   ],
   "name_i18n": {

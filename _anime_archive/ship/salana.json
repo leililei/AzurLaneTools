@@ -5,12 +5,20 @@
   "id": "salana",
   "links": [
     {
+      "id": "salana@salana",
       "category": "skin",
-      "id": "salana@salana"
+      "name_i18n": {
+        "zh-CN": "萨拉娜 · 默认"
+      },
+      "thumbnail_uri": "shipicon/salana.png"
     },
     {
+      "id": "salana@salana_2",
       "category": "skin",
-      "id": "salana@salana_2"
+      "name_i18n": {
+        "zh-CN": "萨拉娜 · 萨拉娜(传颂之物)"
+      },
+      "thumbnail_uri": "shipicon/salana_2.png"
     }
   ],
   "name_i18n": {

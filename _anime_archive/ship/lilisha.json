@@ -5,12 +5,20 @@
   "id": "lilisha",
   "links": [
     {
+      "id": "lilisha@lilisha",
       "category": "skin",
-      "id": "lilisha@lilisha"
+      "name_i18n": {
+        "zh-CN": "莉莉艾露 天使空降队/理理沙 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lilisha.png"
     },
     {
+      "id": "lilisha@lilisha_2",
       "category": "skin",
-      "id": "lilisha@lilisha_2"
+      "name_i18n": {
+        "zh-CN": "莉莉艾露 天使空降队/理理沙 · 身心皆奉"
+      },
+      "thumbnail_uri": "shipicon/lilisha_2.png"
     }
   ],
   "name_i18n": {

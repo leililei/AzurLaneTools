@@ -5,8 +5,12 @@
   "id": "buli_super@buli_super_2",
   "links": [
     {
+      "id": "buli_super",
       "category": "ship",
-      "id": "buli_super"
+      "name_i18n": {
+        "zh-CN": "特装型布里MKIII"
+      },
+      "thumbnail_uri": "shipicon/buli_super.png"
     }
   ],
   "name_i18n": {

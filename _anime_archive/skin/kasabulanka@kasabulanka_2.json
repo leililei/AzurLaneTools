@@ -5,8 +5,12 @@
   "id": "kasabulanka@kasabulanka_2",
   "links": [
     {
+      "id": "kasabulanka",
       "category": "ship",
-      "id": "kasabulanka"
+      "name_i18n": {
+        "zh-CN": "卡萨布兰卡"
+      },
+      "thumbnail_uri": "shipicon/kasabulanka.png"
     }
   ],
   "name_i18n": {

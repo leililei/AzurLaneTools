@@ -5,20 +5,36 @@
   "id": "wuqi",
   "links": [
     {
+      "id": "wuqi@wuqi",
       "category": "skin",
-      "id": "wuqi@wuqi"
+      "name_i18n": {
+        "zh-CN": "吾妻 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wuqi.png"
     },
     {
+      "id": "wuqi@wuqi_2",
       "category": "skin",
-      "id": "wuqi@wuqi_2"
+      "name_i18n": {
+        "zh-CN": "吾妻 · 细语春霞"
+      },
+      "thumbnail_uri": "shipicon/wuqi_2.png"
     },
     {
+      "id": "wuqi@wuqi_3",
       "category": "skin",
-      "id": "wuqi@wuqi_3"
+      "name_i18n": {
+        "zh-CN": "吾妻 · 心向何方的指导课"
+      },
+      "thumbnail_uri": "shipicon/wuqi_3.png"
     },
     {
+      "id": "wuqi@wuqi_h",
       "category": "skin",
-      "id": "wuqi@wuqi_h"
+      "name_i18n": {
+        "zh-CN": "吾妻 · 纯洁憧憬"
+      },
+      "thumbnail_uri": "shipicon/wuqi_h.png"
     }
   ],
   "name_i18n": {

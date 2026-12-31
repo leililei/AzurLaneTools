@@ -5,16 +5,28 @@
   "id": "dashan",
   "links": [
     {
+      "id": "dashan@dashan",
       "category": "skin",
-      "id": "dashan@dashan"
+      "name_i18n": {
+        "zh-CN": "大山 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dashan.png"
     },
     {
+      "id": "dashan@dashan_2",
       "category": "skin",
-      "id": "dashan@dashan_2"
+      "name_i18n": {
+        "zh-CN": "大山 · 祈愿的巫女兔"
+      },
+      "thumbnail_uri": "shipicon/dashan_2.png"
     },
     {
+      "id": "dashan@dashan_3",
       "category": "skin",
-      "id": "dashan@dashan_3"
+      "name_i18n": {
+        "zh-CN": "大山 · 恶魔少女天使心"
+      },
+      "thumbnail_uri": "shipicon/dashan_3.png"
     }
   ],
   "name_i18n": {

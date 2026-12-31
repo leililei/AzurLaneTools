@@ -5,8 +5,12 @@
   "id": "niaohai@niaohai_2",
   "links": [
     {
+      "id": "niaohai",
       "category": "ship",
-      "id": "niaohai"
+      "name_i18n": {
+        "zh-CN": "鸟海"
+      },
+      "thumbnail_uri": "shipicon/niaohai.png"
     }
   ],
   "name_i18n": {

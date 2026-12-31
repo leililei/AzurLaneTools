@@ -5,20 +5,36 @@
   "id": "huajia",
   "links": [
     {
+      "id": "huajia@huajia",
       "category": "skin",
-      "id": "huajia@huajia"
+      "name_i18n": {
+        "zh-CN": "华甲 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huajia.png"
     },
     {
+      "id": "huajia@huajia_2",
       "category": "skin",
-      "id": "huajia@huajia_2"
+      "name_i18n": {
+        "zh-CN": "华甲 · 欢乐喜庆僵尸夜"
+      },
+      "thumbnail_uri": "shipicon/huajia_2.png"
     },
     {
+      "id": "huajia@huajia_3",
       "category": "skin",
-      "id": "huajia@huajia_3"
+      "name_i18n": {
+        "zh-CN": "华甲 · 若漆之光"
+      },
+      "thumbnail_uri": "shipicon/huajia_3.png"
     },
     {
+      "id": "huajia@huajia_g",
       "category": "skin",
-      "id": "huajia@huajia_g"
+      "name_i18n": {
+        "zh-CN": "华甲 · 华甲.改"
+      },
+      "thumbnail_uri": "shipicon/huajia_g.png"
     }
   ],
   "name_i18n": {

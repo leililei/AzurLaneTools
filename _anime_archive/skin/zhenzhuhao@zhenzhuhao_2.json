@@ -5,8 +5,12 @@
   "id": "zhenzhuhao@zhenzhuhao_2",
   "links": [
     {
+      "id": "zhenzhuhao",
       "category": "ship",
-      "id": "zhenzhuhao"
+      "name_i18n": {
+        "zh-CN": "珍珠号"
+      },
+      "thumbnail_uri": "shipicon/zhenzhuhao.png"
     }
   ],
   "name_i18n": {

@@ -5,20 +5,36 @@
   "id": "haerbin",
   "links": [
     {
+      "id": "haerbin@haerbin",
       "category": "skin",
-      "id": "haerbin@haerbin"
+      "name_i18n": {
+        "zh-CN": "哈尔滨 · 默认"
+      },
+      "thumbnail_uri": "shipicon/haerbin.png"
     },
     {
+      "id": "haerbin@haerbin_2",
       "category": "skin",
-      "id": "haerbin@haerbin_2"
+      "name_i18n": {
+        "zh-CN": "哈尔滨 · 奔放的水天一色"
+      },
+      "thumbnail_uri": "shipicon/haerbin_2.png"
     },
     {
+      "id": "haerbin@haerbin_3",
       "category": "skin",
-      "id": "haerbin@haerbin_3"
+      "name_i18n": {
+        "zh-CN": "哈尔滨 · 奢享于盛夏之滨"
+      },
+      "thumbnail_uri": "shipicon/haerbin_3.png"
     },
     {
+      "id": "haerbin@haerbin_h",
       "category": "skin",
-      "id": "haerbin@haerbin_h"
+      "name_i18n": {
+        "zh-CN": "哈尔滨 · 牡丹红"
+      },
+      "thumbnail_uri": "shipicon/haerbin_h.png"
     }
   ],
   "name_i18n": {

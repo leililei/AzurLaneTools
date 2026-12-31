@@ -5,8 +5,12 @@
   "id": "jiuyun@jiuyun_4",
   "links": [
     {
+      "id": "jiuyun",
       "category": "ship",
-      "id": "jiuyun"
+      "name_i18n": {
+        "zh-CN": "酒匂"
+      },
+      "thumbnail_uri": "shipicon/jiuyun.png"
     }
   ],
   "name_i18n": {

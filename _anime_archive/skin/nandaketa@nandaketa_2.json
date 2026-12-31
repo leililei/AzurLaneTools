@@ -5,8 +5,12 @@
   "id": "nandaketa@nandaketa_2",
   "links": [
     {
+      "id": "nandaketa",
       "category": "ship",
-      "id": "nandaketa"
+      "name_i18n": {
+        "zh-CN": "南达科他"
+      },
+      "thumbnail_uri": "shipicon/nandaketa.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "monika_doa",
   "links": [
     {
+      "id": "monika_doa@monika_doa",
       "category": "skin",
-      "id": "monika_doa@monika_doa"
+      "name_i18n": {
+        "zh-CN": "莫妮卡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/monika_doa.png"
     },
     {
+      "id": "monika_doa@monika_2_doa",
       "category": "skin",
-      "id": "monika_doa@monika_2_doa"
+      "name_i18n": {
+        "zh-CN": "莫妮卡 · 特别的红心Ace"
+      },
+      "thumbnail_uri": "shipicon/monika_2_doa.png"
     }
   ],
   "name_i18n": {

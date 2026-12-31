@@ -5,16 +5,28 @@
   "id": "xiangfeng",
   "links": [
     {
+      "id": "xiangfeng@xiangfeng",
       "category": "skin",
-      "id": "xiangfeng@xiangfeng"
+      "name_i18n": {
+        "zh-CN": "祥凤 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiangfeng.png"
     },
     {
+      "id": "xiangfeng@xiangfeng_2",
       "category": "skin",
-      "id": "xiangfeng@xiangfeng_2"
+      "name_i18n": {
+        "zh-CN": "祥凤 · 夜巡的魔女"
+      },
+      "thumbnail_uri": "shipicon/xiangfeng_2.png"
     },
     {
+      "id": "xiangfeng@xiangfeng_g",
       "category": "skin",
-      "id": "xiangfeng@xiangfeng_g"
+      "name_i18n": {
+        "zh-CN": "祥凤 · 祥凤.改"
+      },
+      "thumbnail_uri": "shipicon/xiangfeng_g.png"
     }
   ],
   "name_i18n": {

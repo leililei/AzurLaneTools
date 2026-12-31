@@ -5,8 +5,12 @@
   "id": "duosaitejun",
   "links": [
     {
+      "id": "duosaitejun@duosaitejun",
       "category": "skin",
-      "id": "duosaitejun@duosaitejun"
+      "name_i18n": {
+        "zh-CN": "多塞特郡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/duosaitejun.png"
     }
   ],
   "name_i18n": {

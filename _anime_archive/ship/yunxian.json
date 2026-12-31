@@ -5,16 +5,28 @@
   "id": "yunxian",
   "links": [
     {
+      "id": "yunxian@yunxian",
       "category": "skin",
-      "id": "yunxian@yunxian"
+      "name_i18n": {
+        "zh-CN": "云仙 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yunxian.png"
     },
     {
+      "id": "yunxian@yunxian_2",
       "category": "skin",
-      "id": "yunxian@yunxian_2"
+      "name_i18n": {
+        "zh-CN": "云仙 · 嬉水碧海"
+      },
+      "thumbnail_uri": "shipicon/yunxian_2.png"
     },
     {
+      "id": "yunxian@yunxian_3",
       "category": "skin",
-      "id": "yunxian@yunxian_3"
+      "name_i18n": {
+        "zh-CN": "云仙 · 万船集怀"
+      },
+      "thumbnail_uri": "shipicon/yunxian_3.png"
     }
   ],
   "name_i18n": {

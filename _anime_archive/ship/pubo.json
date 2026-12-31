@@ -5,12 +5,20 @@
   "id": "pubo",
   "links": [
     {
+      "id": "pubo@pubo",
       "category": "skin",
-      "id": "pubo@pubo"
+      "name_i18n": {
+        "zh-CN": "浦波 · 默认"
+      },
+      "thumbnail_uri": "shipicon/pubo.png"
     },
     {
+      "id": "pubo@pubo_2",
       "category": "skin",
-      "id": "pubo@pubo_2"
+      "name_i18n": {
+        "zh-CN": "浦波 · 雪地先锋"
+      },
+      "thumbnail_uri": "shipicon/pubo_2.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "zhusaipei",
   "links": [
     {
+      "id": "zhusaipei@zhusaipei",
       "category": "skin",
-      "id": "zhusaipei@zhusaipei"
+      "name_i18n": {
+        "zh-CN": "朱塞佩·加里波第 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhusaipei.png"
     },
     {
+      "id": "zhusaipei@zhusaipei_2",
       "category": "skin",
-      "id": "zhusaipei@zhusaipei_2"
+      "name_i18n": {
+        "zh-CN": "朱塞佩·加里波第 · 纯黑羽翼的雅致"
+      },
+      "thumbnail_uri": "shipicon/zhusaipei_2.png"
     }
   ],
   "name_i18n": {

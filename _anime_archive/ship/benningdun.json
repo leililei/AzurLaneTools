@@ -5,12 +5,20 @@
   "id": "benningdun",
   "links": [
     {
+      "id": "benningdun@benningdun",
       "category": "skin",
-      "id": "benningdun@benningdun"
+      "name_i18n": {
+        "zh-CN": "本宁顿 · 默认"
+      },
+      "thumbnail_uri": "shipicon/benningdun.png"
     },
     {
+      "id": "benningdun@benningdun_2",
       "category": "skin",
-      "id": "benningdun@benningdun_2"
+      "name_i18n": {
+        "zh-CN": "本宁顿 · 全速！盛夏逐光企划"
+      },
+      "thumbnail_uri": "shipicon/benningdun_2.png"
     }
   ],
   "name_i18n": {

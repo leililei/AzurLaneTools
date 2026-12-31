@@ -5,24 +5,44 @@
   "id": "aerbien",
   "links": [
     {
+      "id": "aerbien@aerbien",
       "category": "skin",
-      "id": "aerbien@aerbien"
+      "name_i18n": {
+        "zh-CN": "阿尔比恩 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aerbien.png"
     },
     {
+      "id": "aerbien@aerbien_2",
       "category": "skin",
-      "id": "aerbien@aerbien_2"
+      "name_i18n": {
+        "zh-CN": "阿尔比恩 · 银月下的夜之眷属"
+      },
+      "thumbnail_uri": "shipicon/aerbien_2.png"
     },
     {
+      "id": "aerbien@aerbien_3",
       "category": "skin",
-      "id": "aerbien@aerbien_3"
+      "name_i18n": {
+        "zh-CN": "阿尔比恩 · 香气来朱阁"
+      },
+      "thumbnail_uri": "shipicon/aerbien_3.png"
     },
     {
+      "id": "aerbien@aerbien_4",
       "category": "skin",
-      "id": "aerbien@aerbien_4"
+      "name_i18n": {
+        "zh-CN": "阿尔比恩 · 晨光里的事故"
+      },
+      "thumbnail_uri": "shipicon/aerbien_4.png"
     },
     {
+      "id": "aerbien@aerbien_5",
       "category": "skin",
-      "id": "aerbien@aerbien_5"
+      "name_i18n": {
+        "zh-CN": "阿尔比恩 · 生涩的游戏时光"
+      },
+      "thumbnail_uri": "shipicon/aerbien_5.png"
     }
   ],
   "name_i18n": {

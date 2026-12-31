@@ -5,20 +5,36 @@
   "id": "ruihe",
   "links": [
     {
+      "id": "ruihe@ruihe",
       "category": "skin",
-      "id": "ruihe@ruihe"
+      "name_i18n": {
+        "zh-CN": "瑞鹤 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ruihe.png"
     },
     {
+      "id": "ruihe@ruihe_2",
       "category": "skin",
-      "id": "ruihe@ruihe_2"
+      "name_i18n": {
+        "zh-CN": "瑞鹤 · 祭华之鹤"
+      },
+      "thumbnail_uri": "shipicon/ruihe_2.png"
     },
     {
+      "id": "ruihe@ruihe_3",
       "category": "skin",
-      "id": "ruihe@ruihe_3"
+      "name_i18n": {
+        "zh-CN": "瑞鹤 · 飙速之鹤"
+      },
+      "thumbnail_uri": "shipicon/ruihe_3.png"
     },
     {
+      "id": "ruihe@ruihe_4",
       "category": "skin",
-      "id": "ruihe@ruihe_4"
+      "name_i18n": {
+        "zh-CN": "瑞鹤 · 急速飞驰Z"
+      },
+      "thumbnail_uri": "shipicon/ruihe_4.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "liekexingdun",
   "links": [
     {
+      "id": "liekexingdun@liekexingdun",
       "category": "skin",
-      "id": "liekexingdun@liekexingdun"
+      "name_i18n": {
+        "zh-CN": "列克星敦 · 默认"
+      },
+      "thumbnail_uri": "shipicon/liekexingdun.png"
     },
     {
+      "id": "liekexingdun@liekexingdun_2",
       "category": "skin",
-      "id": "liekexingdun@liekexingdun_2"
+      "name_i18n": {
+        "zh-CN": "列克星敦 · 春华佳人"
+      },
+      "thumbnail_uri": "shipicon/liekexingdun_2.png"
     }
   ],
   "name_i18n": {

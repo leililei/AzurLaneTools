@@ -5,16 +5,28 @@
   "id": "aerhangeersike",
   "links": [
     {
+      "id": "aerhangeersike@aerhangeersike",
       "category": "skin",
-      "id": "aerhangeersike@aerhangeersike"
+      "name_i18n": {
+        "zh-CN": "阿尔汉格尔斯克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aerhangeersike.png"
     },
     {
+      "id": "aerhangeersike@aerhangeersike_2",
       "category": "skin",
-      "id": "aerhangeersike@aerhangeersike_2"
+      "name_i18n": {
+        "zh-CN": "阿尔汉格尔斯克 · 择日而航"
+      },
+      "thumbnail_uri": "shipicon/aerhangeersike_2.png"
     },
     {
+      "id": "aerhangeersike@aerhangeersike_3",
       "category": "skin",
-      "id": "aerhangeersike@aerhangeersike_3"
+      "name_i18n": {
+        "zh-CN": "阿尔汉格尔斯克 · 与魔女同行"
+      },
+      "thumbnail_uri": "shipicon/aerhangeersike_3.png"
     }
   ],
   "name_i18n": {

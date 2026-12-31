@@ -5,12 +5,20 @@
   "id": "qiaozhiwushi",
   "links": [
     {
+      "id": "qiaozhiwushi@qiaozhiwushi",
       "category": "skin",
-      "id": "qiaozhiwushi@qiaozhiwushi"
+      "name_i18n": {
+        "zh-CN": "英王乔治五世 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qiaozhiwushi.png"
     },
     {
+      "id": "qiaozhiwushi@qiaozhiwushi_2",
       "category": "skin",
-      "id": "qiaozhiwushi@qiaozhiwushi_2"
+      "name_i18n": {
+        "zh-CN": "英王乔治五世 · 温莎的玫瑰"
+      },
+      "thumbnail_uri": "shipicon/qiaozhiwushi_2.png"
     }
   ],
   "name_i18n": {

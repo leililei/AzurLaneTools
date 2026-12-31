@@ -5,20 +5,36 @@
   "id": "lumang",
   "links": [
     {
+      "id": "lumang@lumang",
       "category": "skin",
-      "id": "lumang@lumang"
+      "name_i18n": {
+        "zh-CN": "鲁莽 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lumang.png"
     },
     {
+      "id": "lumang@lumang_2",
       "category": "skin",
-      "id": "lumang@lumang_2"
+      "name_i18n": {
+        "zh-CN": "鲁莽 · 盛夏Festival！"
+      },
+      "thumbnail_uri": "shipicon/lumang_2.png"
     },
     {
+      "id": "lumang@lumang_3",
       "category": "skin",
-      "id": "lumang@lumang_3"
+      "name_i18n": {
+        "zh-CN": "鲁莽 · Dream.Dolce"
+      },
+      "thumbnail_uri": "shipicon/lumang_3.png"
     },
     {
+      "id": "lumang@lumang_4",
       "category": "skin",
-      "id": "lumang@lumang_4"
+      "name_i18n": {
+        "zh-CN": "鲁莽 · 跃动的步伐"
+      },
+      "thumbnail_uri": "shipicon/lumang_4.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "jinshi",
   "links": [
     {
+      "id": "jinshi@jinshi",
       "category": "skin",
-      "id": "jinshi@jinshi"
+      "name_i18n": {
+        "zh-CN": "金狮 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jinshi.png"
     },
     {
+      "id": "jinshi@jinshi_2",
       "category": "skin",
-      "id": "jinshi@jinshi_2"
+      "name_i18n": {
+        "zh-CN": "金狮 · 朦胧的宠溺时刻"
+      },
+      "thumbnail_uri": "shipicon/jinshi_2.png"
     }
   ],
   "name_i18n": {

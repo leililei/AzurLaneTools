@@ -5,8 +5,12 @@
   "id": "paidi_doa@paidi_2_doa",
   "links": [
     {
+      "id": "paidi_doa",
       "category": "ship",
-      "id": "paidi_doa"
+      "name_i18n": {
+        "zh-CN": "派蒂"
+      },
+      "thumbnail_uri": "shipicon/paidi_doa.png"
     }
   ],
   "name_i18n": {

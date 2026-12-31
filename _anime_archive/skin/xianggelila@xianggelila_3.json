@@ -5,8 +5,12 @@
   "id": "xianggelila@xianggelila_3",
   "links": [
     {
+      "id": "xianggelila",
       "category": "ship",
-      "id": "xianggelila"
+      "name_i18n": {
+        "zh-CN": "香格里拉"
+      },
+      "thumbnail_uri": "shipicon/xianggelila.png"
     }
   ],
   "name_i18n": {

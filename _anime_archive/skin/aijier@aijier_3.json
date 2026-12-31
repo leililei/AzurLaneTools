@@ -5,8 +5,12 @@
   "id": "aijier@aijier_3",
   "links": [
     {
+      "id": "aijier",
       "category": "ship",
-      "id": "aijier"
+      "name_i18n": {
+        "zh-CN": "埃吉尔"
+      },
+      "thumbnail_uri": "shipicon/aijier.png"
     }
   ],
   "name_i18n": {

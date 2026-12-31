@@ -5,8 +5,12 @@
   "id": "aerjiliya@aerjiliya_4",
   "links": [
     {
+      "id": "aerjiliya",
       "category": "ship",
-      "id": "aerjiliya"
+      "name_i18n": {
+        "zh-CN": "阿尔及利亚"
+      },
+      "thumbnail_uri": "shipicon/aerjiliya.png"
     }
   ],
   "name_i18n": {

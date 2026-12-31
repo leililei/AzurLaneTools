@@ -5,8 +5,12 @@
   "id": "fusang@fusang",
   "links": [
     {
+      "id": "fusang",
       "category": "ship",
-      "id": "fusang"
+      "name_i18n": {
+        "zh-CN": "扶桑"
+      },
+      "thumbnail_uri": "shipicon/fusang.png"
     }
   ],
   "name_i18n": {

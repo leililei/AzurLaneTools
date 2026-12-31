@@ -5,12 +5,20 @@
   "id": "fanji",
   "links": [
     {
+      "id": "fanji@fanji",
       "category": "skin",
-      "id": "fanji@fanji"
+      "name_i18n": {
+        "zh-CN": "反击 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fanji.png"
     },
     {
+      "id": "fanji@fanji_3",
       "category": "skin",
-      "id": "fanji@fanji_3"
+      "name_i18n": {
+        "zh-CN": "反击 · 武韵春华"
+      },
+      "thumbnail_uri": "shipicon/fanji_3.png"
     }
   ],
   "name_i18n": {

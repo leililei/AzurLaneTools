@@ -5,16 +5,28 @@
   "id": "kunxi",
   "links": [
     {
+      "id": "kunxi@kunxi",
       "category": "skin",
-      "id": "kunxi@kunxi"
+      "name_i18n": {
+        "zh-CN": "昆西 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kunxi.png"
     },
     {
+      "id": "kunxi@kunxi_2",
       "category": "skin",
-      "id": "kunxi@kunxi_2"
+      "name_i18n": {
+        "zh-CN": "昆西 · 炎夏凉风"
+      },
+      "thumbnail_uri": "shipicon/kunxi_2.png"
     },
     {
+      "id": "kunxi@kunxi_4",
       "category": "skin",
-      "id": "kunxi@kunxi_4"
+      "name_i18n": {
+        "zh-CN": "昆西 · 放学后的补习时间"
+      },
+      "thumbnail_uri": "shipicon/kunxi_4.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "lumang_idol@lumang_idol",
   "links": [
     {
+      "id": "lumang_idol",
       "category": "ship",
-      "id": "lumang_idol"
+      "name_i18n": {
+        "zh-CN": "鲁莽(μ兵装)"
+      },
+      "thumbnail_uri": "shipicon/lumang_idol.png"
     }
   ],
   "name_i18n": {

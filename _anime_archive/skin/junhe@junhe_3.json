@@ -5,8 +5,12 @@
   "id": "junhe@junhe_3",
   "links": [
     {
+      "id": "junhe",
       "category": "ship",
-      "id": "junhe"
+      "name_i18n": {
+        "zh-CN": "骏河"
+      },
+      "thumbnail_uri": "shipicon/junhe.png"
     }
   ],
   "name_i18n": {

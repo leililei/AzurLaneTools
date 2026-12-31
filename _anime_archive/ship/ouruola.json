@@ -5,24 +5,44 @@
   "id": "ouruola",
   "links": [
     {
+      "id": "ouruola@ouruola",
       "category": "skin",
-      "id": "ouruola@ouruola"
+      "name_i18n": {
+        "zh-CN": "欧若拉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ouruola.png"
     },
     {
+      "id": "ouruola@ouruola_2",
       "category": "skin",
-      "id": "ouruola@ouruola_2"
+      "name_i18n": {
+        "zh-CN": "欧若拉 · 春之语"
+      },
+      "thumbnail_uri": "shipicon/ouruola_2.png"
     },
     {
+      "id": "ouruola@ouruola_3",
       "category": "skin",
-      "id": "ouruola@ouruola_3"
+      "name_i18n": {
+        "zh-CN": "欧若拉 · 黎明的赞歌"
+      },
+      "thumbnail_uri": "shipicon/ouruola_3.png"
     },
     {
+      "id": "ouruola@ouruola_4",
       "category": "skin",
-      "id": "ouruola@ouruola_4"
+      "name_i18n": {
+        "zh-CN": "欧若拉 · 渝城秘技"
+      },
+      "thumbnail_uri": "shipicon/ouruola_4.png"
     },
     {
+      "id": "ouruola@ouruola_h",
       "category": "skin",
-      "id": "ouruola@ouruola_h"
+      "name_i18n": {
+        "zh-CN": "欧若拉 · 良辰凤褂"
+      },
+      "thumbnail_uri": "shipicon/ouruola_h.png"
     }
   ],
   "name_i18n": {

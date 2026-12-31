@@ -5,16 +5,28 @@
   "id": "dingan",
   "links": [
     {
+      "id": "dingan@dingan",
       "category": "skin",
-      "id": "dingan@dingan"
+      "name_i18n": {
+        "zh-CN": "定安 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dingan.png"
     },
     {
+      "id": "dingan@dingan_2",
       "category": "skin",
-      "id": "dingan@dingan_2"
+      "name_i18n": {
+        "zh-CN": "定安 · 红红火火度勤春"
+      },
+      "thumbnail_uri": "shipicon/dingan_2.png"
     },
     {
+      "id": "dingan@dingan_3",
       "category": "skin",
-      "id": "dingan@dingan_3"
+      "name_i18n": {
+        "zh-CN": "定安 · 秘密市场调研？！"
+      },
+      "thumbnail_uri": "shipicon/dingan_3.png"
     }
   ],
   "name_i18n": {

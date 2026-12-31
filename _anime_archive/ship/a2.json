@@ -5,12 +5,20 @@
   "id": "a2",
   "links": [
     {
+      "id": "a2@a2",
       "category": "skin",
-      "id": "a2@a2"
+      "name_i18n": {
+        "zh-CN": "A2 · 默认"
+      },
+      "thumbnail_uri": "shipicon/a2.png"
     },
     {
+      "id": "a2@a2_2",
       "category": "skin",
-      "id": "a2@a2_2"
+      "name_i18n": {
+        "zh-CN": "A2 · 禁忌的果实"
+      },
+      "thumbnail_uri": "shipicon/a2_2.png"
     }
   ],
   "name_i18n": {

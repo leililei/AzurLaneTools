@@ -5,12 +5,20 @@
   "id": "zhuzi_doa",
   "links": [
     {
+      "id": "zhuzi_doa@zhuzi_doa",
       "category": "skin",
-      "id": "zhuzi_doa@zhuzi_doa"
+      "name_i18n": {
+        "zh-CN": "筑紫 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhuzi_doa.png"
     },
     {
+      "id": "zhuzi_doa@zhuzi_2_doa",
       "category": "skin",
-      "id": "zhuzi_doa@zhuzi_2_doa"
+      "name_i18n": {
+        "zh-CN": "筑紫 · Dream Machine"
+      },
+      "thumbnail_uri": "shipicon/zhuzi_2_doa.png"
     }
   ],
   "name_i18n": {

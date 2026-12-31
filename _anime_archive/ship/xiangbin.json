@@ -5,16 +5,28 @@
   "id": "xiangbin",
   "links": [
     {
+      "id": "xiangbin@xiangbin",
       "category": "skin",
-      "id": "xiangbin@xiangbin"
+      "name_i18n": {
+        "zh-CN": "香槟 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiangbin.png"
     },
     {
+      "id": "xiangbin@xiangbin_2",
       "category": "skin",
-      "id": "xiangbin@xiangbin_2"
+      "name_i18n": {
+        "zh-CN": "香槟 · 初梦蓝彩"
+      },
+      "thumbnail_uri": "shipicon/xiangbin_2.png"
     },
     {
+      "id": "xiangbin@xiangbin_h",
       "category": "skin",
-      "id": "xiangbin@xiangbin_h"
+      "name_i18n": {
+        "zh-CN": "香槟 · 久远赞颂"
+      },
+      "thumbnail_uri": "shipicon/xiangbin_h.png"
     }
   ],
   "name_i18n": {

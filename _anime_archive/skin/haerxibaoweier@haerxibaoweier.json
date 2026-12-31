@@ -5,8 +5,12 @@
   "id": "haerxibaoweier@haerxibaoweier",
   "links": [
     {
+      "id": "haerxibaoweier",
       "category": "ship",
-      "id": "haerxibaoweier"
+      "name_i18n": {
+        "zh-CN": "哈尔西·鲍威尔"
+      },
+      "thumbnail_uri": "shipicon/haerxibaoweier.png"
     }
   ],
   "name_i18n": {

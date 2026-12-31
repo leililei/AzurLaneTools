@@ -5,8 +5,12 @@
   "id": "xukufu@xukufu_2",
   "links": [
     {
+      "id": "xukufu",
       "category": "ship",
-      "id": "xukufu"
+      "name_i18n": {
+        "zh-CN": "絮库夫"
+      },
+      "thumbnail_uri": "shipicon/xukufu.png"
     }
   ],
   "name_i18n": {

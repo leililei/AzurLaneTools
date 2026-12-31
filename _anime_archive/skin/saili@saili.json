@@ -5,8 +5,12 @@
   "id": "saili@saili",
   "links": [
     {
+      "id": "saili",
       "category": "ship",
-      "id": "saili"
+      "name_i18n": {
+        "zh-CN": "赛莉·古劳斯"
+      },
+      "thumbnail_uri": "shipicon/saili.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "changmen_alter@changmen_alter",
   "links": [
     {
+      "id": "changmen_alter",
       "category": "ship",
-      "id": "changmen_alter"
+      "name_i18n": {
+        "zh-CN": "长门·META"
+      },
+      "thumbnail_uri": "shipicon/changmen_alter.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "fage",
   "links": [
     {
+      "id": "fage@fage",
       "category": "skin",
-      "id": "fage@fage"
+      "name_i18n": {
+        "zh-CN": "法戈 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fage.png"
     },
     {
+      "id": "fage@fage_2",
       "category": "skin",
-      "id": "fage@fage_2"
+      "name_i18n": {
+        "zh-CN": "法戈 · 纯白热潮"
+      },
+      "thumbnail_uri": "shipicon/fage_2.png"
     },
     {
+      "id": "fage@fage_3",
       "category": "skin",
-      "id": "fage@fage_3"
+      "name_i18n": {
+        "zh-CN": "法戈 · 专属特派服务"
+      },
+      "thumbnail_uri": "shipicon/fage_3.png"
     }
   ],
   "name_i18n": {

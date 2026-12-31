@@ -5,12 +5,20 @@
   "id": "vtuber_sora",
   "links": [
     {
+      "id": "vtuber_sora@vtuber_sora",
       "category": "skin",
-      "id": "vtuber_sora@vtuber_sora"
+      "name_i18n": {
+        "zh-CN": "时乃空 · 默认"
+      },
+      "thumbnail_uri": "shipicon/vtuber_sora.png"
     },
     {
+      "id": "vtuber_sora@vtuber_sora_2",
       "category": "skin",
-      "id": "vtuber_sora@vtuber_sora_2"
+      "name_i18n": {
+        "zh-CN": "时乃空 · 晴空之夏"
+      },
+      "thumbnail_uri": "shipicon/vtuber_sora_2.png"
     }
   ],
   "name_i18n": {

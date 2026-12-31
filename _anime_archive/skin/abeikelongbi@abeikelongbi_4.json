@@ -5,8 +5,12 @@
   "id": "abeikelongbi@abeikelongbi_4",
   "links": [
     {
+      "id": "abeikelongbi",
       "category": "ship",
-      "id": "abeikelongbi"
+      "name_i18n": {
+        "zh-CN": "阿贝克隆比"
+      },
+      "thumbnail_uri": "shipicon/abeikelongbi.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "feilikesishuerci",
   "links": [
     {
+      "id": "feilikesishuerci@feilikesishuerci",
       "category": "skin",
-      "id": "feilikesishuerci@feilikesishuerci"
+      "name_i18n": {
+        "zh-CN": "菲利克斯·舒尔茨 · 默认"
+      },
+      "thumbnail_uri": "shipicon/feilikesishuerci.png"
     },
     {
+      "id": "feilikesishuerci@feilikesishuerci_2",
       "category": "skin",
-      "id": "feilikesishuerci@feilikesishuerci_2"
+      "name_i18n": {
+        "zh-CN": "菲利克斯·舒尔茨 · 甜蜜的“报复”"
+      },
+      "thumbnail_uri": "shipicon/feilikesishuerci_2.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "kenisibao",
   "links": [
     {
+      "id": "kenisibao@kenisibao",
       "category": "skin",
-      "id": "kenisibao@kenisibao"
+      "name_i18n": {
+        "zh-CN": "柯尼斯堡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kenisibao.png"
     }
   ],
   "name_i18n": {

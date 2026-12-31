@@ -5,12 +5,20 @@
   "id": "sebao",
   "links": [
     {
+      "id": "sebao@sebao",
       "category": "skin",
-      "id": "sebao@sebao"
+      "name_i18n": {
+        "zh-CN": "瑟堡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sebao.png"
     },
     {
+      "id": "sebao@sebao_2",
       "category": "skin",
-      "id": "sebao@sebao_2"
+      "name_i18n": {
+        "zh-CN": "瑟堡 · 布偶熊里面的是……？"
+      },
+      "thumbnail_uri": "shipicon/sebao_2.png"
     }
   ],
   "name_i18n": {

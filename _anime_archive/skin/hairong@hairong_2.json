@@ -5,8 +5,12 @@
   "id": "hairong@hairong_2",
   "links": [
     {
+      "id": "hairong",
       "category": "ship",
-      "id": "hairong"
+      "name_i18n": {
+        "zh-CN": "海容"
+      },
+      "thumbnail_uri": "shipicon/hairong.png"
     }
   ],
   "name_i18n": {

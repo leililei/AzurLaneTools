@@ -5,12 +5,20 @@
   "id": "haiqi",
   "links": [
     {
+      "id": "haiqi@haiqi",
       "category": "skin",
-      "id": "haiqi@haiqi"
+      "name_i18n": {
+        "zh-CN": "海圻 · 默认"
+      },
+      "thumbnail_uri": "shipicon/haiqi.png"
     },
     {
+      "id": "haiqi@haiqi_2",
       "category": "skin",
-      "id": "haiqi@haiqi_2"
+      "name_i18n": {
+        "zh-CN": "海圻 · 清池乐舞"
+      },
+      "thumbnail_uri": "shipicon/haiqi_2.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "boge",
   "links": [
     {
+      "id": "boge@boge",
       "category": "skin",
-      "id": "boge@boge"
+      "name_i18n": {
+        "zh-CN": "博格 · 默认"
+      },
+      "thumbnail_uri": "shipicon/boge.png"
     },
     {
+      "id": "boge@boge_g",
       "category": "skin",
-      "id": "boge@boge_g"
+      "name_i18n": {
+        "zh-CN": "博格 · 博格.改"
+      },
+      "thumbnail_uri": "shipicon/boge_g.png"
     }
   ],
   "name_i18n": {

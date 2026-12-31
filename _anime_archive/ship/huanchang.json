@@ -5,12 +5,20 @@
   "id": "huanchang",
   "links": [
     {
+      "id": "huanchang@huanchang",
       "category": "skin",
-      "id": "huanchang@huanchang"
+      "name_i18n": {
+        "zh-CN": "寰昌 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huanchang.png"
     },
     {
+      "id": "huanchang@huanchang_2",
       "category": "skin",
-      "id": "huanchang@huanchang_2"
+      "name_i18n": {
+        "zh-CN": "寰昌 · 月下蹁跹"
+      },
+      "thumbnail_uri": "shipicon/huanchang_2.png"
     }
   ],
   "name_i18n": {

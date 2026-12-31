@@ -5,8 +5,12 @@
   "id": "erdaimu@erdaimu_2",
   "links": [
     {
+      "id": "erdaimu",
       "category": "ship",
-      "id": "erdaimu"
+      "name_i18n": {
+        "zh-CN": "第二代"
+      },
+      "thumbnail_uri": "shipicon/erdaimu.png"
     }
   ],
   "name_i18n": {

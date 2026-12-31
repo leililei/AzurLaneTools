@@ -5,8 +5,12 @@
   "id": "zi@zi",
   "links": [
     {
+      "id": "zi",
       "category": "ship",
-      "id": "zi"
+      "name_i18n": {
+        "zh-CN": "三浦 梓"
+      },
+      "thumbnail_uri": "shipicon/zi.png"
     }
   ],
   "name_i18n": {

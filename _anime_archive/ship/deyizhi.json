@@ -5,24 +5,44 @@
   "id": "deyizhi",
   "links": [
     {
+      "id": "deyizhi@deyizhi",
       "category": "skin",
-      "id": "deyizhi@deyizhi"
+      "name_i18n": {
+        "zh-CN": "德意志 · 默认"
+      },
+      "thumbnail_uri": "shipicon/deyizhi.png"
     },
     {
+      "id": "deyizhi@deyizhi_2",
       "category": "skin",
-      "id": "deyizhi@deyizhi_2"
+      "name_i18n": {
+        "zh-CN": "德意志 · 漆黑的魔姬"
+      },
+      "thumbnail_uri": "shipicon/deyizhi_2.png"
     },
     {
+      "id": "deyizhi@deyizhi_3",
       "category": "skin",
-      "id": "deyizhi@deyizhi_3"
+      "name_i18n": {
+        "zh-CN": "德意志 · 艳阳下的“福利”时间"
+      },
+      "thumbnail_uri": "shipicon/deyizhi_3.png"
     },
     {
+      "id": "deyizhi@deyizhi_4",
       "category": "skin",
-      "id": "deyizhi@deyizhi_4"
+      "name_i18n": {
+        "zh-CN": "德意志 · 魔姬的夜宴"
+      },
+      "thumbnail_uri": "shipicon/deyizhi_4.png"
     },
     {
+      "id": "deyizhi@deyizhi_5",
       "category": "skin",
-      "id": "deyizhi@deyizhi_5"
+      "name_i18n": {
+        "zh-CN": "德意志 · 华灯下的支配者"
+      },
+      "thumbnail_uri": "shipicon/deyizhi_5.png"
     }
   ],
   "name_i18n": {

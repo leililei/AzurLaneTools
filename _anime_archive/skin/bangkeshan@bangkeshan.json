@@ -5,8 +5,12 @@
   "id": "bangkeshan@bangkeshan",
   "links": [
     {
+      "id": "bangkeshan",
       "category": "ship",
-      "id": "bangkeshan"
+      "name_i18n": {
+        "zh-CN": "邦克山"
+      },
+      "thumbnail_uri": "shipicon/bangkeshan.png"
     }
   ],
   "name_i18n": {

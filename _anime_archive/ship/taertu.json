@@ -5,12 +5,20 @@
   "id": "taertu",
   "links": [
     {
+      "id": "taertu@taertu",
       "category": "skin",
-      "id": "taertu@taertu"
+      "name_i18n": {
+        "zh-CN": "塔尔图 · 默认"
+      },
+      "thumbnail_uri": "shipicon/taertu.png"
     },
     {
+      "id": "taertu@taertu_2",
       "category": "skin",
-      "id": "taertu@taertu_2"
+      "name_i18n": {
+        "zh-CN": "塔尔图 · 多虑的盛夏"
+      },
+      "thumbnail_uri": "shipicon/taertu_2.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "wokelan@wokelan_3",
   "links": [
     {
+      "id": "wokelan",
       "category": "ship",
-      "id": "wokelan"
+      "name_i18n": {
+        "zh-CN": "沃克兰"
+      },
+      "thumbnail_uri": "shipicon/wokelan.png"
     }
   ],
   "name_i18n": {

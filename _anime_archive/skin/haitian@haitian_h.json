@@ -5,8 +5,12 @@
   "id": "haitian@haitian_h",
   "links": [
     {
+      "id": "haitian",
       "category": "ship",
-      "id": "haitian"
+      "name_i18n": {
+        "zh-CN": "海天"
+      },
+      "thumbnail_uri": "shipicon/haitian.png"
     }
   ],
   "name_i18n": {

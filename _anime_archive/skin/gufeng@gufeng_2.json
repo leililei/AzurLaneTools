@@ -5,8 +5,12 @@
   "id": "gufeng@gufeng_2",
   "links": [
     {
+      "id": "gufeng",
       "category": "ship",
-      "id": "gufeng"
+      "name_i18n": {
+        "zh-CN": "谷风"
+      },
+      "thumbnail_uri": "shipicon/gufeng.png"
     }
   ],
   "name_i18n": {

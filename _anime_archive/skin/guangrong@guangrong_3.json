@@ -5,8 +5,12 @@
   "id": "guangrong@guangrong_3",
   "links": [
     {
+      "id": "guangrong",
       "category": "ship",
-      "id": "guangrong"
+      "name_i18n": {
+        "zh-CN": "光荣"
+      },
+      "thumbnail_uri": "shipicon/guangrong.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "lanliii",
   "links": [
     {
+      "id": "lanliii@lanliii",
       "category": "skin",
-      "id": "lanliii@lanliii"
+      "name_i18n": {
+        "zh-CN": "兰利II · 默认"
+      },
+      "thumbnail_uri": "shipicon/lanliii.png"
     },
     {
+      "id": "lanliii@lanliii_2",
       "category": "skin",
-      "id": "lanliii@lanliii_2"
+      "name_i18n": {
+        "zh-CN": "兰利II · 明媚休假进行时"
+      },
+      "thumbnail_uri": "shipicon/lanliii_2.png"
     }
   ],
   "name_i18n": {

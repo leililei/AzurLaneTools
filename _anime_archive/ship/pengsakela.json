@@ -5,8 +5,12 @@
   "id": "pengsakela",
   "links": [
     {
+      "id": "pengsakela@pengsakela",
       "category": "skin",
-      "id": "pengsakela@pengsakela"
+      "name_i18n": {
+        "zh-CN": "彭萨科拉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/pengsakela.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "dadan",
   "links": [
     {
+      "id": "dadan@dadan",
       "category": "skin",
-      "id": "dadan@dadan"
+      "name_i18n": {
+        "zh-CN": "大胆 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dadan.png"
     },
     {
+      "id": "dadan@dadan_2",
       "category": "skin",
-      "id": "dadan@dadan_2"
+      "name_i18n": {
+        "zh-CN": "大胆 · 汗水浸润的冰凉邂逅"
+      },
+      "thumbnail_uri": "shipicon/dadan_2.png"
     }
   ],
   "name_i18n": {

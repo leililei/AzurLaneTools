@@ -5,12 +5,20 @@
   "id": "jinboli",
   "links": [
     {
+      "id": "jinboli@jinboli",
       "category": "skin",
-      "id": "jinboli@jinboli"
+      "name_i18n": {
+        "zh-CN": "金伯利 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jinboli.png"
     },
     {
+      "id": "jinboli@jinboli_3",
       "category": "skin",
-      "id": "jinboli@jinboli_3"
+      "name_i18n": {
+        "zh-CN": "金伯利 · 东煌之风"
+      },
+      "thumbnail_uri": "shipicon/jinboli_3.png"
     }
   ],
   "name_i18n": {

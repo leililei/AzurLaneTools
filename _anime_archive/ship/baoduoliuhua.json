@@ -5,16 +5,28 @@
   "id": "baoduoliuhua",
   "links": [
     {
+      "id": "baoduoliuhua@baoduoliuhua",
       "category": "skin",
-      "id": "baoduoliuhua@baoduoliuhua"
+      "name_i18n": {
+        "zh-CN": "宝多六花 · 默认"
+      },
+      "thumbnail_uri": "shipicon/baoduoliuhua.png"
     },
     {
+      "id": "baoduoliuhua@baoduoliuhua_2",
       "category": "skin",
-      "id": "baoduoliuhua@baoduoliuhua_2"
+      "name_i18n": {
+        "zh-CN": "宝多六花 · 晴空的车站"
+      },
+      "thumbnail_uri": "shipicon/baoduoliuhua_2.png"
     },
     {
+      "id": "baoduoliuhua@baoduoliuhua_3",
       "category": "skin",
-      "id": "baoduoliuhua@baoduoliuhua_3"
+      "name_i18n": {
+        "zh-CN": "宝多六花 · 家居小憩"
+      },
+      "thumbnail_uri": "shipicon/baoduoliuhua_3.png"
     }
   ],
   "name_i18n": {

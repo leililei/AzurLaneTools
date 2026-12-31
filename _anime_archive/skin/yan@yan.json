@@ -5,8 +5,12 @@
   "id": "yan@yan",
   "links": [
     {
+      "id": "yan",
       "category": "ship",
-      "id": "yan"
+      "name_i18n": {
+        "zh-CN": "焰"
+      },
+      "thumbnail_uri": "shipicon/yan.png"
     }
   ],
   "name_i18n": {

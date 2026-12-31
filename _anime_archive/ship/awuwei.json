@@ -5,12 +5,20 @@
   "id": "awuwei",
   "links": [
     {
+      "id": "awuwei@awuwei",
       "category": "skin",
-      "id": "awuwei@awuwei"
+      "name_i18n": {
+        "zh-CN": "阿武隈 · 默认"
+      },
+      "thumbnail_uri": "shipicon/awuwei.png"
     },
     {
+      "id": "awuwei@awuwei_g",
       "category": "skin",
-      "id": "awuwei@awuwei_g"
+      "name_i18n": {
+        "zh-CN": "阿武隈 · 阿武隈.改"
+      },
+      "thumbnail_uri": "shipicon/awuwei_g.png"
     }
   ],
   "name_i18n": {

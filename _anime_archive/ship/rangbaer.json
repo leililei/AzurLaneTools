@@ -5,24 +5,44 @@
   "id": "rangbaer",
   "links": [
     {
+      "id": "rangbaer@rangbaer",
       "category": "skin",
-      "id": "rangbaer@rangbaer"
+      "name_i18n": {
+        "zh-CN": "让·巴尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/rangbaer.png"
     },
     {
+      "id": "rangbaer@rangbaer_2",
       "category": "skin",
-      "id": "rangbaer@rangbaer_2"
+      "name_i18n": {
+        "zh-CN": "让·巴尔 · 不羁的BloodStone"
+      },
+      "thumbnail_uri": "shipicon/rangbaer_2.png"
     },
     {
+      "id": "rangbaer@rangbaer_3",
       "category": "skin",
-      "id": "rangbaer@rangbaer_3"
+      "name_i18n": {
+        "zh-CN": "让·巴尔 · 秘密的Après midi"
+      },
+      "thumbnail_uri": "shipicon/rangbaer_3.png"
     },
     {
+      "id": "rangbaer@rangbaer_4",
       "category": "skin",
-      "id": "rangbaer@rangbaer_4"
+      "name_i18n": {
+        "zh-CN": "让·巴尔 · 舶刀Première neige"
+      },
+      "thumbnail_uri": "shipicon/rangbaer_4.png"
     },
     {
+      "id": "rangbaer@rangbaer_5",
       "category": "skin",
-      "id": "rangbaer@rangbaer_5"
+      "name_i18n": {
+        "zh-CN": "让·巴尔 · 灯映星展"
+      },
+      "thumbnail_uri": "shipicon/rangbaer_5.png"
     }
   ],
   "name_i18n": {

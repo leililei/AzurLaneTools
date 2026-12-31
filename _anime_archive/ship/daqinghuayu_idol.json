@@ -5,8 +5,12 @@
   "id": "daqinghuayu_idol",
   "links": [
     {
+      "id": "daqinghuayu_idol@daqinghuayu_idol",
       "category": "skin",
-      "id": "daqinghuayu_idol@daqinghuayu_idol"
+      "name_i18n": {
+        "zh-CN": "大青花鱼(μ兵装) · 默认"
+      },
+      "thumbnail_uri": "shipicon/daqinghuayu_idol.png"
     }
   ],
   "name_i18n": {

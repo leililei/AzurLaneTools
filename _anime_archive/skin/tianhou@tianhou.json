@@ -5,8 +5,12 @@
   "id": "tianhou@tianhou",
   "links": [
     {
+      "id": "tianhou",
       "category": "ship",
-      "id": "tianhou"
+      "name_i18n": {
+        "zh-CN": "天后"
+      },
+      "thumbnail_uri": "shipicon/tianhou.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "dimiteli",
   "links": [
     {
+      "id": "dimiteli@dimiteli",
       "category": "skin",
-      "id": "dimiteli@dimiteli"
+      "name_i18n": {
+        "zh-CN": "迪米特里·顿斯科伊 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dimiteli.png"
     },
     {
+      "id": "dimiteli@dimiteli_2",
       "category": "skin",
-      "id": "dimiteli@dimiteli_2"
+      "name_i18n": {
+        "zh-CN": "迪米特里·顿斯科伊 · 兔兔的床边服务"
+      },
+      "thumbnail_uri": "shipicon/dimiteli_2.png"
     }
   ],
   "name_i18n": {

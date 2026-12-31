@@ -5,16 +5,28 @@
   "id": "tuzuo",
   "links": [
     {
+      "id": "tuzuo@tuzuo",
       "category": "skin",
-      "id": "tuzuo@tuzuo"
+      "name_i18n": {
+        "zh-CN": "土佐 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tuzuo.png"
     },
     {
+      "id": "tuzuo@tuzuo_2",
       "category": "skin",
-      "id": "tuzuo@tuzuo_2"
+      "name_i18n": {
+        "zh-CN": "土佐 · 鸣子小夏"
+      },
+      "thumbnail_uri": "shipicon/tuzuo_2.png"
     },
     {
+      "id": "tuzuo@tuzuo_3",
       "category": "skin",
-      "id": "tuzuo@tuzuo_3"
+      "name_i18n": {
+        "zh-CN": "土佐 · 水色间的游曳"
+      },
+      "thumbnail_uri": "shipicon/tuzuo_3.png"
     }
   ],
   "name_i18n": {

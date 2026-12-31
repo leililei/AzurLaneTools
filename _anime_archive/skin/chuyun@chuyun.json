@@ -5,8 +5,12 @@
   "id": "chuyun@chuyun",
   "links": [
     {
+      "id": "chuyun",
       "category": "ship",
-      "id": "chuyun"
+      "name_i18n": {
+        "zh-CN": "出云"
+      },
+      "thumbnail_uri": "shipicon/chuyun.png"
     }
   ],
   "name_i18n": {

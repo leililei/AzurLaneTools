@@ -5,12 +5,20 @@
   "id": "nake",
   "links": [
     {
+      "id": "nake@nake",
       "category": "skin",
-      "id": "nake@nake"
+      "name_i18n": {
+        "zh-CN": "那珂 · 默认"
+      },
+      "thumbnail_uri": "shipicon/nake.png"
     },
     {
+      "id": "nake@nake_2",
       "category": "skin",
-      "id": "nake@nake_2"
+      "name_i18n": {
+        "zh-CN": "那珂 · 激浪之夏！"
+      },
+      "thumbnail_uri": "shipicon/nake_2.png"
     }
   ],
   "name_i18n": {

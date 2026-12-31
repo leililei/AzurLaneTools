@@ -5,8 +5,12 @@
   "id": "xixuegui@xixuegui",
   "links": [
     {
+      "id": "xixuegui",
       "category": "ship",
-      "id": "xixuegui"
+      "name_i18n": {
+        "zh-CN": "吸血鬼"
+      },
+      "thumbnail_uri": "shipicon/xixuegui.png"
     }
   ],
   "name_i18n": {

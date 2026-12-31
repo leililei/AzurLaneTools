@@ -5,12 +5,20 @@
   "id": "z9",
   "links": [
     {
+      "id": "z9@z9",
       "category": "skin",
-      "id": "z9@z9"
+      "name_i18n": {
+        "zh-CN": "Z9 · 默认"
+      },
+      "thumbnail_uri": "shipicon/z9.png"
     },
     {
+      "id": "z9@z9_2",
       "category": "skin",
-      "id": "z9@z9_2"
+      "name_i18n": {
+        "zh-CN": "Z9 · 甜蜜饮品宣传中！"
+      },
+      "thumbnail_uri": "shipicon/z9_2.png"
     }
   ],
   "name_i18n": {

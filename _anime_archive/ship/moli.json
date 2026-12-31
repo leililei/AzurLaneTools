@@ -5,12 +5,20 @@
   "id": "moli",
   "links": [
     {
+      "id": "moli@moli",
       "category": "skin",
-      "id": "moli@moli"
+      "name_i18n": {
+        "zh-CN": "莫里 · 默认"
+      },
+      "thumbnail_uri": "shipicon/moli.png"
     },
     {
+      "id": "moli@moli_g",
       "category": "skin",
-      "id": "moli@moli_g"
+      "name_i18n": {
+        "zh-CN": "莫里 · 莫里.改"
+      },
+      "thumbnail_uri": "shipicon/moli_g.png"
     }
   ],
   "name_i18n": {

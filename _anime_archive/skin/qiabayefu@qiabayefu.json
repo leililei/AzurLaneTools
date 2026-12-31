@@ -5,8 +5,12 @@
   "id": "qiabayefu@qiabayefu",
   "links": [
     {
+      "id": "qiabayefu",
       "category": "ship",
-      "id": "qiabayefu"
+      "name_i18n": {
+        "zh-CN": "恰巴耶夫"
+      },
+      "thumbnail_uri": "shipicon/qiabayefu.png"
     }
   ],
   "name_i18n": {

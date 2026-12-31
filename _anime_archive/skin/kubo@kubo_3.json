@@ -5,8 +5,12 @@
   "id": "kubo@kubo_3",
   "links": [
     {
+      "id": "kubo",
       "category": "ship",
-      "id": "kubo"
+      "name_i18n": {
+        "zh-CN": "库珀"
+      },
+      "thumbnail_uri": "shipicon/kubo.png"
     }
   ],
   "name_i18n": {

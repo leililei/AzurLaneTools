@@ -5,8 +5,12 @@
   "id": "fengxiang@fengxiang_2",
   "links": [
     {
+      "id": "fengxiang",
       "category": "ship",
-      "id": "fengxiang"
+      "name_i18n": {
+        "zh-CN": "凤翔"
+      },
+      "thumbnail_uri": "shipicon/fengxiang.png"
     }
   ],
   "name_i18n": {

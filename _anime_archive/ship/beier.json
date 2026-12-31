@@ -5,12 +5,20 @@
   "id": "beier",
   "links": [
     {
+      "id": "beier@beier",
       "category": "skin",
-      "id": "beier@beier"
+      "name_i18n": {
+        "zh-CN": "贝尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/beier.png"
     },
     {
+      "id": "beier@beier_2",
       "category": "skin",
-      "id": "beier@beier_2"
+      "name_i18n": {
+        "zh-CN": "贝尔 · 酒馆中的小失误"
+      },
+      "thumbnail_uri": "shipicon/beier_2.png"
     }
   ],
   "name_i18n": {

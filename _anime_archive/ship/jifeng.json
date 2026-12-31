@@ -5,16 +5,28 @@
   "id": "jifeng",
   "links": [
     {
+      "id": "jifeng@jifeng",
       "category": "skin",
-      "id": "jifeng@jifeng"
+      "name_i18n": {
+        "zh-CN": "矶风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jifeng.png"
     },
     {
+      "id": "jifeng@jifeng_2",
       "category": "skin",
-      "id": "jifeng@jifeng_2"
+      "name_i18n": {
+        "zh-CN": "矶风 · 新年合战"
+      },
+      "thumbnail_uri": "shipicon/jifeng_2.png"
     },
     {
+      "id": "jifeng@jifeng_3",
       "category": "skin",
-      "id": "jifeng@jifeng_3"
+      "name_i18n": {
+        "zh-CN": "矶风 · 战国组合！"
+      },
+      "thumbnail_uri": "shipicon/jifeng_3.png"
     }
   ],
   "name_i18n": {

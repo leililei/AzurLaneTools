@@ -5,8 +5,12 @@
   "id": "aierwen@aierwen",
   "links": [
     {
+      "id": "aierwen",
       "category": "ship",
-      "id": "aierwen"
+      "name_i18n": {
+        "zh-CN": "艾尔温"
+      },
+      "thumbnail_uri": "shipicon/aierwen.png"
     }
   ],
   "name_i18n": {

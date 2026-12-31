@@ -5,8 +5,12 @@
   "id": "jingjishen@jingjishen_g",
   "links": [
     {
+      "id": "jingjishen",
       "category": "ship",
-      "id": "jingjishen"
+      "name_i18n": {
+        "zh-CN": "竞技神"
+      },
+      "thumbnail_uri": "shipicon/jingjishen.png"
     }
   ],
   "name_i18n": {

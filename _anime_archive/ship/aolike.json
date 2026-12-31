@@ -5,8 +5,12 @@
   "id": "aolike",
   "links": [
     {
+      "id": "aolike@aolike",
       "category": "skin",
-      "id": "aolike@aolike"
+      "name_i18n": {
+        "zh-CN": "奥利克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aolike.png"
     }
   ],
   "name_i18n": {

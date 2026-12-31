@@ -5,8 +5,12 @@
   "id": "changshehao@changshehao",
   "links": [
     {
+      "id": "changshehao",
       "category": "ship",
-      "id": "changshehao"
+      "name_i18n": {
+        "zh-CN": "长蛇号"
+      },
+      "thumbnail_uri": "shipicon/changshehao.png"
     }
   ],
   "name_i18n": {

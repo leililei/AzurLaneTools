@@ -5,8 +5,12 @@
   "id": "huonululu@huonululu_4",
   "links": [
     {
+      "id": "huonululu",
       "category": "ship",
-      "id": "huonululu"
+      "name_i18n": {
+        "zh-CN": "火奴鲁鲁"
+      },
+      "thumbnail_uri": "shipicon/huonululu.png"
     }
   ],
   "name_i18n": {

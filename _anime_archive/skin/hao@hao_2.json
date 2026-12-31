@@ -5,8 +5,12 @@
   "id": "hao@hao_2",
   "links": [
     {
+      "id": "hao",
       "category": "ship",
-      "id": "hao"
+      "name_i18n": {
+        "zh-CN": "豪"
+      },
+      "thumbnail_uri": "shipicon/hao.png"
     }
   ],
   "name_i18n": {

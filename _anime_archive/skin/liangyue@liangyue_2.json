@@ -5,8 +5,12 @@
   "id": "liangyue@liangyue_2",
   "links": [
     {
+      "id": "liangyue",
       "category": "ship",
-      "id": "liangyue"
+      "name_i18n": {
+        "zh-CN": "凉月"
+      },
+      "thumbnail_uri": "shipicon/liangyue.png"
     }
   ],
   "name_i18n": {

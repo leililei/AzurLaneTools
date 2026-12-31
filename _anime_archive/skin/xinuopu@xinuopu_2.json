@@ -5,8 +5,12 @@
   "id": "xinuopu@xinuopu_2",
   "links": [
     {
+      "id": "xinuopu",
       "category": "ship",
-      "id": "xinuopu"
+      "name_i18n": {
+        "zh-CN": "锡诺普"
+      },
+      "thumbnail_uri": "shipicon/xinuopu.png"
     }
   ],
   "name_i18n": {

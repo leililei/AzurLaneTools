@@ -5,16 +5,28 @@
   "id": "tikangdeluojia",
   "links": [
     {
+      "id": "tikangdeluojia@tikangdeluojia",
       "category": "skin",
-      "id": "tikangdeluojia@tikangdeluojia"
+      "name_i18n": {
+        "zh-CN": "提康德罗加 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tikangdeluojia.png"
     },
     {
+      "id": "tikangdeluojia@tikangdeluojia_2",
       "category": "skin",
-      "id": "tikangdeluojia@tikangdeluojia_2"
+      "name_i18n": {
+        "zh-CN": "提康德罗加 · 黑兔的舞台秀"
+      },
+      "thumbnail_uri": "shipicon/tikangdeluojia_2.png"
     },
     {
+      "id": "tikangdeluojia@tikangdeluojia_3",
       "category": "skin",
-      "id": "tikangdeluojia@tikangdeluojia_3"
+      "name_i18n": {
+        "zh-CN": "提康德罗加 · 日光公主"
+      },
+      "thumbnail_uri": "shipicon/tikangdeluojia_3.png"
     }
   ],
   "name_i18n": {

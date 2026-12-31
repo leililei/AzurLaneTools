@@ -5,8 +5,12 @@
   "id": "malani@malani_3",
   "links": [
     {
+      "id": "malani",
       "category": "ship",
-      "id": "malani"
+      "name_i18n": {
+        "zh-CN": "马拉尼"
+      },
+      "thumbnail_uri": "shipicon/malani.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "duosaitejun@duosaitejun",
   "links": [
     {
+      "id": "duosaitejun",
       "category": "ship",
-      "id": "duosaitejun"
+      "name_i18n": {
+        "zh-CN": "多塞特郡"
+      },
+      "thumbnail_uri": "shipicon/duosaitejun.png"
     }
   ],
   "name_i18n": {

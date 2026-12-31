@@ -5,8 +5,12 @@
   "id": "beianpudunii@beianpudunii_3",
   "links": [
     {
+      "id": "beianpudunii",
       "category": "ship",
-      "id": "beianpudunii"
+      "name_i18n": {
+        "zh-CN": "北安普敦II"
+      },
+      "thumbnail_uri": "shipicon/beianpudunii.png"
     }
   ],
   "name_i18n": {

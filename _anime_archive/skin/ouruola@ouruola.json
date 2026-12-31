@@ -5,8 +5,12 @@
   "id": "ouruola@ouruola",
   "links": [
     {
+      "id": "ouruola",
       "category": "ship",
-      "id": "ouruola"
+      "name_i18n": {
+        "zh-CN": "欧若拉"
+      },
+      "thumbnail_uri": "shipicon/ouruola.png"
     }
   ],
   "name_i18n": {

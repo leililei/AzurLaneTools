@@ -5,8 +5,12 @@
   "id": "boyixi_idol@boyixi_idol",
   "links": [
     {
+      "id": "boyixi_idol",
       "category": "ship",
-      "id": "boyixi_idol"
+      "name_i18n": {
+        "zh-CN": "博伊西(μ兵装)"
+      },
+      "thumbnail_uri": "shipicon/boyixi_idol.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "kuersike",
   "links": [
     {
+      "id": "kuersike@kuersike",
       "category": "skin",
-      "id": "kuersike@kuersike"
+      "name_i18n": {
+        "zh-CN": "库尔斯克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kuersike.png"
     },
     {
+      "id": "kuersike@kuersike_2",
       "category": "skin",
-      "id": "kuersike@kuersike_2"
+      "name_i18n": {
+        "zh-CN": "库尔斯克 · 雾中雪狼"
+      },
+      "thumbnail_uri": "shipicon/kuersike_2.png"
     },
     {
+      "id": "kuersike@kuersike_3",
       "category": "skin",
-      "id": "kuersike@kuersike_3"
+      "name_i18n": {
+        "zh-CN": "库尔斯克 · 靡丽绮色"
+      },
+      "thumbnail_uri": "shipicon/kuersike_3.png"
     }
   ],
   "name_i18n": {

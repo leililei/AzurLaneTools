@@ -5,8 +5,12 @@
   "id": "hailunna@hailunna_3",
   "links": [
     {
+      "id": "hailunna",
       "category": "ship",
-      "id": "hailunna"
+      "name_i18n": {
+        "zh-CN": "海伦娜"
+      },
+      "thumbnail_uri": "shipicon/hailunna.png"
     }
   ],
   "name_i18n": {

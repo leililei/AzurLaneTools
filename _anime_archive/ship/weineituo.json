@@ -5,12 +5,20 @@
   "id": "weineituo",
   "links": [
     {
+      "id": "weineituo@weineituo",
       "category": "skin",
-      "id": "weineituo@weineituo"
+      "name_i18n": {
+        "zh-CN": "维托里奥·维内托 · 默认"
+      },
+      "thumbnail_uri": "shipicon/weineituo.png"
     },
     {
+      "id": "weineituo@weineituo_2",
       "category": "skin",
-      "id": "weineituo@weineituo_2"
+      "name_i18n": {
+        "zh-CN": "维托里奥·维内托 · 拉斯佩齐亚之花"
+      },
+      "thumbnail_uri": "shipicon/weineituo_2.png"
     }
   ],
   "name_i18n": {

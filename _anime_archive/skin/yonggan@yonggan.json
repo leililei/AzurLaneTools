@@ -5,8 +5,12 @@
   "id": "yonggan@yonggan",
   "links": [
     {
+      "id": "yonggan",
       "category": "ship",
-      "id": "yonggan"
+      "name_i18n": {
+        "zh-CN": "勇敢"
+      },
+      "thumbnail_uri": "shipicon/yonggan.png"
     }
   ],
   "name_i18n": {

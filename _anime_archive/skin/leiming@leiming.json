@@ -5,8 +5,12 @@
   "id": "leiming@leiming",
   "links": [
     {
+      "id": "leiming",
       "category": "ship",
-      "id": "leiming"
+      "name_i18n": {
+        "zh-CN": "雷鸣"
+      },
+      "thumbnail_uri": "shipicon/leiming.png"
     }
   ],
   "name_i18n": {

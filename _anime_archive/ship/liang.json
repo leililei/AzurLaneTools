@@ -5,12 +5,20 @@
   "id": "liang",
   "links": [
     {
+      "id": "liang@liang",
       "category": "skin",
-      "id": "liang@liang"
+      "name_i18n": {
+        "zh-CN": "里昂 · 默认"
+      },
+      "thumbnail_uri": "shipicon/liang.png"
     },
     {
+      "id": "liang@liang_2",
       "category": "skin",
-      "id": "liang@liang_2"
+      "name_i18n": {
+        "zh-CN": "里昂 · 双人特训？"
+      },
+      "thumbnail_uri": "shipicon/liang_2.png"
     }
   ],
   "name_i18n": {

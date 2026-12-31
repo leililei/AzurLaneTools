@@ -5,12 +5,20 @@
   "id": "xiusidunii",
   "links": [
     {
+      "id": "xiusidunii@xiusidunii",
       "category": "skin",
-      "id": "xiusidunii@xiusidunii"
+      "name_i18n": {
+        "zh-CN": "休斯敦II · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiusidunii.png"
     },
     {
+      "id": "xiusidunii@xiusidunii_2",
       "category": "skin",
-      "id": "xiusidunii@xiusidunii_2"
+      "name_i18n": {
+        "zh-CN": "休斯敦II · 新晋女仆已就绪"
+      },
+      "thumbnail_uri": "shipicon/xiusidunii_2.png"
     }
   ],
   "name_i18n": {

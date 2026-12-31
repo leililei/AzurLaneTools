@@ -5,8 +5,12 @@
   "id": "guinu@guinu_3",
   "links": [
     {
+      "id": "guinu",
       "category": "ship",
-      "id": "guinu"
+      "name_i18n": {
+        "zh-CN": "鬼怒"
+      },
+      "thumbnail_uri": "shipicon/guinu.png"
     }
   ],
   "name_i18n": {

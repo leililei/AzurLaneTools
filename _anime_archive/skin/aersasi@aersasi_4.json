@@ -5,8 +5,12 @@
   "id": "aersasi@aersasi_4",
   "links": [
     {
+      "id": "aersasi",
       "category": "ship",
-      "id": "aersasi"
+      "name_i18n": {
+        "zh-CN": "阿尔萨斯"
+      },
+      "thumbnail_uri": "shipicon/aersasi.png"
     }
   ],
   "name_i18n": {

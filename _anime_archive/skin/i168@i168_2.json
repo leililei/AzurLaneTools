@@ -5,8 +5,12 @@
   "id": "i168@i168_2",
   "links": [
     {
+      "id": "i168",
       "category": "ship",
-      "id": "i168"
+      "name_i18n": {
+        "zh-CN": "伊168"
+      },
+      "thumbnail_uri": "shipicon/i168.png"
     }
   ],
   "name_i18n": {

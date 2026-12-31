@@ -5,8 +5,12 @@
   "id": "zhenhai@zhenhai_g",
   "links": [
     {
+      "id": "zhenhai",
       "category": "ship",
-      "id": "zhenhai"
+      "name_i18n": {
+        "zh-CN": "镇海"
+      },
+      "thumbnail_uri": "shipicon/zhenhai.png"
     }
   ],
   "name_i18n": {

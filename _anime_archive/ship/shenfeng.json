@@ -5,12 +5,20 @@
   "id": "shenfeng",
   "links": [
     {
+      "id": "shenfeng@shenfeng",
       "category": "skin",
-      "id": "shenfeng@shenfeng"
+      "name_i18n": {
+        "zh-CN": "神风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shenfeng.png"
     },
     {
+      "id": "shenfeng@shenfeng_g",
       "category": "skin",
-      "id": "shenfeng@shenfeng_g"
+      "name_i18n": {
+        "zh-CN": "神风 · 神风.改"
+      },
+      "thumbnail_uri": "shipicon/shenfeng_g.png"
     }
   ],
   "name_i18n": {

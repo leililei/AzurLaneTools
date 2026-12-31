@@ -5,8 +5,12 @@
   "id": "feiying@feiying",
   "links": [
     {
+      "id": "feiying",
       "category": "ship",
-      "id": "feiying"
+      "name_i18n": {
+        "zh-CN": "飞鹰"
+      },
+      "thumbnail_uri": "shipicon/feiying.png"
     }
   ],
   "name_i18n": {

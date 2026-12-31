@@ -5,28 +5,52 @@
   "id": "yixian",
   "links": [
     {
+      "id": "yixian@yixian",
       "category": "skin",
-      "id": "yixian@yixian"
+      "name_i18n": {
+        "zh-CN": "逸仙 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yixian.png"
     },
     {
+      "id": "yixian@yixian_2",
       "category": "skin",
-      "id": "yixian@yixian_2"
+      "name_i18n": {
+        "zh-CN": "逸仙 · 膏发凝脂"
+      },
+      "thumbnail_uri": "shipicon/yixian_2.png"
     },
     {
+      "id": "yixian@yixian_3",
       "category": "skin",
-      "id": "yixian@yixian_3"
+      "name_i18n": {
+        "zh-CN": "逸仙 · 清茶氤氲"
+      },
+      "thumbnail_uri": "shipicon/yixian_3.png"
     },
     {
+      "id": "yixian@yixian_4",
       "category": "skin",
-      "id": "yixian@yixian_4"
+      "name_i18n": {
+        "zh-CN": "逸仙 · 细浪扶风"
+      },
+      "thumbnail_uri": "shipicon/yixian_4.png"
     },
     {
+      "id": "yixian@yixian_h",
       "category": "skin",
-      "id": "yixian@yixian_g"
+      "name_i18n": {
+        "zh-CN": "逸仙 · 凤冠霞帔"
+      },
+      "thumbnail_uri": "shipicon/yixian_h.png"
     },
     {
+      "id": "yixian@yixian_g",
       "category": "skin",
-      "id": "yixian@yixian_h"
+      "name_i18n": {
+        "zh-CN": "逸仙 · 逸仙.改"
+      },
+      "thumbnail_uri": "shipicon/yixian_g.png"
     }
   ],
   "name_i18n": {

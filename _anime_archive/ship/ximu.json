@@ -5,32 +5,60 @@
   "id": "ximu",
   "links": [
     {
+      "id": "ximu@ximu",
       "category": "skin",
-      "id": "ximu@ximu"
+      "name_i18n": {
+        "zh-CN": "夕暮 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ximu.png"
     },
     {
+      "id": "ximu@ximu_2",
       "category": "skin",
-      "id": "ximu@ximu_2"
+      "name_i18n": {
+        "zh-CN": "夕暮 · 女仆练习生"
+      },
+      "thumbnail_uri": "shipicon/ximu_2.png"
     },
     {
+      "id": "ximu@ximu_3",
       "category": "skin",
-      "id": "ximu@ximu_3"
+      "name_i18n": {
+        "zh-CN": "夕暮 · 夕暮春华"
+      },
+      "thumbnail_uri": "shipicon/ximu_3.png"
     },
     {
+      "id": "ximu@ximu_4",
       "category": "skin",
-      "id": "ximu@ximu_4"
+      "name_i18n": {
+        "zh-CN": "夕暮 · 盛绽樱华"
+      },
+      "thumbnail_uri": "shipicon/ximu_4.png"
     },
     {
+      "id": "ximu@ximu_6",
       "category": "skin",
-      "id": "ximu@ximu_5"
+      "name_i18n": {
+        "zh-CN": "夕暮 · 庆典购物时"
+      },
+      "thumbnail_uri": "shipicon/ximu_6.png"
     },
     {
+      "id": "ximu@ximu_5",
       "category": "skin",
-      "id": "ximu@ximu_6"
+      "name_i18n": {
+        "zh-CN": "夕暮 · 海边嬉戏时间"
+      },
+      "thumbnail_uri": "shipicon/ximu_5.png"
     },
     {
+      "id": "ximu@ximu_g",
       "category": "skin",
-      "id": "ximu@ximu_g"
+      "name_i18n": {
+        "zh-CN": "夕暮 · 夕暮.改"
+      },
+      "thumbnail_uri": "shipicon/ximu_g.png"
     }
   ],
   "name_i18n": {

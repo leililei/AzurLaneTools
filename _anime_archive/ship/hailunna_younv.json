@@ -5,8 +5,12 @@
   "id": "hailunna_younv",
   "links": [
     {
+      "id": "hailunna_younv@hailunna_younv",
       "category": "skin",
-      "id": "hailunna_younv@hailunna_younv"
+      "name_i18n": {
+        "zh-CN": "小海伦娜 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hailunna_younv.png"
     }
   ],
   "name_i18n": {

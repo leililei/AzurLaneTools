@@ -5,12 +5,20 @@
   "id": "gushouchuan_tolove",
   "links": [
     {
+      "id": "gushouchuan_tolove@gushouchuan_tolove",
       "category": "skin",
-      "id": "gushouchuan_tolove@gushouchuan_tolove"
+      "name_i18n": {
+        "zh-CN": "古手川唯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gushouchuan_tolove.png"
     },
     {
+      "id": "gushouchuan_tolove@gushouchuan_2_tolove",
       "category": "skin",
-      "id": "gushouchuan_tolove@gushouchuan_2_tolove"
+      "name_i18n": {
+        "zh-CN": "古手川唯 · 风纪委员的休息日"
+      },
+      "thumbnail_uri": "shipicon/gushouchuan_2_tolove.png"
     }
   ],
   "name_i18n": {

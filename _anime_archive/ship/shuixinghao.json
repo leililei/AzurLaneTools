@@ -5,12 +5,20 @@
   "id": "shuixinghao",
   "links": [
     {
+      "id": "shuixinghao@shuixinghao",
       "category": "skin",
-      "id": "shuixinghao@shuixinghao"
+      "name_i18n": {
+        "zh-CN": "水星号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shuixinghao.png"
     },
     {
+      "id": "shuixinghao@shuixinghao_2",
       "category": "skin",
-      "id": "shuixinghao@shuixinghao_2"
+      "name_i18n": {
+        "zh-CN": "水星号 · 天使降临之日"
+      },
+      "thumbnail_uri": "shipicon/shuixinghao_2.png"
     }
   ],
   "name_i18n": {

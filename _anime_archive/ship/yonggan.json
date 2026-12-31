@@ -5,12 +5,20 @@
   "id": "yonggan",
   "links": [
     {
+      "id": "yonggan@yonggan",
       "category": "skin",
-      "id": "yonggan@yonggan"
+      "name_i18n": {
+        "zh-CN": "勇敢 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yonggan.png"
     },
     {
+      "id": "yonggan@yonggan_g",
       "category": "skin",
-      "id": "yonggan@yonggan_g"
+      "name_i18n": {
+        "zh-CN": "勇敢 · 勇敢·改"
+      },
+      "thumbnail_uri": "shipicon/yonggan_g.png"
     }
   ],
   "name_i18n": {

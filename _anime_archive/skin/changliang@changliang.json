@@ -5,8 +5,12 @@
   "id": "changliang@changliang",
   "links": [
     {
+      "id": "changliang",
       "category": "ship",
-      "id": "changliang"
+      "name_i18n": {
+        "zh-CN": "长良"
+      },
+      "thumbnail_uri": "shipicon/changliang.png"
     }
   ],
   "name_i18n": {

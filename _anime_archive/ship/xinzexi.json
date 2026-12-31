@@ -5,28 +5,52 @@
   "id": "xinzexi",
   "links": [
     {
+      "id": "xinzexi@xinzexi",
       "category": "skin",
-      "id": "xinzexi@xinzexi"
+      "name_i18n": {
+        "zh-CN": "新泽西 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xinzexi.png"
     },
     {
+      "id": "xinzexi@xinzexi_2",
       "category": "skin",
-      "id": "xinzexi@xinzexi_2"
+      "name_i18n": {
+        "zh-CN": "新泽西 · 跃动的舞台时间！"
+      },
+      "thumbnail_uri": "shipicon/xinzexi_2.png"
     },
     {
+      "id": "xinzexi@xinzexi_3",
       "category": "skin",
-      "id": "xinzexi@xinzexi_3"
+      "name_i18n": {
+        "zh-CN": "新泽西 · 盛夏的闲暇"
+      },
+      "thumbnail_uri": "shipicon/xinzexi_3.png"
     },
     {
+      "id": "xinzexi@xinzexi_4",
       "category": "skin",
-      "id": "xinzexi@xinzexi_4"
+      "name_i18n": {
+        "zh-CN": "新泽西 · Let's Dance！月下起舞！"
+      },
+      "thumbnail_uri": "shipicon/xinzexi_4.png"
     },
     {
+      "id": "xinzexi@xinzexi_5",
       "category": "skin",
-      "id": "xinzexi@xinzexi_5"
+      "name_i18n": {
+        "zh-CN": "新泽西 · 漆黑的超极速前奏"
+      },
+      "thumbnail_uri": "shipicon/xinzexi_5.png"
     },
     {
+      "id": "xinzexi@xinzexi_h",
       "category": "skin",
-      "id": "xinzexi@xinzexi_h"
+      "name_i18n": {
+        "zh-CN": "新泽西 · 白雪之仪"
+      },
+      "thumbnail_uri": "shipicon/xinzexi_h.png"
     }
   ],
   "name_i18n": {

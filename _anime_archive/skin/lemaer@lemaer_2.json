@@ -5,8 +5,12 @@
   "id": "lemaer@lemaer_2",
   "links": [
     {
+      "id": "lemaer",
       "category": "ship",
-      "id": "lemaer"
+      "name_i18n": {
+        "zh-CN": "勒马尔"
+      },
+      "thumbnail_uri": "shipicon/lemaer.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "saidelici@saidelici",
   "links": [
     {
+      "id": "saidelici",
       "category": "ship",
-      "id": "saidelici"
+      "name_i18n": {
+        "zh-CN": "塞德利茨"
+      },
+      "thumbnail_uri": "shipicon/saidelici.png"
     }
   ],
   "name_i18n": {

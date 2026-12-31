@@ -5,8 +5,12 @@
   "id": "yunxian_younv@yunxian_younv",
   "links": [
     {
+      "id": "yunxian_younv",
       "category": "ship",
-      "id": "yunxian_younv"
+      "name_i18n": {
+        "zh-CN": "小云仙"
+      },
+      "thumbnail_uri": "shipicon/yunxian_younv.png"
     }
   ],
   "name_i18n": {

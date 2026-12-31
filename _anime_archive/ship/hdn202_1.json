@@ -5,12 +5,20 @@
   "id": "hdn202_1",
   "links": [
     {
+      "id": "hdn202_1@hdn202_1",
       "category": "skin",
-      "id": "hdn202_1@hdn202_1"
+      "name_i18n": {
+        "zh-CN": "圣黑之心 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hdn202_1.png"
     },
     {
+      "id": "hdn202_1@hdn202_2",
       "category": "skin",
-      "id": "hdn202_1@hdn202_2"
+      "name_i18n": {
+        "zh-CN": "圣黑之心 · 女神的微笑"
+      },
+      "thumbnail_uri": "shipicon/hdn202_2.png"
     }
   ],
   "name_i18n": {

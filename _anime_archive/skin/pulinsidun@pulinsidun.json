@@ -5,8 +5,12 @@
   "id": "pulinsidun@pulinsidun",
   "links": [
     {
+      "id": "pulinsidun",
       "category": "ship",
-      "id": "pulinsidun"
+      "name_i18n": {
+        "zh-CN": "普林斯顿"
+      },
+      "thumbnail_uri": "shipicon/pulinsidun.png"
     }
   ],
   "name_i18n": {

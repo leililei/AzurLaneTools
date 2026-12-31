@@ -5,8 +5,12 @@
   "id": "hesitiya@hesitiya_2",
   "links": [
     {
+      "id": "hesitiya",
       "category": "ship",
-      "id": "hesitiya"
+      "name_i18n": {
+        "zh-CN": "赫斯缇雅"
+      },
+      "thumbnail_uri": "shipicon/hesitiya.png"
     }
   ],
   "name_i18n": {

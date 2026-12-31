@@ -5,20 +5,36 @@
   "id": "jialisuoniye",
   "links": [
     {
+      "id": "jialisuoniye@jialisuoniye",
       "category": "skin",
-      "id": "jialisuoniye@jialisuoniye"
+      "name_i18n": {
+        "zh-CN": "拉·加利索尼埃 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jialisuoniye.png"
     },
     {
+      "id": "jialisuoniye@jialisuoniye_2",
       "category": "skin",
-      "id": "jialisuoniye@jialisuoniye_2"
+      "name_i18n": {
+        "zh-CN": "拉·加利索尼埃 · 无垢的Piscine"
+      },
+      "thumbnail_uri": "shipicon/jialisuoniye_2.png"
     },
     {
+      "id": "jialisuoniye@jialisuoniye_4",
       "category": "skin",
-      "id": "jialisuoniye@jialisuoniye_3"
+      "name_i18n": {
+        "zh-CN": "拉·加利索尼埃 · 春晓醉梦"
+      },
+      "thumbnail_uri": "shipicon/jialisuoniye_4.png"
     },
     {
+      "id": "jialisuoniye@jialisuoniye_3",
       "category": "skin",
-      "id": "jialisuoniye@jialisuoniye_4"
+      "name_i18n": {
+        "zh-CN": "拉·加利索尼埃 · 黑猫与南瓜之夜"
+      },
+      "thumbnail_uri": "shipicon/jialisuoniye_3.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "qiaozhiwushi@qiaozhiwushi",
   "links": [
     {
+      "id": "qiaozhiwushi",
       "category": "ship",
-      "id": "qiaozhiwushi"
+      "name_i18n": {
+        "zh-CN": "英王乔治五世"
+      },
+      "thumbnail_uri": "shipicon/qiaozhiwushi.png"
     }
   ],
   "name_i18n": {

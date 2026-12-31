@@ -5,12 +5,20 @@
   "id": "siwangzhuzai",
   "links": [
     {
+      "id": "siwangzhuzai@siwangzhuzai",
       "category": "skin",
-      "id": "siwangzhuzai@siwangzhuzai"
+      "name_i18n": {
+        "zh-CN": "死亡主宰 · DEAD MASTER"
+      },
+      "thumbnail_uri": "shipicon/siwangzhuzai.png"
     },
     {
+      "id": "siwangzhuzai@siwangzhuzai_2",
       "category": "skin",
-      "id": "siwangzhuzai@siwangzhuzai_2"
+      "name_i18n": {
+        "zh-CN": "死亡主宰 · 战士的小憩"
+      },
+      "thumbnail_uri": "shipicon/siwangzhuzai_2.png"
     }
   ],
   "name_i18n": {

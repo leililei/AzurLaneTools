@@ -5,8 +5,12 @@
   "id": "zaoshen_alter@zaoshen_alter",
   "links": [
     {
+      "id": "zaoshen_alter",
       "category": "ship",
-      "id": "zaoshen_alter"
+      "name_i18n": {
+        "zh-CN": "女灶神·META"
+      },
+      "thumbnail_uri": "shipicon/zaoshen_alter.png"
     }
   ],
   "name_i18n": {

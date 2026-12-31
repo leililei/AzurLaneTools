@@ -5,12 +5,20 @@
   "id": "xishao",
   "links": [
     {
+      "id": "xishao@xishao",
       "category": "skin",
-      "id": "xishao@xishao"
+      "name_i18n": {
+        "zh-CN": "夕烧 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xishao.png"
     },
     {
+      "id": "xishao@xishao_2",
       "category": "skin",
-      "id": "xishao@xishao_2"
+      "name_i18n": {
+        "zh-CN": "夕烧 · 蓝天碧海"
+      },
+      "thumbnail_uri": "shipicon/xishao_2.png"
     }
   ],
   "name_i18n": {

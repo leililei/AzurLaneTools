@@ -5,8 +5,12 @@
   "id": "nake@nake",
   "links": [
     {
+      "id": "nake",
       "category": "ship",
-      "id": "nake"
+      "name_i18n": {
+        "zh-CN": "那珂"
+      },
+      "thumbnail_uri": "shipicon/nake.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "meiyinci@meiyinci_3",
   "links": [
     {
+      "id": "meiyinci",
       "category": "ship",
-      "id": "meiyinci"
+      "name_i18n": {
+        "zh-CN": "美因茨"
+      },
+      "thumbnail_uri": "shipicon/meiyinci.png"
     }
   ],
   "name_i18n": {

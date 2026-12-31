@@ -5,24 +5,44 @@
   "id": "mingniabolisi",
   "links": [
     {
+      "id": "mingniabolisi@mingniabolisi",
       "category": "skin",
-      "id": "mingniabolisi@mingniabolisi"
+      "name_i18n": {
+        "zh-CN": "明尼阿波利斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mingniabolisi.png"
     },
     {
+      "id": "mingniabolisi@mingniabolisi_2",
       "category": "skin",
-      "id": "mingniabolisi@mingniabolisi_2"
+      "name_i18n": {
+        "zh-CN": "明尼阿波利斯 · 野性派学生"
+      },
+      "thumbnail_uri": "shipicon/mingniabolisi_2.png"
     },
     {
+      "id": "mingniabolisi@mingniabolisi_3",
       "category": "skin",
-      "id": "mingniabolisi@mingniabolisi_3"
+      "name_i18n": {
+        "zh-CN": "明尼阿波利斯 · 极限运动X"
+      },
+      "thumbnail_uri": "shipicon/mingniabolisi_3.png"
     },
     {
+      "id": "mingniabolisi@mingniabolisi_4",
       "category": "skin",
-      "id": "mingniabolisi@mingniabolisi_4"
+      "name_i18n": {
+        "zh-CN": "明尼阿波利斯 · 圣夜的月下疾驰"
+      },
+      "thumbnail_uri": "shipicon/mingniabolisi_4.png"
     },
     {
+      "id": "mingniabolisi@mingniabolisi_h",
       "category": "skin",
-      "id": "mingniabolisi@mingniabolisi_h"
+      "name_i18n": {
+        "zh-CN": "明尼阿波利斯 · Trapper white"
+      },
+      "thumbnail_uri": "shipicon/mingniabolisi_h.png"
     }
   ],
   "name_i18n": {

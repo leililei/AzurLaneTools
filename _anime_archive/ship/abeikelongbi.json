@@ -5,20 +5,36 @@
   "id": "abeikelongbi",
   "links": [
     {
+      "id": "abeikelongbi@abeikelongbi",
       "category": "skin",
-      "id": "abeikelongbi@abeikelongbi"
+      "name_i18n": {
+        "zh-CN": "阿贝克隆比 · 默认"
+      },
+      "thumbnail_uri": "shipicon/abeikelongbi.png"
     },
     {
+      "id": "abeikelongbi@abeikelongbi_2",
       "category": "skin",
-      "id": "abeikelongbi@abeikelongbi_2"
+      "name_i18n": {
+        "zh-CN": "阿贝克隆比 · 惊叫南瓜！"
+      },
+      "thumbnail_uri": "shipicon/abeikelongbi_2.png"
     },
     {
+      "id": "abeikelongbi@abeikelongbi_3",
       "category": "skin",
-      "id": "abeikelongbi@abeikelongbi_3"
+      "name_i18n": {
+        "zh-CN": "阿贝克隆比 · 坏坏兔的恶作剧！"
+      },
+      "thumbnail_uri": "shipicon/abeikelongbi_3.png"
     },
     {
+      "id": "abeikelongbi@abeikelongbi_4",
       "category": "skin",
-      "id": "abeikelongbi@abeikelongbi_4"
+      "name_i18n": {
+        "zh-CN": "阿贝克隆比 · 海上的猫鼠游戏"
+      },
+      "thumbnail_uri": "shipicon/abeikelongbi_4.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "dikaina@dikaina",
   "links": [
     {
+      "id": "dikaina",
       "category": "ship",
-      "id": "dikaina"
+      "name_i18n": {
+        "zh-CN": "迪凯纳"
+      },
+      "thumbnail_uri": "shipicon/dikaina.png"
     }
   ],
   "name_i18n": {

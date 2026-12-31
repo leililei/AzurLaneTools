@@ -5,8 +5,12 @@
   "id": "deleike@deleike_2",
   "links": [
     {
+      "id": "deleike",
       "category": "ship",
-      "id": "deleike"
+      "name_i18n": {
+        "zh-CN": "德雷克"
+      },
+      "thumbnail_uri": "shipicon/deleike.png"
     }
   ],
   "name_i18n": {

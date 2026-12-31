@@ -5,12 +5,20 @@
   "id": "fulandeer",
   "links": [
     {
+      "id": "fulandeer@fulandeer",
       "category": "skin",
-      "id": "fulandeer@fulandeer"
+      "name_i18n": {
+        "zh-CN": "弗兰德尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fulandeer.png"
     },
     {
+      "id": "fulandeer@fulandeer_2",
       "category": "skin",
-      "id": "fulandeer@fulandeer_2"
+      "name_i18n": {
+        "zh-CN": "弗兰德尔 · 愿恕爱怜之罪"
+      },
+      "thumbnail_uri": "shipicon/fulandeer_2.png"
     }
   ],
   "name_i18n": {

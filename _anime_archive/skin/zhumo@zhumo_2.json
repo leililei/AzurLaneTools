@@ -5,8 +5,12 @@
   "id": "zhumo@zhumo_2",
   "links": [
     {
+      "id": "zhumo",
       "category": "ship",
-      "id": "zhumo"
+      "name_i18n": {
+        "zh-CN": "筑摩"
+      },
+      "thumbnail_uri": "shipicon/zhumo.png"
     }
   ],
   "name_i18n": {

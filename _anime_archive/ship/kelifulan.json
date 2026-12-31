@@ -5,40 +5,76 @@
   "id": "kelifulan",
   "links": [
     {
+      "id": "kelifulan@kelifulan",
       "category": "skin",
-      "id": "kelifulan@kelifulan"
+      "name_i18n": {
+        "zh-CN": "克利夫兰 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kelifulan.png"
     },
     {
+      "id": "kelifulan@kelifulan_2",
       "category": "skin",
-      "id": "kelifulan@kelifulan_2"
+      "name_i18n": {
+        "zh-CN": "克利夫兰 · 恶魔降临之夜"
+      },
+      "thumbnail_uri": "shipicon/kelifulan_2.png"
     },
     {
+      "id": "kelifulan@kelifulan_3",
       "category": "skin",
-      "id": "kelifulan@kelifulan_3"
+      "name_i18n": {
+        "zh-CN": "克利夫兰 · 骑士之夜"
+      },
+      "thumbnail_uri": "shipicon/kelifulan_3.png"
     },
     {
+      "id": "kelifulan@kelifulan_4",
       "category": "skin",
-      "id": "kelifulan@kelifulan_4"
+      "name_i18n": {
+        "zh-CN": "克利夫兰 · Road·Traveler"
+      },
+      "thumbnail_uri": "shipicon/kelifulan_4.png"
     },
     {
+      "id": "kelifulan@kelifulan_5",
       "category": "skin",
-      "id": "kelifulan@kelifulan_5"
+      "name_i18n": {
+        "zh-CN": "克利夫兰 · 新年对决！"
+      },
+      "thumbnail_uri": "shipicon/kelifulan_5.png"
     },
     {
+      "id": "kelifulan@kelifulan_6",
       "category": "skin",
-      "id": "kelifulan@kelifulan_6"
+      "name_i18n": {
+        "zh-CN": "克利夫兰 · 南方之旅"
+      },
+      "thumbnail_uri": "shipicon/kelifulan_6.png"
     },
     {
+      "id": "kelifulan@kelifulan_7",
       "category": "skin",
-      "id": "kelifulan@kelifulan_7"
+      "name_i18n": {
+        "zh-CN": "克利夫兰 · 金色的指挥家"
+      },
+      "thumbnail_uri": "shipicon/kelifulan_7.png"
     },
     {
+      "id": "kelifulan@kelifulan_8",
       "category": "skin",
-      "id": "kelifulan@kelifulan_8"
+      "name_i18n": {
+        "zh-CN": "克利夫兰 · 休息室的意外邂逅？"
+      },
+      "thumbnail_uri": "shipicon/kelifulan_8.png"
     },
     {
+      "id": "kelifulan@kelifulan_h",
       "category": "skin",
-      "id": "kelifulan@kelifulan_h"
+      "name_i18n": {
+        "zh-CN": "克利夫兰 · 心动一刻"
+      },
+      "thumbnail_uri": "shipicon/kelifulan_h.png"
     }
   ],
   "name_i18n": {

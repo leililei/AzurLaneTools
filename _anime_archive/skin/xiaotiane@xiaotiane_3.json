@@ -5,8 +5,12 @@
   "id": "xiaotiane@xiaotiane_3",
   "links": [
     {
+      "id": "xiaotiane",
       "category": "ship",
-      "id": "xiaotiane"
+      "name_i18n": {
+        "zh-CN": "小天鹅"
+      },
+      "thumbnail_uri": "shipicon/xiaotiane.png"
     }
   ],
   "name_i18n": {

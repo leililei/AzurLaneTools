@@ -5,8 +5,12 @@
   "id": "jinshi@jinshi_2",
   "links": [
     {
+      "id": "jinshi",
       "category": "ship",
-      "id": "jinshi"
+      "name_i18n": {
+        "zh-CN": "金狮"
+      },
+      "thumbnail_uri": "shipicon/jinshi.png"
     }
   ],
   "name_i18n": {

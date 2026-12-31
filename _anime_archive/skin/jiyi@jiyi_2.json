@@ -5,8 +5,12 @@
   "id": "jiyi@jiyi_2",
   "links": [
     {
+      "id": "jiyi",
       "category": "ship",
-      "id": "jiyi"
+      "name_i18n": {
+        "zh-CN": "纪伊"
+      },
+      "thumbnail_uri": "shipicon/jiyi.png"
     }
   ],
   "name_i18n": {

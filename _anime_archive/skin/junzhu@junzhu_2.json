@@ -5,8 +5,12 @@
   "id": "junzhu@junzhu_2",
   "links": [
     {
+      "id": "junzhu",
       "category": "ship",
-      "id": "junzhu"
+      "name_i18n": {
+        "zh-CN": "君主"
+      },
+      "thumbnail_uri": "shipicon/junzhu.png"
     }
   ],
   "name_i18n": {

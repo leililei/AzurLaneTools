@@ -5,28 +5,52 @@
   "id": "shengluyisi",
   "links": [
     {
+      "id": "shengluyisi@shengluyisi",
       "category": "skin",
-      "id": "shengluyisi@shengluyisi"
+      "name_i18n": {
+        "zh-CN": "圣路易斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shengluyisi.png"
     },
     {
+      "id": "shengluyisi@shengluyisi_2",
       "category": "skin",
-      "id": "shengluyisi@shengluyisi_2"
+      "name_i18n": {
+        "zh-CN": "圣路易斯 · 春之华"
+      },
+      "thumbnail_uri": "shipicon/shengluyisi_2.png"
     },
     {
+      "id": "shengluyisi@shengluyisi_3",
       "category": "skin",
-      "id": "shengluyisi@shengluyisi_3"
+      "name_i18n": {
+        "zh-CN": "圣路易斯 · 雪下之饮"
+      },
+      "thumbnail_uri": "shipicon/shengluyisi_3.png"
     },
     {
+      "id": "shengluyisi@shengluyisi_4",
       "category": "skin",
-      "id": "shengluyisi@shengluyisi_4"
+      "name_i18n": {
+        "zh-CN": "圣路易斯 · Luxury Handle"
+      },
+      "thumbnail_uri": "shipicon/shengluyisi_4.png"
     },
     {
+      "id": "shengluyisi@shengluyisi_5",
       "category": "skin",
-      "id": "shengluyisi@shengluyisi_5"
+      "name_i18n": {
+        "zh-CN": "圣路易斯 · 邮轮上的诱人午后"
+      },
+      "thumbnail_uri": "shipicon/shengluyisi_5.png"
     },
     {
+      "id": "shengluyisi@shengluyisi_g",
       "category": "skin",
-      "id": "shengluyisi@shengluyisi_g"
+      "name_i18n": {
+        "zh-CN": "圣路易斯 · 圣路易斯·改"
+      },
+      "thumbnail_uri": "shipicon/shengluyisi_g.png"
     }
   ],
   "name_i18n": {

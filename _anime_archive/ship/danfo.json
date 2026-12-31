@@ -5,12 +5,20 @@
   "id": "danfo",
   "links": [
     {
+      "id": "danfo@danfo",
       "category": "skin",
-      "id": "danfo@danfo"
+      "name_i18n": {
+        "zh-CN": "丹佛 · 默认"
+      },
+      "thumbnail_uri": "shipicon/danfo.png"
     },
     {
+      "id": "danfo@danfo_2",
       "category": "skin",
-      "id": "danfo@danfo_2"
+      "name_i18n": {
+        "zh-CN": "丹佛 · 假日悠悠"
+      },
+      "thumbnail_uri": "shipicon/danfo_2.png"
     }
   ],
   "name_i18n": {

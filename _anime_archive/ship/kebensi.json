@@ -5,12 +5,20 @@
   "id": "kebensi",
   "links": [
     {
+      "id": "kebensi@kebensi",
       "category": "skin",
-      "id": "kebensi@kebensi"
+      "name_i18n": {
+        "zh-CN": "科本斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kebensi.png"
     },
     {
+      "id": "kebensi@kebensi_2",
       "category": "skin",
-      "id": "kebensi@kebensi_2"
+      "name_i18n": {
+        "zh-CN": "科本斯 · 心动营养灌输中"
+      },
+      "thumbnail_uri": "shipicon/kebensi_2.png"
     }
   ],
   "name_i18n": {

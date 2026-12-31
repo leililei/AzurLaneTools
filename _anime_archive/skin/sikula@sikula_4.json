@@ -5,8 +5,12 @@
   "id": "sikula@sikula_4",
   "links": [
     {
+      "id": "sikula",
       "category": "ship",
-      "id": "sikula"
+      "name_i18n": {
+        "zh-CN": "斯库拉"
+      },
+      "thumbnail_uri": "shipicon/sikula.png"
     }
   ],
   "name_i18n": {

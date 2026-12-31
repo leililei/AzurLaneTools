@@ -5,12 +5,20 @@
   "id": "i13",
   "links": [
     {
+      "id": "i13@i13",
       "category": "skin",
-      "id": "i13@i13"
+      "name_i18n": {
+        "zh-CN": "伊13 · 默认"
+      },
+      "thumbnail_uri": "shipicon/i13.png"
     },
     {
+      "id": "i13@i13_3",
       "category": "skin",
-      "id": "i13@i13_3"
+      "name_i18n": {
+        "zh-CN": "伊13 · 放学后的观察作业"
+      },
+      "thumbnail_uri": "shipicon/i13_3.png"
     }
   ],
   "name_i18n": {

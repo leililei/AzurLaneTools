@@ -5,8 +5,12 @@
   "id": "huangchao@huangchao",
   "links": [
     {
+      "id": "huangchao",
       "category": "ship",
-      "id": "huangchao"
+      "name_i18n": {
+        "zh-CN": "荒潮"
+      },
+      "thumbnail_uri": "shipicon/huangchao.png"
     }
   ],
   "name_i18n": {

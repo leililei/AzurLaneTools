@@ -5,12 +5,20 @@
   "id": "maoyin",
   "links": [
     {
+      "id": "maoyin@maoyin",
       "category": "skin",
-      "id": "maoyin@maoyin"
+      "name_i18n": {
+        "zh-CN": "猫音 · 默认"
+      },
+      "thumbnail_uri": "shipicon/maoyin.png"
     },
     {
+      "id": "maoyin@maoyin_2",
       "category": "skin",
-      "id": "maoyin@maoyin_2"
+      "name_i18n": {
+        "zh-CN": "猫音 · 猫音(传颂之物)"
+      },
+      "thumbnail_uri": "shipicon/maoyin_2.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "zi",
   "links": [
     {
+      "id": "zi@zi",
       "category": "skin",
-      "id": "zi@zi"
+      "name_i18n": {
+        "zh-CN": "三浦 梓 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zi.png"
     },
     {
+      "id": "zi@zi_2",
       "category": "skin",
-      "id": "zi@zi_2"
+      "name_i18n": {
+        "zh-CN": "三浦 梓 · 盛夏的休憩之所"
+      },
+      "thumbnail_uri": "shipicon/zi_2.png"
     }
   ],
   "name_i18n": {

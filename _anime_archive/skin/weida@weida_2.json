@@ -5,8 +5,12 @@
   "id": "weida@weida_2",
   "links": [
     {
+      "id": "weida",
       "category": "ship",
-      "id": "weida"
+      "name_i18n": {
+        "zh-CN": "维达号"
+      },
+      "thumbnail_uri": "shipicon/weida.png"
     }
   ],
   "name_i18n": {

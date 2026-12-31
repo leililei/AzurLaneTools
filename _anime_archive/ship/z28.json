@@ -5,16 +5,28 @@
   "id": "z28",
   "links": [
     {
+      "id": "z28@z28",
       "category": "skin",
-      "id": "z28@z28"
+      "name_i18n": {
+        "zh-CN": "Z28 · 默认"
+      },
+      "thumbnail_uri": "shipicon/z28.png"
     },
     {
+      "id": "z28@z28_3",
       "category": "skin",
-      "id": "z28@z28_3"
+      "name_i18n": {
+        "zh-CN": "Z28 · 新年大杂烩！"
+      },
+      "thumbnail_uri": "shipicon/z28_3.png"
     },
     {
+      "id": "z28@z28_4",
       "category": "skin",
-      "id": "z28@z28_4"
+      "name_i18n": {
+        "zh-CN": "Z28 · 森林中的派对"
+      },
+      "thumbnail_uri": "shipicon/z28_4.png"
     }
   ],
   "name_i18n": {

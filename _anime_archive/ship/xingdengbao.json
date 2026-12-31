@@ -5,16 +5,28 @@
   "id": "xingdengbao",
   "links": [
     {
+      "id": "xingdengbao@xingdengbao",
       "category": "skin",
-      "id": "xingdengbao@xingdengbao"
+      "name_i18n": {
+        "zh-CN": "兴登堡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xingdengbao.png"
     },
     {
+      "id": "xingdengbao@xingdengbao_2",
       "category": "skin",
-      "id": "xingdengbao@xingdengbao_2"
+      "name_i18n": {
+        "zh-CN": "兴登堡 · 微醺胜负"
+      },
+      "thumbnail_uri": "shipicon/xingdengbao_2.png"
     },
     {
+      "id": "xingdengbao@xingdengbao_3",
       "category": "skin",
-      "id": "xingdengbao@xingdengbao_3"
+      "name_i18n": {
+        "zh-CN": "兴登堡 · 深阁舞戏"
+      },
+      "thumbnail_uri": "shipicon/xingdengbao_3.png"
     }
   ],
   "name_i18n": {

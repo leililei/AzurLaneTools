@@ -5,8 +5,12 @@
   "id": "fulaiche",
   "links": [
     {
+      "id": "fulaiche@fulaiche",
       "category": "skin",
-      "id": "fulaiche@fulaiche"
+      "name_i18n": {
+        "zh-CN": "弗莱彻 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fulaiche.png"
     }
   ],
   "name_i18n": {

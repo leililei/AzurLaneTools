@@ -5,8 +5,12 @@
   "id": "tianjinfeng@tianjinfeng_2",
   "links": [
     {
+      "id": "tianjinfeng",
       "category": "ship",
-      "id": "tianjinfeng"
+      "name_i18n": {
+        "zh-CN": "天津风"
+      },
+      "thumbnail_uri": "shipicon/tianjinfeng.png"
     }
   ],
   "name_i18n": {

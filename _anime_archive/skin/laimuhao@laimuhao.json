@@ -5,8 +5,12 @@
   "id": "laimuhao@laimuhao",
   "links": [
     {
+      "id": "laimuhao",
       "category": "ship",
-      "id": "laimuhao"
+      "name_i18n": {
+        "zh-CN": "莱姆号"
+      },
+      "thumbnail_uri": "shipicon/laimuhao.png"
     }
   ],
   "name_i18n": {

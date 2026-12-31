@@ -5,8 +5,12 @@
   "id": "jingang_idol",
   "links": [
     {
+      "id": "jingang_idol@jingang_idol",
       "category": "skin",
-      "id": "jingang_idol@jingang_idol"
+      "name_i18n": {
+        "zh-CN": "金刚(μ兵装) · 默认"
+      },
+      "thumbnail_uri": "shipicon/jingang_idol.png"
     }
   ],
   "name_i18n": {

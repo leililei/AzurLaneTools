@@ -5,28 +5,52 @@
   "id": "kewei",
   "links": [
     {
+      "id": "kewei@kewei",
       "category": "skin",
-      "id": "kewei@kewei"
+      "name_i18n": {
+        "zh-CN": "可畏 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kewei.png"
     },
     {
+      "id": "kewei@kewei_2",
       "category": "skin",
-      "id": "kewei@kewei_2"
+      "name_i18n": {
+        "zh-CN": "可畏 · 海边的“皇家淑女”"
+      },
+      "thumbnail_uri": "shipicon/kewei_2.png"
     },
     {
+      "id": "kewei@kewei_3",
       "category": "skin",
-      "id": "kewei@kewei_3"
+      "name_i18n": {
+        "zh-CN": "可畏 · 梳妆的“大小姐”"
+      },
+      "thumbnail_uri": "shipicon/kewei_3.png"
     },
     {
+      "id": "kewei@kewei_4",
       "category": "skin",
-      "id": "kewei@kewei_4"
+      "name_i18n": {
+        "zh-CN": "可畏 · 值日时的春心萌动"
+      },
+      "thumbnail_uri": "shipicon/kewei_4.png"
     },
     {
+      "id": "kewei@kewei_5",
       "category": "skin",
-      "id": "kewei@kewei_5"
+      "name_i18n": {
+        "zh-CN": "可畏 · 凌乱的秘密加演"
+      },
+      "thumbnail_uri": "shipicon/kewei_5.png"
     },
     {
+      "id": "kewei@kewei_6",
       "category": "skin",
-      "id": "kewei@kewei_6"
+      "name_i18n": {
+        "zh-CN": "可畏 · 纪念印记"
+      },
+      "thumbnail_uri": "shipicon/kewei_6.png"
     }
   ],
   "name_i18n": {

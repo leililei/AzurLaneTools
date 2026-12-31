@@ -5,24 +5,44 @@
   "id": "xiao",
   "links": [
     {
+      "id": "xiao@xiao",
       "category": "skin",
-      "id": "xiao@xiao"
+      "name_i18n": {
+        "zh-CN": "晓 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiao.png"
     },
     {
+      "id": "xiao@xiao_2",
       "category": "skin",
-      "id": "xiao@xiao_2"
+      "name_i18n": {
+        "zh-CN": "晓 · 北极的迷途"
+      },
+      "thumbnail_uri": "shipicon/xiao_2.png"
     },
     {
+      "id": "xiao@xiao_3",
       "category": "skin",
-      "id": "xiao@xiao_3"
+      "name_i18n": {
+        "zh-CN": "晓 · 摩托忍者，出击！"
+      },
+      "thumbnail_uri": "shipicon/xiao_3.png"
     },
     {
+      "id": "xiao@xiao_4",
       "category": "skin",
-      "id": "xiao@xiao_4"
+      "name_i18n": {
+        "zh-CN": "晓 · 驯鹿忍者派送中！"
+      },
+      "thumbnail_uri": "shipicon/xiao_4.png"
     },
     {
+      "id": "xiao@xiao_5",
       "category": "skin",
-      "id": "xiao@xiao_5"
+      "name_i18n": {
+        "zh-CN": "晓 · 压轴！忍者戏法！"
+      },
+      "thumbnail_uri": "shipicon/xiao_5.png"
     }
   ],
   "name_i18n": {

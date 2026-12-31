@@ -5,16 +5,28 @@
   "id": "shi",
   "links": [
     {
+      "id": "shi@shi",
       "category": "skin",
-      "id": "shi@shi"
+      "name_i18n": {
+        "zh-CN": "狮 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shi.png"
     },
     {
+      "id": "shi@shi_2",
       "category": "skin",
-      "id": "shi@shi_2"
+      "name_i18n": {
+        "zh-CN": "狮 · 沙滩的慵懒主宰"
+      },
+      "thumbnail_uri": "shipicon/shi_2.png"
     },
     {
+      "id": "shi@shi_3",
       "category": "skin",
-      "id": "shi@shi_3"
+      "name_i18n": {
+        "zh-CN": "狮 · 夜巷中的诱引者"
+      },
+      "thumbnail_uri": "shipicon/shi_3.png"
     }
   ],
   "name_i18n": {

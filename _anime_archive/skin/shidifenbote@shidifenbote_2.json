@@ -5,8 +5,12 @@
   "id": "shidifenbote@shidifenbote_2",
   "links": [
     {
+      "id": "shidifenbote",
       "category": "ship",
-      "id": "shidifenbote"
+      "name_i18n": {
+        "zh-CN": "史蒂芬·波特"
+      },
+      "thumbnail_uri": "shipicon/shidifenbote.png"
     }
   ],
   "name_i18n": {

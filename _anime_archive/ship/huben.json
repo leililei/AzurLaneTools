@@ -5,12 +5,20 @@
   "id": "huben",
   "links": [
     {
+      "id": "huben@huben",
       "category": "skin",
-      "id": "huben@huben"
+      "name_i18n": {
+        "zh-CN": "虎贲 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huben.png"
     },
     {
+      "id": "huben@huben_2",
       "category": "skin",
-      "id": "huben@huben_2"
+      "name_i18n": {
+        "zh-CN": "虎贲 · 舞虎迎春"
+      },
+      "thumbnail_uri": "shipicon/huben_2.png"
     }
   ],
   "name_i18n": {

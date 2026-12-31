@@ -5,12 +5,20 @@
   "id": "yan",
   "links": [
     {
+      "id": "yan@yan",
       "category": "skin",
-      "id": "yan@yan"
+      "name_i18n": {
+        "zh-CN": "焰 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yan.png"
     },
     {
+      "id": "yan@yan_2",
       "category": "skin",
-      "id": "yan@yan_2"
+      "name_i18n": {
+        "zh-CN": "焰 · 钓鱼大师"
+      },
+      "thumbnail_uri": "shipicon/yan_2.png"
     }
   ],
   "name_i18n": {

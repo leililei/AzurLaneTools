@@ -5,8 +5,12 @@
   "id": "simoli@simoli",
   "links": [
     {
+      "id": "simoli",
       "category": "ship",
-      "id": "simoli"
+      "name_i18n": {
+        "zh-CN": "斯莫利"
+      },
+      "thumbnail_uri": "shipicon/simoli.png"
     }
   ],
   "name_i18n": {

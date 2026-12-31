@@ -5,12 +5,20 @@
   "id": "dengken",
   "links": [
     {
+      "id": "dengken@dengken",
       "category": "skin",
-      "id": "dengken@dengken"
+      "name_i18n": {
+        "zh-CN": "邓肯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dengken.png"
     },
     {
+      "id": "dengken@dengken_2",
       "category": "skin",
-      "id": "dengken@dengken_2"
+      "name_i18n": {
+        "zh-CN": "邓肯 · 寻觅秘密的兔女郎"
+      },
+      "thumbnail_uri": "shipicon/dengken_2.png"
     }
   ],
   "name_i18n": {

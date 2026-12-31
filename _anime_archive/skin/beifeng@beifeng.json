@@ -5,8 +5,12 @@
   "id": "beifeng@beifeng",
   "links": [
     {
+      "id": "beifeng",
       "category": "ship",
-      "id": "beifeng"
+      "name_i18n": {
+        "zh-CN": "北风"
+      },
+      "thumbnail_uri": "shipicon/beifeng.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "jianwu@jianwu",
   "links": [
     {
+      "id": "jianwu",
       "category": "ship",
-      "id": "jianwu"
+      "name_i18n": {
+        "zh-CN": "建武"
+      },
+      "thumbnail_uri": "shipicon/jianwu.png"
     }
   ],
   "name_i18n": {

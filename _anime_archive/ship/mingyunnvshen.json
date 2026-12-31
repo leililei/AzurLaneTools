@@ -5,16 +5,28 @@
   "id": "mingyunnvshen",
   "links": [
     {
+      "id": "mingyunnvshen@mingyunnvshen",
       "category": "skin",
-      "id": "mingyunnvshen@mingyunnvshen"
+      "name_i18n": {
+        "zh-CN": "命运女神 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mingyunnvshen.png"
     },
     {
+      "id": "mingyunnvshen@mingyunnvshen_2",
       "category": "skin",
-      "id": "mingyunnvshen@mingyunnvshen_2"
+      "name_i18n": {
+        "zh-CN": "命运女神 · 晴空下的命运丝线"
+      },
+      "thumbnail_uri": "shipicon/mingyunnvshen_2.png"
     },
     {
+      "id": "mingyunnvshen@mingyunnvshen_g",
       "category": "skin",
-      "id": "mingyunnvshen@mingyunnvshen_g"
+      "name_i18n": {
+        "zh-CN": "命运女神 · 命运女神.改"
+      },
+      "thumbnail_uri": "shipicon/mingyunnvshen_g.png"
     }
   ],
   "name_i18n": {

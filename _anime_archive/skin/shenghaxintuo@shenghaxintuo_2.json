@@ -5,8 +5,12 @@
   "id": "shenghaxintuo@shenghaxintuo_2",
   "links": [
     {
+      "id": "shenghaxintuo",
       "category": "ship",
-      "id": "shenghaxintuo"
+      "name_i18n": {
+        "zh-CN": "圣哈辛托"
+      },
+      "thumbnail_uri": "shipicon/shenghaxintuo.png"
     }
   ],
   "name_i18n": {

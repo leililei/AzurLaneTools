@@ -5,8 +5,12 @@
   "id": "kelifulan_alter@kelifulan_alter",
   "links": [
     {
+      "id": "kelifulan_alter",
       "category": "ship",
-      "id": "kelifulan_alter"
+      "name_i18n": {
+        "zh-CN": "克利夫兰·META"
+      },
+      "thumbnail_uri": "shipicon/kelifulan_alter.png"
     }
   ],
   "name_i18n": {

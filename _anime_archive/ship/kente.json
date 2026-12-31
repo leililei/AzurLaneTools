@@ -5,8 +5,12 @@
   "id": "kente",
   "links": [
     {
+      "id": "kente@kente",
       "category": "skin",
-      "id": "kente@kente"
+      "name_i18n": {
+        "zh-CN": "肯特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kente.png"
     }
   ],
   "name_i18n": {

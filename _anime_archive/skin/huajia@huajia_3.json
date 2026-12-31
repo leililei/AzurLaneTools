@@ -5,8 +5,12 @@
   "id": "huajia@huajia_3",
   "links": [
     {
+      "id": "huajia",
       "category": "ship",
-      "id": "huajia"
+      "name_i18n": {
+        "zh-CN": "华甲"
+      },
+      "thumbnail_uri": "shipicon/huajia.png"
     }
   ],
   "name_i18n": {

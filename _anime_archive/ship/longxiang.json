@@ -5,20 +5,36 @@
   "id": "longxiang",
   "links": [
     {
+      "id": "longxiang@longxiang",
       "category": "skin",
-      "id": "longxiang@longxiang"
+      "name_i18n": {
+        "zh-CN": "龙骧 · 默认"
+      },
+      "thumbnail_uri": "shipicon/longxiang.png"
     },
     {
+      "id": "longxiang@longxiang_2",
       "category": "skin",
-      "id": "longxiang@longxiang_2"
+      "name_i18n": {
+        "zh-CN": "龙骧 · 干物武士？"
+      },
+      "thumbnail_uri": "shipicon/longxiang_2.png"
     },
     {
+      "id": "longxiang@longxiang_3",
       "category": "skin",
-      "id": "longxiang@longxiang_3"
+      "name_i18n": {
+        "zh-CN": "龙骧 · 课后狩猎时间"
+      },
+      "thumbnail_uri": "shipicon/longxiang_3.png"
     },
     {
+      "id": "longxiang@longxiang_4",
       "category": "skin",
-      "id": "longxiang@longxiang_4"
+      "name_i18n": {
+        "zh-CN": "龙骧 · 降龙滑梯——！"
+      },
+      "thumbnail_uri": "shipicon/longxiang_4.png"
     }
   ],
   "name_i18n": {

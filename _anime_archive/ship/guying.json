@@ -5,12 +5,20 @@
   "id": "guying",
   "links": [
     {
+      "id": "guying@guying",
       "category": "skin",
-      "id": "guying@guying"
+      "name_i18n": {
+        "zh-CN": "古鹰 · 默认"
+      },
+      "thumbnail_uri": "shipicon/guying.png"
     },
     {
+      "id": "guying@guying_g",
       "category": "skin",
-      "id": "guying@guying_g"
+      "name_i18n": {
+        "zh-CN": "古鹰 · 古鹰.改"
+      },
+      "thumbnail_uri": "shipicon/guying_g.png"
     }
   ],
   "name_i18n": {

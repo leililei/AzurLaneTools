@@ -5,8 +5,12 @@
   "id": "andelieyaduoliya_alter@andelieyaduoliya_alter",
   "links": [
     {
+      "id": "andelieyaduoliya_alter",
       "category": "ship",
-      "id": "andelieyaduoliya_alter"
+      "name_i18n": {
+        "zh-CN": "安德烈亚·多利亚·META"
+      },
+      "thumbnail_uri": "shipicon/andelieyaduoliya_alter.png"
     }
   ],
   "name_i18n": {

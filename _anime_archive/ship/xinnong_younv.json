@@ -5,8 +5,12 @@
   "id": "xinnong_younv",
   "links": [
     {
+      "id": "xinnong_younv@xinnong_younv",
       "category": "skin",
-      "id": "xinnong_younv@xinnong_younv"
+      "name_i18n": {
+        "zh-CN": "小信浓 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xinnong_younv.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "jialadiya@jialadiya",
   "links": [
     {
+      "id": "jialadiya",
       "category": "ship",
-      "id": "jialadiya"
+      "name_i18n": {
+        "zh-CN": "加拉蒂亚"
+      },
+      "thumbnail_uri": "shipicon/jialadiya.png"
     }
   ],
   "name_i18n": {

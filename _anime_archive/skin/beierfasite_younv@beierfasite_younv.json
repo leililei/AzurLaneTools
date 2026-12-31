@@ -5,8 +5,12 @@
   "id": "beierfasite_younv@beierfasite_younv",
   "links": [
     {
+      "id": "beierfasite_younv",
       "category": "ship",
-      "id": "beierfasite_younv"
+      "name_i18n": {
+        "zh-CN": "小贝法"
+      },
+      "thumbnail_uri": "shipicon/beierfasite_younv.png"
     }
   ],
   "name_i18n": {

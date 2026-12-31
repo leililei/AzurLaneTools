@@ -5,16 +5,28 @@
   "id": "yibei",
   "links": [
     {
+      "id": "yibei@yibei",
       "category": "skin",
-      "id": "yibei@yibei"
+      "name_i18n": {
+        "zh-CN": "易北 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yibei.png"
     },
     {
+      "id": "yibei@yibei_2",
       "category": "skin",
-      "id": "yibei@yibei_2"
+      "name_i18n": {
+        "zh-CN": "易北 · 错失的高光时刻？"
+      },
+      "thumbnail_uri": "shipicon/yibei_2.png"
     },
     {
+      "id": "yibei@yibei_3",
       "category": "skin",
-      "id": "yibei@yibei_3"
+      "name_i18n": {
+        "zh-CN": "易北 · 清纯的“反派小姐”？"
+      },
+      "thumbnail_uri": "shipicon/yibei_3.png"
     }
   ],
   "name_i18n": {

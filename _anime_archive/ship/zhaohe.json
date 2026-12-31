@@ -5,24 +5,44 @@
   "id": "zhaohe",
   "links": [
     {
+      "id": "zhaohe@zhaohe",
       "category": "skin",
-      "id": "zhaohe@zhaohe"
+      "name_i18n": {
+        "zh-CN": "肇和 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhaohe.png"
     },
     {
+      "id": "zhaohe@zhaohe_2",
       "category": "skin",
-      "id": "zhaohe@zhaohe_2"
+      "name_i18n": {
+        "zh-CN": "肇和 · 花枝映梅"
+      },
+      "thumbnail_uri": "shipicon/zhaohe_2.png"
     },
     {
+      "id": "zhaohe@zhaohe_3",
       "category": "skin",
-      "id": "zhaohe@zhaohe_3"
+      "name_i18n": {
+        "zh-CN": "肇和 · 松戏梅·其下"
+      },
+      "thumbnail_uri": "shipicon/zhaohe_3.png"
     },
     {
+      "id": "zhaohe@zhaohe_4",
       "category": "skin",
-      "id": "zhaohe@zhaohe_4"
+      "name_i18n": {
+        "zh-CN": "肇和 · 碧波耀阳"
+      },
+      "thumbnail_uri": "shipicon/zhaohe_4.png"
     },
     {
+      "id": "zhaohe@zhaohe_g",
       "category": "skin",
-      "id": "zhaohe@zhaohe_g"
+      "name_i18n": {
+        "zh-CN": "肇和 · 肇和·改"
+      },
+      "thumbnail_uri": "shipicon/zhaohe_g.png"
     }
   ],
   "name_i18n": {

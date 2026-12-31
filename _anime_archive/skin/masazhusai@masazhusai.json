@@ -5,8 +5,12 @@
   "id": "masazhusai@masazhusai",
   "links": [
     {
+      "id": "masazhusai",
       "category": "ship",
-      "id": "masazhusai"
+      "name_i18n": {
+        "zh-CN": "马萨诸塞"
+      },
+      "thumbnail_uri": "shipicon/masazhusai.png"
     }
   ],
   "name_i18n": {

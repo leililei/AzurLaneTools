@@ -5,8 +5,12 @@
   "id": "sanli@sanli",
   "links": [
     {
+      "id": "sanli",
       "category": "ship",
-      "id": "sanli"
+      "name_i18n": {
+        "zh-CN": "三笠"
+      },
+      "thumbnail_uri": "shipicon/sanli.png"
     }
   ],
   "name_i18n": {

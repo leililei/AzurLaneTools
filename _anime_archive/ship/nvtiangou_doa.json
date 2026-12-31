@@ -5,12 +5,20 @@
   "id": "nvtiangou_doa",
   "links": [
     {
+      "id": "nvtiangou_doa@nvtiangou_doa",
       "category": "skin",
-      "id": "nvtiangou_doa@nvtiangou_doa"
+      "name_i18n": {
+        "zh-CN": "女天狗 · 默认"
+      },
+      "thumbnail_uri": "shipicon/nvtiangou_doa.png"
     },
     {
+      "id": "nvtiangou_doa@nvtiangou_2_doa",
       "category": "skin",
-      "id": "nvtiangou_doa@nvtiangou_2_doa"
+      "name_i18n": {
+        "zh-CN": "女天狗 · 红枫与温泉假日"
+      },
+      "thumbnail_uri": "shipicon/nvtiangou_2_doa.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "hu",
   "links": [
     {
+      "id": "hu@hu",
       "category": "skin",
-      "id": "hu@hu"
+      "name_i18n": {
+        "zh-CN": "虎 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hu.png"
     },
     {
+      "id": "hu@hu_2",
       "category": "skin",
-      "id": "hu@hu_2"
+      "name_i18n": {
+        "zh-CN": "虎 · 临水的辰星"
+      },
+      "thumbnail_uri": "shipicon/hu_2.png"
     }
   ],
   "name_i18n": {

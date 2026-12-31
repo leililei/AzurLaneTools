@@ -5,8 +5,12 @@
   "id": "qian@qian_3",
   "links": [
     {
+      "id": "qian",
       "category": "ship",
-      "id": "qian"
+      "name_i18n": {
+        "zh-CN": "新条茜"
+      },
+      "thumbnail_uri": "shipicon/qian.png"
     }
   ],
   "name_i18n": {

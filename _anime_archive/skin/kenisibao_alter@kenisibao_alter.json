@@ -5,8 +5,12 @@
   "id": "kenisibao_alter@kenisibao_alter",
   "links": [
     {
+      "id": "kenisibao_alter",
       "category": "ship",
-      "id": "kenisibao_alter"
+      "name_i18n": {
+        "zh-CN": "柯尼斯堡·META"
+      },
+      "thumbnail_uri": "shipicon/kenisibao_alter.png"
     }
   ],
   "name_i18n": {

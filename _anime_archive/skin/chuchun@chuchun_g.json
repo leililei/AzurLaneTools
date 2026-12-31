@@ -5,8 +5,12 @@
   "id": "chuchun@chuchun_g",
   "links": [
     {
+      "id": "chuchun",
       "category": "ship",
-      "id": "chuchun"
+      "name_i18n": {
+        "zh-CN": "初春"
+      },
+      "thumbnail_uri": "shipicon/chuchun.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "dujiaoshou@dujiaoshou_4",
   "links": [
     {
+      "id": "dujiaoshou",
       "category": "ship",
-      "id": "dujiaoshou"
+      "name_i18n": {
+        "zh-CN": "独角兽"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou.png"
     }
   ],
   "name_i18n": {

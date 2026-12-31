@@ -5,12 +5,20 @@
   "id": "hdn402_1",
   "links": [
     {
+      "id": "hdn402_1@hdn402_1",
       "category": "skin",
-      "id": "hdn402_1@hdn402_1"
+      "name_i18n": {
+        "zh-CN": "翡绿之心 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hdn402_1.png"
     },
     {
+      "id": "hdn402_1@hdn402_2",
       "category": "skin",
-      "id": "hdn402_1@hdn402_2"
+      "name_i18n": {
+        "zh-CN": "翡绿之心 · 女神的一刻"
+      },
+      "thumbnail_uri": "shipicon/hdn402_2.png"
     }
   ],
   "name_i18n": {

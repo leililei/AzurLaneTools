@@ -5,12 +5,20 @@
   "id": "qianwei",
   "links": [
     {
+      "id": "qianwei@qianwei",
       "category": "skin",
-      "id": "qianwei@qianwei"
+      "name_i18n": {
+        "zh-CN": "前卫 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qianwei.png"
     },
     {
+      "id": "qianwei@qianwei_2",
       "category": "skin",
-      "id": "qianwei@qianwei_2"
+      "name_i18n": {
+        "zh-CN": "前卫 · 摇摆不定的伪装"
+      },
+      "thumbnail_uri": "shipicon/qianwei_2.png"
     }
   ],
   "name_i18n": {

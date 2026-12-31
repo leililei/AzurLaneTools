@@ -5,16 +5,28 @@
   "id": "nvjiang",
   "links": [
     {
+      "id": "nvjiang@nvjiang",
       "category": "skin",
-      "id": "nvjiang@nvjiang"
+      "name_i18n": {
+        "zh-CN": "女将 · 默认"
+      },
+      "thumbnail_uri": "shipicon/nvjiang.png"
     },
     {
+      "id": "nvjiang@nvjiang_2",
       "category": "skin",
-      "id": "nvjiang@nvjiang_2"
+      "name_i18n": {
+        "zh-CN": "女将 · 小小的管弦乐队"
+      },
+      "thumbnail_uri": "shipicon/nvjiang_2.png"
     },
     {
+      "id": "nvjiang@nvjiang_g",
       "category": "skin",
-      "id": "nvjiang@nvjiang_g"
+      "name_i18n": {
+        "zh-CN": "女将 · 女将.改"
+      },
+      "thumbnail_uri": "shipicon/nvjiang_g.png"
     }
   ],
   "name_i18n": {

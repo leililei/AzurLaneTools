@@ -5,16 +5,28 @@
   "id": "yade",
   "links": [
     {
+      "id": "yade@yade",
       "category": "skin",
-      "id": "yade@yade"
+      "name_i18n": {
+        "zh-CN": "亚德 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yade.png"
     },
     {
+      "id": "yade@yade_2",
       "category": "skin",
-      "id": "yade@yade_2"
+      "name_i18n": {
+        "zh-CN": "亚德 · 清凉一夏"
+      },
+      "thumbnail_uri": "shipicon/yade_2.png"
     },
     {
+      "id": "yade@yade_3",
       "category": "skin",
-      "id": "yade@yade_3"
+      "name_i18n": {
+        "zh-CN": "亚德 · 魔女的心跳魔法"
+      },
+      "thumbnail_uri": "shipicon/yade_3.png"
     }
   ],
   "name_i18n": {

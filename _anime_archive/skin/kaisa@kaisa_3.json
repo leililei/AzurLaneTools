@@ -5,8 +5,12 @@
   "id": "kaisa@kaisa_3",
   "links": [
     {
+      "id": "kaisa",
       "category": "ship",
-      "id": "kaisa"
+      "name_i18n": {
+        "zh-CN": "朱利奥·凯撒"
+      },
+      "thumbnail_uri": "shipicon/kaisa.png"
     }
   ],
   "name_i18n": {

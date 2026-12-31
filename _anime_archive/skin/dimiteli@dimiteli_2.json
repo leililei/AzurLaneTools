@@ -5,8 +5,12 @@
   "id": "dimiteli@dimiteli_2",
   "links": [
     {
+      "id": "dimiteli",
       "category": "ship",
-      "id": "dimiteli"
+      "name_i18n": {
+        "zh-CN": "迪米特里·顿斯科伊"
+      },
+      "thumbnail_uri": "shipicon/dimiteli.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "kunxi@kunxi",
   "links": [
     {
+      "id": "kunxi",
       "category": "ship",
-      "id": "kunxi"
+      "name_i18n": {
+        "zh-CN": "昆西"
+      },
+      "thumbnail_uri": "shipicon/kunxi.png"
     }
   ],
   "name_i18n": {

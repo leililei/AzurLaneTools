@@ -5,8 +5,12 @@
   "id": "birui@birui_2",
   "links": [
     {
+      "id": "birui",
       "category": "ship",
-      "id": "birui"
+      "name_i18n": {
+        "zh-CN": "比叡"
+      },
+      "thumbnail_uri": "shipicon/birui.png"
     }
   ],
   "name_i18n": {

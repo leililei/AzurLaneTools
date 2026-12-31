@@ -5,8 +5,12 @@
   "id": "haerfude@haerfude_2",
   "links": [
     {
+      "id": "haerfude",
       "category": "ship",
-      "id": "haerfude"
+      "name_i18n": {
+        "zh-CN": "哈尔福德"
+      },
+      "thumbnail_uri": "shipicon/haerfude.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "huoli@huoli",
   "links": [
     {
+      "id": "huoli",
       "category": "ship",
-      "id": "huoli"
+      "name_i18n": {
+        "zh-CN": "火力"
+      },
+      "thumbnail_uri": "shipicon/huoli.png"
     }
   ],
   "name_i18n": {

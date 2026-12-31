@@ -5,12 +5,20 @@
   "id": "chuannei",
   "links": [
     {
+      "id": "chuannei@chuannei",
       "category": "skin",
-      "id": "chuannei@chuannei"
+      "name_i18n": {
+        "zh-CN": "川内 · 默认"
+      },
+      "thumbnail_uri": "shipicon/chuannei.png"
     },
     {
+      "id": "chuannei@chuannei_g",
       "category": "skin",
-      "id": "chuannei@chuannei_g"
+      "name_i18n": {
+        "zh-CN": "川内 · 川内.改"
+      },
+      "thumbnail_uri": "shipicon/chuannei_g.png"
     }
   ],
   "name_i18n": {

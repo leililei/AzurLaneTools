@@ -5,12 +5,20 @@
   "id": "xinyue",
   "links": [
     {
+      "id": "xinyue@xinyue",
       "category": "skin",
-      "id": "xinyue@xinyue"
+      "name_i18n": {
+        "zh-CN": "新月 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xinyue.png"
     },
     {
+      "id": "xinyue@xinyue_g",
       "category": "skin",
-      "id": "xinyue@xinyue_g"
+      "name_i18n": {
+        "zh-CN": "新月 · 新月.改"
+      },
+      "thumbnail_uri": "shipicon/xinyue_g.png"
     }
   ],
   "name_i18n": {

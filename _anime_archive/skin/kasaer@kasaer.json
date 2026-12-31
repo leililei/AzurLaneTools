@@ -5,8 +5,12 @@
   "id": "kasaer@kasaer",
   "links": [
     {
+      "id": "kasaer",
       "category": "ship",
-      "id": "kasaer"
+      "name_i18n": {
+        "zh-CN": "卡萨尔"
+      },
+      "thumbnail_uri": "shipicon/kasaer.png"
     }
   ],
   "name_i18n": {

@@ -5,32 +5,60 @@
   "id": "shuixingjinian",
   "links": [
     {
+      "id": "shuixingjinian@shuixingjinian",
       "category": "skin",
-      "id": "shuixingjinian@shuixingjinian"
+      "name_i18n": {
+        "zh-CN": "水星纪念 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shuixingjinian.png"
     },
     {
+      "id": "shuixingjinian@shuixingjinian_2",
       "category": "skin",
-      "id": "shuixingjinian@shuixingjinian_2"
+      "name_i18n": {
+        "zh-CN": "水星纪念 · 囚牢与诱惑"
+      },
+      "thumbnail_uri": "shipicon/shuixingjinian_2.png"
     },
     {
+      "id": "shuixingjinian@shuixingjinian_4",
       "category": "skin",
-      "id": "shuixingjinian@shuixingjinian_3"
+      "name_i18n": {
+        "zh-CN": "水星纪念 · 樱桃与休息时间"
+      },
+      "thumbnail_uri": "shipicon/shuixingjinian_4.png"
     },
     {
+      "id": "shuixingjinian@shuixingjinian_3",
       "category": "skin",
-      "id": "shuixingjinian@shuixingjinian_4"
+      "name_i18n": {
+        "zh-CN": "水星纪念 · 愉快的“待机”时间"
+      },
+      "thumbnail_uri": "shipicon/shuixingjinian_3.png"
     },
     {
+      "id": "shuixingjinian@shuixingjinian_5",
       "category": "skin",
-      "id": "shuixingjinian@shuixingjinian_5"
+      "name_i18n": {
+        "zh-CN": "水星纪念 · 爱意满满巧克力"
+      },
+      "thumbnail_uri": "shipicon/shuixingjinian_5.png"
     },
     {
+      "id": "shuixingjinian@shuixingjinian_6",
       "category": "skin",
-      "id": "shuixingjinian@shuixingjinian_6"
+      "name_i18n": {
+        "zh-CN": "水星纪念 · 衣帽间里的小心思"
+      },
+      "thumbnail_uri": "shipicon/shuixingjinian_6.png"
     },
     {
+      "id": "shuixingjinian@shuixingjinian_g",
       "category": "skin",
-      "id": "shuixingjinian@shuixingjinian_g"
+      "name_i18n": {
+        "zh-CN": "水星纪念 · 水星纪念.改"
+      },
+      "thumbnail_uri": "shipicon/shuixingjinian_g.png"
     }
   ],
   "name_i18n": {

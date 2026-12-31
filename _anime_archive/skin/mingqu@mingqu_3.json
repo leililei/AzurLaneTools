@@ -5,8 +5,12 @@
   "id": "mingqu@mingqu_3",
   "links": [
     {
+      "id": "mingqu",
       "category": "ship",
-      "id": "mingqu"
+      "name_i18n": {
+        "zh-CN": "名取"
+      },
+      "thumbnail_uri": "shipicon/mingqu.png"
     }
   ],
   "name_i18n": {

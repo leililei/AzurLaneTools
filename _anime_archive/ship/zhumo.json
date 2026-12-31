@@ -5,12 +5,20 @@
   "id": "zhumo",
   "links": [
     {
+      "id": "zhumo@zhumo",
       "category": "skin",
-      "id": "zhumo@zhumo"
+      "name_i18n": {
+        "zh-CN": "筑摩 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhumo.png"
     },
     {
+      "id": "zhumo@zhumo_2",
       "category": "skin",
-      "id": "zhumo@zhumo_2"
+      "name_i18n": {
+        "zh-CN": "筑摩 · 对局上的洞察者"
+      },
+      "thumbnail_uri": "shipicon/zhumo_2.png"
     }
   ],
   "name_i18n": {

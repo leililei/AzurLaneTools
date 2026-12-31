@@ -5,8 +5,12 @@
   "id": "bulukelin@bulukelin",
   "links": [
     {
+      "id": "bulukelin",
       "category": "ship",
-      "id": "bulukelin"
+      "name_i18n": {
+        "zh-CN": "布鲁克林"
+      },
+      "thumbnail_uri": "shipicon/bulukelin.png"
     }
   ],
   "name_i18n": {

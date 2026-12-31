@@ -5,8 +5,12 @@
   "id": "shuiwulai@shuiwulai",
   "links": [
     {
+      "id": "shuiwulai",
       "category": "ship",
-      "id": "shuiwulai"
+      "name_i18n": {
+        "zh-CN": "水无濑"
+      },
+      "thumbnail_uri": "shipicon/shuiwulai.png"
     }
   ],
   "name_i18n": {

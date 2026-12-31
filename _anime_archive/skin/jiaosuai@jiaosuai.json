@@ -5,8 +5,12 @@
   "id": "jiaosuai@jiaosuai",
   "links": [
     {
+      "id": "jiaosuai",
       "category": "ship",
-      "id": "jiaosuai"
+      "name_i18n": {
+        "zh-CN": "焦苏埃·卡尔杜齐"
+      },
+      "thumbnail_uri": "shipicon/jiaosuai.png"
     }
   ],
   "name_i18n": {

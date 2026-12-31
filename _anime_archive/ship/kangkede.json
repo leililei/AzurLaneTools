@@ -5,16 +5,28 @@
   "id": "kangkede",
   "links": [
     {
+      "id": "kangkede@kangkede",
       "category": "skin",
-      "id": "kangkede@kangkede"
+      "name_i18n": {
+        "zh-CN": "康克德 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kangkede.png"
     },
     {
+      "id": "kangkede@kangkede_2",
       "category": "skin",
-      "id": "kangkede@kangkede_2"
+      "name_i18n": {
+        "zh-CN": "康克德 · 红色苹果糖"
+      },
+      "thumbnail_uri": "shipicon/kangkede_2.png"
     },
     {
+      "id": "kangkede@kangkede_3",
       "category": "skin",
-      "id": "kangkede@kangkede_3"
+      "name_i18n": {
+        "zh-CN": "康克德 · 圣诞☆糖分天国"
+      },
+      "thumbnail_uri": "shipicon/kangkede_3.png"
     }
   ],
   "name_i18n": {

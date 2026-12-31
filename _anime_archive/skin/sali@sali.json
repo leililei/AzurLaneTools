@@ -5,8 +5,12 @@
   "id": "sali@sali",
   "links": [
     {
+      "id": "sali",
       "category": "ship",
-      "id": "sali"
+      "name_i18n": {
+        "zh-CN": "萨里"
+      },
+      "thumbnail_uri": "shipicon/sali.png"
     }
   ],
   "name_i18n": {

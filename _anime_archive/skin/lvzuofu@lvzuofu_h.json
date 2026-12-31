@@ -5,8 +5,12 @@
   "id": "lvzuofu@lvzuofu_h",
   "links": [
     {
+      "id": "lvzuofu",
       "category": "ship",
-      "id": "lvzuofu"
+      "name_i18n": {
+        "zh-CN": "吕佐夫"
+      },
+      "thumbnail_uri": "shipicon/lvzuofu.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "mabuerheide@mabuerheide",
   "links": [
     {
+      "id": "mabuerheide",
       "category": "ship",
-      "id": "mabuerheide"
+      "name_i18n": {
+        "zh-CN": "马布尔黑德"
+      },
+      "thumbnail_uri": "shipicon/mabuerheide.png"
     }
   ],
   "name_i18n": {

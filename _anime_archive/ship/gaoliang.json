@@ -5,12 +5,20 @@
   "id": "gaoliang",
   "links": [
     {
+      "id": "gaoliang@gaoliang",
       "category": "skin",
-      "id": "gaoliang@gaoliang"
+      "name_i18n": {
+        "zh-CN": "高梁 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gaoliang.png"
     },
     {
+      "id": "gaoliang@gaoliang_2",
       "category": "skin",
-      "id": "gaoliang@gaoliang_2"
+      "name_i18n": {
+        "zh-CN": "高梁 · 新巢，对饮，不眠夜"
+      },
+      "thumbnail_uri": "shipicon/gaoliang_2.png"
     }
   ],
   "name_i18n": {

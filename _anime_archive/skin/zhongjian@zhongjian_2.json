@@ -5,8 +5,12 @@
   "id": "zhongjian@zhongjian_2",
   "links": [
     {
+      "id": "zhongjian",
       "category": "ship",
-      "id": "zhongjian"
+      "name_i18n": {
+        "zh-CN": "重剑"
+      },
+      "thumbnail_uri": "shipicon/zhongjian.png"
     }
   ],
   "name_i18n": {

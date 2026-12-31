@@ -5,8 +5,12 @@
   "id": "botelan@botelan",
   "links": [
     {
+      "id": "botelan",
       "category": "ship",
-      "id": "botelan"
+      "name_i18n": {
+        "zh-CN": "波特兰"
+      },
+      "thumbnail_uri": "shipicon/botelan.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "suixiang_doa@suixiang_2_doa",
   "links": [
     {
+      "id": "suixiang_doa",
       "category": "ship",
-      "id": "suixiang_doa"
+      "name_i18n": {
+        "zh-CN": "穗香"
+      },
+      "thumbnail_uri": "shipicon/suixiang_doa.png"
     }
   ],
   "name_i18n": {

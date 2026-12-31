@@ -5,12 +5,20 @@
   "id": "teluntuo",
   "links": [
     {
+      "id": "teluntuo@teluntuo",
       "category": "skin",
-      "id": "teluntuo@teluntuo"
+      "name_i18n": {
+        "zh-CN": "特伦托 · 默认"
+      },
+      "thumbnail_uri": "shipicon/teluntuo.png"
     },
     {
+      "id": "teluntuo@teluntuo_2",
       "category": "skin",
-      "id": "teluntuo@teluntuo_2"
+      "name_i18n": {
+        "zh-CN": "特伦托 · 盛夏的多重诱惑？"
+      },
+      "thumbnail_uri": "shipicon/teluntuo_2.png"
     }
   ],
   "name_i18n": {

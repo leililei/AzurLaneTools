@@ -5,8 +5,12 @@
   "id": "fute",
   "links": [
     {
+      "id": "fute@fute",
       "category": "skin",
-      "id": "fute@fute"
+      "name_i18n": {
+        "zh-CN": "富特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fute.png"
     }
   ],
   "name_i18n": {

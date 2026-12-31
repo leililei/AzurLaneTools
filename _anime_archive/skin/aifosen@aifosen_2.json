@@ -5,8 +5,12 @@
   "id": "aifosen@aifosen_2",
   "links": [
     {
+      "id": "aifosen",
       "category": "ship",
-      "id": "aifosen"
+      "name_i18n": {
+        "zh-CN": "埃佛森"
+      },
+      "thumbnail_uri": "shipicon/aifosen.png"
     }
   ],
   "name_i18n": {

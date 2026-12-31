@@ -5,8 +5,12 @@
   "id": "jumeihuali@jumeihuali_2",
   "links": [
     {
+      "id": "jumeihuali",
       "category": "ship",
-      "id": "jumeihuali"
+      "name_i18n": {
+        "zh-CN": "美莉艾拉 天使空降队/美花莉"
+      },
+      "thumbnail_uri": "shipicon/jumeihuali.png"
     }
   ],
   "name_i18n": {

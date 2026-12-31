@@ -5,8 +5,12 @@
   "id": "kuersike@kuersike",
   "links": [
     {
+      "id": "kuersike",
       "category": "ship",
-      "id": "kuersike"
+      "name_i18n": {
+        "zh-CN": "库尔斯克"
+      },
+      "thumbnail_uri": "shipicon/kuersike.png"
     }
   ],
   "name_i18n": {

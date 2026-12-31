@@ -5,8 +5,12 @@
   "id": "kaisa_alter@kaisa_alter",
   "links": [
     {
+      "id": "kaisa_alter",
       "category": "ship",
-      "id": "kaisa_alter"
+      "name_i18n": {
+        "zh-CN": "朱利奥·凯撒·META"
+      },
+      "thumbnail_uri": "shipicon/kaisa_alter.png"
     }
   ],
   "name_i18n": {

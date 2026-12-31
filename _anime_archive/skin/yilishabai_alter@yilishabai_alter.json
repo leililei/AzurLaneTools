@@ -5,8 +5,12 @@
   "id": "yilishabai_alter@yilishabai_alter",
   "links": [
     {
+      "id": "yilishabai_alter",
       "category": "ship",
-      "id": "yilishabai_alter"
+      "name_i18n": {
+        "zh-CN": "伊丽莎白女王·META"
+      },
+      "thumbnail_uri": "shipicon/yilishabai_alter.png"
     }
   ],
   "name_i18n": {

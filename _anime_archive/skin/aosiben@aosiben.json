@@ -5,8 +5,12 @@
   "id": "aosiben@aosiben",
   "links": [
     {
+      "id": "aosiben",
       "category": "ship",
-      "id": "aosiben"
+      "name_i18n": {
+        "zh-CN": "查尔斯·奥斯本"
+      },
+      "thumbnail_uri": "shipicon/aosiben.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "youliang",
   "links": [
     {
+      "id": "youliang@youliang",
       "category": "skin",
-      "id": "youliang@youliang"
+      "name_i18n": {
+        "zh-CN": "由良 · 默认"
+      },
+      "thumbnail_uri": "shipicon/youliang.png"
     },
     {
+      "id": "youliang@youliang_2",
       "category": "skin",
-      "id": "youliang@youliang_2"
+      "name_i18n": {
+        "zh-CN": "由良 · 二重吸引?"
+      },
+      "thumbnail_uri": "shipicon/youliang_2.png"
     }
   ],
   "name_i18n": {

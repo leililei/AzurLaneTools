@@ -5,16 +5,28 @@
   "id": "molisen",
   "links": [
     {
+      "id": "molisen@molisen",
       "category": "skin",
-      "id": "molisen@molisen"
+      "name_i18n": {
+        "zh-CN": "莫里森 · 默认"
+      },
+      "thumbnail_uri": "shipicon/molisen.png"
     },
     {
+      "id": "molisen@molisen_2",
       "category": "skin",
-      "id": "molisen@molisen_2"
+      "name_i18n": {
+        "zh-CN": "莫里森 · 小熊整备中"
+      },
+      "thumbnail_uri": "shipicon/molisen_2.png"
     },
     {
+      "id": "molisen@molisen_3",
       "category": "skin",
-      "id": "molisen@molisen_3"
+      "name_i18n": {
+        "zh-CN": "莫里森 · 科技？忍术？"
+      },
+      "thumbnail_uri": "shipicon/molisen_3.png"
     }
   ],
   "name_i18n": {

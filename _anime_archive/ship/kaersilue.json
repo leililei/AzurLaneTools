@@ -5,12 +5,20 @@
   "id": "kaersilue",
   "links": [
     {
+      "id": "kaersilue@kaersilue",
       "category": "skin",
-      "id": "kaersilue@kaersilue"
+      "name_i18n": {
+        "zh-CN": "卡尔斯鲁厄 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kaersilue.png"
     },
     {
+      "id": "kaersilue@kaersilue_g",
       "category": "skin",
-      "id": "kaersilue@kaersilue_g"
+      "name_i18n": {
+        "zh-CN": "卡尔斯鲁厄 · 卡尔斯鲁厄.改"
+      },
+      "thumbnail_uri": "shipicon/kaersilue_g.png"
     }
   ],
   "name_i18n": {

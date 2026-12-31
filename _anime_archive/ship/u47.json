@@ -5,28 +5,52 @@
   "id": "u47",
   "links": [
     {
+      "id": "u47@u47",
       "category": "skin",
-      "id": "u47@u47"
+      "name_i18n": {
+        "zh-CN": "U-47 · 默认"
+      },
+      "thumbnail_uri": "shipicon/u47.png"
     },
     {
+      "id": "u47@u47_2",
       "category": "skin",
-      "id": "u47@u47_2"
+      "name_i18n": {
+        "zh-CN": "U-47 · 新晋骑行达人？"
+      },
+      "thumbnail_uri": "shipicon/u47_2.png"
     },
     {
+      "id": "u47@u47_3",
       "category": "skin",
-      "id": "u47@u47_3"
+      "name_i18n": {
+        "zh-CN": "U-47 · 静谧一隅"
+      },
+      "thumbnail_uri": "shipicon/u47_3.png"
     },
     {
+      "id": "u47@u47_4",
       "category": "skin",
-      "id": "u47@u47_4"
+      "name_i18n": {
+        "zh-CN": "U-47 · 女仆极速达"
+      },
+      "thumbnail_uri": "shipicon/u47_4.png"
     },
     {
+      "id": "u47@u47_5",
       "category": "skin",
-      "id": "u47@u47_5"
+      "name_i18n": {
+        "zh-CN": "U-47 · 赤月下的慵懒"
+      },
+      "thumbnail_uri": "shipicon/u47_5.png"
     },
     {
+      "id": "u47@u47_6",
       "category": "skin",
-      "id": "u47@u47_6"
+      "name_i18n": {
+        "zh-CN": "U-47 · 锦鲤捕获作战"
+      },
+      "thumbnail_uri": "shipicon/u47_6.png"
     }
   ],
   "name_i18n": {

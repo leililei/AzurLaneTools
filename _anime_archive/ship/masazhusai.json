@@ -5,12 +5,20 @@
   "id": "masazhusai",
   "links": [
     {
+      "id": "masazhusai@masazhusai",
       "category": "skin",
-      "id": "masazhusai@masazhusai"
+      "name_i18n": {
+        "zh-CN": "马萨诸塞 · 默认"
+      },
+      "thumbnail_uri": "shipicon/masazhusai.png"
     },
     {
+      "id": "masazhusai@masazhusai_2",
       "category": "skin",
-      "id": "masazhusai@masazhusai_2"
+      "name_i18n": {
+        "zh-CN": "马萨诸塞 · 盛宴的准备"
+      },
+      "thumbnail_uri": "shipicon/masazhusai_2.png"
     }
   ],
   "name_i18n": {

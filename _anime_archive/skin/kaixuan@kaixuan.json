@@ -5,8 +5,12 @@
   "id": "kaixuan@kaixuan",
   "links": [
     {
+      "id": "kaixuan",
       "category": "ship",
-      "id": "kaixuan"
+      "name_i18n": {
+        "zh-CN": "凯旋"
+      },
+      "thumbnail_uri": "shipicon/kaixuan.png"
     }
   ],
   "name_i18n": {

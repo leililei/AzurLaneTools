@@ -5,8 +5,12 @@
   "id": "buzhihuo@buzhihuo_g",
   "links": [
     {
+      "id": "buzhihuo",
       "category": "ship",
-      "id": "buzhihuo"
+      "name_i18n": {
+        "zh-CN": "不知火"
+      },
+      "thumbnail_uri": "shipicon/buzhihuo.png"
     }
   ],
   "name_i18n": {

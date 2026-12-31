@@ -5,8 +5,12 @@
   "id": "vtuber_fubuki@vtuber_fubuki",
   "links": [
     {
+      "id": "vtuber_fubuki",
       "category": "ship",
-      "id": "vtuber_fubuki"
+      "name_i18n": {
+        "zh-CN": "白上吹雪"
+      },
+      "thumbnail_uri": "shipicon/vtuber_fubuki.png"
     }
   ],
   "name_i18n": {

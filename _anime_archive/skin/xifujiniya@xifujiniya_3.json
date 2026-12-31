@@ -5,8 +5,12 @@
   "id": "xifujiniya@xifujiniya_3",
   "links": [
     {
+      "id": "xifujiniya",
       "category": "ship",
-      "id": "xifujiniya"
+      "name_i18n": {
+        "zh-CN": "西弗吉尼亚"
+      },
+      "thumbnail_uri": "shipicon/xifujiniya.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "vtuber_ayame",
   "links": [
     {
+      "id": "vtuber_ayame@vtuber_ayame",
       "category": "skin",
-      "id": "vtuber_ayame@vtuber_ayame"
+      "name_i18n": {
+        "zh-CN": "百鬼绫目 · 默认"
+      },
+      "thumbnail_uri": "shipicon/vtuber_ayame.png"
     },
     {
+      "id": "vtuber_ayame@vtuber_ayame_2",
       "category": "skin",
-      "id": "vtuber_ayame@vtuber_ayame_2"
+      "name_i18n": {
+        "zh-CN": "百鬼绫目 · 夏之百鬼"
+      },
+      "thumbnail_uri": "shipicon/vtuber_ayame_2.png"
     }
   ],
   "name_i18n": {

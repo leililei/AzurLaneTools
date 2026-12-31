@@ -5,12 +5,20 @@
   "id": "nuomandi",
   "links": [
     {
+      "id": "nuomandi@nuomandi",
       "category": "skin",
-      "id": "nuomandi@nuomandi"
+      "name_i18n": {
+        "zh-CN": "诺曼底 · 默认"
+      },
+      "thumbnail_uri": "shipicon/nuomandi.png"
     },
     {
+      "id": "nuomandi@nuomandi_2",
       "category": "skin",
-      "id": "nuomandi@nuomandi_2"
+      "name_i18n": {
+        "zh-CN": "诺曼底 · 今夜，由谁征服？"
+      },
+      "thumbnail_uri": "shipicon/nuomandi_2.png"
     }
   ],
   "name_i18n": {

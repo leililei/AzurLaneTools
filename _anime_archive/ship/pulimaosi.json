@@ -5,16 +5,28 @@
   "id": "pulimaosi",
   "links": [
     {
+      "id": "pulimaosi@pulimaosi",
       "category": "skin",
-      "id": "pulimaosi@pulimaosi"
+      "name_i18n": {
+        "zh-CN": "普利茅斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/pulimaosi.png"
     },
     {
+      "id": "pulimaosi@pulimaosi_2",
       "category": "skin",
-      "id": "pulimaosi@pulimaosi_2"
+      "name_i18n": {
+        "zh-CN": "普利茅斯 · 无暇的夏之心"
+      },
+      "thumbnail_uri": "shipicon/pulimaosi_2.png"
     },
     {
+      "id": "pulimaosi@pulimaosi_3",
       "category": "skin",
-      "id": "pulimaosi@pulimaosi_3"
+      "name_i18n": {
+        "zh-CN": "普利茅斯 · 纯白天使的全身检查"
+      },
+      "thumbnail_uri": "shipicon/pulimaosi_3.png"
     }
   ],
   "name_i18n": {

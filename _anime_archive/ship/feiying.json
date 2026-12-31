@@ -5,8 +5,12 @@
   "id": "feiying",
   "links": [
     {
+      "id": "feiying@feiying",
       "category": "skin",
-      "id": "feiying@feiying"
+      "name_i18n": {
+        "zh-CN": "飞鹰 · 默认"
+      },
+      "thumbnail_uri": "shipicon/feiying.png"
     }
   ],
   "name_i18n": {

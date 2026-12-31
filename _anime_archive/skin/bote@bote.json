@@ -5,8 +5,12 @@
   "id": "bote@bote",
   "links": [
     {
+      "id": "bote",
       "category": "ship",
-      "id": "bote"
+      "name_i18n": {
+        "zh-CN": "威廉·D·波特"
+      },
+      "thumbnail_uri": "shipicon/bote.png"
     }
   ],
   "name_i18n": {

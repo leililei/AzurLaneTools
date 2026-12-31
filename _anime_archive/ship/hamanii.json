@@ -5,16 +5,28 @@
   "id": "hamanii",
   "links": [
     {
+      "id": "hamanii@hamanii",
       "category": "skin",
-      "id": "hamanii@hamanii"
+      "name_i18n": {
+        "zh-CN": "哈曼II · 默认"
+      },
+      "thumbnail_uri": "shipicon/hamanii.png"
     },
     {
+      "id": "hamanii@hamanii_2",
       "category": "skin",
-      "id": "hamanii@hamanii_2"
+      "name_i18n": {
+        "zh-CN": "哈曼II · 再一次(?)的夏日战争"
+      },
+      "thumbnail_uri": "shipicon/hamanii_2.png"
     },
     {
+      "id": "hamanii@hamanii_3",
       "category": "skin",
-      "id": "hamanii@hamanii_3"
+      "name_i18n": {
+        "zh-CN": "哈曼II · 哈曼的美味魔法"
+      },
+      "thumbnail_uri": "shipicon/hamanii_3.png"
     }
   ],
   "name_i18n": {

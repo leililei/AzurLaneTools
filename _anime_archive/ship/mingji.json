@@ -5,12 +5,20 @@
   "id": "mingji",
   "links": [
     {
+      "id": "mingji@mingji",
       "category": "skin",
-      "id": "mingji@mingji"
+      "name_i18n": {
+        "zh-CN": "名寄 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mingji.png"
     },
     {
+      "id": "mingji@mingji_2",
       "category": "skin",
-      "id": "mingji@mingji_2"
+      "name_i18n": {
+        "zh-CN": "名寄 · Electric Affection"
+      },
+      "thumbnail_uri": "shipicon/mingji_2.png"
     }
   ],
   "name_i18n": {

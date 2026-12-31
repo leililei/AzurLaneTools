@@ -5,16 +5,28 @@
   "id": "gangute",
   "links": [
     {
+      "id": "gangute@gangute",
       "category": "skin",
-      "id": "gangute@gangute"
+      "name_i18n": {
+        "zh-CN": "甘古特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gangute.png"
     },
     {
+      "id": "gangute@gangute_2",
       "category": "skin",
-      "id": "gangute@gangute_2"
+      "name_i18n": {
+        "zh-CN": "甘古特 · 坚定的执行者"
+      },
+      "thumbnail_uri": "shipicon/gangute_2.png"
     },
     {
+      "id": "gangute@gangute_3",
       "category": "skin",
-      "id": "gangute@gangute_3"
+      "name_i18n": {
+        "zh-CN": "甘古特 · 挚爱伏特加"
+      },
+      "thumbnail_uri": "shipicon/gangute_3.png"
     }
   ],
   "name_i18n": {

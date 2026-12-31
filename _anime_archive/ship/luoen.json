@@ -5,24 +5,44 @@
   "id": "luoen",
   "links": [
     {
+      "id": "luoen@luoen",
       "category": "skin",
-      "id": "luoen@luoen"
+      "name_i18n": {
+        "zh-CN": "罗恩 · 默认"
+      },
+      "thumbnail_uri": "shipicon/luoen.png"
     },
     {
+      "id": "luoen@luoen_2",
       "category": "skin",
-      "id": "luoen@luoen_2"
+      "name_i18n": {
+        "zh-CN": "罗恩 · 暗红色的微笑"
+      },
+      "thumbnail_uri": "shipicon/luoen_2.png"
     },
     {
+      "id": "luoen@luoen_4",
       "category": "skin",
-      "id": "luoen@luoen_4"
+      "name_i18n": {
+        "zh-CN": "罗恩 · 苍翠的安眠曲"
+      },
+      "thumbnail_uri": "shipicon/luoen_4.png"
     },
     {
+      "id": "luoen@luoen_5",
       "category": "skin",
-      "id": "luoen@luoen_5"
+      "name_i18n": {
+        "zh-CN": "罗恩 · 暗夜的悸动"
+      },
+      "thumbnail_uri": "shipicon/luoen_5.png"
     },
     {
+      "id": "luoen@luoen_h",
       "category": "skin",
-      "id": "luoen@luoen_h"
+      "name_i18n": {
+        "zh-CN": "罗恩 · 拥抱深渊"
+      },
+      "thumbnail_uri": "shipicon/luoen_h.png"
     }
   ],
   "name_i18n": {

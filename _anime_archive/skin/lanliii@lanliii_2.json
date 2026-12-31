@@ -5,8 +5,12 @@
   "id": "lanliii@lanliii_2",
   "links": [
     {
+      "id": "lanliii",
       "category": "ship",
-      "id": "lanliii"
+      "name_i18n": {
+        "zh-CN": "兰利II"
+      },
+      "thumbnail_uri": "shipicon/lanliii.png"
     }
   ],
   "name_i18n": {

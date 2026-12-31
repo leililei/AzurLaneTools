@@ -5,8 +5,12 @@
   "id": "bailu@bailu_3",
   "links": [
     {
+      "id": "bailu",
       "category": "ship",
-      "id": "bailu"
+      "name_i18n": {
+        "zh-CN": "白露"
+      },
+      "thumbnail_uri": "shipicon/bailu.png"
     }
   ],
   "name_i18n": {

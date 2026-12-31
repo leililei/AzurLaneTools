@@ -5,8 +5,12 @@
   "id": "daiduo@daiduo",
   "links": [
     {
+      "id": "daiduo",
       "category": "ship",
-      "id": "daiduo"
+      "name_i18n": {
+        "zh-CN": "黛朵"
+      },
+      "thumbnail_uri": "shipicon/daiduo.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "huangjiaxiangshu@huangjiaxiangshu_2",
   "links": [
     {
+      "id": "huangjiaxiangshu",
       "category": "ship",
-      "id": "huangjiaxiangshu"
+      "name_i18n": {
+        "zh-CN": "皇家橡树"
+      },
+      "thumbnail_uri": "shipicon/huangjiaxiangshu.png"
     }
   ],
   "name_i18n": {

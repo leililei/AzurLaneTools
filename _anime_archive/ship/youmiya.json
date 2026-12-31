@@ -5,12 +5,20 @@
   "id": "youmiya",
   "links": [
     {
+      "id": "youmiya@youmiya",
       "category": "skin",
-      "id": "youmiya@youmiya"
+      "name_i18n": {
+        "zh-CN": "优米雅·利斯菲尔德 · 默认"
+      },
+      "thumbnail_uri": "shipicon/youmiya.png"
     },
     {
+      "id": "youmiya@youmiya_2",
       "category": "skin",
-      "id": "youmiya@youmiya_2"
+      "name_i18n": {
+        "zh-CN": "优米雅·利斯菲尔德 · 我们家的甜点师"
+      },
+      "thumbnail_uri": "shipicon/youmiya_2.png"
     }
   ],
   "name_i18n": {

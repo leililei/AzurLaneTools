@@ -5,12 +5,20 @@
   "id": "kuangsan",
   "links": [
     {
+      "id": "kuangsan@kuangsan",
       "category": "skin",
-      "id": "kuangsan@kuangsan"
+      "name_i18n": {
+        "zh-CN": "时崎狂三 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kuangsan.png"
     },
     {
+      "id": "kuangsan@kuangsan_2",
       "category": "skin",
-      "id": "kuangsan@kuangsan_2"
+      "name_i18n": {
+        "zh-CN": "时崎狂三 · 双生蔷薇"
+      },
+      "thumbnail_uri": "shipicon/kuangsan_2.png"
     }
   ],
   "name_i18n": {

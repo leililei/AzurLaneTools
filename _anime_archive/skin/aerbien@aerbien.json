@@ -5,8 +5,12 @@
   "id": "aerbien@aerbien",
   "links": [
     {
+      "id": "aerbien",
       "category": "ship",
-      "id": "aerbien"
+      "name_i18n": {
+        "zh-CN": "阿尔比恩"
+      },
+      "thumbnail_uri": "shipicon/aerbien.png"
     }
   ],
   "name_i18n": {

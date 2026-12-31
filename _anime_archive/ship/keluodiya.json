@@ -5,12 +5,20 @@
   "id": "keluodiya",
   "links": [
     {
+      "id": "keluodiya@keluodiya",
       "category": "skin",
-      "id": "keluodiya@keluodiya"
+      "name_i18n": {
+        "zh-CN": "科洛蒂娅·巴兰茨 · 默认"
+      },
+      "thumbnail_uri": "shipicon/keluodiya.png"
     },
     {
+      "id": "keluodiya@keluodiya_2",
       "category": "skin",
-      "id": "keluodiya@keluodiya_2"
+      "name_i18n": {
+        "zh-CN": "科洛蒂娅·巴兰茨 · 晚安前的夜话"
+      },
+      "thumbnail_uri": "shipicon/keluodiya_2.png"
     }
   ],
   "name_i18n": {

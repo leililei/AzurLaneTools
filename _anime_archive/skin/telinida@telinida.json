@@ -5,8 +5,12 @@
   "id": "telinida@telinida",
   "links": [
     {
+      "id": "telinida",
       "category": "ship",
-      "id": "telinida"
+      "name_i18n": {
+        "zh-CN": "特立尼达"
+      },
+      "thumbnail_uri": "shipicon/telinida.png"
     }
   ],
   "name_i18n": {

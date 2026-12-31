@@ -5,8 +5,12 @@
   "id": "u73@u73",
   "links": [
     {
+      "id": "u73",
       "category": "ship",
-      "id": "u73"
+      "name_i18n": {
+        "zh-CN": "U-73"
+      },
+      "thumbnail_uri": "shipicon/u73.png"
     }
   ],
   "name_i18n": {

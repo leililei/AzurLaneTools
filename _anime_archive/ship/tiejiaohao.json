@@ -5,12 +5,20 @@
   "id": "tiejiaohao",
   "links": [
     {
+      "id": "tiejiaohao@tiejiaohao",
       "category": "skin",
-      "id": "tiejiaohao@tiejiaohao"
+      "name_i18n": {
+        "zh-CN": "铁角号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tiejiaohao.png"
     },
     {
+      "id": "tiejiaohao@tiejiaohao_2",
       "category": "skin",
-      "id": "tiejiaohao@tiejiaohao_2"
+      "name_i18n": {
+        "zh-CN": "铁角号 · 迷惘的堕天使"
+      },
+      "thumbnail_uri": "shipicon/tiejiaohao_2.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "kelalunsi",
   "links": [
     {
+      "id": "kelalunsi@kelalunsi",
       "category": "skin",
-      "id": "kelalunsi@kelalunsi"
+      "name_i18n": {
+        "zh-CN": "克拉伦斯·K·布朗森 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kelalunsi.png"
     },
     {
+      "id": "kelalunsi@kelalunsi_2",
       "category": "skin",
-      "id": "kelalunsi@kelalunsi_2"
+      "name_i18n": {
+        "zh-CN": "克拉伦斯·K·布朗森 · 特殊连接测试"
+      },
+      "thumbnail_uri": "shipicon/kelalunsi_2.png"
     }
   ],
   "name_i18n": {

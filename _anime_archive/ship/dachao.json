@@ -5,24 +5,44 @@
   "id": "dachao",
   "links": [
     {
+      "id": "dachao@dachao",
       "category": "skin",
-      "id": "dachao@dachao"
+      "name_i18n": {
+        "zh-CN": "大潮 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dachao.png"
     },
     {
+      "id": "dachao@dachao_2",
       "category": "skin",
-      "id": "dachao@dachao_2"
+      "name_i18n": {
+        "zh-CN": "大潮 · 驯鹿与圣诞礼物"
+      },
+      "thumbnail_uri": "shipicon/dachao_2.png"
     },
     {
+      "id": "dachao@dachao_3",
       "category": "skin",
-      "id": "dachao@dachao_3"
+      "name_i18n": {
+        "zh-CN": "大潮 · 夜宴微醺"
+      },
+      "thumbnail_uri": "shipicon/dachao_3.png"
     },
     {
+      "id": "dachao@dachao_4",
       "category": "skin",
-      "id": "dachao@dachao_4"
+      "name_i18n": {
+        "zh-CN": "大潮 · 新春福至"
+      },
+      "thumbnail_uri": "shipicon/dachao_4.png"
     },
     {
+      "id": "dachao@dachao_5",
       "category": "skin",
-      "id": "dachao@dachao_5"
+      "name_i18n": {
+        "zh-CN": "大潮 · 午餐的邀约？"
+      },
+      "thumbnail_uri": "shipicon/dachao_5.png"
     }
   ],
   "name_i18n": {

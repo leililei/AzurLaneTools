@@ -5,8 +5,12 @@
   "id": "digaiteluyin@digaiteluyin",
   "links": [
     {
+      "id": "digaiteluyin",
       "category": "ship",
-      "id": "digaiteluyin"
+      "name_i18n": {
+        "zh-CN": "迪盖·特鲁因"
+      },
+      "thumbnail_uri": "shipicon/digaiteluyin.png"
     }
   ],
   "name_i18n": {

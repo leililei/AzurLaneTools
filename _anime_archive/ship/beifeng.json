@@ -5,16 +5,28 @@
   "id": "beifeng",
   "links": [
     {
+      "id": "beifeng@beifeng",
       "category": "skin",
-      "id": "beifeng@beifeng"
+      "name_i18n": {
+        "zh-CN": "北风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/beifeng.png"
     },
     {
+      "id": "beifeng@beifeng_2",
       "category": "skin",
-      "id": "beifeng@beifeng_2"
+      "name_i18n": {
+        "zh-CN": "北风 · 祭典制霸！"
+      },
+      "thumbnail_uri": "shipicon/beifeng_2.png"
     },
     {
+      "id": "beifeng@beifeng_4",
       "category": "skin",
-      "id": "beifeng@beifeng_4"
+      "name_i18n": {
+        "zh-CN": "北风 · 鸽子与魔术之夜"
+      },
+      "thumbnail_uri": "shipicon/beifeng_4.png"
     }
   ],
   "name_i18n": {

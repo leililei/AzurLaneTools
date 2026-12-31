@@ -5,8 +5,12 @@
   "id": "mingyunnvshen@mingyunnvshen_2",
   "links": [
     {
+      "id": "mingyunnvshen",
       "category": "ship",
-      "id": "mingyunnvshen"
+      "name_i18n": {
+        "zh-CN": "命运女神"
+      },
+      "thumbnail_uri": "shipicon/mingyunnvshen.png"
     }
   ],
   "name_i18n": {

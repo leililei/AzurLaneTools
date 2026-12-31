@@ -5,12 +5,20 @@
   "id": "ladefute",
   "links": [
     {
+      "id": "ladefute@ladefute",
       "category": "skin",
-      "id": "ladefute@ladefute"
+      "name_i18n": {
+        "zh-CN": "拉德福特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ladefute.png"
     },
     {
+      "id": "ladefute@ladefute_3",
       "category": "skin",
-      "id": "ladefute@ladefute_3"
+      "name_i18n": {
+        "zh-CN": "拉德福特 · Candy Magic！"
+      },
+      "thumbnail_uri": "shipicon/ladefute_3.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "xinuopu",
   "links": [
     {
+      "id": "xinuopu@xinuopu",
       "category": "skin",
-      "id": "xinuopu@xinuopu"
+      "name_i18n": {
+        "zh-CN": "锡诺普 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xinuopu.png"
     },
     {
+      "id": "xinuopu@xinuopu_2",
       "category": "skin",
-      "id": "xinuopu@xinuopu_2"
+      "name_i18n": {
+        "zh-CN": "锡诺普 · 沉溺妄想"
+      },
+      "thumbnail_uri": "shipicon/xinuopu_2.png"
     }
   ],
   "name_i18n": {

@@ -5,20 +5,36 @@
   "id": "fengyun",
   "links": [
     {
+      "id": "fengyun@fengyun",
       "category": "skin",
-      "id": "fengyun@fengyun"
+      "name_i18n": {
+        "zh-CN": "风云 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fengyun.png"
     },
     {
+      "id": "fengyun@fengyun_3",
       "category": "skin",
-      "id": "fengyun@fengyun_2"
+      "name_i18n": {
+        "zh-CN": "风云 · 放学后的悠扬"
+      },
+      "thumbnail_uri": "shipicon/fengyun_3.png"
     },
     {
+      "id": "fengyun@fengyun_2",
       "category": "skin",
-      "id": "fengyun@fengyun_3"
+      "name_i18n": {
+        "zh-CN": "风云 · 烟火之夜、静谧之海"
+      },
+      "thumbnail_uri": "shipicon/fengyun_2.png"
     },
     {
+      "id": "fengyun@fengyun_4",
       "category": "skin",
-      "id": "fengyun@fengyun_4"
+      "name_i18n": {
+        "zh-CN": "风云 · 热茶与女仆修行"
+      },
+      "thumbnail_uri": "shipicon/fengyun_4.png"
     }
   ],
   "name_i18n": {

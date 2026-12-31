@@ -5,12 +5,20 @@
   "id": "heiyansheshou",
   "links": [
     {
+      "id": "heiyansheshou@heiyansheshou",
       "category": "skin",
-      "id": "heiyansheshou@heiyansheshou"
+      "name_i18n": {
+        "zh-CN": "BLACK★ROCK SHOOTER · 默认"
+      },
+      "thumbnail_uri": "shipicon/heiyansheshou.png"
     },
     {
+      "id": "heiyansheshou@heiyansheshou_2",
       "category": "skin",
-      "id": "heiyansheshou@heiyansheshou_2"
+      "name_i18n": {
+        "zh-CN": "BLACK★ROCK SHOOTER · 黑之女神"
+      },
+      "thumbnail_uri": "shipicon/heiyansheshou_2.png"
     }
   ],
   "name_i18n": {

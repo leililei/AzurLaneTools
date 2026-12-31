@@ -5,8 +5,12 @@
   "id": "manchao@manchao_2",
   "links": [
     {
+      "id": "manchao",
       "category": "ship",
-      "id": "manchao"
+      "name_i18n": {
+        "zh-CN": "满潮"
+      },
+      "thumbnail_uri": "shipicon/manchao.png"
     }
   ],
   "name_i18n": {

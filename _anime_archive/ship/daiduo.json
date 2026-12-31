@@ -5,16 +5,28 @@
   "id": "daiduo",
   "links": [
     {
+      "id": "daiduo@daiduo",
       "category": "skin",
-      "id": "daiduo@daiduo"
+      "name_i18n": {
+        "zh-CN": "黛朵 · 默认"
+      },
+      "thumbnail_uri": "shipicon/daiduo.png"
     },
     {
+      "id": "daiduo@daiduo_2",
       "category": "skin",
-      "id": "daiduo@daiduo_2"
+      "name_i18n": {
+        "zh-CN": "黛朵 · 多愁的BIsqueDoll"
+      },
+      "thumbnail_uri": "shipicon/daiduo_2.png"
     },
     {
+      "id": "daiduo@daiduo_3",
       "category": "skin",
-      "id": "daiduo@daiduo_3"
+      "name_i18n": {
+        "zh-CN": "黛朵 · 白羽的祈祷"
+      },
+      "thumbnail_uri": "shipicon/daiduo_3.png"
     }
   ],
   "name_i18n": {

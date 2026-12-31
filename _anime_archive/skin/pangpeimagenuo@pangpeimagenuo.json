@@ -5,8 +5,12 @@
   "id": "pangpeimagenuo@pangpeimagenuo",
   "links": [
     {
+      "id": "pangpeimagenuo",
       "category": "ship",
-      "id": "pangpeimagenuo"
+      "name_i18n": {
+        "zh-CN": "庞培·马格诺"
+      },
+      "thumbnail_uri": "shipicon/pangpeimagenuo.png"
     }
   ],
   "name_i18n": {

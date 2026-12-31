@@ -5,8 +5,12 @@
   "id": "mingshi@mingshi_5",
   "links": [
     {
+      "id": "mingshi",
       "category": "ship",
-      "id": "mingshi"
+      "name_i18n": {
+        "zh-CN": "明石"
+      },
+      "thumbnail_uri": "shipicon/mingshi.png"
     }
   ],
   "name_i18n": {

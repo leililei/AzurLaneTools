@@ -5,8 +5,12 @@
   "id": "keluodiya@keluodiya_2",
   "links": [
     {
+      "id": "keluodiya",
       "category": "ship",
-      "id": "keluodiya"
+      "name_i18n": {
+        "zh-CN": "科洛蒂娅·巴兰茨"
+      },
+      "thumbnail_uri": "shipicon/keluodiya.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "keerke",
   "links": [
     {
+      "id": "keerke@keerke",
       "category": "skin",
-      "id": "keerke@keerke"
+      "name_i18n": {
+        "zh-CN": "科尔克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/keerke.png"
     },
     {
+      "id": "keerke@keerke_2",
       "category": "skin",
-      "id": "keerke@keerke_2"
+      "name_i18n": {
+        "zh-CN": "科尔克 · 学园的雪之妖精"
+      },
+      "thumbnail_uri": "shipicon/keerke_2.png"
     }
   ],
   "name_i18n": {

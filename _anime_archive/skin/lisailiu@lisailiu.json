@@ -5,8 +5,12 @@
   "id": "lisailiu@lisailiu",
   "links": [
     {
+      "id": "lisailiu",
       "category": "ship",
-      "id": "lisailiu"
+      "name_i18n": {
+        "zh-CN": "黎塞留"
+      },
+      "thumbnail_uri": "shipicon/lisailiu.png"
     }
   ],
   "name_i18n": {

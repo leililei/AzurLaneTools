@@ -5,8 +5,12 @@
   "id": "keleiwen@keleiwen_2",
   "links": [
     {
+      "id": "keleiwen",
       "category": "ship",
-      "id": "keleiwen"
+      "name_i18n": {
+        "zh-CN": "克雷文"
+      },
+      "thumbnail_uri": "shipicon/keleiwen.png"
     }
   ],
   "name_i18n": {

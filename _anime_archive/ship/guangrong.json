@@ -5,16 +5,28 @@
   "id": "guangrong",
   "links": [
     {
+      "id": "guangrong@guangrong",
       "category": "skin",
-      "id": "guangrong@guangrong"
+      "name_i18n": {
+        "zh-CN": "光荣 · 默认"
+      },
+      "thumbnail_uri": "shipicon/guangrong.png"
     },
     {
+      "id": "guangrong@guangrong_2",
       "category": "skin",
-      "id": "guangrong@guangrong_2"
+      "name_i18n": {
+        "zh-CN": "光荣 · 荣光的校园生活"
+      },
+      "thumbnail_uri": "shipicon/guangrong_2.png"
     },
     {
+      "id": "guangrong@guangrong_3",
       "category": "skin",
-      "id": "guangrong@guangrong_3"
+      "name_i18n": {
+        "zh-CN": "光荣 · 凉夜香雪"
+      },
+      "thumbnail_uri": "shipicon/guangrong_3.png"
     }
   ],
   "name_i18n": {

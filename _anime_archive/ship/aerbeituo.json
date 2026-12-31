@@ -5,12 +5,20 @@
   "id": "aerbeituo",
   "links": [
     {
+      "id": "aerbeituo@aerbeituo",
       "category": "skin",
-      "id": "aerbeituo@aerbeituo"
+      "name_i18n": {
+        "zh-CN": "阿尔贝托·迪·朱塞诺 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aerbeituo.png"
     },
     {
+      "id": "aerbeituo@aerbeituo_2",
       "category": "skin",
-      "id": "aerbeituo@aerbeituo_2"
+      "name_i18n": {
+        "zh-CN": "阿尔贝托·迪·朱塞诺 · 华丽的“意外”"
+      },
+      "thumbnail_uri": "shipicon/aerbeituo_2.png"
     }
   ],
   "name_i18n": {

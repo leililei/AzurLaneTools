@@ -5,8 +5,12 @@
   "id": "shengdiyage@shengdiyage",
   "links": [
     {
+      "id": "shengdiyage",
       "category": "ship",
-      "id": "shengdiyage"
+      "name_i18n": {
+        "zh-CN": "圣地亚哥"
+      },
+      "thumbnail_uri": "shipicon/shengdiyage.png"
     }
   ],
   "name_i18n": {

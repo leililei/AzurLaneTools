@@ -5,12 +5,20 @@
   "id": "shengtafei",
   "links": [
     {
+      "id": "shengtafei@shengtafei",
       "category": "skin",
-      "id": "shengtafei@shengtafei"
+      "name_i18n": {
+        "zh-CN": "圣塔菲 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shengtafei.png"
     },
     {
+      "id": "shengtafei@shengtafei_2",
       "category": "skin",
-      "id": "shengtafei@shengtafei_2"
+      "name_i18n": {
+        "zh-CN": "圣塔菲 · 夜访八卦进行中！"
+      },
+      "thumbnail_uri": "shipicon/shengtafei_2.png"
     }
   ],
   "name_i18n": {

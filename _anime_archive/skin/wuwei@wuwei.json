@@ -5,8 +5,12 @@
   "id": "wuwei@wuwei",
   "links": [
     {
+      "id": "wuwei",
       "category": "ship",
-      "id": "wuwei"
+      "name_i18n": {
+        "zh-CN": "无畏"
+      },
+      "thumbnail_uri": "shipicon/wuwei.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "heiyansheshou@heiyansheshou_2",
   "links": [
     {
+      "id": "heiyansheshou",
       "category": "ship",
-      "id": "heiyansheshou"
+      "name_i18n": {
+        "zh-CN": "BLACK★ROCK SHOOTER"
+      },
+      "thumbnail_uri": "shipicon/heiyansheshou.png"
     }
   ],
   "name_i18n": {

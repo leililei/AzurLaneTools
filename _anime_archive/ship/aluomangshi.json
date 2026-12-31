@@ -5,12 +5,20 @@
   "id": "aluomangshi",
   "links": [
     {
+      "id": "aluomangshi@aluomangshi",
       "category": "skin",
-      "id": "aluomangshi@aluomangshi"
+      "name_i18n": {
+        "zh-CN": "阿罗芒什 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aluomangshi.png"
     },
     {
+      "id": "aluomangshi@aluomangshi_2",
       "category": "skin",
-      "id": "aluomangshi@aluomangshi_2"
+      "name_i18n": {
+        "zh-CN": "阿罗芒什 · 足尖弓矢"
+      },
+      "thumbnail_uri": "shipicon/aluomangshi_2.png"
     }
   ],
   "name_i18n": {

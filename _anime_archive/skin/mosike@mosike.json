@@ -5,8 +5,12 @@
   "id": "mosike@mosike",
   "links": [
     {
+      "id": "mosike",
       "category": "ship",
-      "id": "mosike"
+      "name_i18n": {
+        "zh-CN": "莫斯科"
+      },
+      "thumbnail_uri": "shipicon/mosike.png"
     }
   ],
   "name_i18n": {

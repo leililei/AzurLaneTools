@@ -5,8 +5,12 @@
   "id": "xinanfeng@xinanfeng_2",
   "links": [
     {
+      "id": "xinanfeng",
       "category": "ship",
-      "id": "xinanfeng"
+      "name_i18n": {
+        "zh-CN": "西南风"
+      },
+      "thumbnail_uri": "shipicon/xinanfeng.png"
     }
   ],
   "name_i18n": {

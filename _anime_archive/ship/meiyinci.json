@@ -5,16 +5,28 @@
   "id": "meiyinci",
   "links": [
     {
+      "id": "meiyinci@meiyinci",
       "category": "skin",
-      "id": "meiyinci@meiyinci"
+      "name_i18n": {
+        "zh-CN": "美因茨 · 默认"
+      },
+      "thumbnail_uri": "shipicon/meiyinci.png"
     },
     {
+      "id": "meiyinci@meiyinci_2",
       "category": "skin",
-      "id": "meiyinci@meiyinci_2"
+      "name_i18n": {
+        "zh-CN": "美因茨 · 薄雾轻纱"
+      },
+      "thumbnail_uri": "shipicon/meiyinci_2.png"
     },
     {
+      "id": "meiyinci@meiyinci_3",
       "category": "skin",
-      "id": "meiyinci@meiyinci_3"
+      "name_i18n": {
+        "zh-CN": "美因茨 · 静雅之所的安逸"
+      },
+      "thumbnail_uri": "shipicon/meiyinci_3.png"
     }
   ],
   "name_i18n": {

@@ -5,20 +5,36 @@
   "id": "z24",
   "links": [
     {
+      "id": "z24@z24",
       "category": "skin",
-      "id": "z24@z24"
+      "name_i18n": {
+        "zh-CN": "Z24 · 默认"
+      },
+      "thumbnail_uri": "shipicon/z24.png"
     },
     {
+      "id": "z24@z24_2",
       "category": "skin",
-      "id": "z24@z24_2"
+      "name_i18n": {
+        "zh-CN": "Z24 · 「魔王」的祝祭"
+      },
+      "thumbnail_uri": "shipicon/z24_2.png"
     },
     {
+      "id": "z24@z24_3",
       "category": "skin",
-      "id": "z24@z24_3"
+      "name_i18n": {
+        "zh-CN": "Z24 · 球场上的小恶魔"
+      },
+      "thumbnail_uri": "shipicon/z24_3.png"
     },
     {
+      "id": "z24@z24_4",
       "category": "skin",
-      "id": "z24@z24_4"
+      "name_i18n": {
+        "zh-CN": "Z24 · 夜色下的赤红之舞"
+      },
+      "thumbnail_uri": "shipicon/z24_4.png"
     }
   ],
   "name_i18n": {

@@ -5,24 +5,44 @@
   "id": "shiyu",
   "links": [
     {
+      "id": "shiyu@shiyu",
       "category": "skin",
-      "id": "shiyu@shiyu"
+      "name_i18n": {
+        "zh-CN": "时雨 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shiyu.png"
     },
     {
+      "id": "shiyu@shiyu_2",
       "category": "skin",
-      "id": "shiyu@shiyu_2"
+      "name_i18n": {
+        "zh-CN": "时雨 · 进击，伊490！"
+      },
+      "thumbnail_uri": "shipicon/shiyu_2.png"
     },
     {
+      "id": "shiyu@shiyu_3",
       "category": "skin",
-      "id": "shiyu@shiyu_3"
+      "name_i18n": {
+        "zh-CN": "时雨 · 晚会幸运星！"
+      },
+      "thumbnail_uri": "shipicon/shiyu_3.png"
     },
     {
+      "id": "shiyu@shiyu_4",
       "category": "skin",
-      "id": "shiyu@shiyu_4"
+      "name_i18n": {
+        "zh-CN": "时雨 · 幸运Chocolate"
+      },
+      "thumbnail_uri": "shipicon/shiyu_4.png"
     },
     {
+      "id": "shiyu@shiyu_g",
       "category": "skin",
-      "id": "shiyu@shiyu_g"
+      "name_i18n": {
+        "zh-CN": "时雨 · 时雨.改"
+      },
+      "thumbnail_uri": "shipicon/shiyu_g.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "longqibing@longqibing_2",
   "links": [
     {
+      "id": "longqibing",
       "category": "ship",
-      "id": "longqibing"
+      "name_i18n": {
+        "zh-CN": "龙骑兵"
+      },
+      "thumbnail_uri": "shipicon/longqibing.png"
     }
   ],
   "name_i18n": {

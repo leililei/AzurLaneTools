@@ -5,12 +5,20 @@
   "id": "haichou",
   "links": [
     {
+      "id": "haichou@haichou",
       "category": "skin",
-      "id": "haichou@haichou"
+      "name_i18n": {
+        "zh-CN": "海筹 · 默认"
+      },
+      "thumbnail_uri": "shipicon/haichou.png"
     },
     {
+      "id": "haichou@haichou_2",
       "category": "skin",
-      "id": "haichou@haichou_2"
+      "name_i18n": {
+        "zh-CN": "海筹 · 醒梦芳醇"
+      },
+      "thumbnail_uri": "shipicon/haichou_2.png"
     }
   ],
   "name_i18n": {

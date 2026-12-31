@@ -5,20 +5,36 @@
   "id": "zhaochao",
   "links": [
     {
+      "id": "zhaochao@zhaochao",
       "category": "skin",
-      "id": "zhaochao@zhaochao"
+      "name_i18n": {
+        "zh-CN": "朝潮 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhaochao.png"
     },
     {
+      "id": "zhaochao@zhaochao_2",
       "category": "skin",
-      "id": "zhaochao@zhaochao_2"
+      "name_i18n": {
+        "zh-CN": "朝潮 · 樱花下的转校生"
+      },
+      "thumbnail_uri": "shipicon/zhaochao_2.png"
     },
     {
+      "id": "zhaochao@zhaochao_4",
       "category": "skin",
-      "id": "zhaochao@zhaochao_4"
+      "name_i18n": {
+        "zh-CN": "朝潮 · 雪朝与铃"
+      },
+      "thumbnail_uri": "shipicon/zhaochao_4.png"
     },
     {
+      "id": "zhaochao@zhaochao_5",
       "category": "skin",
-      "id": "zhaochao@zhaochao_5"
+      "name_i18n": {
+        "zh-CN": "朝潮 · 轻舞云裳"
+      },
+      "thumbnail_uri": "shipicon/zhaochao_5.png"
     }
   ],
   "name_i18n": {

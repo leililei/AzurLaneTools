@@ -5,8 +5,12 @@
   "id": "qianjian@qianjian",
   "links": [
     {
+      "id": "qianjian",
       "category": "ship",
-      "id": "qianjian"
+      "name_i18n": {
+        "zh-CN": "浅间"
+      },
+      "thumbnail_uri": "shipicon/qianjian.png"
     }
   ],
   "name_i18n": {

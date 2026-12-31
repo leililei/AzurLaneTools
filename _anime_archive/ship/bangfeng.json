@@ -5,20 +5,36 @@
   "id": "bangfeng",
   "links": [
     {
+      "id": "bangfeng@bangfeng",
       "category": "skin",
-      "id": "bangfeng@bangfeng"
+      "name_i18n": {
+        "zh-CN": "滨风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bangfeng.png"
     },
     {
+      "id": "bangfeng@bangfeng_2",
       "category": "skin",
-      "id": "bangfeng@bangfeng_2"
+      "name_i18n": {
+        "zh-CN": "滨风 · 模范优等生"
+      },
+      "thumbnail_uri": "shipicon/bangfeng_2.png"
     },
     {
+      "id": "bangfeng@bangfeng_4",
       "category": "skin",
-      "id": "bangfeng@bangfeng_4"
+      "name_i18n": {
+        "zh-CN": "滨风 · 美味的关键是爱？！"
+      },
+      "thumbnail_uri": "shipicon/bangfeng_4.png"
     },
     {
+      "id": "bangfeng@bangfeng_g",
       "category": "skin",
-      "id": "bangfeng@bangfeng_g"
+      "name_i18n": {
+        "zh-CN": "滨风 · 滨风.改"
+      },
+      "thumbnail_uri": "shipicon/bangfeng_g.png"
     }
   ],
   "name_i18n": {

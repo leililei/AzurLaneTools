@@ -5,16 +5,28 @@
   "id": "gelunbiya",
   "links": [
     {
+      "id": "gelunbiya@gelunbiya",
       "category": "skin",
-      "id": "gelunbiya@gelunbiya"
+      "name_i18n": {
+        "zh-CN": "哥伦比亚 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gelunbiya.png"
     },
     {
+      "id": "gelunbiya@gelunbiya_2",
       "category": "skin",
-      "id": "gelunbiya@gelunbiya_2"
+      "name_i18n": {
+        "zh-CN": "哥伦比亚 · 放学前的Odette"
+      },
+      "thumbnail_uri": "shipicon/gelunbiya_2.png"
     },
     {
+      "id": "gelunbiya@gelunbiya_3",
       "category": "skin",
-      "id": "gelunbiya@gelunbiya_3"
+      "name_i18n": {
+        "zh-CN": "哥伦比亚 · 草原纵横之旅"
+      },
+      "thumbnail_uri": "shipicon/gelunbiya_3.png"
     }
   ],
   "name_i18n": {

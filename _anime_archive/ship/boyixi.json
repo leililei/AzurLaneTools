@@ -5,24 +5,44 @@
   "id": "boyixi",
   "links": [
     {
+      "id": "boyixi@boyixi",
       "category": "skin",
-      "id": "boyixi@boyixi"
+      "name_i18n": {
+        "zh-CN": "博伊西 · 默认"
+      },
+      "thumbnail_uri": "shipicon/boyixi.png"
     },
     {
+      "id": "boyixi@boyixi_2",
       "category": "skin",
-      "id": "boyixi@boyixi_2"
+      "name_i18n": {
+        "zh-CN": "博伊西 · 羞怯的蓝宝石"
+      },
+      "thumbnail_uri": "shipicon/boyixi_2.png"
     },
     {
+      "id": "boyixi@boyixi_3",
       "category": "skin",
-      "id": "boyixi@boyixi_3"
+      "name_i18n": {
+        "zh-CN": "博伊西 · 古堡奇谈"
+      },
+      "thumbnail_uri": "shipicon/boyixi_3.png"
     },
     {
+      "id": "boyixi@boyixi_4",
       "category": "skin",
-      "id": "boyixi@boyixi_4"
+      "name_i18n": {
+        "zh-CN": "博伊西 · 翠玉的海人鱼"
+      },
+      "thumbnail_uri": "shipicon/boyixi_4.png"
     },
     {
+      "id": "boyixi@boyixi_5",
       "category": "skin",
-      "id": "boyixi@boyixi_5"
+      "name_i18n": {
+        "zh-CN": "博伊西 · 失误的美味魔法"
+      },
+      "thumbnail_uri": "shipicon/boyixi_5.png"
     }
   ],
   "name_i18n": {

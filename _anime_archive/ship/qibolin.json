@@ -5,16 +5,28 @@
   "id": "qibolin",
   "links": [
     {
+      "id": "qibolin@qibolin",
       "category": "skin",
-      "id": "qibolin@qibolin"
+      "name_i18n": {
+        "zh-CN": "齐柏林伯爵 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qibolin.png"
     },
     {
+      "id": "qibolin@qibolin_2",
       "category": "skin",
-      "id": "qibolin@qibolin_2"
+      "name_i18n": {
+        "zh-CN": "齐柏林伯爵 · 沙滩上的乌尔德"
+      },
+      "thumbnail_uri": "shipicon/qibolin_2.png"
     },
     {
+      "id": "qibolin@qibolin_3",
       "category": "skin",
-      "id": "qibolin@qibolin_3"
+      "name_i18n": {
+        "zh-CN": "齐柏林伯爵 · 红幔下的微醺"
+      },
+      "thumbnail_uri": "shipicon/qibolin_3.png"
     }
   ],
   "name_i18n": {

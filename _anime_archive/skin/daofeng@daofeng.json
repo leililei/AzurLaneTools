@@ -5,8 +5,12 @@
   "id": "daofeng@daofeng",
   "links": [
     {
+      "id": "daofeng",
       "category": "ship",
-      "id": "daofeng"
+      "name_i18n": {
+        "zh-CN": "岛风"
+      },
+      "thumbnail_uri": "shipicon/daofeng.png"
     }
   ],
   "name_i18n": {

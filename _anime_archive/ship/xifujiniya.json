@@ -5,20 +5,36 @@
   "id": "xifujiniya",
   "links": [
     {
+      "id": "xifujiniya@xifujiniya",
       "category": "skin",
-      "id": "xifujiniya@xifujiniya"
+      "name_i18n": {
+        "zh-CN": "西弗吉尼亚 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xifujiniya.png"
     },
     {
+      "id": "xifujiniya@xifujiniya_2",
       "category": "skin",
-      "id": "xifujiniya@xifujiniya_2"
+      "name_i18n": {
+        "zh-CN": "西弗吉尼亚 · 西弗吉尼亚"
+      },
+      "thumbnail_uri": "shipicon/xifujiniya_2.png"
     },
     {
+      "id": "xifujiniya@xifujiniya_3",
       "category": "skin",
-      "id": "xifujiniya@xifujiniya_3"
+      "name_i18n": {
+        "zh-CN": "西弗吉尼亚 · 海色摇滚"
+      },
+      "thumbnail_uri": "shipicon/xifujiniya_3.png"
     },
     {
+      "id": "xifujiniya@xifujiniya_g",
       "category": "skin",
-      "id": "xifujiniya@xifujiniya_g"
+      "name_i18n": {
+        "zh-CN": "西弗吉尼亚 · 西弗吉尼亚.改"
+      },
+      "thumbnail_uri": "shipicon/xifujiniya_g.png"
     }
   ],
   "name_i18n": {

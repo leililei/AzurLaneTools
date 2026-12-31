@@ -5,16 +5,28 @@
   "id": "botelan",
   "links": [
     {
+      "id": "botelan@botelan",
       "category": "skin",
-      "id": "botelan@botelan"
+      "name_i18n": {
+        "zh-CN": "波特兰 · 默认"
+      },
+      "thumbnail_uri": "shipicon/botelan.png"
     },
     {
+      "id": "botelan@botelan_2",
       "category": "skin",
-      "id": "botelan@botelan_2"
+      "name_i18n": {
+        "zh-CN": "波特兰 · 与印第一起的校园生活"
+      },
+      "thumbnail_uri": "shipicon/botelan_2.png"
     },
     {
+      "id": "botelan@botelan_g",
       "category": "skin",
-      "id": "botelan@botelan_g"
+      "name_i18n": {
+        "zh-CN": "波特兰 · 波特兰.改"
+      },
+      "thumbnail_uri": "shipicon/botelan_g.png"
     }
   ],
   "name_i18n": {

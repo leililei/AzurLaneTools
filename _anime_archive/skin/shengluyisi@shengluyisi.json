@@ -5,8 +5,12 @@
   "id": "shengluyisi@shengluyisi",
   "links": [
     {
+      "id": "shengluyisi",
       "category": "ship",
-      "id": "shengluyisi"
+      "name_i18n": {
+        "zh-CN": "圣路易斯"
+      },
+      "thumbnail_uri": "shipicon/shengluyisi.png"
     }
   ],
   "name_i18n": {

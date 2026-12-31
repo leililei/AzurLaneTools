@@ -5,8 +5,12 @@
   "id": "niulunbao_alter",
   "links": [
     {
+      "id": "niulunbao_alter@niulunbao_alter",
       "category": "skin",
-      "id": "niulunbao_alter@niulunbao_alter"
+      "name_i18n": {
+        "zh-CN": "纽伦堡·META · 默认"
+      },
+      "thumbnail_uri": "shipicon/niulunbao_alter.png"
     }
   ],
   "name_i18n": {

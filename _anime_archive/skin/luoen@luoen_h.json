@@ -5,8 +5,12 @@
   "id": "luoen@luoen_h",
   "links": [
     {
+      "id": "luoen",
       "category": "ship",
-      "id": "luoen"
+      "name_i18n": {
+        "zh-CN": "罗恩"
+      },
+      "thumbnail_uri": "shipicon/luoen.png"
     }
   ],
   "name_i18n": {

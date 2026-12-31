@@ -5,12 +5,20 @@
   "id": "bulunxierde",
   "links": [
     {
+      "id": "bulunxierde@bulunxierde",
       "category": "skin",
-      "id": "bulunxierde@bulunxierde"
+      "name_i18n": {
+        "zh-CN": "布伦希尔德 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bulunxierde.png"
     },
     {
+      "id": "bulunxierde@bulunxierde_2",
       "category": "skin",
-      "id": "bulunxierde@bulunxierde_2"
+      "name_i18n": {
+        "zh-CN": "布伦希尔德 · 挑战·趣味障碍赛！"
+      },
+      "thumbnail_uri": "shipicon/bulunxierde_2.png"
     }
   ],
   "name_i18n": {

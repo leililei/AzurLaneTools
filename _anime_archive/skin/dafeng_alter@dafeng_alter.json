@@ -5,8 +5,12 @@
   "id": "dafeng_alter@dafeng_alter",
   "links": [
     {
+      "id": "dafeng_alter",
       "category": "ship",
-      "id": "dafeng_alter"
+      "name_i18n": {
+        "zh-CN": "大凤·META"
+      },
+      "thumbnail_uri": "shipicon/dafeng_alter.png"
     }
   ],
   "name_i18n": {

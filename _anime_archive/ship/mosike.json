@@ -5,12 +5,20 @@
   "id": "mosike",
   "links": [
     {
+      "id": "mosike@mosike",
       "category": "skin",
-      "id": "mosike@mosike"
+      "name_i18n": {
+        "zh-CN": "莫斯科 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mosike.png"
     },
     {
+      "id": "mosike@mosike_2",
       "category": "skin",
-      "id": "mosike@mosike_2"
+      "name_i18n": {
+        "zh-CN": "莫斯科 · 待君落子之时"
+      },
+      "thumbnail_uri": "shipicon/mosike_2.png"
     }
   ],
   "name_i18n": {

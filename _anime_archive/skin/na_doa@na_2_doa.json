@@ -5,8 +5,12 @@
   "id": "na_doa@na_2_doa",
   "links": [
     {
+      "id": "na_doa",
       "category": "ship",
-      "id": "na_doa"
+      "name_i18n": {
+        "zh-CN": "雫"
+      },
+      "thumbnail_uri": "shipicon/na_doa.png"
     }
   ],
   "name_i18n": {

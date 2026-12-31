@@ -5,8 +5,12 @@
   "id": "xiao@xiao_3",
   "links": [
     {
+      "id": "xiao",
       "category": "ship",
-      "id": "xiao"
+      "name_i18n": {
+        "zh-CN": "晓"
+      },
+      "thumbnail_uri": "shipicon/xiao.png"
     }
   ],
   "name_i18n": {

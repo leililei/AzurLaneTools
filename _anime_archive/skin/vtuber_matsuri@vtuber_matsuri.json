@@ -5,8 +5,12 @@
   "id": "vtuber_matsuri@vtuber_matsuri",
   "links": [
     {
+      "id": "vtuber_matsuri",
       "category": "ship",
-      "id": "vtuber_matsuri"
+      "name_i18n": {
+        "zh-CN": "夏色祭"
+      },
+      "thumbnail_uri": "shipicon/vtuber_matsuri.png"
     }
   ],
   "name_i18n": {

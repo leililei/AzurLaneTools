@@ -5,8 +5,12 @@
   "id": "fubo@fubo",
   "links": [
     {
+      "id": "fubo",
       "category": "ship",
-      "id": "fubo"
+      "name_i18n": {
+        "zh-CN": "伏波"
+      },
+      "thumbnail_uri": "shipicon/fubo.png"
     }
   ],
   "name_i18n": {

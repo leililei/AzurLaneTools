@@ -5,8 +5,12 @@
   "id": "yaerweite@yaerweite",
   "links": [
     {
+      "id": "yaerweite",
       "category": "ship",
-      "id": "yaerweite"
+      "name_i18n": {
+        "zh-CN": "亚尔薇特"
+      },
+      "thumbnail_uri": "shipicon/yaerweite.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "jiejinsi@jiejinsi_3",
   "links": [
     {
+      "id": "jiejinsi",
       "category": "ship",
-      "id": "jiejinsi"
+      "name_i18n": {
+        "zh-CN": "杰金斯"
+      },
+      "thumbnail_uri": "shipicon/jiejinsi.png"
     }
   ],
   "name_i18n": {

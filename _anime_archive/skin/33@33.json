@@ -5,8 +5,12 @@
   "id": "33@33",
   "links": [
     {
+      "id": "33",
       "category": "ship",
-      "id": "33"
+      "name_i18n": {
+        "zh-CN": "33"
+      },
+      "thumbnail_uri": "shipicon/33.png"
     }
   ],
   "name_i18n": {

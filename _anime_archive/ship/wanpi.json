@@ -5,12 +5,20 @@
   "id": "wanpi",
   "links": [
     {
+      "id": "wanpi@wanpi",
       "category": "skin",
-      "id": "wanpi@wanpi"
+      "name_i18n": {
+        "zh-CN": "顽皮 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wanpi.png"
     },
     {
+      "id": "wanpi@wanpi_2",
       "category": "skin",
-      "id": "wanpi@wanpi_2"
+      "name_i18n": {
+        "zh-CN": "顽皮 · 乘风披挂跃琼霄"
+      },
+      "thumbnail_uri": "shipicon/wanpi_2.png"
     }
   ],
   "name_i18n": {

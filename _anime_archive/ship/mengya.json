@@ -5,16 +5,28 @@
   "id": "mengya",
   "links": [
     {
+      "id": "mengya@mengya",
       "category": "skin",
-      "id": "mengya@mengya"
+      "name_i18n": {
+        "zh-CN": "南梦芽 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mengya.png"
     },
     {
+      "id": "mengya@mengya_2",
       "category": "skin",
-      "id": "mengya@mengya_2"
+      "name_i18n": {
+        "zh-CN": "南梦芽 · 窗沿的美梦"
+      },
+      "thumbnail_uri": "shipicon/mengya_2.png"
     },
     {
+      "id": "mengya@mengya_3",
       "category": "skin",
-      "id": "mengya@mengya_3"
+      "name_i18n": {
+        "zh-CN": "南梦芽 · 晨间日常"
+      },
+      "thumbnail_uri": "shipicon/mengya_3.png"
     }
   ],
   "name_i18n": {

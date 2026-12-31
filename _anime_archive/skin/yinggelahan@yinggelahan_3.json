@@ -5,8 +5,12 @@
   "id": "yinggelahan@yinggelahan_3",
   "links": [
     {
+      "id": "yinggelahan",
       "category": "ship",
-      "id": "yinggelahan"
+      "name_i18n": {
+        "zh-CN": "英格拉罕"
+      },
+      "thumbnail_uri": "shipicon/yinggelahan.png"
     }
   ],
   "name_i18n": {

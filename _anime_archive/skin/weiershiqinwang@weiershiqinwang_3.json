@@ -5,8 +5,12 @@
   "id": "weiershiqinwang@weiershiqinwang_3",
   "links": [
     {
+      "id": "weiershiqinwang",
       "category": "ship",
-      "id": "weiershiqinwang"
+      "name_i18n": {
+        "zh-CN": "威尔士亲王"
+      },
+      "thumbnail_uri": "shipicon/weiershiqinwang.png"
     }
   ],
   "name_i18n": {

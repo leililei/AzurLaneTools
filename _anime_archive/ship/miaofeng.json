@@ -5,12 +5,20 @@
   "id": "miaofeng",
   "links": [
     {
+      "id": "miaofeng@miaofeng",
       "category": "skin",
-      "id": "miaofeng@miaofeng"
+      "name_i18n": {
+        "zh-CN": "妙风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/miaofeng.png"
     },
     {
+      "id": "miaofeng@miaofeng_2",
       "category": "skin",
-      "id": "miaofeng@miaofeng_2"
+      "name_i18n": {
+        "zh-CN": "妙风 · 忍者的紧急迫降修行！"
+      },
+      "thumbnail_uri": "shipicon/miaofeng_2.png"
     }
   ],
   "name_i18n": {

@@ -5,56 +5,108 @@
   "id": "lafei",
   "links": [
     {
+      "id": "lafei@lafei",
       "category": "skin",
-      "id": "lafei@lafei"
+      "name_i18n": {
+        "zh-CN": "拉菲 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lafei.png"
     },
     {
+      "id": "lafei@lafei_2",
       "category": "skin",
-      "id": "lafei@lafei_10"
+      "name_i18n": {
+        "zh-CN": "拉菲 · 33娘"
+      },
+      "thumbnail_uri": "shipicon/lafei_2.png"
     },
     {
+      "id": "lafei@lafei_3",
       "category": "skin",
-      "id": "lafei@lafei_11"
+      "name_i18n": {
+        "zh-CN": "拉菲 · 雪兔与苹果糖"
+      },
+      "thumbnail_uri": "shipicon/lafei_3.png"
     },
     {
+      "id": "lafei@lafei_4",
       "category": "skin",
-      "id": "lafei@lafei_12"
+      "name_i18n": {
+        "zh-CN": "拉菲 · 白兔迎春"
+      },
+      "thumbnail_uri": "shipicon/lafei_4.png"
     },
     {
+      "id": "lafei@lafei_5",
       "category": "skin",
-      "id": "lafei@lafei_2"
+      "name_i18n": {
+        "zh-CN": "拉菲 · 兔兔店员？"
+      },
+      "thumbnail_uri": "shipicon/lafei_5.png"
     },
     {
+      "id": "lafei@lafei_8",
       "category": "skin",
-      "id": "lafei@lafei_3"
+      "name_i18n": {
+        "zh-CN": "拉菲 · 野餐奇遇？"
+      },
+      "thumbnail_uri": "shipicon/lafei_8.png"
     },
     {
+      "id": "lafei@lafei_6",
       "category": "skin",
-      "id": "lafei@lafei_4"
+      "name_i18n": {
+        "zh-CN": "拉菲 · 兔兔偶像·提不起劲"
+      },
+      "thumbnail_uri": "shipicon/lafei_6.png"
     },
     {
+      "id": "lafei@lafei_9",
       "category": "skin",
-      "id": "lafei@lafei_5"
+      "name_i18n": {
+        "zh-CN": "拉菲 · 大扫除的始末"
+      },
+      "thumbnail_uri": "shipicon/lafei_9.png"
     },
     {
+      "id": "lafei@lafei_h",
       "category": "skin",
-      "id": "lafei@lafei_6"
+      "name_i18n": {
+        "zh-CN": "拉菲 · 白兔与誓约"
+      },
+      "thumbnail_uri": "shipicon/lafei_h.png"
     },
     {
+      "id": "lafei@lafei_g",
       "category": "skin",
-      "id": "lafei@lafei_8"
+      "name_i18n": {
+        "zh-CN": "拉菲 · 拉菲.改"
+      },
+      "thumbnail_uri": "shipicon/lafei_g.png"
     },
     {
+      "id": "lafei@lafei_11",
       "category": "skin",
-      "id": "lafei@lafei_9"
+      "name_i18n": {
+        "zh-CN": "拉菲 · 鸡肉卷，还有倦意…"
+      },
+      "thumbnail_uri": "shipicon/lafei_11.png"
     },
     {
+      "id": "lafei@lafei_10",
       "category": "skin",
-      "id": "lafei@lafei_g"
+      "name_i18n": {
+        "zh-CN": "拉菲 · 末日沉眠…"
+      },
+      "thumbnail_uri": "shipicon/lafei_10.png"
     },
     {
+      "id": "lafei@lafei_12",
       "category": "skin",
-      "id": "lafei@lafei_h"
+      "name_i18n": {
+        "zh-CN": "拉菲 · 白日慵懒"
+      },
+      "thumbnail_uri": "shipicon/lafei_12.png"
     }
   ],
   "name_i18n": {

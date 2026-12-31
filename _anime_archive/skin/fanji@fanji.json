@@ -5,8 +5,12 @@
   "id": "fanji@fanji",
   "links": [
     {
+      "id": "fanji",
       "category": "ship",
-      "id": "fanji"
+      "name_i18n": {
+        "zh-CN": "反击"
+      },
+      "thumbnail_uri": "shipicon/fanji.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "sizhannvshen@sizhannvshen",
   "links": [
     {
+      "id": "sizhannvshen",
       "category": "ship",
-      "id": "sizhannvshen"
+      "name_i18n": {
+        "zh-CN": "司战女神"
+      },
+      "thumbnail_uri": "shipicon/sizhannvshen.png"
     }
   ],
   "name_i18n": {

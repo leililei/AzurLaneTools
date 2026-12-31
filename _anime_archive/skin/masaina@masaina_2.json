@@ -5,8 +5,12 @@
   "id": "masaina@masaina_2",
   "links": [
     {
+      "id": "masaina",
       "category": "ship",
-      "id": "masaina"
+      "name_i18n": {
+        "zh-CN": "马塞纳"
+      },
+      "thumbnail_uri": "shipicon/masaina.png"
     }
   ],
   "name_i18n": {

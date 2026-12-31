@@ -5,12 +5,20 @@
   "id": "kala",
   "links": [
     {
+      "id": "kala@kala",
       "category": "skin",
-      "id": "kala@kala"
+      "name_i18n": {
+        "zh-CN": "卡菈·伊迪亚斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kala.png"
     },
     {
+      "id": "kala@kala_2",
       "category": "skin",
-      "id": "kala@kala_2"
+      "name_i18n": {
+        "zh-CN": "卡菈·伊迪亚斯 · 族长大厨"
+      },
+      "thumbnail_uri": "shipicon/kala_2.png"
     }
   ],
   "name_i18n": {

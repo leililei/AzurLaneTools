@@ -5,8 +5,12 @@
   "id": "haiyinlixi@haiyinlixi_3",
   "links": [
     {
+      "id": "haiyinlixi",
       "category": "ship",
-      "id": "haiyinlixi"
+      "name_i18n": {
+        "zh-CN": "海因里希亲王"
+      },
+      "thumbnail_uri": "shipicon/haiyinlixi.png"
     }
   ],
   "name_i18n": {

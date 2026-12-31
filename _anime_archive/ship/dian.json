@@ -5,24 +5,44 @@
   "id": "dian",
   "links": [
     {
+      "id": "dian@dian",
       "category": "skin",
-      "id": "dian@dian"
+      "name_i18n": {
+        "zh-CN": "电 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dian.png"
     },
     {
+      "id": "dian@dian_2",
       "category": "skin",
-      "id": "dian@dian_2"
+      "name_i18n": {
+        "zh-CN": "电 · 香草布丁"
+      },
+      "thumbnail_uri": "shipicon/dian_2.png"
     },
     {
+      "id": "dian@dian_3",
       "category": "skin",
-      "id": "dian@dian_3"
+      "name_i18n": {
+        "zh-CN": "电 · 花火Inazuma"
+      },
+      "thumbnail_uri": "shipicon/dian_3.png"
     },
     {
+      "id": "dian@dian_4",
       "category": "skin",
-      "id": "dian@dian_4"
+      "name_i18n": {
+        "zh-CN": "电 · 月下妖精Inazuma"
+      },
+      "thumbnail_uri": "shipicon/dian_4.png"
     },
     {
+      "id": "dian@dian_5",
       "category": "skin",
-      "id": "dian@dian_5"
+      "name_i18n": {
+        "zh-CN": "电 · 蔷薇紫的芳香"
+      },
+      "thumbnail_uri": "shipicon/dian_5.png"
     }
   ],
   "name_i18n": {

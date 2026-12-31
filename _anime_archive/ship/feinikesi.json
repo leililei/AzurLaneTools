@@ -5,8 +5,12 @@
   "id": "feinikesi",
   "links": [
     {
+      "id": "feinikesi@feinikesi",
       "category": "skin",
-      "id": "feinikesi@feinikesi"
+      "name_i18n": {
+        "zh-CN": "菲尼克斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/feinikesi.png"
     }
   ],
   "name_i18n": {

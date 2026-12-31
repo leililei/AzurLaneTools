@@ -5,8 +5,12 @@
   "id": "kewei@kewei_6",
   "links": [
     {
+      "id": "kewei",
       "category": "ship",
-      "id": "kewei"
+      "name_i18n": {
+        "zh-CN": "可畏"
+      },
+      "thumbnail_uri": "shipicon/kewei.png"
     }
   ],
   "name_i18n": {

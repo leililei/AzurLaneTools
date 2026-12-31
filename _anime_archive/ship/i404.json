@@ -5,16 +5,28 @@
   "id": "i404",
   "links": [
     {
+      "id": "i404@i404",
       "category": "skin",
-      "id": "i404@i404"
+      "name_i18n": {
+        "zh-CN": "伊404 · 默认"
+      },
+      "thumbnail_uri": "shipicon/i404.png"
     },
     {
+      "id": "i404@i404_2",
       "category": "skin",
-      "id": "i404@i404_2"
+      "name_i18n": {
+        "zh-CN": "伊404 · 绛縢华舞"
+      },
+      "thumbnail_uri": "shipicon/i404_2.png"
     },
     {
+      "id": "i404@i404_3",
       "category": "skin",
-      "id": "i404@i404_3"
+      "name_i18n": {
+        "zh-CN": "伊404 · 绛縢华舞"
+      },
+      "thumbnail_uri": "shipicon/i404_3.png"
     }
   ],
   "name_i18n": {

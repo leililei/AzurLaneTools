@@ -5,8 +5,12 @@
   "id": "pucimaosi@pucimaosi",
   "links": [
     {
+      "id": "pucimaosi",
       "category": "ship",
-      "id": "pucimaosi"
+      "name_i18n": {
+        "zh-CN": "朴茨茅斯冒险号"
+      },
+      "thumbnail_uri": "shipicon/pucimaosi.png"
     }
   ],
   "name_i18n": {

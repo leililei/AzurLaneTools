@@ -5,16 +5,28 @@
   "id": "feilong",
   "links": [
     {
+      "id": "feilong@feilong",
       "category": "skin",
-      "id": "feilong@feilong"
+      "name_i18n": {
+        "zh-CN": "飞龙 · 默认"
+      },
+      "thumbnail_uri": "shipicon/feilong.png"
     },
     {
+      "id": "feilong@feilong_2",
       "category": "skin",
-      "id": "feilong@feilong_2"
+      "name_i18n": {
+        "zh-CN": "飞龙 · 放学后的极道少女"
+      },
+      "thumbnail_uri": "shipicon/feilong_2.png"
     },
     {
+      "id": "feilong@feilong_g",
       "category": "skin",
-      "id": "feilong@feilong_g"
+      "name_i18n": {
+        "zh-CN": "飞龙 · 飞龙.改"
+      },
+      "thumbnail_uri": "shipicon/feilong_g.png"
     }
   ],
   "name_i18n": {

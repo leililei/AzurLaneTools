@@ -5,8 +5,12 @@
   "id": "kongxiang@kongxiang_3",
   "links": [
     {
+      "id": "kongxiang",
       "category": "ship",
-      "id": "kongxiang"
+      "name_i18n": {
+        "zh-CN": "空想"
+      },
+      "thumbnail_uri": "shipicon/kongxiang.png"
     }
   ],
   "name_i18n": {

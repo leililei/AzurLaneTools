@@ -5,16 +5,28 @@
   "id": "beiqi",
   "links": [
     {
+      "id": "beiqi@beiqi",
       "category": "skin",
-      "id": "beiqi@beiqi"
+      "name_i18n": {
+        "zh-CN": "贝奇 · 默认"
+      },
+      "thumbnail_uri": "shipicon/beiqi.png"
     },
     {
+      "id": "beiqi@beiqi_2",
       "category": "skin",
-      "id": "beiqi@beiqi_2"
+      "name_i18n": {
+        "zh-CN": "贝奇 · 华丽的速度之星"
+      },
+      "thumbnail_uri": "shipicon/beiqi_2.png"
     },
     {
+      "id": "beiqi@beiqi_3",
       "category": "skin",
-      "id": "beiqi@beiqi_3"
+      "name_i18n": {
+        "zh-CN": "贝奇 · 炫目的赛场之星"
+      },
+      "thumbnail_uri": "shipicon/beiqi_3.png"
     }
   ],
   "name_i18n": {

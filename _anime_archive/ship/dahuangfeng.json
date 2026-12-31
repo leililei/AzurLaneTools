@@ -5,20 +5,36 @@
   "id": "dahuangfeng",
   "links": [
     {
+      "id": "dahuangfeng@dahuangfeng",
       "category": "skin",
-      "id": "dahuangfeng@dahuangfeng"
+      "name_i18n": {
+        "zh-CN": "大黄蜂 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dahuangfeng.png"
     },
     {
+      "id": "dahuangfeng@dahuangfeng_2",
       "category": "skin",
-      "id": "dahuangfeng@dahuangfeng_2"
+      "name_i18n": {
+        "zh-CN": "大黄蜂 · Bubbly Anniversary！"
+      },
+      "thumbnail_uri": "shipicon/dahuangfeng_2.png"
     },
     {
+      "id": "dahuangfeng@dahuangfeng_3",
       "category": "skin",
-      "id": "dahuangfeng@dahuangfeng_3"
+      "name_i18n": {
+        "zh-CN": "大黄蜂 · 美味生活！"
+      },
+      "thumbnail_uri": "shipicon/dahuangfeng_3.png"
     },
     {
+      "id": "dahuangfeng@dahuangfeng_4",
       "category": "skin",
-      "id": "dahuangfeng@dahuangfeng_4"
+      "name_i18n": {
+        "zh-CN": "大黄蜂 · 应援即是正义！"
+      },
+      "thumbnail_uri": "shipicon/dahuangfeng_4.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "mingji@mingji",
   "links": [
     {
+      "id": "mingji",
       "category": "ship",
-      "id": "mingji"
+      "name_i18n": {
+        "zh-CN": "名寄"
+      },
+      "thumbnail_uri": "shipicon/mingji.png"
     }
   ],
   "name_i18n": {

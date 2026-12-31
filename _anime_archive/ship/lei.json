@@ -5,24 +5,44 @@
   "id": "lei",
   "links": [
     {
+      "id": "lei@lei",
       "category": "skin",
-      "id": "lei@lei"
+      "name_i18n": {
+        "zh-CN": "雷 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lei.png"
     },
     {
+      "id": "lei@lei_2",
       "category": "skin",
-      "id": "lei@lei_2"
+      "name_i18n": {
+        "zh-CN": "雷 · 樱花茶"
+      },
+      "thumbnail_uri": "shipicon/lei_2.png"
     },
     {
+      "id": "lei@lei_3",
       "category": "skin",
-      "id": "lei@lei_3"
+      "name_i18n": {
+        "zh-CN": "雷 · 祭典Ikatuchi"
+      },
+      "thumbnail_uri": "shipicon/lei_3.png"
     },
     {
+      "id": "lei@lei_4",
       "category": "skin",
-      "id": "lei@lei_4"
+      "name_i18n": {
+        "zh-CN": "雷 · 晨曦精灵Ikazuchi"
+      },
+      "thumbnail_uri": "shipicon/lei_4.png"
     },
     {
+      "id": "lei@lei_5",
       "category": "skin",
-      "id": "lei@lei_5"
+      "name_i18n": {
+        "zh-CN": "雷 · 海天霞色之下"
+      },
+      "thumbnail_uri": "shipicon/lei_5.png"
     }
   ],
   "name_i18n": {

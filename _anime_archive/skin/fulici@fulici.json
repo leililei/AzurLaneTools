@@ -5,8 +5,12 @@
   "id": "fulici@fulici",
   "links": [
     {
+      "id": "fulici",
       "category": "ship",
-      "id": "fulici"
+      "name_i18n": {
+        "zh-CN": "弗里茨·鲁梅"
+      },
+      "thumbnail_uri": "shipicon/fulici.png"
     }
   ],
   "name_i18n": {

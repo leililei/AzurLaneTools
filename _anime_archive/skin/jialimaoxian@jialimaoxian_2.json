@@ -5,8 +5,12 @@
   "id": "jialimaoxian@jialimaoxian_2",
   "links": [
     {
+      "id": "jialimaoxian",
       "category": "ship",
-      "id": "jialimaoxian"
+      "name_i18n": {
+        "zh-CN": "加里冒险号"
+      },
+      "thumbnail_uri": "shipicon/jialimaoxian.png"
     }
   ],
   "name_i18n": {

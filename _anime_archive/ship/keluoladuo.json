@@ -5,24 +5,44 @@
   "id": "keluoladuo",
   "links": [
     {
+      "id": "keluoladuo@keluoladuo",
       "category": "skin",
-      "id": "keluoladuo@keluoladuo"
+      "name_i18n": {
+        "zh-CN": "科罗拉多 · 默认"
+      },
+      "thumbnail_uri": "shipicon/keluoladuo.png"
     },
     {
+      "id": "keluoladuo@keluoladuo_2",
       "category": "skin",
-      "id": "keluoladuo@keluoladuo_2"
+      "name_i18n": {
+        "zh-CN": "科罗拉多 · 科罗拉多"
+      },
+      "thumbnail_uri": "shipicon/keluoladuo_2.png"
     },
     {
+      "id": "keluoladuo@keluoladuo_3",
       "category": "skin",
-      "id": "keluoladuo@keluoladuo_3"
+      "name_i18n": {
+        "zh-CN": "科罗拉多 · 旅途的旋律"
+      },
+      "thumbnail_uri": "shipicon/keluoladuo_3.png"
     },
     {
+      "id": "keluoladuo@keluoladuo_4",
       "category": "skin",
-      "id": "keluoladuo@keluoladuo_4"
+      "name_i18n": {
+        "zh-CN": "科罗拉多 · 夕阳的咏叹调"
+      },
+      "thumbnail_uri": "shipicon/keluoladuo_4.png"
     },
     {
+      "id": "keluoladuo@keluoladuo_g",
       "category": "skin",
-      "id": "keluoladuo@keluoladuo_g"
+      "name_i18n": {
+        "zh-CN": "科罗拉多 · 科罗拉多.改"
+      },
+      "thumbnail_uri": "shipicon/keluoladuo_g.png"
     }
   ],
   "name_i18n": {

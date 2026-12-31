@@ -5,8 +5,12 @@
   "id": "chunxiang@chunxiang",
   "links": [
     {
+      "id": "chunxiang",
       "category": "ship",
-      "id": "chunxiang"
+      "name_i18n": {
+        "zh-CN": "天海春香"
+      },
+      "thumbnail_uri": "shipicon/chunxiang.png"
     }
   ],
   "name_i18n": {

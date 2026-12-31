@@ -5,8 +5,12 @@
   "id": "moermansike@moermansike_3",
   "links": [
     {
+      "id": "moermansike",
       "category": "ship",
-      "id": "moermansike"
+      "name_i18n": {
+        "zh-CN": "摩尔曼斯克"
+      },
+      "thumbnail_uri": "shipicon/moermansike.png"
     }
   ],
   "name_i18n": {

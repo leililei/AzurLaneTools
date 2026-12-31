@@ -5,8 +5,12 @@
   "id": "qiye@qiye",
   "links": [
     {
+      "id": "qiye",
       "category": "ship",
-      "id": "qiye"
+      "name_i18n": {
+        "zh-CN": "企业"
+      },
+      "thumbnail_uri": "shipicon/qiye.png"
     }
   ],
   "name_i18n": {

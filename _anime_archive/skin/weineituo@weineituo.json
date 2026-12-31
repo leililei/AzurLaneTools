@@ -5,8 +5,12 @@
   "id": "weineituo@weineituo",
   "links": [
     {
+      "id": "weineituo",
       "category": "ship",
-      "id": "weineituo"
+      "name_i18n": {
+        "zh-CN": "维托里奥·维内托"
+      },
+      "thumbnail_uri": "shipicon/weineituo.png"
     }
   ],
   "name_i18n": {

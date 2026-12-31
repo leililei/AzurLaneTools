@@ -5,12 +5,20 @@
   "id": "aerfuleiduo",
   "links": [
     {
+      "id": "aerfuleiduo@aerfuleiduo",
       "category": "skin",
-      "id": "aerfuleiduo@aerfuleiduo"
+      "name_i18n": {
+        "zh-CN": "阿尔弗雷多·奥里亚尼 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aerfuleiduo.png"
     },
     {
+      "id": "aerfuleiduo@aerfuleiduo_2",
       "category": "skin",
-      "id": "aerfuleiduo@aerfuleiduo_2"
+      "name_i18n": {
+        "zh-CN": "阿尔弗雷多·奥里亚尼 · 华丽的Vivace"
+      },
+      "thumbnail_uri": "shipicon/aerfuleiduo_2.png"
     }
   ],
   "name_i18n": {

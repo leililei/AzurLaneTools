@@ -5,16 +5,28 @@
   "id": "shensu",
   "links": [
     {
+      "id": "shensu@shensu",
       "category": "skin",
-      "id": "shensu@shensu"
+      "name_i18n": {
+        "zh-CN": "神速 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shensu.png"
     },
     {
+      "id": "shensu@shensu_2",
       "category": "skin",
-      "id": "shensu@shensu_2"
+      "name_i18n": {
+        "zh-CN": "神速 · 悠哉游戏时光"
+      },
+      "thumbnail_uri": "shipicon/shensu_2.png"
     },
     {
+      "id": "shensu@shensu_4",
       "category": "skin",
-      "id": "shensu@shensu_4"
+      "name_i18n": {
+        "zh-CN": "神速 · 夜班护士诊疗中"
+      },
+      "thumbnail_uri": "shipicon/shensu_4.png"
     }
   ],
   "name_i18n": {

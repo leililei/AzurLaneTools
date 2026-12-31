@@ -5,44 +5,84 @@
   "id": "aierdeliqi",
   "links": [
     {
+      "id": "aierdeliqi@aierdeliqi",
       "category": "skin",
-      "id": "aierdeliqi@aierdeliqi"
+      "name_i18n": {
+        "zh-CN": "埃尔德里奇 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aierdeliqi.png"
     },
     {
+      "id": "aierdeliqi@aierdeliqi_2",
       "category": "skin",
-      "id": "aierdeliqi@aierdeliqi_2"
+      "name_i18n": {
+        "zh-CN": "埃尔德里奇 · 圣夜的拥抱"
+      },
+      "thumbnail_uri": "shipicon/aierdeliqi_2.png"
     },
     {
+      "id": "aierdeliqi@aierdeliqi_3",
       "category": "skin",
-      "id": "aierdeliqi@aierdeliqi_3"
+      "name_i18n": {
+        "zh-CN": "埃尔德里奇 · 空教室的不可思议"
+      },
+      "thumbnail_uri": "shipicon/aierdeliqi_3.png"
     },
     {
+      "id": "aierdeliqi@aierdeliqi_4",
       "category": "skin",
-      "id": "aierdeliqi@aierdeliqi_4"
+      "name_i18n": {
+        "zh-CN": "埃尔德里奇 · 正月的牵手"
+      },
+      "thumbnail_uri": "shipicon/aierdeliqi_4.png"
     },
     {
+      "id": "aierdeliqi@aierdeliqi_5",
       "category": "skin",
-      "id": "aierdeliqi@aierdeliqi_5"
+      "name_i18n": {
+        "zh-CN": "埃尔德里奇 · 喵喵偶像团？"
+      },
+      "thumbnail_uri": "shipicon/aierdeliqi_5.png"
     },
     {
+      "id": "aierdeliqi@aierdeliqi_7",
       "category": "skin",
-      "id": "aierdeliqi@aierdeliqi_7"
+      "name_i18n": {
+        "zh-CN": "埃尔德里奇 · 太空中秋节"
+      },
+      "thumbnail_uri": "shipicon/aierdeliqi_7.png"
     },
     {
+      "id": "aierdeliqi@aierdeliqi_8",
       "category": "skin",
-      "id": "aierdeliqi@aierdeliqi_8"
+      "name_i18n": {
+        "zh-CN": "埃尔德里奇 · 美好的放学时刻"
+      },
+      "thumbnail_uri": "shipicon/aierdeliqi_8.png"
     },
     {
+      "id": "aierdeliqi@aierdeliqi_9",
       "category": "skin",
-      "id": "aierdeliqi@aierdeliqi_9"
+      "name_i18n": {
+        "zh-CN": "埃尔德里奇 · 金月桂香"
+      },
+      "thumbnail_uri": "shipicon/aierdeliqi_9.png"
     },
     {
+      "id": "aierdeliqi@aierdeliqi_h",
       "category": "skin",
-      "id": "aierdeliqi@aierdeliqi_g"
+      "name_i18n": {
+        "zh-CN": "埃尔德里奇 · 相约于林荫暖阳"
+      },
+      "thumbnail_uri": "shipicon/aierdeliqi_h.png"
     },
     {
+      "id": "aierdeliqi@aierdeliqi_g",
       "category": "skin",
-      "id": "aierdeliqi@aierdeliqi_h"
+      "name_i18n": {
+        "zh-CN": "埃尔德里奇 · 埃尔德里奇.改"
+      },
+      "thumbnail_uri": "shipicon/aierdeliqi_g.png"
     }
   ],
   "name_i18n": {

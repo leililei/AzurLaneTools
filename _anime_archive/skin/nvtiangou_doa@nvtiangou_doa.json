@@ -5,8 +5,12 @@
   "id": "nvtiangou_doa@nvtiangou_doa",
   "links": [
     {
+      "id": "nvtiangou_doa",
       "category": "ship",
-      "id": "nvtiangou_doa"
+      "name_i18n": {
+        "zh-CN": "女天狗"
+      },
+      "thumbnail_uri": "shipicon/nvtiangou_doa.png"
     }
   ],
   "name_i18n": {

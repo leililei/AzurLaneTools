@@ -5,12 +5,20 @@
   "id": "shuiwulai",
   "links": [
     {
+      "id": "shuiwulai@shuiwulai",
       "category": "skin",
-      "id": "shuiwulai@shuiwulai"
+      "name_i18n": {
+        "zh-CN": "水无濑 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shuiwulai.png"
     },
     {
+      "id": "shuiwulai@shuiwulai_2",
       "category": "skin",
-      "id": "shuiwulai@shuiwulai_2"
+      "name_i18n": {
+        "zh-CN": "水无濑 · 巫女的冥想修行"
+      },
+      "thumbnail_uri": "shipicon/shuiwulai_2.png"
     }
   ],
   "name_i18n": {

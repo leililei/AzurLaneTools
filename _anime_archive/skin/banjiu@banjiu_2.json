@@ -5,8 +5,12 @@
   "id": "banjiu@banjiu_2",
   "links": [
     {
+      "id": "banjiu",
       "category": "ship",
-      "id": "banjiu"
+      "name_i18n": {
+        "zh-CN": "斑鸠"
+      },
+      "thumbnail_uri": "shipicon/banjiu.png"
     }
   ],
   "name_i18n": {

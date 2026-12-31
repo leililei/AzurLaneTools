@@ -5,12 +5,20 @@
   "id": "vtuber_aqua",
   "links": [
     {
+      "id": "vtuber_aqua@vtuber_aqua",
       "category": "skin",
-      "id": "vtuber_aqua@vtuber_aqua"
+      "name_i18n": {
+        "zh-CN": "湊阿库娅 · 默认"
+      },
+      "thumbnail_uri": "shipicon/vtuber_aqua.png"
     },
     {
+      "id": "vtuber_aqua@vtuber_aqua_2",
       "category": "skin",
-      "id": "vtuber_aqua@vtuber_aqua_2"
+      "name_i18n": {
+        "zh-CN": "湊阿库娅 · 海之女仆"
+      },
+      "thumbnail_uri": "shipicon/vtuber_aqua_2.png"
     }
   ],
   "name_i18n": {

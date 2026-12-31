@@ -5,16 +5,28 @@
   "id": "zubing",
   "links": [
     {
+      "id": "zubing@zubing",
       "category": "skin",
-      "id": "zubing@zubing"
+      "name_i18n": {
+        "zh-CN": "足柄 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zubing.png"
     },
     {
+      "id": "zubing@zubing_2",
       "category": "skin",
-      "id": "zubing@zubing_2"
+      "name_i18n": {
+        "zh-CN": "足柄 · 幕间小憩"
+      },
+      "thumbnail_uri": "shipicon/zubing_2.png"
     },
     {
+      "id": "zubing@zubing_3",
       "category": "skin",
-      "id": "zubing@zubing_3"
+      "name_i18n": {
+        "zh-CN": "足柄 · 缤纷之夏"
+      },
+      "thumbnail_uri": "shipicon/zubing_3.png"
     }
   ],
   "name_i18n": {

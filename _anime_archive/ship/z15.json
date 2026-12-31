@@ -5,12 +5,20 @@
   "id": "z15",
   "links": [
     {
+      "id": "z15@z15",
       "category": "skin",
-      "id": "z15@z15"
+      "name_i18n": {
+        "zh-CN": "Z15 · 默认"
+      },
+      "thumbnail_uri": "shipicon/z15.png"
     },
     {
+      "id": "z15@z15_2",
       "category": "skin",
-      "id": "z15@z15_2"
+      "name_i18n": {
+        "zh-CN": "Z15 · 水上的心跳“意外”"
+      },
+      "thumbnail_uri": "shipicon/z15_2.png"
     }
   ],
   "name_i18n": {

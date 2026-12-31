@@ -5,8 +5,12 @@
   "id": "kelifulan_younv@kelifulan_younv",
   "links": [
     {
+      "id": "kelifulan_younv",
       "category": "ship",
-      "id": "kelifulan_younv"
+      "name_i18n": {
+        "zh-CN": "小克利夫兰"
+      },
+      "thumbnail_uri": "shipicon/kelifulan_younv.png"
     }
   ],
   "name_i18n": {

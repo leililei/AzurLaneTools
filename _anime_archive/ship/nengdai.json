@@ -5,44 +5,84 @@
   "id": "nengdai",
   "links": [
     {
+      "id": "nengdai@nengdai",
       "category": "skin",
-      "id": "nengdai@nengdai"
+      "name_i18n": {
+        "zh-CN": "能代 · 默认"
+      },
+      "thumbnail_uri": "shipicon/nengdai.png"
     },
     {
+      "id": "nengdai@nengdai_2",
       "category": "skin",
-      "id": "nengdai@nengdai_2"
+      "name_i18n": {
+        "zh-CN": "能代 · 祭典的秘境?"
+      },
+      "thumbnail_uri": "shipicon/nengdai_2.png"
     },
     {
+      "id": "nengdai@nengdai_4",
       "category": "skin",
-      "id": "nengdai@nengdai_3"
+      "name_i18n": {
+        "zh-CN": "能代 · 夜响的绝园"
+      },
+      "thumbnail_uri": "shipicon/nengdai_4.png"
     },
     {
+      "id": "nengdai@nengdai_6",
       "category": "skin",
-      "id": "nengdai@nengdai_4"
+      "name_i18n": {
+        "zh-CN": "能代 · 冬雪沁香"
+      },
+      "thumbnail_uri": "shipicon/nengdai_6.png"
     },
     {
+      "id": "nengdai@nengdai_5",
       "category": "skin",
-      "id": "nengdai@nengdai_5"
+      "name_i18n": {
+        "zh-CN": "能代 · 宁静的六叠间"
+      },
+      "thumbnail_uri": "shipicon/nengdai_5.png"
     },
     {
+      "id": "nengdai@nengdai_7",
       "category": "skin",
-      "id": "nengdai@nengdai_6"
+      "name_i18n": {
+        "zh-CN": "能代 · 需要少冰吗？"
+      },
+      "thumbnail_uri": "shipicon/nengdai_7.png"
     },
     {
+      "id": "nengdai@nengdai_3",
       "category": "skin",
-      "id": "nengdai@nengdai_7"
+      "name_i18n": {
+        "zh-CN": "能代 · 阳光·沙滩·假日"
+      },
+      "thumbnail_uri": "shipicon/nengdai_3.png"
     },
     {
+      "id": "nengdai@nengdai_8",
       "category": "skin",
-      "id": "nengdai@nengdai_8"
+      "name_i18n": {
+        "zh-CN": "能代 · 香奢之约"
+      },
+      "thumbnail_uri": "shipicon/nengdai_8.png"
     },
     {
+      "id": "nengdai@nengdai_h",
       "category": "skin",
-      "id": "nengdai@nengdai_9"
+      "name_i18n": {
+        "zh-CN": "能代 · 恋结奇谭"
+      },
+      "thumbnail_uri": "shipicon/nengdai_h.png"
     },
     {
+      "id": "nengdai@nengdai_9",
       "category": "skin",
-      "id": "nengdai@nengdai_h"
+      "name_i18n": {
+        "zh-CN": "能代 · 月夜花泉"
+      },
+      "thumbnail_uri": "shipicon/nengdai_9.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "luyisiweier",
   "links": [
     {
+      "id": "luyisiweier@luyisiweier",
       "category": "skin",
-      "id": "luyisiweier@luyisiweier"
+      "name_i18n": {
+        "zh-CN": "路易斯维尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/luyisiweier.png"
     },
     {
+      "id": "luyisiweier@luyisiweier_2",
       "category": "skin",
-      "id": "luyisiweier@luyisiweier_2"
+      "name_i18n": {
+        "zh-CN": "路易斯维尔 · 梦幻推荐"
+      },
+      "thumbnail_uri": "shipicon/luyisiweier_2.png"
     }
   ],
   "name_i18n": {

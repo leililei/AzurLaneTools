@@ -5,8 +5,12 @@
   "id": "mingsike@mingsike_2",
   "links": [
     {
+      "id": "mingsike",
       "category": "ship",
-      "id": "mingsike"
+      "name_i18n": {
+        "zh-CN": "明斯克"
+      },
+      "thumbnail_uri": "shipicon/mingsike.png"
     }
   ],
   "name_i18n": {

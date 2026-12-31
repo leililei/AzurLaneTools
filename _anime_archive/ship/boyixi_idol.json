@@ -5,8 +5,12 @@
   "id": "boyixi_idol",
   "links": [
     {
+      "id": "boyixi_idol@boyixi_idol",
       "category": "skin",
-      "id": "boyixi_idol@boyixi_idol"
+      "name_i18n": {
+        "zh-CN": "博伊西(μ兵装) · 默认"
+      },
+      "thumbnail_uri": "shipicon/boyixi_idol.png"
     }
   ],
   "name_i18n": {

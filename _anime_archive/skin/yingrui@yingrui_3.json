@@ -5,8 +5,12 @@
   "id": "yingrui@yingrui_3",
   "links": [
     {
+      "id": "yingrui",
       "category": "ship",
-      "id": "yingrui"
+      "name_i18n": {
+        "zh-CN": "应瑞"
+      },
+      "thumbnail_uri": "shipicon/yingrui.png"
     }
   ],
   "name_i18n": {

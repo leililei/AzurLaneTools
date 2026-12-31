@@ -5,12 +5,20 @@
   "id": "yongqi",
   "links": [
     {
+      "id": "yongqi@yongqi",
       "category": "skin",
-      "id": "yongqi@yongqi"
+      "name_i18n": {
+        "zh-CN": "勇气 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yongqi.png"
     },
     {
+      "id": "yongqi@yongqi_2",
       "category": "skin",
-      "id": "yongqi@yongqi_2"
+      "name_i18n": {
+        "zh-CN": "勇气 · 急送的心意"
+      },
+      "thumbnail_uri": "shipicon/yongqi_2.png"
     }
   ],
   "name_i18n": {

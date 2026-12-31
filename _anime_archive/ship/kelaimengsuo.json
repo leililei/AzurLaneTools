@@ -5,12 +5,20 @@
   "id": "kelaimengsuo",
   "links": [
     {
+      "id": "kelaimengsuo@kelaimengsuo",
       "category": "skin",
-      "id": "kelaimengsuo@kelaimengsuo"
+      "name_i18n": {
+        "zh-CN": "克莱蒙梭 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kelaimengsuo.png"
     },
     {
+      "id": "kelaimengsuo@kelaimengsuo_2",
       "category": "skin",
-      "id": "kelaimengsuo@kelaimengsuo_2"
+      "name_i18n": {
+        "zh-CN": "克莱蒙梭 · 金日煦风"
+      },
+      "thumbnail_uri": "shipicon/kelaimengsuo_2.png"
     }
   ],
   "name_i18n": {

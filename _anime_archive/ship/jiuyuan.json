@@ -5,12 +5,20 @@
   "id": "jiuyuan",
   "links": [
     {
+      "id": "jiuyuan@jiuyuan",
       "category": "skin",
-      "id": "jiuyuan@jiuyuan"
+      "name_i18n": {
+        "zh-CN": "久远 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jiuyuan.png"
     },
     {
+      "id": "jiuyuan@jiuyuan_2",
       "category": "skin",
-      "id": "jiuyuan@jiuyuan_2"
+      "name_i18n": {
+        "zh-CN": "久远 · 久远(传颂之物)"
+      },
+      "thumbnail_uri": "shipicon/jiuyuan_2.png"
     }
   ],
   "name_i18n": {

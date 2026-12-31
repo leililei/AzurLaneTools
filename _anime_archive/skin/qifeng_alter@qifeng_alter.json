@@ -5,8 +5,12 @@
   "id": "qifeng_alter@qifeng_alter",
   "links": [
     {
+      "id": "qifeng_alter",
       "category": "ship",
-      "id": "qifeng_alter"
+      "name_i18n": {
+        "zh-CN": "旗风·META"
+      },
+      "thumbnail_uri": "shipicon/qifeng_alter.png"
     }
   ],
   "name_i18n": {

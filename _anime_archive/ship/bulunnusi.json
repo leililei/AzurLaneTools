@@ -5,16 +5,28 @@
   "id": "bulunnusi",
   "links": [
     {
+      "id": "bulunnusi@bulunnusi",
       "category": "skin",
-      "id": "bulunnusi@bulunnusi"
+      "name_i18n": {
+        "zh-CN": "布伦努斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bulunnusi.png"
     },
     {
+      "id": "bulunnusi@bulunnusi_2",
       "category": "skin",
-      "id": "bulunnusi@bulunnusi_2"
+      "name_i18n": {
+        "zh-CN": "布伦努斯 · 夜幕下的演奏者"
+      },
+      "thumbnail_uri": "shipicon/bulunnusi_2.png"
     },
     {
+      "id": "bulunnusi@bulunnusi_3",
       "category": "skin",
-      "id": "bulunnusi@bulunnusi_3"
+      "name_i18n": {
+        "zh-CN": "布伦努斯 · 演奏者的夜想曲"
+      },
+      "thumbnail_uri": "shipicon/bulunnusi_3.png"
     }
   ],
   "name_i18n": {

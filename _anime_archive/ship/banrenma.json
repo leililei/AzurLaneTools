@@ -5,16 +5,28 @@
   "id": "banrenma",
   "links": [
     {
+      "id": "banrenma@banrenma",
       "category": "skin",
-      "id": "banrenma@banrenma"
+      "name_i18n": {
+        "zh-CN": "半人马 · 默认"
+      },
+      "thumbnail_uri": "shipicon/banrenma.png"
     },
     {
+      "id": "banrenma@banrenma_2",
       "category": "skin",
-      "id": "banrenma@banrenma_2"
+      "name_i18n": {
+        "zh-CN": "半人马 · 沙滨的水之精灵"
+      },
+      "thumbnail_uri": "shipicon/banrenma_2.png"
     },
     {
+      "id": "banrenma@banrenma_3",
       "category": "skin",
-      "id": "banrenma@banrenma_3"
+      "name_i18n": {
+        "zh-CN": "半人马 · 清冽的春风"
+      },
+      "thumbnail_uri": "shipicon/banrenma_3.png"
     }
   ],
   "name_i18n": {

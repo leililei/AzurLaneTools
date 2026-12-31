@@ -5,20 +5,36 @@
   "id": "aijier",
   "links": [
     {
+      "id": "aijier@aijier",
       "category": "skin",
-      "id": "aijier@aijier"
+      "name_i18n": {
+        "zh-CN": "埃吉尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aijier.png"
     },
     {
+      "id": "aijier@aijier_2",
       "category": "skin",
-      "id": "aijier@aijier_2"
+      "name_i18n": {
+        "zh-CN": "埃吉尔 · 港区的龙女仆"
+      },
+      "thumbnail_uri": "shipicon/aijier_2.png"
     },
     {
+      "id": "aijier@aijier_3",
       "category": "skin",
-      "id": "aijier@aijier_3"
+      "name_i18n": {
+        "zh-CN": "埃吉尔 · 金龙腾祥云"
+      },
+      "thumbnail_uri": "shipicon/aijier_3.png"
     },
     {
+      "id": "aijier@aijier_4",
       "category": "skin",
-      "id": "aijier@aijier_4"
+      "name_i18n": {
+        "zh-CN": "埃吉尔 · 私密闲暇时"
+      },
+      "thumbnail_uri": "shipicon/aijier_4.png"
     }
   ],
   "name_i18n": {

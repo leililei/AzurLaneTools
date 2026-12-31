@@ -5,24 +5,44 @@
   "id": "sipeibojue",
   "links": [
     {
+      "id": "sipeibojue@sipeibojue",
       "category": "skin",
-      "id": "sipeibojue@sipeibojue"
+      "name_i18n": {
+        "zh-CN": "斯佩伯爵海军上将 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sipeibojue.png"
     },
     {
+      "id": "sipeibojue@sipeibojue_2",
       "category": "skin",
-      "id": "sipeibojue@sipeibojue_2"
+      "name_i18n": {
+        "zh-CN": "斯佩伯爵海军上将 · 少女的星期日"
+      },
+      "thumbnail_uri": "shipicon/sipeibojue_2.png"
     },
     {
+      "id": "sipeibojue@sipeibojue_3",
       "category": "skin",
-      "id": "sipeibojue@sipeibojue_3"
+      "name_i18n": {
+        "zh-CN": "斯佩伯爵海军上将 · 平和的每一天"
+      },
+      "thumbnail_uri": "shipicon/sipeibojue_3.png"
     },
     {
+      "id": "sipeibojue@sipeibojue_4",
       "category": "skin",
-      "id": "sipeibojue@sipeibojue_4"
+      "name_i18n": {
+        "zh-CN": "斯佩伯爵海军上将 · 未知的晚会"
+      },
+      "thumbnail_uri": "shipicon/sipeibojue_4.png"
     },
     {
+      "id": "sipeibojue@sipeibojue_5",
       "category": "skin",
-      "id": "sipeibojue@sipeibojue_5"
+      "name_i18n": {
+        "zh-CN": "斯佩伯爵海军上将 · 铁血♥最可爱"
+      },
+      "thumbnail_uri": "shipicon/sipeibojue_5.png"
     }
   ],
   "name_i18n": {

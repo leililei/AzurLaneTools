@@ -5,12 +5,20 @@
   "id": "linglai",
   "links": [
     {
+      "id": "linglai@linglai",
       "category": "skin",
-      "id": "linglai@linglai"
+      "name_i18n": {
+        "zh-CN": "绫濑 · 默认"
+      },
+      "thumbnail_uri": "shipicon/linglai.png"
     },
     {
+      "id": "linglai@linglai_2",
       "category": "skin",
-      "id": "linglai@linglai_2"
+      "name_i18n": {
+        "zh-CN": "绫濑 · 兔子小姐的更衣时间"
+      },
+      "thumbnail_uri": "shipicon/linglai_2.png"
     }
   ],
   "name_i18n": {

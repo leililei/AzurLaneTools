@@ -5,8 +5,12 @@
   "id": "huangjiafangzhou@huangjiafangzhou_5",
   "links": [
     {
+      "id": "huangjiafangzhou",
       "category": "ship",
-      "id": "huangjiafangzhou"
+      "name_i18n": {
+        "zh-CN": "皇家方舟"
+      },
+      "thumbnail_uri": "shipicon/huangjiafangzhou.png"
     }
   ],
   "name_i18n": {

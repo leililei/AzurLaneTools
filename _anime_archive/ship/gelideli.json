@@ -5,12 +5,20 @@
   "id": "gelideli",
   "links": [
     {
+      "id": "gelideli@gelideli",
       "category": "skin",
-      "id": "gelideli@gelideli"
+      "name_i18n": {
+        "zh-CN": "格里德利 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gelideli.png"
     },
     {
+      "id": "gelideli@gelideli_2",
       "category": "skin",
-      "id": "gelideli@gelideli_2"
+      "name_i18n": {
+        "zh-CN": "格里德利 · 圣诞摄影会！"
+      },
+      "thumbnail_uri": "shipicon/gelideli_2.png"
     }
   ],
   "name_i18n": {

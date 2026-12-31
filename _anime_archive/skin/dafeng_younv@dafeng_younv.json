@@ -5,8 +5,12 @@
   "id": "dafeng_younv@dafeng_younv",
   "links": [
     {
+      "id": "dafeng_younv",
       "category": "ship",
-      "id": "dafeng_younv"
+      "name_i18n": {
+        "zh-CN": "小大凤"
+      },
+      "thumbnail_uri": "shipicon/dafeng_younv.png"
     }
   ],
   "name_i18n": {

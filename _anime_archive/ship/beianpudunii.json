@@ -5,16 +5,28 @@
   "id": "beianpudunii",
   "links": [
     {
+      "id": "beianpudunii@beianpudunii",
       "category": "skin",
-      "id": "beianpudunii@beianpudunii"
+      "name_i18n": {
+        "zh-CN": "北安普敦II · 默认"
+      },
+      "thumbnail_uri": "shipicon/beianpudunii.png"
     },
     {
+      "id": "beianpudunii@beianpudunii_2",
       "category": "skin",
-      "id": "beianpudunii@beianpudunii_2"
+      "name_i18n": {
+        "zh-CN": "北安普敦II · 竞泳之星"
+      },
+      "thumbnail_uri": "shipicon/beianpudunii_2.png"
     },
     {
+      "id": "beianpudunii@beianpudunii_3",
       "category": "skin",
-      "id": "beianpudunii@beianpudunii_3"
+      "name_i18n": {
+        "zh-CN": "北安普敦II · 闲云野鹤"
+      },
+      "thumbnail_uri": "shipicon/beianpudunii_3.png"
     }
   ],
   "name_i18n": {

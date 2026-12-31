@@ -5,8 +5,12 @@
   "id": "yatelanda@yatelanda",
   "links": [
     {
+      "id": "yatelanda",
       "category": "ship",
-      "id": "yatelanda"
+      "name_i18n": {
+        "zh-CN": "亚特兰大"
+      },
+      "thumbnail_uri": "shipicon/yatelanda.png"
     }
   ],
   "name_i18n": {

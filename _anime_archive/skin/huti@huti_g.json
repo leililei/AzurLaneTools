@@ -5,8 +5,12 @@
   "id": "huti@huti_g",
   "links": [
     {
+      "id": "huti",
       "category": "ship",
-      "id": "huti"
+      "name_i18n": {
+        "zh-CN": "狐提"
+      },
+      "thumbnail_uri": "shipicon/huti.png"
     }
   ],
   "name_i18n": {

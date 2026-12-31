@@ -5,8 +5,12 @@
   "id": "yili",
   "links": [
     {
+      "id": "yili@yili",
       "category": "skin",
-      "id": "yili@yili"
+      "name_i18n": {
+        "zh-CN": "衣笠 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yili.png"
     }
   ],
   "name_i18n": {

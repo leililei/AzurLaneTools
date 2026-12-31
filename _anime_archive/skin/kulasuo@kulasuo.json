@@ -5,8 +5,12 @@
   "id": "kulasuo@kulasuo",
   "links": [
     {
+      "id": "kulasuo",
       "category": "ship",
-      "id": "kulasuo"
+      "name_i18n": {
+        "zh-CN": "库拉索"
+      },
+      "thumbnail_uri": "shipicon/kulasuo.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "congmang@congmang",
   "links": [
     {
+      "id": "congmang",
       "category": "ship",
-      "id": "congmang"
+      "name_i18n": {
+        "zh-CN": "匆忙"
+      },
+      "thumbnail_uri": "shipicon/congmang.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "zuozhiya@zuozhiya_2",
   "links": [
     {
+      "id": "zuozhiya",
       "category": "ship",
-      "id": "zuozhiya"
+      "name_i18n": {
+        "zh-CN": "佐治亚"
+      },
+      "thumbnail_uri": "shipicon/zuozhiya.png"
     }
   ],
   "name_i18n": {

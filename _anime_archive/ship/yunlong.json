@@ -5,16 +5,28 @@
   "id": "yunlong",
   "links": [
     {
+      "id": "yunlong@yunlong",
       "category": "skin",
-      "id": "yunlong@yunlong"
+      "name_i18n": {
+        "zh-CN": "云龙 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yunlong.png"
     },
     {
+      "id": "yunlong@yunlong_2",
       "category": "skin",
-      "id": "yunlong@yunlong_2"
+      "name_i18n": {
+        "zh-CN": "云龙 · 溶于重重夜色"
+      },
+      "thumbnail_uri": "shipicon/yunlong_2.png"
     },
     {
+      "id": "yunlong@yunlong_3",
       "category": "skin",
-      "id": "yunlong@yunlong_3"
+      "name_i18n": {
+        "zh-CN": "云龙 · 溶于重重夜色"
+      },
+      "thumbnail_uri": "shipicon/yunlong_3.png"
     }
   ],
   "name_i18n": {

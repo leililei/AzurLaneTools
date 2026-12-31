@@ -5,8 +5,12 @@
   "id": "dengken@dengken",
   "links": [
     {
+      "id": "dengken",
       "category": "ship",
-      "id": "dengken"
+      "name_i18n": {
+        "zh-CN": "邓肯"
+      },
+      "thumbnail_uri": "shipicon/dengken.png"
     }
   ],
   "name_i18n": {

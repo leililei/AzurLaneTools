@@ -5,16 +5,28 @@
   "id": "yangyan",
   "links": [
     {
+      "id": "yangyan@yangyan",
       "category": "skin",
-      "id": "yangyan@yangyan"
+      "name_i18n": {
+        "zh-CN": "阳炎 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yangyan.png"
     },
     {
+      "id": "yangyan@yangyan_2",
       "category": "skin",
-      "id": "yangyan@yangyan_2"
+      "name_i18n": {
+        "zh-CN": "阳炎 · 南瓜与万圣夜"
+      },
+      "thumbnail_uri": "shipicon/yangyan_2.png"
     },
     {
+      "id": "yangyan@yangyan_g",
       "category": "skin",
-      "id": "yangyan@yangyan_g"
+      "name_i18n": {
+        "zh-CN": "阳炎 · 阳炎.改"
+      },
+      "thumbnail_uri": "shipicon/yangyan_g.png"
     }
   ],
   "name_i18n": {

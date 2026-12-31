@@ -5,8 +5,12 @@
   "id": "vtuber_ayame@vtuber_ayame_2",
   "links": [
     {
+      "id": "vtuber_ayame",
       "category": "ship",
-      "id": "vtuber_ayame"
+      "name_i18n": {
+        "zh-CN": "百鬼绫目"
+      },
+      "thumbnail_uri": "shipicon/vtuber_ayame.png"
     }
   ],
   "name_i18n": {

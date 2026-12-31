@@ -5,12 +5,20 @@
   "id": "kasabulanka",
   "links": [
     {
+      "id": "kasabulanka@kasabulanka",
       "category": "skin",
-      "id": "kasabulanka@kasabulanka"
+      "name_i18n": {
+        "zh-CN": "卡萨布兰卡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kasabulanka.png"
     },
     {
+      "id": "kasabulanka@kasabulanka_2",
       "category": "skin",
-      "id": "kasabulanka@kasabulanka_2"
+      "name_i18n": {
+        "zh-CN": "卡萨布兰卡 · 啦啦队的休息时间"
+      },
+      "thumbnail_uri": "shipicon/kasabulanka_2.png"
     }
   ],
   "name_i18n": {

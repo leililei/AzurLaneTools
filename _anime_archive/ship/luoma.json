@@ -5,16 +5,28 @@
   "id": "luoma",
   "links": [
     {
+      "id": "luoma@luoma",
       "category": "skin",
-      "id": "luoma@luoma"
+      "name_i18n": {
+        "zh-CN": "罗马 · 默认"
+      },
+      "thumbnail_uri": "shipicon/luoma.png"
     },
     {
+      "id": "luoma@luoma_2",
       "category": "skin",
-      "id": "luoma@luoma_2"
+      "name_i18n": {
+        "zh-CN": "罗马 · 午夜的白天鹅"
+      },
+      "thumbnail_uri": "shipicon/luoma_2.png"
     },
     {
+      "id": "luoma@luoma_4",
       "category": "skin",
-      "id": "luoma@luoma_4"
+      "name_i18n": {
+        "zh-CN": "罗马 · 罗马的假日"
+      },
+      "thumbnail_uri": "shipicon/luoma_4.png"
     }
   ],
   "name_i18n": {

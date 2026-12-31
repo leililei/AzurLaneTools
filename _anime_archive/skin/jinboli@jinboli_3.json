@@ -5,8 +5,12 @@
   "id": "jinboli@jinboli_3",
   "links": [
     {
+      "id": "jinboli",
       "category": "ship",
-      "id": "jinboli"
+      "name_i18n": {
+        "zh-CN": "金伯利"
+      },
+      "thumbnail_uri": "shipicon/jinboli.png"
     }
   ],
   "name_i18n": {

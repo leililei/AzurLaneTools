@@ -5,12 +5,20 @@
   "id": "jumeihuali",
   "links": [
     {
+      "id": "jumeihuali@jumeihuali",
       "category": "skin",
-      "id": "jumeihuali@jumeihuali"
+      "name_i18n": {
+        "zh-CN": "美莉艾拉 天使空降队/美花莉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jumeihuali.png"
     },
     {
+      "id": "jumeihuali@jumeihuali_2",
       "category": "skin",
-      "id": "jumeihuali@jumeihuali_2"
+      "name_i18n": {
+        "zh-CN": "美莉艾拉 天使空降队/美花莉 · 献给幸运的你"
+      },
+      "thumbnail_uri": "shipicon/jumeihuali_2.png"
     }
   ],
   "name_i18n": {

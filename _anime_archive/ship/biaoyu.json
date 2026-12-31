@@ -5,16 +5,28 @@
   "id": "biaoyu",
   "links": [
     {
+      "id": "biaoyu@biaoyu",
       "category": "skin",
-      "id": "biaoyu@biaoyu"
+      "name_i18n": {
+        "zh-CN": "杓鹬 · 默认"
+      },
+      "thumbnail_uri": "shipicon/biaoyu.png"
     },
     {
+      "id": "biaoyu@biaoyu_2",
       "category": "skin",
-      "id": "biaoyu@biaoyu_2"
+      "name_i18n": {
+        "zh-CN": "杓鹬 · 东煌之韵"
+      },
+      "thumbnail_uri": "shipicon/biaoyu_2.png"
     },
     {
+      "id": "biaoyu@biaoyu_g",
       "category": "skin",
-      "id": "biaoyu@biaoyu_g"
+      "name_i18n": {
+        "zh-CN": "杓鹬 · 杓鹬.改"
+      },
+      "thumbnail_uri": "shipicon/biaoyu_g.png"
     }
   ],
   "name_i18n": {

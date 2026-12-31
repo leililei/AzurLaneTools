@@ -5,16 +5,28 @@
   "id": "bulisituoer",
   "links": [
     {
+      "id": "bulisituoer@bulisituoer",
       "category": "skin",
-      "id": "bulisituoer@bulisituoer"
+      "name_i18n": {
+        "zh-CN": "布里斯托尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bulisituoer.png"
     },
     {
+      "id": "bulisituoer@bulisituoer_2",
       "category": "skin",
-      "id": "bulisituoer@bulisituoer_2"
+      "name_i18n": {
+        "zh-CN": "布里斯托尔 · 东煌志怪谈"
+      },
+      "thumbnail_uri": "shipicon/bulisituoer_2.png"
     },
     {
+      "id": "bulisituoer@bulisituoer_3",
       "category": "skin",
-      "id": "bulisituoer@bulisituoer_3"
+      "name_i18n": {
+        "zh-CN": "布里斯托尔 · “头”号调查员"
+      },
+      "thumbnail_uri": "shipicon/bulisituoer_3.png"
     }
   ],
   "name_i18n": {

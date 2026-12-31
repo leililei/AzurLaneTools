@@ -5,8 +5,12 @@
   "id": "mengya@mengya",
   "links": [
     {
+      "id": "mengya",
       "category": "ship",
-      "id": "mengya"
+      "name_i18n": {
+        "zh-CN": "南梦芽"
+      },
+      "thumbnail_uri": "shipicon/mengya.png"
     }
   ],
   "name_i18n": {

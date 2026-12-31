@@ -5,8 +5,12 @@
   "id": "xia_alter@xia_alter",
   "links": [
     {
+      "id": "xia_alter",
       "category": "ship",
-      "id": "xia_alter"
+      "name_i18n": {
+        "zh-CN": "霞·META"
+      },
+      "thumbnail_uri": "shipicon/xia_alter.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "aijiangcv@aijiangcv",
   "links": [
     {
+      "id": "aijiangcv",
       "category": "ship",
-      "id": "aijiangcv"
+      "name_i18n": {
+        "zh-CN": "绊爱·Anniversary"
+      },
+      "thumbnail_uri": "shipicon/aijiangcv.png"
     }
   ],
   "name_i18n": {

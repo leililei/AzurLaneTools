@@ -5,28 +5,52 @@
   "id": "weiyan",
   "links": [
     {
+      "id": "weiyan@weiyan",
       "category": "skin",
-      "id": "weiyan@weiyan"
+      "name_i18n": {
+        "zh-CN": "威严 · 默认"
+      },
+      "thumbnail_uri": "shipicon/weiyan.png"
     },
     {
+      "id": "weiyan@weiyan_2",
       "category": "skin",
-      "id": "weiyan@weiyan_2"
+      "name_i18n": {
+        "zh-CN": "威严 · 囚牢里的危险兔"
+      },
+      "thumbnail_uri": "shipicon/weiyan_2.png"
     },
     {
+      "id": "weiyan@weiyan_3",
       "category": "skin",
-      "id": "weiyan@weiyan_3"
+      "name_i18n": {
+        "zh-CN": "威严 · 武器改造计划？"
+      },
+      "thumbnail_uri": "shipicon/weiyan_3.png"
     },
     {
+      "id": "weiyan@weiyan_4",
       "category": "skin",
-      "id": "weiyan@weiyan_4"
+      "name_i18n": {
+        "zh-CN": "威严 · 突袭！暗黑基地！"
+      },
+      "thumbnail_uri": "shipicon/weiyan_4.png"
     },
     {
+      "id": "weiyan@weiyan_5",
       "category": "skin",
-      "id": "weiyan@weiyan_5"
+      "name_i18n": {
+        "zh-CN": "威严 · 别样的品茶时光"
+      },
+      "thumbnail_uri": "shipicon/weiyan_5.png"
     },
     {
+      "id": "weiyan@weiyan_6",
       "category": "skin",
-      "id": "weiyan@weiyan_6"
+      "name_i18n": {
+        "zh-CN": "威严 · 野兔和蒸汽房"
+      },
+      "thumbnail_uri": "shipicon/weiyan_6.png"
     }
   ],
   "name_i18n": {

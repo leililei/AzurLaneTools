@@ -5,8 +5,12 @@
   "id": "qiannai_doa@qiannai_2_doa",
   "links": [
     {
+      "id": "qiannai_doa",
       "category": "ship",
-      "id": "qiannai_doa"
+      "name_i18n": {
+        "zh-CN": "千乃"
+      },
+      "thumbnail_uri": "shipicon/qiannai_doa.png"
     }
   ],
   "name_i18n": {

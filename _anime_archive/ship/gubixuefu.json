@@ -5,16 +5,28 @@
   "id": "gubixuefu",
   "links": [
     {
+      "id": "gubixuefu@gubixuefu",
       "category": "skin",
-      "id": "gubixuefu@gubixuefu"
+      "name_i18n": {
+        "zh-CN": "古比雪夫 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gubixuefu.png"
     },
     {
+      "id": "gubixuefu@gubixuefu_2",
       "category": "skin",
-      "id": "gubixuefu@gubixuefu_2"
+      "name_i18n": {
+        "zh-CN": "古比雪夫 · 银弦的向导兵"
+      },
+      "thumbnail_uri": "shipicon/gubixuefu_2.png"
     },
     {
+      "id": "gubixuefu@gubixuefu_3",
       "category": "skin",
-      "id": "gubixuefu@gubixuefu_3"
+      "name_i18n": {
+        "zh-CN": "古比雪夫 · 雨夜的蓝色心情"
+      },
+      "thumbnail_uri": "shipicon/gubixuefu_3.png"
     }
   ],
   "name_i18n": {

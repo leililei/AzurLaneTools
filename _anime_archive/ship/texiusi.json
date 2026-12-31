@@ -5,12 +5,20 @@
   "id": "texiusi",
   "links": [
     {
+      "id": "texiusi@texiusi",
       "category": "skin",
-      "id": "texiusi@texiusi"
+      "name_i18n": {
+        "zh-CN": "忒修斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/texiusi.png"
     },
     {
+      "id": "texiusi@texiusi_2",
       "category": "skin",
-      "id": "texiusi@texiusi_2"
+      "name_i18n": {
+        "zh-CN": "忒修斯 · 白羽报春"
+      },
+      "thumbnail_uri": "shipicon/texiusi_2.png"
     }
   ],
   "name_i18n": {

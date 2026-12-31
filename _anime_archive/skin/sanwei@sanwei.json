@@ -5,8 +5,12 @@
   "id": "sanwei@sanwei",
   "links": [
     {
+      "id": "sanwei",
       "category": "ship",
-      "id": "sanwei"
+      "name_i18n": {
+        "zh-CN": "三隈"
+      },
+      "thumbnail_uri": "shipicon/sanwei.png"
     }
   ],
   "name_i18n": {

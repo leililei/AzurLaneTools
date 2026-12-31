@@ -5,8 +5,12 @@
   "id": "leigensibao_alter",
   "links": [
     {
+      "id": "leigensibao_alter@leigensibao_alter",
       "category": "skin",
-      "id": "leigensibao_alter@leigensibao_alter"
+      "name_i18n": {
+        "zh-CN": "雷根斯堡·META · 默认"
+      },
+      "thumbnail_uri": "shipicon/leigensibao_alter.png"
     }
   ],
   "name_i18n": {

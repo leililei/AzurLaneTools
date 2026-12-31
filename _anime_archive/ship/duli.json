@@ -5,32 +5,60 @@
   "id": "duli",
   "links": [
     {
+      "id": "duli@duli",
       "category": "skin",
-      "id": "duli@duli"
+      "name_i18n": {
+        "zh-CN": "独立 · 默认"
+      },
+      "thumbnail_uri": "shipicon/duli.png"
     },
     {
+      "id": "duli@duli_2",
       "category": "skin",
-      "id": "duli@duli_2"
+      "name_i18n": {
+        "zh-CN": "独立 · 远道而来的转校生"
+      },
+      "thumbnail_uri": "shipicon/duli_2.png"
     },
     {
+      "id": "duli@duli_5",
       "category": "skin",
-      "id": "duli@duli_3"
+      "name_i18n": {
+        "zh-CN": "独立 · 「独立」品牌"
+      },
+      "thumbnail_uri": "shipicon/duli_5.png"
     },
     {
+      "id": "duli@duli_6",
       "category": "skin",
-      "id": "duli@duli_5"
+      "name_i18n": {
+        "zh-CN": "独立 · Relaxation.I"
+      },
+      "thumbnail_uri": "shipicon/duli_6.png"
     },
     {
+      "id": "duli@duli_3",
       "category": "skin",
-      "id": "duli@duli_6"
+      "name_i18n": {
+        "zh-CN": "独立 · 海风的Lucky Time"
+      },
+      "thumbnail_uri": "shipicon/duli_3.png"
     },
     {
+      "id": "duli@duli_7",
       "category": "skin",
-      "id": "duli@duli_7"
+      "name_i18n": {
+        "zh-CN": "独立 · 海边的按摩时光"
+      },
+      "thumbnail_uri": "shipicon/duli_7.png"
     },
     {
+      "id": "duli@duli_g",
       "category": "skin",
-      "id": "duli@duli_g"
+      "name_i18n": {
+        "zh-CN": "独立 · 独立.改"
+      },
+      "thumbnail_uri": "shipicon/duli_g.png"
     }
   ],
   "name_i18n": {

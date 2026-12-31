@@ -5,8 +5,12 @@
   "id": "dunkeerke_alter@dunkeerke_alter",
   "links": [
     {
+      "id": "dunkeerke_alter",
       "category": "ship",
-      "id": "dunkeerke_alter"
+      "name_i18n": {
+        "zh-CN": "敦刻尔克·META"
+      },
+      "thumbnail_uri": "shipicon/dunkeerke_alter.png"
     }
   ],
   "name_i18n": {

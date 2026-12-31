@@ -5,12 +5,20 @@
   "id": "kashan",
   "links": [
     {
+      "id": "kashan@kashan",
       "category": "skin",
-      "id": "kashan@kashan"
+      "name_i18n": {
+        "zh-CN": "喀山 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kashan.png"
     },
     {
+      "id": "kashan@kashan_2",
       "category": "skin",
-      "id": "kashan@kashan_2"
+      "name_i18n": {
+        "zh-CN": "喀山 · 温煦晨光"
+      },
+      "thumbnail_uri": "shipicon/kashan_2.png"
     }
   ],
   "name_i18n": {

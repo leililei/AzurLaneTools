@@ -5,16 +5,28 @@
   "id": "xinaoerliang",
   "links": [
     {
+      "id": "xinaoerliang@xinaoerliang",
       "category": "skin",
-      "id": "xinaoerliang@xinaoerliang"
+      "name_i18n": {
+        "zh-CN": "新奥尔良 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xinaoerliang.png"
     },
     {
+      "id": "xinaoerliang@xinaoerliang_2",
       "category": "skin",
-      "id": "xinaoerliang@xinaoerliang_2"
+      "name_i18n": {
+        "zh-CN": "新奥尔良 · 沉醉的干杯之夜"
+      },
+      "thumbnail_uri": "shipicon/xinaoerliang_2.png"
     },
     {
+      "id": "xinaoerliang@xinaoerliang_3",
       "category": "skin",
-      "id": "xinaoerliang@xinaoerliang_3"
+      "name_i18n": {
+        "zh-CN": "新奥尔良 · 深夜的亲密触诊"
+      },
+      "thumbnail_uri": "shipicon/xinaoerliang_3.png"
     }
   ],
   "name_i18n": {

@@ -5,20 +5,36 @@
   "id": "shentong",
   "links": [
     {
+      "id": "shentong@shentong",
       "category": "skin",
-      "id": "shentong@shentong"
+      "name_i18n": {
+        "zh-CN": "神通 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shentong.png"
     },
     {
+      "id": "shentong@shentong_2",
       "category": "skin",
-      "id": "shentong@shentong_2"
+      "name_i18n": {
+        "zh-CN": "神通 · 军师大人@休假中"
+      },
+      "thumbnail_uri": "shipicon/shentong_2.png"
     },
     {
+      "id": "shentong@shentong_4",
       "category": "skin",
-      "id": "shentong@shentong_4"
+      "name_i18n": {
+        "zh-CN": "神通 · “大灰狼”的谋算"
+      },
+      "thumbnail_uri": "shipicon/shentong_4.png"
     },
     {
+      "id": "shentong@shentong_g",
       "category": "skin",
-      "id": "shentong@shentong_g"
+      "name_i18n": {
+        "zh-CN": "神通 · 神通.改"
+      },
+      "thumbnail_uri": "shipicon/shentong_g.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "naerxun@naerxun_3",
   "links": [
     {
+      "id": "naerxun",
       "category": "ship",
-      "id": "naerxun"
+      "name_i18n": {
+        "zh-CN": "纳尔逊"
+      },
+      "thumbnail_uri": "shipicon/naerxun.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "fuluoxiluofu@fuluoxiluofu",
   "links": [
     {
+      "id": "fuluoxiluofu",
       "category": "ship",
-      "id": "fuluoxiluofu"
+      "name_i18n": {
+        "zh-CN": "伏罗希洛夫"
+      },
+      "thumbnail_uri": "shipicon/fuluoxiluofu.png"
     }
   ],
   "name_i18n": {

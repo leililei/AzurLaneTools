@@ -5,8 +5,12 @@
   "id": "dian@dian_2",
   "links": [
     {
+      "id": "dian",
       "category": "ship",
-      "id": "dian"
+      "name_i18n": {
+        "zh-CN": "电"
+      },
+      "thumbnail_uri": "shipicon/dian.png"
     }
   ],
   "name_i18n": {

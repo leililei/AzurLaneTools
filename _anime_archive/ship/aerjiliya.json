@@ -5,20 +5,36 @@
   "id": "aerjiliya",
   "links": [
     {
+      "id": "aerjiliya@aerjiliya",
       "category": "skin",
-      "id": "aerjiliya@aerjiliya"
+      "name_i18n": {
+        "zh-CN": "阿尔及利亚 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aerjiliya.png"
     },
     {
+      "id": "aerjiliya@aerjiliya_2",
       "category": "skin",
-      "id": "aerjiliya@aerjiliya_2"
+      "name_i18n": {
+        "zh-CN": "阿尔及利亚 · 白沙天堂"
+      },
+      "thumbnail_uri": "shipicon/aerjiliya_2.png"
     },
     {
+      "id": "aerjiliya@aerjiliya_3",
       "category": "skin",
-      "id": "aerjiliya@aerjiliya_3"
+      "name_i18n": {
+        "zh-CN": "阿尔及利亚 · 红桃皇后的审判"
+      },
+      "thumbnail_uri": "shipicon/aerjiliya_3.png"
     },
     {
+      "id": "aerjiliya@aerjiliya_4",
       "category": "skin",
-      "id": "aerjiliya@aerjiliya_4"
+      "name_i18n": {
+        "zh-CN": "阿尔及利亚 · 严厉女仆不严厉"
+      },
+      "thumbnail_uri": "shipicon/aerjiliya_4.png"
     }
   ],
   "name_i18n": {

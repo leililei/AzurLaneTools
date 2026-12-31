@@ -5,8 +5,12 @@
   "id": "zengkehaijunshangjiang@zengkehaijunshangjiang_2",
   "links": [
     {
+      "id": "zengkehaijunshangjiang",
       "category": "ship",
-      "id": "zengkehaijunshangjiang"
+      "name_i18n": {
+        "zh-CN": "曾克海军上将"
+      },
+      "thumbnail_uri": "shipicon/zengkehaijunshangjiang.png"
     }
   ],
   "name_i18n": {

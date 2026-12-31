@@ -5,8 +5,12 @@
   "id": "vtuber_shion@vtuber_shion",
   "links": [
     {
+      "id": "vtuber_shion",
       "category": "ship",
-      "id": "vtuber_shion"
+      "name_i18n": {
+        "zh-CN": "紫咲诗音"
+      },
+      "thumbnail_uri": "shipicon/vtuber_shion.png"
     }
   ],
   "name_i18n": {

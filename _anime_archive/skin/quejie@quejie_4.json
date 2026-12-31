@@ -5,8 +5,12 @@
   "id": "quejie@quejie_4",
   "links": [
     {
+      "id": "quejie",
       "category": "ship",
-      "id": "quejie"
+      "name_i18n": {
+        "zh-CN": "确捷"
+      },
+      "thumbnail_uri": "shipicon/quejie.png"
     }
   ],
   "name_i18n": {

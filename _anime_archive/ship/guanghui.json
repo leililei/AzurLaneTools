@@ -5,44 +5,84 @@
   "id": "guanghui",
   "links": [
     {
+      "id": "guanghui@guanghui",
       "category": "skin",
-      "id": "guanghui@guanghui"
+      "name_i18n": {
+        "zh-CN": "光辉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/guanghui.png"
     },
     {
+      "id": "guanghui@guanghui_2",
       "category": "skin",
-      "id": "guanghui@guanghui_2"
+      "name_i18n": {
+        "zh-CN": "光辉 · 永不落幕的茶会"
+      },
+      "thumbnail_uri": "shipicon/guanghui_2.png"
     },
     {
+      "id": "guanghui@guanghui_3",
       "category": "skin",
-      "id": "guanghui@guanghui_3"
+      "name_i18n": {
+        "zh-CN": "光辉 · 光辉的舞会"
+      },
+      "thumbnail_uri": "shipicon/guanghui_3.png"
     },
     {
+      "id": "guanghui@guanghui_4",
       "category": "skin",
-      "id": "guanghui@guanghui_4"
+      "name_i18n": {
+        "zh-CN": "光辉 · 异国的光辉"
+      },
+      "thumbnail_uri": "shipicon/guanghui_4.png"
     },
     {
+      "id": "guanghui@guanghui_5",
       "category": "skin",
-      "id": "guanghui@guanghui_5"
+      "name_i18n": {
+        "zh-CN": "光辉 · 钟情春日"
+      },
+      "thumbnail_uri": "shipicon/guanghui_5.png"
     },
     {
+      "id": "guanghui@guanghui_6",
       "category": "skin",
-      "id": "guanghui@guanghui_6"
+      "name_i18n": {
+        "zh-CN": "光辉 · 柔光雅乐"
+      },
+      "thumbnail_uri": "shipicon/guanghui_6.png"
     },
     {
+      "id": "guanghui@guanghui_7",
       "category": "skin",
-      "id": "guanghui@guanghui_7"
+      "name_i18n": {
+        "zh-CN": "光辉 · 二人的学习时间"
+      },
+      "thumbnail_uri": "shipicon/guanghui_7.png"
     },
     {
+      "id": "guanghui@guanghui_h",
       "category": "skin",
-      "id": "guanghui@guanghui_8"
+      "name_i18n": {
+        "zh-CN": "光辉 · 爱与希望的晨星"
+      },
+      "thumbnail_uri": "shipicon/guanghui_h.png"
     },
     {
+      "id": "guanghui@guanghui_8",
       "category": "skin",
-      "id": "guanghui@guanghui_9"
+      "name_i18n": {
+        "zh-CN": "光辉 · 辉光下的甜蜜"
+      },
+      "thumbnail_uri": "shipicon/guanghui_8.png"
     },
     {
+      "id": "guanghui@guanghui_9",
       "category": "skin",
-      "id": "guanghui@guanghui_h"
+      "name_i18n": {
+        "zh-CN": "光辉 · 幽影徘徊之夜"
+      },
+      "thumbnail_uri": "shipicon/guanghui_9.png"
     }
   ],
   "name_i18n": {

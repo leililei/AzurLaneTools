@@ -5,8 +5,12 @@
   "id": "kebensi@kebensi_2",
   "links": [
     {
+      "id": "kebensi",
       "category": "ship",
-      "id": "kebensi"
+      "name_i18n": {
+        "zh-CN": "科本斯"
+      },
+      "thumbnail_uri": "shipicon/kebensi.png"
     }
   ],
   "name_i18n": {

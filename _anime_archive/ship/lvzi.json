@@ -5,12 +5,20 @@
   "id": "lvzi",
   "links": [
     {
+      "id": "lvzi@lvzi",
       "category": "skin",
-      "id": "lvzi@lvzi"
+      "name_i18n": {
+        "zh-CN": "秋月律子 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lvzi.png"
     },
     {
+      "id": "lvzi@lvzi_2",
       "category": "skin",
-      "id": "lvzi@lvzi_2"
+      "name_i18n": {
+        "zh-CN": "秋月律子 · 盛夏时光·乒乓对决"
+      },
+      "thumbnail_uri": "shipicon/lvzi_2.png"
     }
   ],
   "name_i18n": {

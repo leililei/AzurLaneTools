@@ -5,8 +5,12 @@
   "id": "edu_idol",
   "links": [
     {
+      "id": "edu_idol@edu_idol",
       "category": "skin",
-      "id": "edu_idol@edu_idol"
+      "name_i18n": {
+        "zh-CN": "恶毒(μ兵装) · 默认"
+      },
+      "thumbnail_uri": "shipicon/edu_idol.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "xuequan",
   "links": [
     {
+      "id": "xuequan@xuequan",
       "category": "skin",
-      "id": "xuequan@xuequan"
+      "name_i18n": {
+        "zh-CN": "雪泉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xuequan.png"
     },
     {
+      "id": "xuequan@xuequan_2",
       "category": "skin",
-      "id": "xuequan@xuequan_2"
+      "name_i18n": {
+        "zh-CN": "雪泉 · 午后时光"
+      },
+      "thumbnail_uri": "shipicon/xuequan_2.png"
     }
   ],
   "name_i18n": {

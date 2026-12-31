@@ -5,20 +5,36 @@
   "id": "weizhang",
   "links": [
     {
+      "id": "weizhang@weizhang",
       "category": "skin",
-      "id": "weizhang@weizhang"
+      "name_i18n": {
+        "zh-CN": "尾张 · 默认"
+      },
+      "thumbnail_uri": "shipicon/weizhang.png"
     },
     {
+      "id": "weizhang@weizhang_2",
       "category": "skin",
-      "id": "weizhang@weizhang_2"
+      "name_i18n": {
+        "zh-CN": "尾张 · 波光潋滟"
+      },
+      "thumbnail_uri": "shipicon/weizhang_2.png"
     },
     {
+      "id": "weizhang@weizhang_3",
       "category": "skin",
-      "id": "weizhang@weizhang_3"
+      "name_i18n": {
+        "zh-CN": "尾张 · 愿望为“爱”"
+      },
+      "thumbnail_uri": "shipicon/weizhang_3.png"
     },
     {
+      "id": "weizhang@weizhang_h",
       "category": "skin",
-      "id": "weizhang@weizhang_h"
+      "name_i18n": {
+        "zh-CN": "尾张 · 此刻，满溢的心意"
+      },
+      "thumbnail_uri": "shipicon/weizhang_h.png"
     }
   ],
   "name_i18n": {

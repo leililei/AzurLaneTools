@@ -5,12 +5,20 @@
   "id": "xizhang",
   "links": [
     {
+      "id": "xizhang@xizhang",
       "category": "skin",
-      "id": "xizhang@xizhang"
+      "name_i18n": {
+        "zh-CN": "夕张 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xizhang.png"
     },
     {
+      "id": "xizhang@xizhang_g",
       "category": "skin",
-      "id": "xizhang@xizhang_g"
+      "name_i18n": {
+        "zh-CN": "夕张 · 夕张.改"
+      },
+      "thumbnail_uri": "shipicon/xizhang_g.png"
     }
   ],
   "name_i18n": {

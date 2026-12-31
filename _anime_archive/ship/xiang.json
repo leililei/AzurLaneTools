@@ -5,12 +5,20 @@
   "id": "xiang",
   "links": [
     {
+      "id": "xiang@xiang",
       "category": "skin",
-      "id": "xiang@xiang"
+      "name_i18n": {
+        "zh-CN": "响 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiang.png"
     },
     {
+      "id": "xiang@xiang_2",
       "category": "skin",
-      "id": "xiang@xiang_2"
+      "name_i18n": {
+        "zh-CN": "响 · 正月小恶魔"
+      },
+      "thumbnail_uri": "shipicon/xiang_2.png"
     }
   ],
   "name_i18n": {

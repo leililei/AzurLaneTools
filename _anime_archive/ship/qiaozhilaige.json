@@ -5,12 +5,20 @@
   "id": "qiaozhilaige",
   "links": [
     {
+      "id": "qiaozhilaige@qiaozhilaige",
       "category": "skin",
-      "id": "qiaozhilaige@qiaozhilaige"
+      "name_i18n": {
+        "zh-CN": "乔治·莱格 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qiaozhilaige.png"
     },
     {
+      "id": "qiaozhilaige@qiaozhilaige_2",
       "category": "skin",
-      "id": "qiaozhilaige@qiaozhilaige_2"
+      "name_i18n": {
+        "zh-CN": "乔治·莱格 · 失控边缘"
+      },
+      "thumbnail_uri": "shipicon/qiaozhilaige_2.png"
     }
   ],
   "name_i18n": {

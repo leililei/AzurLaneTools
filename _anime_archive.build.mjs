@@ -806,14 +806,22 @@ function renderSkinItem(skin, ship) {
 }
 
 function summarizeItem(item) {
-  const summary = {
+  return {
     id: item.id,
     category: item.category,
     name_i18n: item.name_i18n,
     thumbnail_uri: item.asset.thumbnail_uri ?? item.asset.uri,
+    attributes: item.attributes ?? {},
   };
-  if (item.attributes) summary.attributes = item.attributes;
-  return summary;
+}
+
+function linkFromSummary(summary) {
+  return {
+    id: summary.id,
+    category: summary.category,
+    name_i18n: summary.name_i18n,
+    thumbnail_uri: summary.thumbnail_uri,
+  };
 }
 
 function metadataWithUpdatedAt(manifestBase, updatedAt) {
@@ -852,16 +860,27 @@ function buildBundle(catalog) {
     )
     .map((skin) => renderSkinItem(skin, shipsById.get(skin.shipId)));
 
-  // 双向关联：舰船也列出属于它的全部换装（按上面的换装展示顺序）。
+  const shipSummaries = shipItems.map(summarizeItem);
+  const skinSummaries = skinItems.map(summarizeItem);
+  const shipSummaryById = new Map(shipSummaries.map((summary) => [summary.id, summary]));
+  const skinSummaryById = new Map(skinSummaries.map((summary) => [summary.id, summary]));
+  const skinItemById = new Map(skinItems.map((item) => [item.id, item]));
   const skinsByShip = new Map();
-  for (const skinItem of skinItems) {
-    const shipId = skinItem.links.find((link) => link.category === 'ship')?.id;
-    if (!shipId) continue;
-    if (!skinsByShip.has(shipId)) skinsByShip.set(shipId, []);
-    skinsByShip.get(shipId).push({ category: 'skin', id: skinItem.id });
+  for (const skin of catalog.skins) {
+    const summary = skinSummaryById.get(skin.id);
+    if (!summary) continue;
+    if (!skinsByShip.has(skin.shipId)) skinsByShip.set(skin.shipId, []);
+    skinsByShip.get(skin.shipId).push(linkFromSummary(summary));
   }
+  // 双向关联：links 中的每一项都与索引摘要一致，仅不包含 attributes。
+  const shipSummaryByShip = new Map(shipItems.map((ship) => [ship.id, shipSummaryById.get(ship.id)]));
   for (const shipItem of shipItems) {
     shipItem.links = skinsByShip.get(shipItem.id) ?? [];
+  }
+  for (const skin of catalog.skins) {
+    const skinItem = skinItemById.get(skin.id);
+    const shipSummary = shipSummaryByShip.get(skin.shipId);
+    if (skinItem && shipSummary) skinItem.links = [linkFromSummary(shipSummary)];
   }
 
   const shipShard = {
@@ -869,16 +888,14 @@ function buildBundle(catalog) {
     game_id: GAME_ID,
     category: SHIP_CATEGORY.key,
     category_name_i18n: { ...SHIP_CATEGORY.name_i18n },
-    count: shipItems.length,
-    items: shipItems.map(summarizeItem),
+    items: shipSummaries,
   };
   const skinShard = {
     schema_version: SCHEMA_VERSION,
     game_id: GAME_ID,
     category: SKIN_CATEGORY.key,
     category_name_i18n: { ...SKIN_CATEGORY.name_i18n },
-    count: skinItems.length,
-    items: skinItems.map(summarizeItem),
+    items: skinSummaries,
   };
   const manifestBase = {
     schema_version: SCHEMA_VERSION,
@@ -890,12 +907,10 @@ function buildBundle(catalog) {
       {
         category: SHIP_CATEGORY.key,
         category_name_i18n: { ...SHIP_CATEGORY.name_i18n },
-        count: shipItems.length,
       },
       {
         category: SKIN_CATEGORY.key,
         category_name_i18n: { ...SKIN_CATEGORY.name_i18n },
-        count: skinItems.length,
       },
     ],
   };
@@ -1098,7 +1113,6 @@ function validateBundleShape(parsed) {
     if (refs.has(ref.category)) add(`${label}：分类 ${ref.category} 重复`);
     refs.set(ref.category, ref);
     if (!isI18nText(ref.category_name_i18n)) add(`${label}.category_name_i18n 必须是至少含一种非空语言的字符串映射`);
-    if (!Number.isInteger(ref.count) || ref.count < 0) add(`${label}.count 必须是非负整数`);
   });
   for (const category of ITEM_CATEGORIES) {
     if (!refs.has(category)) add(`${METADATA_REL}：缺少分类 ${category} 的引用`);
@@ -1123,19 +1137,15 @@ function validateBundleShape(parsed) {
     if (shard.category !== category) add(`${label}：category 应为 ${JSON.stringify(category)}`);
     if (!isI18nText(shard.category_name_i18n)) add(`${label}：category_name_i18n 必须是至少含一种非空语言的字符串映射`);
     const ref = refs.get(category);
-    if (ref) {
-      if (ref.count !== shard.count) add(`${METADATA_REL}：分类 ${category} 的 count=${ref.count} 与分片 count=${shard.count} 不一致`);
-      if (!jsonEqual(ref.category_name_i18n, shard.category_name_i18n)) add(`分类 ${category}：根元数据与分片的 category_name_i18n 不一致`);
+    if (ref && !jsonEqual(ref.category_name_i18n, shard.category_name_i18n)) {
+      add(`分类 ${category}：根元数据与分片的 category_name_i18n 不一致`);
     }
-    if (!Number.isInteger(shard.count) || shard.count < 0) add(`${label}：count 必须是非负整数`);
     if (!Array.isArray(shard.items)) {
       add(`${label}：items 必须是数组`);
       continue;
     }
-    if (shard.count !== shard.items.length) add(`${label}：count=${shard.count} 与 items.length=${shard.items.length} 不一致`);
-
-    const summaryIds = new Set();
-    idsByCategory.set(category, summaryIds);
+    const summaries = new Map();
+    idsByCategory.set(category, summaries);
     shard.items.forEach((item, index) => {
       const where = `${label} items[${index}]`;
       if (!isPlainObject(item)) {
@@ -1145,20 +1155,18 @@ function validateBundleShape(parsed) {
       if (!isNonEmptyString(item.id)) add(`${where}.id 必须是非空字符串`);
       else {
         if (!ITEM_ID_RE.test(item.id)) add(`${where}.id 含不支持的字符：${JSON.stringify(item.id)}`);
-        if (summaryIds.has(item.id)) add(`${label}：id 重复：${JSON.stringify(item.id)}`);
-        summaryIds.add(item.id);
+        if (summaries.has(item.id)) add(`${label}：id 重复：${JSON.stringify(item.id)}`);
+        summaries.set(item.id, item);
       }
       if (item.category !== category) add(`${where}.category 必须等于 ${JSON.stringify(category)}`);
       if (!isI18nText(item.name_i18n)) add(`${where}.name_i18n 必须是至少含一种非空语言的字符串映射`);
       if (!isNonEmptyString(item.thumbnail_uri) || !paintingFromIconUri(item.thumbnail_uri)) {
         add(`${where}.thumbnail_uri 不是受支持的相对图标 URI`);
       }
-      if (item.attributes !== undefined) {
-        if (!isPlainObject(item.attributes)) add(`${where}.attributes 必须是对象`);
-        else {
-          for (const [key, value] of Object.entries(item.attributes)) {
-            if (!isNonEmptyString(key) || !isNonEmptyString(value)) add(`${where}.attributes[${JSON.stringify(key)}] 必须是非空字符串`);
-          }
+      if (!isPlainObject(item.attributes)) add(`${where}.attributes 必须是对象`);
+      else {
+        for (const [key, value] of Object.entries(item.attributes)) {
+          if (!isNonEmptyString(key) || !isNonEmptyString(value)) add(`${where}.attributes[${JSON.stringify(key)}] 必须是非空字符串`);
         }
       }
     });
@@ -1168,12 +1176,12 @@ function validateBundleShape(parsed) {
       add(`${label}：缺少逐条详情`);
       continue;
     }
-    for (const id of summaryIds) {
+    for (const id of summaries.keys()) {
       if (!details.has(id)) add(`${label}：缺少条目 ${JSON.stringify(id)} 的详情文件`);
     }
     for (const [id, item] of details) {
       const where = `${ITEM_REL(category, id)}`;
-      if (!summaryIds.has(id)) add(`${where}：分片中没有对应条目`);
+      if (!summaries.has(id)) add(`${where}：分片中没有对应条目`);
       if (!isPlainObject(item)) {
         add(`${where} 必须是 JSON 对象`);
         continue;
@@ -1187,10 +1195,17 @@ function validateBundleShape(parsed) {
         add(`${where}：links 必须是数组`);
       } else {
         item.links.forEach((link, linkIndex) => {
-          if (!isPlainObject(link) || !isNonEmptyString(link.category) || !isNonEmptyString(link.id)) {
-            add(`${where}：links[${linkIndex}] 必须包含非空 category 与 id`);
+          if (
+            !isPlainObject(link) ||
+            !isNonEmptyString(link.category) ||
+            !isNonEmptyString(link.id) ||
+            !isI18nText(link.name_i18n) ||
+            !isNonEmptyString(link.thumbnail_uri) ||
+            !paintingFromIconUri(link.thumbnail_uri)
+          ) {
+            add(`${where}：links[${linkIndex}] 必须与索引摘要一致（id/category/name_i18n/thumbnail_uri）`);
           } else {
-            linkRefs.push({ where: `${where} links[${linkIndex}]`, category: link.category, id: link.id });
+            linkRefs.push({ where: `${where} links[${linkIndex}]`, link });
           }
         });
       }
@@ -1220,9 +1235,25 @@ function validateBundleShape(parsed) {
   }
 
   for (const link of linkRefs) {
-    const targetIds = idsByCategory.get(link.category);
-    if (!targetIds) add(`${link.where} 引用了未知分类 ${JSON.stringify(link.category)}`);
-    else if (!targetIds.has(link.id)) add(`${link.where} 的 id=${JSON.stringify(link.id)} 在 ${link.category} 分类中不存在`);
+    const summaries = idsByCategory.get(link.link.category);
+    if (!summaries) {
+      add(`${link.where} 引用了未知分类 ${JSON.stringify(link.link.category)}`);
+      continue;
+    }
+    const target = summaries.get(link.link.id);
+    if (!target) {
+      add(`${link.where} 的 id=${JSON.stringify(link.link.id)} 在 ${link.link.category} 分类中不存在`);
+      continue;
+    }
+    const expectedLink = {
+      id: target.id,
+      category: target.category,
+      name_i18n: target.name_i18n,
+      thumbnail_uri: target.thumbnail_uri,
+    };
+    if (!jsonEqual(link.link, expectedLink)) {
+      add(`${link.where} 必须与 ${link.link.category}/${link.link.id} 的索引摘要（不含 attributes）完全一致`);
+    }
   }
 
   return errors;
@@ -1472,7 +1503,7 @@ async function runGenerate(opts, expected) {
   log(
     `实际产物自检通过：ship ${summary.shipCount} 条、skin ${summary.skinCount} 条，共 ${summary.itemCount} 条 / ` +
       `${summary.uniqueIdCount} 个唯一 id / ${summary.uniqueImageUrlCount} 个唯一图标 URL；` +
-      'id 唯一、count 与 items.length 一致、图片 URI 相对 base_uri、links 引用有效、全部条目与源数据 key 一一对应',
+      'id 唯一、索引摘要含 attributes、图片 URI 相对 base_uri、links 与摘要一致且引用有效、全部条目与源数据 key 一一对应',
   );
   if (opts.headSample > 0) await runImageHeadCheck(actual, opts.headSample);
   else log('图片抽检：已跳过（--offline / --no-image-check / --head-sample 0）');
@@ -1505,7 +1536,7 @@ async function runCheck(opts, expected) {
   const summary = summarizeActual(actual);
   log(
     `现有产物结构自检通过：ship ${summary.shipCount} 条、skin ${summary.skinCount} 条，共 ${summary.itemCount} 条；` +
-      'id 唯一、count 与 items.length 一致、URL 格式与 links 引用有效',
+      'id 唯一、索引摘要含 attributes、图片 URI 相对 base_uri、links 与摘要一致且引用有效',
   );
 
   const problems = compareActualToExpected(actual, expected);

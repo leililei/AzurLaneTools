@@ -5,20 +5,36 @@
   "id": "boerzhanuo",
   "links": [
     {
+      "id": "boerzhanuo@boerzhanuo",
       "category": "skin",
-      "id": "boerzhanuo@boerzhanuo"
+      "name_i18n": {
+        "zh-CN": "博尔扎诺 · 默认"
+      },
+      "thumbnail_uri": "shipicon/boerzhanuo.png"
     },
     {
+      "id": "boerzhanuo@boerzhanuo_2",
       "category": "skin",
-      "id": "boerzhanuo@boerzhanuo_2"
+      "name_i18n": {
+        "zh-CN": "博尔扎诺 · 旋舞之刻"
+      },
+      "thumbnail_uri": "shipicon/boerzhanuo_2.png"
     },
     {
+      "id": "boerzhanuo@boerzhanuo_3",
       "category": "skin",
-      "id": "boerzhanuo@boerzhanuo_3"
+      "name_i18n": {
+        "zh-CN": "博尔扎诺 · 漂流荒岛与神秘宝藏"
+      },
+      "thumbnail_uri": "shipicon/boerzhanuo_3.png"
     },
     {
+      "id": "boerzhanuo@boerzhanuo_4",
       "category": "skin",
-      "id": "boerzhanuo@boerzhanuo_4"
+      "name_i18n": {
+        "zh-CN": "博尔扎诺 · 独属二人的灯火夜"
+      },
+      "thumbnail_uri": "shipicon/boerzhanuo_4.png"
     }
   ],
   "name_i18n": {

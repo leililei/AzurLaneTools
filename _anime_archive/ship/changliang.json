@@ -5,12 +5,20 @@
   "id": "changliang",
   "links": [
     {
+      "id": "changliang@changliang",
       "category": "skin",
-      "id": "changliang@changliang"
+      "name_i18n": {
+        "zh-CN": "长良 · 默认"
+      },
+      "thumbnail_uri": "shipicon/changliang.png"
     },
     {
+      "id": "changliang@changliang_2",
       "category": "skin",
-      "id": "changliang@changliang_2"
+      "name_i18n": {
+        "zh-CN": "长良 · 悠闲春日"
+      },
+      "thumbnail_uri": "shipicon/changliang_2.png"
     }
   ],
   "name_i18n": {

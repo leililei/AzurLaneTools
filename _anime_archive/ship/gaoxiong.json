@@ -5,36 +5,68 @@
   "id": "gaoxiong",
   "links": [
     {
+      "id": "gaoxiong@gaoxiong",
       "category": "skin",
-      "id": "gaoxiong@gaoxiong"
+      "name_i18n": {
+        "zh-CN": "高雄 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gaoxiong.png"
     },
     {
+      "id": "gaoxiong@gaoxiong_2",
       "category": "skin",
-      "id": "gaoxiong@gaoxiong_2"
+      "name_i18n": {
+        "zh-CN": "高雄 · 沙滩狂想曲"
+      },
+      "thumbnail_uri": "shipicon/gaoxiong_2.png"
     },
     {
+      "id": "gaoxiong@gaoxiong_3",
       "category": "skin",
-      "id": "gaoxiong@gaoxiong_3"
+      "name_i18n": {
+        "zh-CN": "高雄 · 春之意"
+      },
+      "thumbnail_uri": "shipicon/gaoxiong_3.png"
     },
     {
+      "id": "gaoxiong@gaoxiong_4",
       "category": "skin",
-      "id": "gaoxiong@gaoxiong_4"
+      "name_i18n": {
+        "zh-CN": "高雄 · 校园浪漫曲"
+      },
+      "thumbnail_uri": "shipicon/gaoxiong_4.png"
     },
     {
+      "id": "gaoxiong@gaoxiong_5",
       "category": "skin",
-      "id": "gaoxiong@gaoxiong_5"
+      "name_i18n": {
+        "zh-CN": "高雄 · 至高焦点"
+      },
+      "thumbnail_uri": "shipicon/gaoxiong_5.png"
     },
     {
+      "id": "gaoxiong@gaoxiong_6",
       "category": "skin",
-      "id": "gaoxiong@gaoxiong_6"
+      "name_i18n": {
+        "zh-CN": "高雄 · 破魔舰术-神护-"
+      },
+      "thumbnail_uri": "shipicon/gaoxiong_6.png"
     },
     {
+      "id": "gaoxiong@gaoxiong_7",
       "category": "skin",
-      "id": "gaoxiong@gaoxiong_7"
+      "name_i18n": {
+        "zh-CN": "高雄 · 武者的“内在”修养"
+      },
+      "thumbnail_uri": "shipicon/gaoxiong_7.png"
     },
     {
+      "id": "gaoxiong@gaoxiong_h",
       "category": "skin",
-      "id": "gaoxiong@gaoxiong_h"
+      "name_i18n": {
+        "zh-CN": "高雄 · 神护樱华"
+      },
+      "thumbnail_uri": "shipicon/gaoxiong_h.png"
     }
   ],
   "name_i18n": {

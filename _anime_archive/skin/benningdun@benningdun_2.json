@@ -5,8 +5,12 @@
   "id": "benningdun@benningdun_2",
   "links": [
     {
+      "id": "benningdun",
       "category": "ship",
-      "id": "benningdun"
+      "name_i18n": {
+        "zh-CN": "本宁顿"
+      },
+      "thumbnail_uri": "shipicon/benningdun.png"
     }
   ],
   "name_i18n": {

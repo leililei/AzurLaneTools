@@ -5,8 +5,12 @@
   "id": "sisinai@sisinai_2",
   "links": [
     {
+      "id": "sisinai",
       "category": "ship",
-      "id": "sisinai"
+      "name_i18n": {
+        "zh-CN": "四糸乃"
+      },
+      "thumbnail_uri": "shipicon/sisinai.png"
     }
   ],
   "name_i18n": {

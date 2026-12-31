@@ -5,12 +5,20 @@
   "id": "lanli",
   "links": [
     {
+      "id": "lanli@lanli",
       "category": "skin",
-      "id": "lanli@lanli"
+      "name_i18n": {
+        "zh-CN": "兰利 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lanli.png"
     },
     {
+      "id": "lanli@lanli_g",
       "category": "skin",
-      "id": "lanli@lanli_g"
+      "name_i18n": {
+        "zh-CN": "兰利 · 兰利.改"
+      },
+      "thumbnail_uri": "shipicon/lanli_g.png"
     }
   ],
   "name_i18n": {

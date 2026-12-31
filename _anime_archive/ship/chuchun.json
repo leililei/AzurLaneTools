@@ -5,24 +5,44 @@
   "id": "chuchun",
   "links": [
     {
+      "id": "chuchun@chuchun",
       "category": "skin",
-      "id": "chuchun@chuchun"
+      "name_i18n": {
+        "zh-CN": "初春 · 默认"
+      },
+      "thumbnail_uri": "shipicon/chuchun.png"
     },
     {
+      "id": "chuchun@chuchun_2",
       "category": "skin",
-      "id": "chuchun@chuchun_2"
+      "name_i18n": {
+        "zh-CN": "初春 · 初春之雪"
+      },
+      "thumbnail_uri": "shipicon/chuchun_2.png"
     },
     {
+      "id": "chuchun@chuchun_3",
       "category": "skin",
-      "id": "chuchun@chuchun_3"
+      "name_i18n": {
+        "zh-CN": "初春 · 春邀灯火"
+      },
+      "thumbnail_uri": "shipicon/chuchun_3.png"
     },
     {
+      "id": "chuchun@chuchun_4",
       "category": "skin",
-      "id": "chuchun@chuchun_4"
+      "name_i18n": {
+        "zh-CN": "初春 · 猫咖逢春"
+      },
+      "thumbnail_uri": "shipicon/chuchun_4.png"
     },
     {
+      "id": "chuchun@chuchun_g",
       "category": "skin",
-      "id": "chuchun@chuchun_g"
+      "name_i18n": {
+        "zh-CN": "初春 · 初春.改"
+      },
+      "thumbnail_uri": "shipicon/chuchun_g.png"
     }
   ],
   "name_i18n": {

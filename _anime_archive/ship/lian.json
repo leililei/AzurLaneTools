@@ -5,12 +5,20 @@
   "id": "lian",
   "links": [
     {
+      "id": "lian@lian",
       "category": "skin",
-      "id": "lian@lian"
+      "name_i18n": {
+        "zh-CN": "莲 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lian.png"
     },
     {
+      "id": "lian@lian_2",
       "category": "skin",
-      "id": "lian@lian_2"
+      "name_i18n": {
+        "zh-CN": "莲 · 港区采访放送中！"
+      },
+      "thumbnail_uri": "shipicon/lian_2.png"
     }
   ],
   "name_i18n": {

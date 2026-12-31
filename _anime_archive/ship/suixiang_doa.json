@@ -5,12 +5,20 @@
   "id": "suixiang_doa",
   "links": [
     {
+      "id": "suixiang_doa@suixiang_doa",
       "category": "skin",
-      "id": "suixiang_doa@suixiang_doa"
+      "name_i18n": {
+        "zh-CN": "穗香 · 默认"
+      },
+      "thumbnail_uri": "shipicon/suixiang_doa.png"
     },
     {
+      "id": "suixiang_doa@suixiang_2_doa",
       "category": "skin",
-      "id": "suixiang_doa@suixiang_2_doa"
+      "name_i18n": {
+        "zh-CN": "穗香 · 礁石边的盛夏天使"
+      },
+      "thumbnail_uri": "shipicon/suixiang_2_doa.png"
     }
   ],
   "name_i18n": {

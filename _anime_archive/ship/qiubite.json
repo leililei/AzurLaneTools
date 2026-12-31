@@ -5,12 +5,20 @@
   "id": "qiubite",
   "links": [
     {
+      "id": "qiubite@qiubite",
       "category": "skin",
-      "id": "qiubite@qiubite"
+      "name_i18n": {
+        "zh-CN": "丘比特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qiubite.png"
     },
     {
+      "id": "qiubite@qiubite_2",
       "category": "skin",
-      "id": "qiubite@qiubite_2"
+      "name_i18n": {
+        "zh-CN": "丘比特 · 新番组之夜"
+      },
+      "thumbnail_uri": "shipicon/qiubite_2.png"
     }
   ],
   "name_i18n": {

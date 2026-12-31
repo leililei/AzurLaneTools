@@ -5,8 +5,12 @@
   "id": "dadouquan@dadouquan",
   "links": [
     {
+      "id": "dadouquan",
       "category": "ship",
-      "id": "dadouquan"
+      "name_i18n": {
+        "zh-CN": "大斗犬"
+      },
+      "thumbnail_uri": "shipicon/dadouquan.png"
     }
   ],
   "name_i18n": {

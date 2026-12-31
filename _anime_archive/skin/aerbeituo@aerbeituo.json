@@ -5,8 +5,12 @@
   "id": "aerbeituo@aerbeituo",
   "links": [
     {
+      "id": "aerbeituo",
       "category": "ship",
-      "id": "aerbeituo"
+      "name_i18n": {
+        "zh-CN": "阿尔贝托·迪·朱塞诺"
+      },
+      "thumbnail_uri": "shipicon/aerbeituo.png"
     }
   ],
   "name_i18n": {

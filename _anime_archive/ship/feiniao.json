@@ -5,12 +5,20 @@
   "id": "feiniao",
   "links": [
     {
+      "id": "feiniao@feiniao",
       "category": "skin",
-      "id": "feiniao@feiniao"
+      "name_i18n": {
+        "zh-CN": "飞鸟 · 默认"
+      },
+      "thumbnail_uri": "shipicon/feiniao.png"
     },
     {
+      "id": "feiniao@feiniao_2",
       "category": "skin",
-      "id": "feiniao@feiniao_2"
+      "name_i18n": {
+        "zh-CN": "飞鸟 · 蔚蓝大海"
+      },
+      "thumbnail_uri": "shipicon/feiniao_2.png"
     }
   ],
   "name_i18n": {

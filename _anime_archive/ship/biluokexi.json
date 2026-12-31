@@ -5,24 +5,44 @@
   "id": "biluokexi",
   "links": [
     {
+      "id": "biluokexi@biluokexi",
       "category": "skin",
-      "id": "biluokexi@biluokexi"
+      "name_i18n": {
+        "zh-CN": "比洛克西 · 默认"
+      },
+      "thumbnail_uri": "shipicon/biluokexi.png"
     },
     {
+      "id": "biluokexi@biluokexi_2",
       "category": "skin",
-      "id": "biluokexi@biluokexi_2"
+      "name_i18n": {
+        "zh-CN": "比洛克西 · 俊俏丽人"
+      },
+      "thumbnail_uri": "shipicon/biluokexi_2.png"
     },
     {
+      "id": "biluokexi@biluokexi_4",
       "category": "skin",
-      "id": "biluokexi@biluokexi_4"
+      "name_i18n": {
+        "zh-CN": "比洛克西 · 洛城女帝"
+      },
+      "thumbnail_uri": "shipicon/biluokexi_4.png"
     },
     {
+      "id": "biluokexi@biluokexi_5",
       "category": "skin",
-      "id": "biluokexi@biluokexi_5"
+      "name_i18n": {
+        "zh-CN": "比洛克西 · 绚烂缤纷花火夜"
+      },
+      "thumbnail_uri": "shipicon/biluokexi_5.png"
     },
     {
+      "id": "biluokexi@biluokexi_6",
       "category": "skin",
-      "id": "biluokexi@biluokexi_6"
+      "name_i18n": {
+        "zh-CN": "比洛克西 · 罗密欧or朱丽叶？"
+      },
+      "thumbnail_uri": "shipicon/biluokexi_6.png"
     }
   ],
   "name_i18n": {

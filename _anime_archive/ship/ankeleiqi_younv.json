@@ -5,8 +5,12 @@
   "id": "ankeleiqi_younv",
   "links": [
     {
+      "id": "ankeleiqi_younv@ankeleiqi_younv",
       "category": "skin",
-      "id": "ankeleiqi_younv@ankeleiqi_younv"
+      "name_i18n": {
+        "zh-CN": "小安克雷奇 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ankeleiqi_younv.png"
     }
   ],
   "name_i18n": {

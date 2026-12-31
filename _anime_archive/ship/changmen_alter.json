@@ -5,8 +5,12 @@
   "id": "changmen_alter",
   "links": [
     {
+      "id": "changmen_alter@changmen_alter",
       "category": "skin",
-      "id": "changmen_alter@changmen_alter"
+      "name_i18n": {
+        "zh-CN": "长门·META · 默认"
+      },
+      "thumbnail_uri": "shipicon/changmen_alter.png"
     }
   ],
   "name_i18n": {

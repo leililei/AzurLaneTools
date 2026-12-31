@@ -5,8 +5,12 @@
   "id": "naximofu@naximofu_2",
   "links": [
     {
+      "id": "naximofu",
       "category": "ship",
-      "id": "naximofu"
+      "name_i18n": {
+        "zh-CN": "纳希莫夫海军上将"
+      },
+      "thumbnail_uri": "shipicon/naximofu.png"
     }
   ],
   "name_i18n": {

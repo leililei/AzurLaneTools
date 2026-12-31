@@ -5,8 +5,12 @@
   "id": "pengsakela@pengsakela",
   "links": [
     {
+      "id": "pengsakela",
       "category": "ship",
-      "id": "pengsakela"
+      "name_i18n": {
+        "zh-CN": "彭萨科拉"
+      },
+      "thumbnail_uri": "shipicon/pengsakela.png"
     }
   ],
   "name_i18n": {

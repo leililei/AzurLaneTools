@@ -5,8 +5,12 @@
   "id": "banrenma@banrenma_2",
   "links": [
     {
+      "id": "banrenma",
       "category": "ship",
-      "id": "banrenma"
+      "name_i18n": {
+        "zh-CN": "半人马"
+      },
+      "thumbnail_uri": "shipicon/banrenma.png"
     }
   ],
   "name_i18n": {

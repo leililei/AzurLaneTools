@@ -5,20 +5,36 @@
   "id": "zhenming",
   "links": [
     {
+      "id": "zhenming@zhenming",
       "category": "skin",
-      "id": "zhenming@zhenming"
+      "name_i18n": {
+        "zh-CN": "榛名 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhenming.png"
     },
     {
+      "id": "zhenming@zhenming_2",
       "category": "skin",
-      "id": "zhenming@zhenming_2"
+      "name_i18n": {
+        "zh-CN": "榛名 · 授课前的自由时间"
+      },
+      "thumbnail_uri": "shipicon/zhenming_2.png"
     },
     {
+      "id": "zhenming@zhenming_3",
       "category": "skin",
-      "id": "zhenming@zhenming_3"
+      "name_i18n": {
+        "zh-CN": "榛名 · 绯红Innocence"
+      },
+      "thumbnail_uri": "shipicon/zhenming_3.png"
     },
     {
+      "id": "zhenming@zhenming_4",
       "category": "skin",
-      "id": "zhenming@zhenming_4"
+      "name_i18n": {
+        "zh-CN": "榛名 · 雅致莲华"
+      },
+      "thumbnail_uri": "shipicon/zhenming_4.png"
     }
   ],
   "name_i18n": {

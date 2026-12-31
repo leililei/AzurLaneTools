@@ -5,8 +5,12 @@
   "id": "changchun@changchun_3",
   "links": [
     {
+      "id": "changchun",
       "category": "ship",
-      "id": "changchun"
+      "name_i18n": {
+        "zh-CN": "长春"
+      },
+      "thumbnail_uri": "shipicon/changchun.png"
     }
   ],
   "name_i18n": {

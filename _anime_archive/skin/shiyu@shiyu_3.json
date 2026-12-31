@@ -5,8 +5,12 @@
   "id": "shiyu@shiyu_3",
   "links": [
     {
+      "id": "shiyu",
       "category": "ship",
-      "id": "shiyu"
+      "name_i18n": {
+        "zh-CN": "时雨"
+      },
+      "thumbnail_uri": "shipicon/shiyu.png"
     }
   ],
   "name_i18n": {

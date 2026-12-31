@@ -5,8 +5,12 @@
   "id": "huali@huali",
   "links": [
     {
+      "id": "huali",
       "category": "ship",
-      "id": "huali"
+      "name_i18n": {
+        "zh-CN": "华丽"
+      },
+      "thumbnail_uri": "shipicon/huali.png"
     }
   ],
   "name_i18n": {

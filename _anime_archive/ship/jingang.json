@@ -5,24 +5,44 @@
   "id": "jingang",
   "links": [
     {
+      "id": "jingang@jingang",
       "category": "skin",
-      "id": "jingang@jingang"
+      "name_i18n": {
+        "zh-CN": "金刚 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jingang.png"
     },
     {
+      "id": "jingang@jingang_2",
       "category": "skin",
-      "id": "jingang@jingang_2"
+      "name_i18n": {
+        "zh-CN": "金刚 · 华鸟风月"
+      },
+      "thumbnail_uri": "shipicon/jingang_2.png"
     },
     {
+      "id": "jingang@jingang_3",
       "category": "skin",
-      "id": "jingang@jingang_3"
+      "name_i18n": {
+        "zh-CN": "金刚 · Talent Hospital"
+      },
+      "thumbnail_uri": "shipicon/jingang_3.png"
     },
     {
+      "id": "jingang@jingang_4",
       "category": "skin",
-      "id": "jingang@jingang_4"
+      "name_i18n": {
+        "zh-CN": "金刚 · 微风的上学路"
+      },
+      "thumbnail_uri": "shipicon/jingang_4.png"
     },
     {
+      "id": "jingang@jingang_5",
       "category": "skin",
-      "id": "jingang@jingang_5"
+      "name_i18n": {
+        "zh-CN": "金刚 · 海浪之下的意外"
+      },
+      "thumbnail_uri": "shipicon/jingang_5.png"
     }
   ],
   "name_i18n": {

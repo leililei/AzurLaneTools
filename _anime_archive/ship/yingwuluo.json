@@ -5,16 +5,28 @@
   "id": "yingwuluo",
   "links": [
     {
+      "id": "yingwuluo@yingwuluo",
       "category": "skin",
-      "id": "yingwuluo@yingwuluo"
+      "name_i18n": {
+        "zh-CN": "鹦鹉螺 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yingwuluo.png"
     },
     {
+      "id": "yingwuluo@yingwuluo_2",
       "category": "skin",
-      "id": "yingwuluo@yingwuluo_2"
+      "name_i18n": {
+        "zh-CN": "鹦鹉螺 · 黑兔休息中"
+      },
+      "thumbnail_uri": "shipicon/yingwuluo_2.png"
     },
     {
+      "id": "yingwuluo@yingwuluo_3",
       "category": "skin",
-      "id": "yingwuluo@yingwuluo_3"
+      "name_i18n": {
+        "zh-CN": "鹦鹉螺 · 闪耀的水中之花"
+      },
+      "thumbnail_uri": "shipicon/yingwuluo_3.png"
     }
   ],
   "name_i18n": {

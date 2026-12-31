@@ -5,8 +5,12 @@
   "id": "yishi@yishi_g",
   "links": [
     {
+      "id": "yishi",
       "category": "ship",
-      "id": "yishi"
+      "name_i18n": {
+        "zh-CN": "伊势"
+      },
+      "thumbnail_uri": "shipicon/yishi.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "jinseanying_tolove",
   "links": [
     {
+      "id": "jinseanying_tolove@jinseanying_tolove",
       "category": "skin",
-      "id": "jinseanying_tolove@jinseanying_tolove"
+      "name_i18n": {
+        "zh-CN": "金色暗影 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jinseanying_tolove.png"
     },
     {
+      "id": "jinseanying_tolove@jinseanying_2_tolove",
       "category": "skin",
-      "id": "jinseanying_tolove@jinseanying_2_tolove"
+      "name_i18n": {
+        "zh-CN": "金色暗影 · 朋友们的睡衣装备"
+      },
+      "thumbnail_uri": "shipicon/jinseanying_2_tolove.png"
     }
   ],
   "name_i18n": {

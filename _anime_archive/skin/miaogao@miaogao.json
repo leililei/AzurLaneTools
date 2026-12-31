@@ -5,8 +5,12 @@
   "id": "miaogao@miaogao",
   "links": [
     {
+      "id": "miaogao",
       "category": "ship",
-      "id": "miaogao"
+      "name_i18n": {
+        "zh-CN": "妙高"
+      },
+      "thumbnail_uri": "shipicon/miaogao.png"
     }
   ],
   "name_i18n": {

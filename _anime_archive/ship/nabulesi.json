@@ -5,16 +5,28 @@
   "id": "nabulesi",
   "links": [
     {
+      "id": "nabulesi@nabulesi",
       "category": "skin",
-      "id": "nabulesi@nabulesi"
+      "name_i18n": {
+        "zh-CN": "那不勒斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/nabulesi.png"
     },
     {
+      "id": "nabulesi@nabulesi_2",
       "category": "skin",
-      "id": "nabulesi@nabulesi_2"
+      "name_i18n": {
+        "zh-CN": "那不勒斯 · Dreamy Night"
+      },
+      "thumbnail_uri": "shipicon/nabulesi_2.png"
     },
     {
+      "id": "nabulesi@nabulesi_3",
       "category": "skin",
-      "id": "nabulesi@nabulesi_3"
+      "name_i18n": {
+        "zh-CN": "那不勒斯 · 误入纯白迷途"
+      },
+      "thumbnail_uri": "shipicon/nabulesi_3.png"
     }
   ],
   "name_i18n": {

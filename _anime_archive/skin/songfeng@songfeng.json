@@ -5,8 +5,12 @@
   "id": "songfeng@songfeng",
   "links": [
     {
+      "id": "songfeng",
       "category": "ship",
-      "id": "songfeng"
+      "name_i18n": {
+        "zh-CN": "松风"
+      },
+      "thumbnail_uri": "shipicon/songfeng.png"
     }
   ],
   "name_i18n": {

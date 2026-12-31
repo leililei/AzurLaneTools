@@ -5,16 +5,28 @@
   "id": "haifeng",
   "links": [
     {
+      "id": "haifeng@haifeng",
       "category": "skin",
-      "id": "haifeng@haifeng"
+      "name_i18n": {
+        "zh-CN": "海风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/haifeng.png"
     },
     {
+      "id": "haifeng@haifeng_2",
       "category": "skin",
-      "id": "haifeng@haifeng_2"
+      "name_i18n": {
+        "zh-CN": "海风 · 软绵绵治愈系"
+      },
+      "thumbnail_uri": "shipicon/haifeng_2.png"
     },
     {
+      "id": "haifeng@haifeng_3",
       "category": "skin",
-      "id": "haifeng@haifeng_3"
+      "name_i18n": {
+        "zh-CN": "海风 · 渐近的步伐"
+      },
+      "thumbnail_uri": "shipicon/haifeng_3.png"
     }
   ],
   "name_i18n": {

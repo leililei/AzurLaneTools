@@ -5,8 +5,12 @@
   "id": "daleike@daleike_2",
   "links": [
     {
+      "id": "daleike",
       "category": "ship",
-      "id": "daleike"
+      "name_i18n": {
+        "zh-CN": "尼科洛索·达雷科"
+      },
+      "thumbnail_uri": "shipicon/daleike.png"
     }
   ],
   "name_i18n": {

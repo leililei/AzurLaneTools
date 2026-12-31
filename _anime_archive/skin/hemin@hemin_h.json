@@ -5,8 +5,12 @@
   "id": "hemin@hemin_h",
   "links": [
     {
+      "id": "hemin",
       "category": "ship",
-      "id": "hemin"
+      "name_i18n": {
+        "zh-CN": "赫敏"
+      },
+      "thumbnail_uri": "shipicon/hemin.png"
     }
   ],
   "name_i18n": {

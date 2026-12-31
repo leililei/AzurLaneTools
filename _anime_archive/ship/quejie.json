@@ -5,20 +5,36 @@
   "id": "quejie",
   "links": [
     {
+      "id": "quejie@quejie",
       "category": "skin",
-      "id": "quejie@quejie"
+      "name_i18n": {
+        "zh-CN": "确捷 · 默认"
+      },
+      "thumbnail_uri": "shipicon/quejie.png"
     },
     {
+      "id": "quejie@quejie_2",
       "category": "skin",
-      "id": "quejie@quejie_2"
+      "name_i18n": {
+        "zh-CN": "确捷 · 自习室的Cyclamen"
+      },
+      "thumbnail_uri": "shipicon/quejie_2.png"
     },
     {
+      "id": "quejie@quejie_3",
       "category": "skin",
-      "id": "quejie@quejie_3"
+      "name_i18n": {
+        "zh-CN": "确捷 · 白玉佳人"
+      },
+      "thumbnail_uri": "shipicon/quejie_3.png"
     },
     {
+      "id": "quejie@quejie_4",
       "category": "skin",
-      "id": "quejie@quejie_4"
+      "name_i18n": {
+        "zh-CN": "确捷 · 盛夏的特别服务"
+      },
+      "thumbnail_uri": "shipicon/quejie_4.png"
     }
   ],
   "name_i18n": {

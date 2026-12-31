@@ -5,8 +5,12 @@
   "id": "tiannaxi",
   "links": [
     {
+      "id": "tiannaxi@tiannaxi",
       "category": "skin",
-      "id": "tiannaxi@tiannaxi"
+      "name_i18n": {
+        "zh-CN": "田纳西 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tiannaxi.png"
     }
   ],
   "name_i18n": {

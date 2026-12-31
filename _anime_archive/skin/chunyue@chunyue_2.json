@@ -5,8 +5,12 @@
   "id": "chunyue@chunyue_2",
   "links": [
     {
+      "id": "chunyue",
       "category": "ship",
-      "id": "chunyue"
+      "name_i18n": {
+        "zh-CN": "春月"
+      },
+      "thumbnail_uri": "shipicon/chunyue.png"
     }
   ],
   "name_i18n": {

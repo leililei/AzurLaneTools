@@ -5,12 +5,20 @@
   "id": "sailimiye",
   "links": [
     {
+      "id": "sailimiye@sailimiye",
       "category": "skin",
-      "id": "sailimiye@sailimiye"
+      "name_i18n": {
+        "zh-CN": "塞利米耶号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sailimiye.png"
     },
     {
+      "id": "sailimiye@sailimiye_2",
       "category": "skin",
-      "id": "sailimiye@sailimiye_2"
+      "name_i18n": {
+        "zh-CN": "塞利米耶号 · 自投罗网的预言家？"
+      },
+      "thumbnail_uri": "shipicon/sailimiye_2.png"
     }
   ],
   "name_i18n": {

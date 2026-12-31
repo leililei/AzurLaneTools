@@ -5,8 +5,12 @@
   "id": "dachao@dachao_3",
   "links": [
     {
+      "id": "dachao",
       "category": "ship",
-      "id": "dachao"
+      "name_i18n": {
+        "zh-CN": "大潮"
+      },
+      "thumbnail_uri": "shipicon/dachao.png"
     }
   ],
   "name_i18n": {

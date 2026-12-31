@@ -5,8 +5,12 @@
   "id": "xiefeierde@xiefeierde_4",
   "links": [
     {
+      "id": "xiefeierde",
       "category": "ship",
-      "id": "xiefeierde"
+      "name_i18n": {
+        "zh-CN": "谢菲尔德"
+      },
+      "thumbnail_uri": "shipicon/xiefeierde.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "yishi",
   "links": [
     {
+      "id": "yishi@yishi",
       "category": "skin",
-      "id": "yishi@yishi"
+      "name_i18n": {
+        "zh-CN": "伊势 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yishi.png"
     },
     {
+      "id": "yishi@yishi_g",
       "category": "skin",
-      "id": "yishi@yishi_g"
+      "name_i18n": {
+        "zh-CN": "伊势 · 伊势.改"
+      },
+      "thumbnail_uri": "shipicon/yishi_g.png"
     }
   ],
   "name_i18n": {

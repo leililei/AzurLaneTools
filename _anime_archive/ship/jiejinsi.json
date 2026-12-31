@@ -5,12 +5,20 @@
   "id": "jiejinsi",
   "links": [
     {
+      "id": "jiejinsi@jiejinsi",
       "category": "skin",
-      "id": "jiejinsi@jiejinsi"
+      "name_i18n": {
+        "zh-CN": "杰金斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jiejinsi.png"
     },
     {
+      "id": "jiejinsi@jiejinsi_3",
       "category": "skin",
-      "id": "jiejinsi@jiejinsi_3"
+      "name_i18n": {
+        "zh-CN": "杰金斯 · 星光与白雪的平安夜"
+      },
+      "thumbnail_uri": "shipicon/jiejinsi_3.png"
     }
   ],
   "name_i18n": {

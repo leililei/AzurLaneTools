@@ -5,8 +5,12 @@
   "id": "u101@u101_2",
   "links": [
     {
+      "id": "u101",
       "category": "ship",
-      "id": "u101"
+      "name_i18n": {
+        "zh-CN": "U-101"
+      },
+      "thumbnail_uri": "shipicon/u101.png"
     }
   ],
   "name_i18n": {

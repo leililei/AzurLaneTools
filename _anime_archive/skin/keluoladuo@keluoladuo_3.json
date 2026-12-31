@@ -5,8 +5,12 @@
   "id": "keluoladuo@keluoladuo_3",
   "links": [
     {
+      "id": "keluoladuo",
       "category": "ship",
-      "id": "keluoladuo"
+      "name_i18n": {
+        "zh-CN": "科罗拉多"
+      },
+      "thumbnail_uri": "shipicon/keluoladuo.png"
     }
   ],
   "name_i18n": {

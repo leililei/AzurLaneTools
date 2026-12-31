@@ -5,16 +5,28 @@
   "id": "keliaopeitela",
   "links": [
     {
+      "id": "keliaopeitela@keliaopeitela",
       "category": "skin",
-      "id": "keliaopeitela@keliaopeitela"
+      "name_i18n": {
+        "zh-CN": "克利奥佩特拉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/keliaopeitela.png"
     },
     {
+      "id": "keliaopeitela@keliaopeitela_2",
       "category": "skin",
-      "id": "keliaopeitela@keliaopeitela_2"
+      "name_i18n": {
+        "zh-CN": "克利奥佩特拉 · 星辰与玫瑰"
+      },
+      "thumbnail_uri": "shipicon/keliaopeitela_2.png"
     },
     {
+      "id": "keliaopeitela@keliaopeitela_3",
       "category": "skin",
-      "id": "keliaopeitela@keliaopeitela_3"
+      "name_i18n": {
+        "zh-CN": "克利奥佩特拉 · 清凉的祝福试炼"
+      },
+      "thumbnail_uri": "shipicon/keliaopeitela_3.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "zhixiao_doa@zhixiao_doa",
   "links": [
     {
+      "id": "zhixiao_doa",
       "category": "ship",
-      "id": "zhixiao_doa"
+      "name_i18n": {
+        "zh-CN": "凪咲"
+      },
+      "thumbnail_uri": "shipicon/zhixiao_doa.png"
     }
   ],
   "name_i18n": {

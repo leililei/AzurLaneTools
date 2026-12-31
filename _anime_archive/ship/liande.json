@@ -5,12 +5,20 @@
   "id": "liande",
   "links": [
     {
+      "id": "liande@liande",
       "category": "skin",
-      "id": "liande@liande"
+      "name_i18n": {
+        "zh-CN": "利安得 · 默认"
+      },
+      "thumbnail_uri": "shipicon/liande.png"
     },
     {
+      "id": "liande@liande_g",
       "category": "skin",
-      "id": "liande@liande_g"
+      "name_i18n": {
+        "zh-CN": "利安得 · 利安得.改"
+      },
+      "thumbnail_uri": "shipicon/liande_g.png"
     }
   ],
   "name_i18n": {

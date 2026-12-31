@@ -5,8 +5,12 @@
   "id": "canglong@canglong_2",
   "links": [
     {
+      "id": "canglong",
       "category": "ship",
-      "id": "canglong"
+      "name_i18n": {
+        "zh-CN": "苍龙"
+      },
+      "thumbnail_uri": "shipicon/canglong.png"
     }
   ],
   "name_i18n": {

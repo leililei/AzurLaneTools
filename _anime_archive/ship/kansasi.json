@@ -5,12 +5,20 @@
   "id": "kansasi",
   "links": [
     {
+      "id": "kansasi@kansasi",
       "category": "skin",
-      "id": "kansasi@kansasi"
+      "name_i18n": {
+        "zh-CN": "堪萨斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kansasi.png"
     },
     {
+      "id": "kansasi@kansasi_2",
       "category": "skin",
-      "id": "kansasi@kansasi_2"
+      "name_i18n": {
+        "zh-CN": "堪萨斯 · 午夜休憩线"
+      },
+      "thumbnail_uri": "shipicon/kansasi_2.png"
     }
   ],
   "name_i18n": {

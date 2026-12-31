@@ -5,20 +5,36 @@
   "id": "aogusite",
   "links": [
     {
+      "id": "aogusite@aogusite",
       "category": "skin",
-      "id": "aogusite@aogusite"
+      "name_i18n": {
+        "zh-CN": "奥古斯特·冯·帕塞瓦尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aogusite.png"
     },
     {
+      "id": "aogusite@aogusite_2",
       "category": "skin",
-      "id": "aogusite@aogusite_2"
+      "name_i18n": {
+        "zh-CN": "奥古斯特·冯·帕塞瓦尔 · 女仆魔女"
+      },
+      "thumbnail_uri": "shipicon/aogusite_2.png"
     },
     {
+      "id": "aogusite@aogusite_3",
       "category": "skin",
-      "id": "aogusite@aogusite_3"
+      "name_i18n": {
+        "zh-CN": "奥古斯特·冯·帕塞瓦尔 · 被阳光照亮之时"
+      },
+      "thumbnail_uri": "shipicon/aogusite_3.png"
     },
     {
+      "id": "aogusite@aogusite_4",
       "category": "skin",
-      "id": "aogusite@aogusite_4"
+      "name_i18n": {
+        "zh-CN": "奥古斯特·冯·帕塞瓦尔 · 与“魔女”的星夜之约"
+      },
+      "thumbnail_uri": "shipicon/aogusite_4.png"
     }
   ],
   "name_i18n": {

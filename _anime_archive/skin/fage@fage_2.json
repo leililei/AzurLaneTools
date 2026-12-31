@@ -5,8 +5,12 @@
   "id": "fage@fage_2",
   "links": [
     {
+      "id": "fage",
       "category": "ship",
-      "id": "fage"
+      "name_i18n": {
+        "zh-CN": "法戈"
+      },
+      "thumbnail_uri": "shipicon/fage.png"
     }
   ],
   "name_i18n": {

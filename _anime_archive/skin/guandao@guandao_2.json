@@ -5,8 +5,12 @@
   "id": "guandao@guandao_2",
   "links": [
     {
+      "id": "guandao",
       "category": "ship",
-      "id": "guandao"
+      "name_i18n": {
+        "zh-CN": "关岛"
+      },
+      "thumbnail_uri": "shipicon/guandao.png"
     }
   ],
   "name_i18n": {

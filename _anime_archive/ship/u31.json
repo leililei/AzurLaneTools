@@ -5,12 +5,20 @@
   "id": "u31",
   "links": [
     {
+      "id": "u31@u31",
       "category": "skin",
-      "id": "u31@u31"
+      "name_i18n": {
+        "zh-CN": "U-31 · 默认"
+      },
+      "thumbnail_uri": "shipicon/u31.png"
     },
     {
+      "id": "u31@u31_2",
       "category": "skin",
-      "id": "u31@u31_2"
+      "name_i18n": {
+        "zh-CN": "U-31 · 在一起回家之前"
+      },
+      "thumbnail_uri": "shipicon/u31_2.png"
     }
   ],
   "name_i18n": {

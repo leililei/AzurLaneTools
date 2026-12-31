@@ -5,24 +5,44 @@
   "id": "luodeni",
   "links": [
     {
+      "id": "luodeni@luodeni",
       "category": "skin",
-      "id": "luodeni@luodeni"
+      "name_i18n": {
+        "zh-CN": "罗德尼 · 默认"
+      },
+      "thumbnail_uri": "shipicon/luodeni.png"
     },
     {
+      "id": "luodeni@luodeni_2",
       "category": "skin",
-      "id": "luodeni@luodeni_2"
+      "name_i18n": {
+        "zh-CN": "罗德尼 · 未来的海滨上将"
+      },
+      "thumbnail_uri": "shipicon/luodeni_2.png"
     },
     {
+      "id": "luodeni@luodeni_3",
       "category": "skin",
-      "id": "luodeni@luodeni_3"
+      "name_i18n": {
+        "zh-CN": "罗德尼 · 一日见习店员"
+      },
+      "thumbnail_uri": "shipicon/luodeni_3.png"
     },
     {
+      "id": "luodeni@luodeni_4",
       "category": "skin",
-      "id": "luodeni@luodeni_4"
+      "name_i18n": {
+        "zh-CN": "罗德尼 · 完美佳人"
+      },
+      "thumbnail_uri": "shipicon/luodeni_4.png"
     },
     {
+      "id": "luodeni@luodeni_h",
       "category": "skin",
-      "id": "luodeni@luodeni_h"
+      "name_i18n": {
+        "zh-CN": "罗德尼 · 幸福殿堂"
+      },
+      "thumbnail_uri": "shipicon/luodeni_h.png"
     }
   ],
   "name_i18n": {

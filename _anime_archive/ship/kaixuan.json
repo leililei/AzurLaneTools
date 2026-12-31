@@ -5,8 +5,12 @@
   "id": "kaixuan",
   "links": [
     {
+      "id": "kaixuan@kaixuan",
       "category": "skin",
-      "id": "kaixuan@kaixuan"
+      "name_i18n": {
+        "zh-CN": "凯旋 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kaixuan.png"
     }
   ],
   "name_i18n": {

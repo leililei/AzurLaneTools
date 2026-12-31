@@ -5,8 +5,12 @@
   "id": "beianpudun",
   "links": [
     {
+      "id": "beianpudun@beianpudun",
       "category": "skin",
-      "id": "beianpudun@beianpudun"
+      "name_i18n": {
+        "zh-CN": "北安普敦 · 默认"
+      },
+      "thumbnail_uri": "shipicon/beianpudun.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "beiyaen",
   "links": [
     {
+      "id": "beiyaen@beiyaen",
       "category": "skin",
-      "id": "beiyaen@beiyaen"
+      "name_i18n": {
+        "zh-CN": "贝亚恩 · 默认"
+      },
+      "thumbnail_uri": "shipicon/beiyaen.png"
     },
     {
+      "id": "beiyaen@beiyaen_2",
       "category": "skin",
-      "id": "beiyaen@beiyaen_2"
+      "name_i18n": {
+        "zh-CN": "贝亚恩 · 夏日救生站"
+      },
+      "thumbnail_uri": "shipicon/beiyaen_2.png"
     }
   ],
   "name_i18n": {

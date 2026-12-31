@@ -5,8 +5,12 @@
   "id": "buleisite@buleisite_2",
   "links": [
     {
+      "id": "buleisite",
       "category": "ship",
-      "id": "buleisite"
+      "name_i18n": {
+        "zh-CN": "布雷斯特"
+      },
+      "thumbnail_uri": "shipicon/buleisite.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "luao@luao",
   "links": [
     {
+      "id": "luao",
       "category": "ship",
-      "id": "luao"
+      "name_i18n": {
+        "zh-CN": "陆奥"
+      },
+      "thumbnail_uri": "shipicon/luao.png"
     }
   ],
   "name_i18n": {

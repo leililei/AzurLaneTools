@@ -5,8 +5,12 @@
   "id": "shenghuan@shenghuan_2",
   "links": [
     {
+      "id": "shenghuan",
       "category": "ship",
-      "id": "shenghuan"
+      "name_i18n": {
+        "zh-CN": "圣胡安"
+      },
+      "thumbnail_uri": "shipicon/shenghuan.png"
     }
   ],
   "name_i18n": {

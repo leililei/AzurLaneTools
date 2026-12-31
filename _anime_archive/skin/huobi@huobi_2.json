@@ -5,8 +5,12 @@
   "id": "huobi@huobi_2",
   "links": [
     {
+      "id": "huobi",
       "category": "ship",
-      "id": "huobi"
+      "name_i18n": {
+        "zh-CN": "霍比"
+      },
+      "thumbnail_uri": "shipicon/huobi.png"
     }
   ],
   "name_i18n": {

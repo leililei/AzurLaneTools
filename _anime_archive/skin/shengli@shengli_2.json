@@ -5,8 +5,12 @@
   "id": "shengli@shengli_2",
   "links": [
     {
+      "id": "shengli",
       "category": "ship",
-      "id": "shengli"
+      "name_i18n": {
+        "zh-CN": "胜利"
+      },
+      "thumbnail_uri": "shipicon/shengli.png"
     }
   ],
   "name_i18n": {

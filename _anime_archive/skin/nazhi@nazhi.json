@@ -5,8 +5,12 @@
   "id": "nazhi@nazhi",
   "links": [
     {
+      "id": "nazhi",
       "category": "ship",
-      "id": "nazhi"
+      "name_i18n": {
+        "zh-CN": "那智"
+      },
+      "thumbnail_uri": "shipicon/nazhi.png"
     }
   ],
   "name_i18n": {

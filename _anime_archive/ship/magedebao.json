@@ -5,16 +5,28 @@
   "id": "magedebao",
   "links": [
     {
+      "id": "magedebao@magedebao",
       "category": "skin",
-      "id": "magedebao@magedebao"
+      "name_i18n": {
+        "zh-CN": "马格德堡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/magedebao.png"
     },
     {
+      "id": "magedebao@magedebao_3",
       "category": "skin",
-      "id": "magedebao@magedebao_2"
+      "name_i18n": {
+        "zh-CN": "马格德堡 · 扫除？喵喵骚乱！"
+      },
+      "thumbnail_uri": "shipicon/magedebao_3.png"
     },
     {
+      "id": "magedebao@magedebao_2",
       "category": "skin",
-      "id": "magedebao@magedebao_3"
+      "name_i18n": {
+        "zh-CN": "马格德堡 · 艳阳闪耀的假日"
+      },
+      "thumbnail_uri": "shipicon/magedebao_2.png"
     }
   ],
   "name_i18n": {

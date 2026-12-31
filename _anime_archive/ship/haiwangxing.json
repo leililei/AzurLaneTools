@@ -5,20 +5,36 @@
   "id": "haiwangxing",
   "links": [
     {
+      "id": "haiwangxing@haiwangxing",
       "category": "skin",
-      "id": "haiwangxing@haiwangxing"
+      "name_i18n": {
+        "zh-CN": "海王星 · 默认"
+      },
+      "thumbnail_uri": "shipicon/haiwangxing.png"
     },
     {
+      "id": "haiwangxing@haiwangxing_2",
       "category": "skin",
-      "id": "haiwangxing@haiwangxing_2"
+      "name_i18n": {
+        "zh-CN": "海王星 · 圣诞麋鹿公主"
+      },
+      "thumbnail_uri": "shipicon/haiwangxing_2.png"
     },
     {
+      "id": "haiwangxing@haiwangxing_3",
       "category": "skin",
-      "id": "haiwangxing@haiwangxing_3"
+      "name_i18n": {
+        "zh-CN": "海王星 · 海洋女王的迎接"
+      },
+      "thumbnail_uri": "shipicon/haiwangxing_3.png"
     },
     {
+      "id": "haiwangxing@haiwangxing_4",
       "category": "skin",
-      "id": "haiwangxing@haiwangxing_4"
+      "name_i18n": {
+        "zh-CN": "海王星 · 兔警官办案中！"
+      },
+      "thumbnail_uri": "shipicon/haiwangxing_4.png"
     }
   ],
   "name_i18n": {

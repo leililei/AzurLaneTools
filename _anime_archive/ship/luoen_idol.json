@@ -5,8 +5,12 @@
   "id": "luoen_idol",
   "links": [
     {
+      "id": "luoen_idol@luoen_idol",
       "category": "skin",
-      "id": "luoen_idol@luoen_idol"
+      "name_i18n": {
+        "zh-CN": "罗恩(μ兵装) · 默认"
+      },
+      "thumbnail_uri": "shipicon/luoen_idol.png"
     }
   ],
   "name_i18n": {

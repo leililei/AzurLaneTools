@@ -5,8 +5,12 @@
   "id": "aijiangbb",
   "links": [
     {
+      "id": "aijiangbb@aijiangbb",
       "category": "skin",
-      "id": "aijiangbb@aijiangbb"
+      "name_i18n": {
+        "zh-CN": "绊爱·SuperGamer · 默认"
+      },
+      "thumbnail_uri": "shipicon/aijiangbb.png"
     }
   ],
   "name_i18n": {

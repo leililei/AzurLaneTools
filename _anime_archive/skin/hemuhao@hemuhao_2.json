@@ -5,8 +5,12 @@
   "id": "hemuhao@hemuhao_2",
   "links": [
     {
+      "id": "hemuhao",
       "category": "ship",
-      "id": "hemuhao"
+      "name_i18n": {
+        "zh-CN": "和睦号"
+      },
+      "thumbnail_uri": "shipicon/hemuhao.png"
     }
   ],
   "name_i18n": {

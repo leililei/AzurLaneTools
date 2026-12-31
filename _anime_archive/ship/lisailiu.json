@@ -5,16 +5,28 @@
   "id": "lisailiu",
   "links": [
     {
+      "id": "lisailiu@lisailiu",
       "category": "skin",
-      "id": "lisailiu@lisailiu"
+      "name_i18n": {
+        "zh-CN": "黎塞留 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lisailiu.png"
     },
     {
+      "id": "lisailiu@lisailiu_2",
       "category": "skin",
-      "id": "lisailiu@lisailiu_2"
+      "name_i18n": {
+        "zh-CN": "黎塞留 · 潮风的Fleuron"
+      },
+      "thumbnail_uri": "shipicon/lisailiu_2.png"
     },
     {
+      "id": "lisailiu@lisailiu_3",
       "category": "skin",
-      "id": "lisailiu@lisailiu_3"
+      "name_i18n": {
+        "zh-CN": "黎塞留 · 常緑Rêve prophétique"
+      },
+      "thumbnail_uri": "shipicon/lisailiu_3.png"
     }
   ],
   "name_i18n": {

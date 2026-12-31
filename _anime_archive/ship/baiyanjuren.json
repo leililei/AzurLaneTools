@@ -5,20 +5,36 @@
   "id": "baiyanjuren",
   "links": [
     {
+      "id": "baiyanjuren@baiyanjuren",
       "category": "skin",
-      "id": "baiyanjuren@baiyanjuren"
+      "name_i18n": {
+        "zh-CN": "百眼巨人 · 默认"
+      },
+      "thumbnail_uri": "shipicon/baiyanjuren.png"
     },
     {
+      "id": "baiyanjuren@baiyanjuren_2",
       "category": "skin",
-      "id": "baiyanjuren@baiyanjuren_2"
+      "name_i18n": {
+        "zh-CN": "百眼巨人 · 学园之眠不觉晓"
+      },
+      "thumbnail_uri": "shipicon/baiyanjuren_2.png"
     },
     {
+      "id": "baiyanjuren@baiyanjuren_3",
       "category": "skin",
-      "id": "baiyanjuren@baiyanjuren_3"
+      "name_i18n": {
+        "zh-CN": "百眼巨人 · 雅致的试衣间"
+      },
+      "thumbnail_uri": "shipicon/baiyanjuren_3.png"
     },
     {
+      "id": "baiyanjuren@baiyanjuren_4",
       "category": "skin",
-      "id": "baiyanjuren@baiyanjuren_4"
+      "name_i18n": {
+        "zh-CN": "百眼巨人 · 特训中的威严之人"
+      },
+      "thumbnail_uri": "shipicon/baiyanjuren_4.png"
     }
   ],
   "name_i18n": {

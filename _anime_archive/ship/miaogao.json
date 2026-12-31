@@ -5,8 +5,12 @@
   "id": "miaogao",
   "links": [
     {
+      "id": "miaogao@miaogao",
       "category": "skin",
-      "id": "miaogao@miaogao"
+      "name_i18n": {
+        "zh-CN": "妙高 · 默认"
+      },
+      "thumbnail_uri": "shipicon/miaogao.png"
     }
   ],
   "name_i18n": {

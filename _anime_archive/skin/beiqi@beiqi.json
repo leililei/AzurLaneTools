@@ -5,8 +5,12 @@
   "id": "beiqi@beiqi",
   "links": [
     {
+      "id": "beiqi",
       "category": "ship",
-      "id": "beiqi"
+      "name_i18n": {
+        "zh-CN": "贝奇"
+      },
+      "thumbnail_uri": "shipicon/beiqi.png"
     }
   ],
   "name_i18n": {

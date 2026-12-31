@@ -5,8 +5,12 @@
   "id": "shengwang_younv",
   "links": [
     {
+      "id": "shengwang_younv@shengwang_younv",
       "category": "skin",
-      "id": "shengwang_younv@shengwang_younv"
+      "name_i18n": {
+        "zh-CN": "小声望 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shengwang_younv.png"
     }
   ],
   "name_i18n": {

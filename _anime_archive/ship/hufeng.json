@@ -5,8 +5,12 @@
   "id": "hufeng",
   "links": [
     {
+      "id": "hufeng@hufeng",
       "category": "skin",
-      "id": "hufeng@hufeng"
+      "name_i18n": {
+        "zh-CN": "胡蜂 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hufeng.png"
     }
   ],
   "name_i18n": {

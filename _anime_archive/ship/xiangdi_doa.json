@@ -5,12 +5,20 @@
   "id": "xiangdi_doa",
   "links": [
     {
+      "id": "xiangdi_doa@xiangdi_doa",
       "category": "skin",
-      "id": "xiangdi_doa@xiangdi_doa"
+      "name_i18n": {
+        "zh-CN": "香迪 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiangdi_doa.png"
     },
     {
+      "id": "xiangdi_doa@xiangdi_2_doa",
       "category": "skin",
-      "id": "xiangdi_doa@xiangdi_2_doa"
+      "name_i18n": {
+        "zh-CN": "香迪 · 魅惑的特调饮品"
+      },
+      "thumbnail_uri": "shipicon/xiangdi_2_doa.png"
     }
   ],
   "name_i18n": {

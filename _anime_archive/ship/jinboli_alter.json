@@ -5,8 +5,12 @@
   "id": "jinboli_alter",
   "links": [
     {
+      "id": "jinboli_alter@jinboli_alter",
       "category": "skin",
-      "id": "jinboli_alter@jinboli_alter"
+      "name_i18n": {
+        "zh-CN": "金伯利·META · 默认"
+      },
+      "thumbnail_uri": "shipicon/jinboli_alter.png"
     }
   ],
   "name_i18n": {

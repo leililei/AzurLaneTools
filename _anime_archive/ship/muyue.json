@@ -5,28 +5,52 @@
   "id": "muyue",
   "links": [
     {
+      "id": "muyue@muyue",
       "category": "skin",
-      "id": "muyue@muyue"
+      "name_i18n": {
+        "zh-CN": "睦月 · 默认"
+      },
+      "thumbnail_uri": "shipicon/muyue.png"
     },
     {
+      "id": "muyue@muyue_2",
       "category": "skin",
-      "id": "muyue@muyue_2"
+      "name_i18n": {
+        "zh-CN": "睦月 · 驯鹿先生，出发！"
+      },
+      "thumbnail_uri": "shipicon/muyue_2.png"
     },
     {
+      "id": "muyue@muyue_3",
       "category": "skin",
-      "id": "muyue@muyue_3"
+      "name_i18n": {
+        "zh-CN": "睦月 · 糖果祭典！"
+      },
+      "thumbnail_uri": "shipicon/muyue_3.png"
     },
     {
+      "id": "muyue@muyue_4",
       "category": "skin",
-      "id": "muyue@muyue_4"
+      "name_i18n": {
+        "zh-CN": "睦月 · 春节的糖果"
+      },
+      "thumbnail_uri": "shipicon/muyue_4.png"
     },
     {
+      "id": "muyue@muyue_5",
       "category": "skin",
-      "id": "muyue@muyue_5"
+      "name_i18n": {
+        "zh-CN": "睦月 · 乐园、回忆与棉花糖"
+      },
+      "thumbnail_uri": "shipicon/muyue_5.png"
     },
     {
+      "id": "muyue@muyue_g",
       "category": "skin",
-      "id": "muyue@muyue_g"
+      "name_i18n": {
+        "zh-CN": "睦月 · 睦月.改"
+      },
+      "thumbnail_uri": "shipicon/muyue_g.png"
     }
   ],
   "name_i18n": {

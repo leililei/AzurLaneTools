@@ -5,8 +5,12 @@
   "id": "haitunhao@haitunhao_2",
   "links": [
     {
+      "id": "haitunhao",
       "category": "ship",
-      "id": "haitunhao"
+      "name_i18n": {
+        "zh-CN": "海豚号"
+      },
+      "thumbnail_uri": "shipicon/haitunhao.png"
     }
   ],
   "name_i18n": {

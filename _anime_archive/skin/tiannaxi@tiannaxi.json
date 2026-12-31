@@ -5,8 +5,12 @@
   "id": "tiannaxi@tiannaxi",
   "links": [
     {
+      "id": "tiannaxi",
       "category": "ship",
-      "id": "tiannaxi"
+      "name_i18n": {
+        "zh-CN": "田纳西"
+      },
+      "thumbnail_uri": "shipicon/tiannaxi.png"
     }
   ],
   "name_i18n": {

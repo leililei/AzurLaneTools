@@ -5,12 +5,20 @@
   "id": "liwupu",
   "links": [
     {
+      "id": "liwupu@liwupu",
       "category": "skin",
-      "id": "liwupu@liwupu"
+      "name_i18n": {
+        "zh-CN": "利物浦 · 默认"
+      },
+      "thumbnail_uri": "shipicon/liwupu.png"
     },
     {
+      "id": "liwupu@liwupu_2",
       "category": "skin",
-      "id": "liwupu@liwupu_2"
+      "name_i18n": {
+        "zh-CN": "利物浦 · 绮丽的祝福之风"
+      },
+      "thumbnail_uri": "shipicon/liwupu_2.png"
     }
   ],
   "name_i18n": {

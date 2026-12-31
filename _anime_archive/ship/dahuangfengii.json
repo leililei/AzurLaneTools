@@ -5,12 +5,20 @@
   "id": "dahuangfengii",
   "links": [
     {
+      "id": "dahuangfengii@dahuangfengii",
       "category": "skin",
-      "id": "dahuangfengii@dahuangfengii"
+      "name_i18n": {
+        "zh-CN": "大黄蜂II · 默认"
+      },
+      "thumbnail_uri": "shipicon/dahuangfengii.png"
     },
     {
+      "id": "dahuangfengii@dahuangfengii_2",
       "category": "skin",
-      "id": "dahuangfengii@dahuangfengii_2"
+      "name_i18n": {
+        "zh-CN": "大黄蜂II · 驰骋于大海之上！"
+      },
+      "thumbnail_uri": "shipicon/dahuangfengii_2.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "jiaweisi",
   "links": [
     {
+      "id": "jiaweisi@jiaweisi",
       "category": "skin",
-      "id": "jiaweisi@jiaweisi"
+      "name_i18n": {
+        "zh-CN": "贾维斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jiaweisi.png"
     },
     {
+      "id": "jiaweisi@jiaweisi_2",
       "category": "skin",
-      "id": "jiaweisi@jiaweisi_2"
+      "name_i18n": {
+        "zh-CN": "贾维斯 · 青空下的微风"
+      },
+      "thumbnail_uri": "shipicon/jiaweisi_2.png"
     }
   ],
   "name_i18n": {

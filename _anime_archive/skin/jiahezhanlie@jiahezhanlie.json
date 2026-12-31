@@ -5,8 +5,12 @@
   "id": "jiahezhanlie@jiahezhanlie",
   "links": [
     {
+      "id": "jiahezhanlie",
       "category": "ship",
-      "id": "jiahezhanlie"
+      "name_i18n": {
+        "zh-CN": "加贺"
+      },
+      "thumbnail_uri": "shipicon/jiahezhanlie.png"
     }
   ],
   "name_i18n": {

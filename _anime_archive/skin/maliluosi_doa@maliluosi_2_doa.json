@@ -5,8 +5,12 @@
   "id": "maliluosi_doa@maliluosi_2_doa",
   "links": [
     {
+      "id": "maliluosi_doa",
       "category": "ship",
-      "id": "maliluosi_doa"
+      "name_i18n": {
+        "zh-CN": "玛莉萝丝"
+      },
+      "thumbnail_uri": "shipicon/maliluosi_doa.png"
     }
   ],
   "name_i18n": {

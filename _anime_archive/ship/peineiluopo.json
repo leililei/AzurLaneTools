@@ -5,16 +5,28 @@
   "id": "peineiluopo",
   "links": [
     {
+      "id": "peineiluopo@peineiluopo",
       "category": "skin",
-      "id": "peineiluopo@peineiluopo"
+      "name_i18n": {
+        "zh-CN": "佩内洛珀 · 默认"
+      },
+      "thumbnail_uri": "shipicon/peineiluopo.png"
     },
     {
+      "id": "peineiluopo@peineiluopo_2",
       "category": "skin",
-      "id": "peineiluopo@peineiluopo_2"
+      "name_i18n": {
+        "zh-CN": "佩内洛珀 · 嫣红深闺"
+      },
+      "thumbnail_uri": "shipicon/peineiluopo_2.png"
     },
     {
+      "id": "peineiluopo@peineiluopo_3",
       "category": "skin",
-      "id": "peineiluopo@peineiluopo_3"
+      "name_i18n": {
+        "zh-CN": "佩内洛珀 · 盐系女仆？"
+      },
+      "thumbnail_uri": "shipicon/peineiluopo_3.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "canglong_alter@canglong_alter",
   "links": [
     {
+      "id": "canglong_alter",
       "category": "ship",
-      "id": "canglong_alter"
+      "name_i18n": {
+        "zh-CN": "苍龙·META"
+      },
+      "thumbnail_uri": "shipicon/canglong_alter.png"
     }
   ],
   "name_i18n": {

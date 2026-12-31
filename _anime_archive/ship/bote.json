@@ -5,12 +5,20 @@
   "id": "bote",
   "links": [
     {
+      "id": "bote@bote",
       "category": "skin",
-      "id": "bote@bote"
+      "name_i18n": {
+        "zh-CN": "威廉·D·波特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bote.png"
     },
     {
+      "id": "bote@bote_2",
       "category": "skin",
-      "id": "bote@bote_2"
+      "name_i18n": {
+        "zh-CN": "威廉·D·波特 · 女仆服务？天翻地覆！"
+      },
+      "thumbnail_uri": "shipicon/bote_2.png"
     }
   ],
   "name_i18n": {

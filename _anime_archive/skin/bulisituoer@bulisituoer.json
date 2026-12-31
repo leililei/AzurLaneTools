@@ -5,8 +5,12 @@
   "id": "bulisituoer@bulisituoer",
   "links": [
     {
+      "id": "bulisituoer",
       "category": "ship",
-      "id": "bulisituoer"
+      "name_i18n": {
+        "zh-CN": "布里斯托尔"
+      },
+      "thumbnail_uri": "shipicon/bulisituoer.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "wanpi@wanpi",
   "links": [
     {
+      "id": "wanpi",
       "category": "ship",
-      "id": "wanpi"
+      "name_i18n": {
+        "zh-CN": "顽皮"
+      },
+      "thumbnail_uri": "shipicon/wanpi.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "jinjiang@jinjiang",
   "links": [
     {
+      "id": "jinjiang",
       "category": "ship",
-      "id": "jinjiang"
+      "name_i18n": {
+        "zh-CN": "近江"
+      },
+      "thumbnail_uri": "shipicon/jinjiang.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "kin@kin",
   "links": [
     {
+      "id": "kin",
       "category": "ship",
-      "id": "kin"
+      "name_i18n": {
+        "zh-CN": "试作型布里MKII"
+      },
+      "thumbnail_uri": "shipicon/kin.png"
     }
   ],
   "name_i18n": {

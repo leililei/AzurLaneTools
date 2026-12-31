@@ -5,12 +5,20 @@
   "id": "shengmading",
   "links": [
     {
+      "id": "shengmading@shengmading",
       "category": "skin",
-      "id": "shengmading@shengmading"
+      "name_i18n": {
+        "zh-CN": "圣马丁号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shengmading.png"
     },
     {
+      "id": "shengmading@shengmading_2",
       "category": "skin",
-      "id": "shengmading@shengmading_2"
+      "name_i18n": {
+        "zh-CN": "圣马丁号 · 光辉之影"
+      },
+      "thumbnail_uri": "shipicon/shengmading_2.png"
     }
   ],
   "name_i18n": {

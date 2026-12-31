@@ -5,8 +5,12 @@
   "id": "deyizhi@deyizhi",
   "links": [
     {
+      "id": "deyizhi",
       "category": "ship",
-      "id": "deyizhi"
+      "name_i18n": {
+        "zh-CN": "德意志"
+      },
+      "thumbnail_uri": "shipicon/deyizhi.png"
     }
   ],
   "name_i18n": {

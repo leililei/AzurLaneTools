@@ -5,12 +5,20 @@
   "id": "zhenzhuhao",
   "links": [
     {
+      "id": "zhenzhuhao@zhenzhuhao",
       "category": "skin",
-      "id": "zhenzhuhao@zhenzhuhao"
+      "name_i18n": {
+        "zh-CN": "珍珠号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhenzhuhao.png"
     },
     {
+      "id": "zhenzhuhao@zhenzhuhao_2",
       "category": "skin",
-      "id": "zhenzhuhao@zhenzhuhao_2"
+      "name_i18n": {
+        "zh-CN": "珍珠号 · 魔堡中的堕天使"
+      },
+      "thumbnail_uri": "shipicon/zhenzhuhao_2.png"
     }
   ],
   "name_i18n": {

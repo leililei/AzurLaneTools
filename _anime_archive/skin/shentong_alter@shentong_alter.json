@@ -5,8 +5,12 @@
   "id": "shentong_alter@shentong_alter",
   "links": [
     {
+      "id": "shentong_alter",
       "category": "ship",
-      "id": "shentong_alter"
+      "name_i18n": {
+        "zh-CN": "神通·META"
+      },
+      "thumbnail_uri": "shipicon/shentong_alter.png"
     }
   ],
   "name_i18n": {

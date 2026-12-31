@@ -5,8 +5,12 @@
   "id": "kunibeierdi@kunibeierdi_2",
   "links": [
     {
+      "id": "kunibeierdi",
       "category": "ship",
-      "id": "kunibeierdi"
+      "name_i18n": {
+        "zh-CN": "维托里奥·库尼贝尔蒂"
+      },
+      "thumbnail_uri": "shipicon/kunibeierdi.png"
     }
   ],
   "name_i18n": {

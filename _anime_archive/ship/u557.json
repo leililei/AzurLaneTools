@@ -5,8 +5,12 @@
   "id": "u557",
   "links": [
     {
+      "id": "u557@u557",
       "category": "skin",
-      "id": "u557@u557"
+      "name_i18n": {
+        "zh-CN": "U-557 · 默认"
+      },
+      "thumbnail_uri": "shipicon/u557.png"
     }
   ],
   "name_i18n": {

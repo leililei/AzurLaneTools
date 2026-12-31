@@ -5,8 +5,12 @@
   "id": "kangkede@kangkede_3",
   "links": [
     {
+      "id": "kangkede",
       "category": "ship",
-      "id": "kangkede"
+      "name_i18n": {
+        "zh-CN": "康克德"
+      },
+      "thumbnail_uri": "shipicon/kangkede.png"
     }
   ],
   "name_i18n": {

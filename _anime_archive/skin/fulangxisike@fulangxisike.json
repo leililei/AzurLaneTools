@@ -5,8 +5,12 @@
   "id": "fulangxisike@fulangxisike",
   "links": [
     {
+      "id": "fulangxisike",
       "category": "ship",
-      "id": "fulangxisike"
+      "name_i18n": {
+        "zh-CN": "弗朗西斯科·卡拉乔洛"
+      },
+      "thumbnail_uri": "shipicon/fulangxisike.png"
     }
   ],
   "name_i18n": {

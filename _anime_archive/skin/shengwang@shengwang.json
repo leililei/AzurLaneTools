@@ -5,8 +5,12 @@
   "id": "shengwang@shengwang",
   "links": [
     {
+      "id": "shengwang",
       "category": "ship",
-      "id": "shengwang"
+      "name_i18n": {
+        "zh-CN": "声望"
+      },
+      "thumbnail_uri": "shipicon/shengwang.png"
     }
   ],
   "name_i18n": {

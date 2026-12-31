@@ -5,12 +5,20 @@
   "id": "hdn102_1",
   "links": [
     {
+      "id": "hdn102_1@hdn102_1",
       "category": "skin",
-      "id": "hdn102_1@hdn102_1"
+      "name_i18n": {
+        "zh-CN": "绀紫之心 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hdn102_1.png"
     },
     {
+      "id": "hdn102_1@hdn102_2",
       "category": "skin",
-      "id": "hdn102_1@hdn102_2"
+      "name_i18n": {
+        "zh-CN": "绀紫之心 · 女神的约定"
+      },
+      "thumbnail_uri": "shipicon/hdn102_2.png"
     }
   ],
   "name_i18n": {

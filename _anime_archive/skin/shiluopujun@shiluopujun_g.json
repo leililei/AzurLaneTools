@@ -5,8 +5,12 @@
   "id": "shiluopujun@shiluopujun_g",
   "links": [
     {
+      "id": "shiluopujun",
       "category": "ship",
-      "id": "shiluopujun"
+      "name_i18n": {
+        "zh-CN": "什罗普郡"
+      },
+      "thumbnail_uri": "shipicon/shiluopujun.png"
     }
   ],
   "name_i18n": {

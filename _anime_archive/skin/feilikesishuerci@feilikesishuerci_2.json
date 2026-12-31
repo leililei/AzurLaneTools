@@ -5,8 +5,12 @@
   "id": "feilikesishuerci@feilikesishuerci_2",
   "links": [
     {
+      "id": "feilikesishuerci",
       "category": "ship",
-      "id": "feilikesishuerci"
+      "name_i18n": {
+        "zh-CN": "菲利克斯·舒尔茨"
+      },
+      "thumbnail_uri": "shipicon/feilikesishuerci.png"
     }
   ],
   "name_i18n": {

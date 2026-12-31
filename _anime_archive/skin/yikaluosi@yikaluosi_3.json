@@ -5,8 +5,12 @@
   "id": "yikaluosi@yikaluosi_3",
   "links": [
     {
+      "id": "yikaluosi",
       "category": "ship",
-      "id": "yikaluosi"
+      "name_i18n": {
+        "zh-CN": "伊卡洛斯"
+      },
+      "thumbnail_uri": "shipicon/yikaluosi.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "boge@boge",
   "links": [
     {
+      "id": "boge",
       "category": "ship",
-      "id": "boge"
+      "name_i18n": {
+        "zh-CN": "博格"
+      },
+      "thumbnail_uri": "shipicon/boge.png"
     }
   ],
   "name_i18n": {

@@ -5,24 +5,44 @@
   "id": "sikula",
   "links": [
     {
+      "id": "sikula@sikula",
       "category": "skin",
-      "id": "sikula@sikula"
+      "name_i18n": {
+        "zh-CN": "斯库拉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sikula.png"
     },
     {
+      "id": "sikula@sikula_2",
       "category": "skin",
-      "id": "sikula@sikula_2"
+      "name_i18n": {
+        "zh-CN": "斯库拉 · 放学后的密谈？"
+      },
+      "thumbnail_uri": "shipicon/sikula_2.png"
     },
     {
+      "id": "sikula@sikula_3",
       "category": "skin",
-      "id": "sikula@sikula_3"
+      "name_i18n": {
+        "zh-CN": "斯库拉 · 闪耀于夜色之下"
+      },
+      "thumbnail_uri": "shipicon/sikula_3.png"
     },
     {
+      "id": "sikula@sikula_4",
       "category": "skin",
-      "id": "sikula@sikula_4"
+      "name_i18n": {
+        "zh-CN": "斯库拉 · 侍女的裁决"
+      },
+      "thumbnail_uri": "shipicon/sikula_4.png"
     },
     {
+      "id": "sikula@sikula_h",
       "category": "skin",
-      "id": "sikula@sikula_h"
+      "name_i18n": {
+        "zh-CN": "斯库拉 · 花海中的无瑕誓约"
+      },
+      "thumbnail_uri": "shipicon/sikula_h.png"
     }
   ],
   "name_i18n": {

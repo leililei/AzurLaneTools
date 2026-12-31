@@ -5,8 +5,12 @@
   "id": "baerdimo@baerdimo_6",
   "links": [
     {
+      "id": "baerdimo",
       "category": "ship",
-      "id": "baerdimo"
+      "name_i18n": {
+        "zh-CN": "巴尔的摩"
+      },
+      "thumbnail_uri": "shipicon/baerdimo.png"
     }
   ],
   "name_i18n": {

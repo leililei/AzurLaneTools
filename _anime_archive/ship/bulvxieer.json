@@ -5,20 +5,36 @@
   "id": "bulvxieer",
   "links": [
     {
+      "id": "bulvxieer@bulvxieer",
       "category": "skin",
-      "id": "bulvxieer@bulvxieer"
+      "name_i18n": {
+        "zh-CN": "布吕歇尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bulvxieer.png"
     },
     {
+      "id": "bulvxieer@bulvxieer_2",
       "category": "skin",
-      "id": "bulvxieer@bulvxieer_2"
+      "name_i18n": {
+        "zh-CN": "布吕歇尔 · 急转直下的Fallinlove"
+      },
+      "thumbnail_uri": "shipicon/bulvxieer_2.png"
     },
     {
+      "id": "bulvxieer@bulvxieer_3",
       "category": "skin",
-      "id": "bulvxieer@bulvxieer_3"
+      "name_i18n": {
+        "zh-CN": "布吕歇尔 · 扶摇直上的BurningLove"
+      },
+      "thumbnail_uri": "shipicon/bulvxieer_3.png"
     },
     {
+      "id": "bulvxieer@bulvxieer_4",
       "category": "skin",
-      "id": "bulvxieer@bulvxieer_4"
+      "name_i18n": {
+        "zh-CN": "布吕歇尔 · 放学后的等待"
+      },
+      "thumbnail_uri": "shipicon/bulvxieer_4.png"
     }
   ],
   "name_i18n": {

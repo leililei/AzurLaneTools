@@ -5,20 +5,36 @@
   "id": "ajiakesi",
   "links": [
     {
+      "id": "ajiakesi@ajiakesi",
       "category": "skin",
-      "id": "ajiakesi@ajiakesi"
+      "name_i18n": {
+        "zh-CN": "阿贾克斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ajiakesi.png"
     },
     {
+      "id": "ajiakesi@ajiakesi_2",
       "category": "skin",
-      "id": "ajiakesi@ajiakesi_2"
+      "name_i18n": {
+        "zh-CN": "阿贾克斯 · 晚会女王"
+      },
+      "thumbnail_uri": "shipicon/ajiakesi_2.png"
     },
     {
+      "id": "ajiakesi@ajiakesi_3",
       "category": "skin",
-      "id": "ajiakesi@ajiakesi_3"
+      "name_i18n": {
+        "zh-CN": "阿贾克斯 · 节日的“特别奖励”"
+      },
+      "thumbnail_uri": "shipicon/ajiakesi_3.png"
     },
     {
+      "id": "ajiakesi@ajiakesi_g",
       "category": "skin",
-      "id": "ajiakesi@ajiakesi_g"
+      "name_i18n": {
+        "zh-CN": "阿贾克斯 · 阿贾克斯.改"
+      },
+      "thumbnail_uri": "shipicon/ajiakesi_g.png"
     }
   ],
   "name_i18n": {

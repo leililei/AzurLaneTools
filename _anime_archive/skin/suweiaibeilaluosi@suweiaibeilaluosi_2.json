@@ -5,8 +5,12 @@
   "id": "suweiaibeilaluosi@suweiaibeilaluosi_2",
   "links": [
     {
+      "id": "suweiaibeilaluosi",
       "category": "ship",
-      "id": "suweiaibeilaluosi"
+      "name_i18n": {
+        "zh-CN": "苏维埃贝拉罗斯"
+      },
+      "thumbnail_uri": "shipicon/suweiaibeilaluosi.png"
     }
   ],
   "name_i18n": {

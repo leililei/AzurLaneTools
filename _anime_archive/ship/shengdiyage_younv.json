@@ -5,8 +5,12 @@
   "id": "shengdiyage_younv",
   "links": [
     {
+      "id": "shengdiyage_younv@shengdiyage_younv",
       "category": "skin",
-      "id": "shengdiyage_younv@shengdiyage_younv"
+      "name_i18n": {
+        "zh-CN": "小圣地亚哥 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shengdiyage_younv.png"
     }
   ],
   "name_i18n": {

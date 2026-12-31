@@ -5,12 +5,20 @@
   "id": "jialimaoxian",
   "links": [
     {
+      "id": "jialimaoxian@jialimaoxian",
       "category": "skin",
-      "id": "jialimaoxian@jialimaoxian"
+      "name_i18n": {
+        "zh-CN": "加里冒险号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jialimaoxian.png"
     },
     {
+      "id": "jialimaoxian@jialimaoxian_2",
       "category": "skin",
-      "id": "jialimaoxian@jialimaoxian_2"
+      "name_i18n": {
+        "zh-CN": "加里冒险号 · 赤月下的“晚餐会”"
+      },
+      "thumbnail_uri": "shipicon/jialimaoxian_2.png"
     }
   ],
   "name_i18n": {

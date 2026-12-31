@@ -5,28 +5,52 @@
   "id": "wushiling",
   "links": [
     {
+      "id": "wushiling@wushiling",
       "category": "skin",
-      "id": "wushiling@wushiling"
+      "name_i18n": {
+        "zh-CN": "五十铃 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wushiling.png"
     },
     {
+      "id": "wushiling@wushiling_2",
       "category": "skin",
-      "id": "wushiling@wushiling_2"
+      "name_i18n": {
+        "zh-CN": "五十铃 · 童话之夜"
+      },
+      "thumbnail_uri": "shipicon/wushiling_2.png"
     },
     {
+      "id": "wushiling@wushiling_3",
       "category": "skin",
-      "id": "wushiling@wushiling_3"
+      "name_i18n": {
+        "zh-CN": "五十铃 · 暖洋洋的圣诞夜"
+      },
+      "thumbnail_uri": "shipicon/wushiling_3.png"
     },
     {
+      "id": "wushiling@wushiling_5",
       "category": "skin",
-      "id": "wushiling@wushiling_5"
+      "name_i18n": {
+        "zh-CN": "五十铃 · 过热事故？"
+      },
+      "thumbnail_uri": "shipicon/wushiling_5.png"
     },
     {
+      "id": "wushiling@wushiling_6",
       "category": "skin",
-      "id": "wushiling@wushiling_6"
+      "name_i18n": {
+        "zh-CN": "五十铃 · 急速！骑马战！"
+      },
+      "thumbnail_uri": "shipicon/wushiling_6.png"
     },
     {
+      "id": "wushiling@wushiling_g",
       "category": "skin",
-      "id": "wushiling@wushiling_g"
+      "name_i18n": {
+        "zh-CN": "五十铃 · 五十铃.改"
+      },
+      "thumbnail_uri": "shipicon/wushiling_g.png"
     }
   ],
   "name_i18n": {

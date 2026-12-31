@@ -5,8 +5,12 @@
   "id": "gelunweier",
   "links": [
     {
+      "id": "gelunweier@gelunweier",
       "category": "skin",
-      "id": "gelunweier@gelunweier"
+      "name_i18n": {
+        "zh-CN": "格伦维尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gelunweier.png"
     }
   ],
   "name_i18n": {

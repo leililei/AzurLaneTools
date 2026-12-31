@@ -5,12 +5,20 @@
   "id": "zhezhi",
   "links": [
     {
+      "id": "zhezhi@zhezhi",
       "category": "skin",
-      "id": "zhezhi@zhezhi"
+      "name_i18n": {
+        "zh-CN": "鸢一折纸 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhezhi.png"
     },
     {
+      "id": "zhezhi@zhezhi_2",
       "category": "skin",
-      "id": "zhezhi@zhezhi_2"
+      "name_i18n": {
+        "zh-CN": "鸢一折纸 · 司掌魅惑的精灵"
+      },
+      "thumbnail_uri": "shipicon/zhezhi_2.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "ajilisi@ajilisi_g",
   "links": [
     {
+      "id": "ajilisi",
       "category": "ship",
-      "id": "ajilisi"
+      "name_i18n": {
+        "zh-CN": "阿基里斯"
+      },
+      "thumbnail_uri": "shipicon/ajilisi.png"
     }
   ],
   "name_i18n": {

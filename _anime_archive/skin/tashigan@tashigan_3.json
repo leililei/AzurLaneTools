@@ -5,8 +5,12 @@
   "id": "tashigan@tashigan_3",
   "links": [
     {
+      "id": "tashigan",
       "category": "ship",
-      "id": "tashigan"
+      "name_i18n": {
+        "zh-CN": "塔什干"
+      },
+      "thumbnail_uri": "shipicon/tashigan.png"
     }
   ],
   "name_i18n": {

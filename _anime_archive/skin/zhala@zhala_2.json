@@ -5,8 +5,12 @@
   "id": "zhala@zhala_2",
   "links": [
     {
+      "id": "zhala",
       "category": "ship",
-      "id": "zhala"
+      "name_i18n": {
+        "zh-CN": "扎拉"
+      },
+      "thumbnail_uri": "shipicon/zhala.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "shengli_alter@shengli_alter",
   "links": [
     {
+      "id": "shengli_alter",
       "category": "ship",
-      "id": "shengli_alter"
+      "name_i18n": {
+        "zh-CN": "胜利·META"
+      },
+      "thumbnail_uri": "shipicon/shengli_alter.png"
     }
   ],
   "name_i18n": {

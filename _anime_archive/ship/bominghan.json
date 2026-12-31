@@ -5,24 +5,44 @@
   "id": "bominghan",
   "links": [
     {
+      "id": "bominghan@bominghan",
       "category": "skin",
-      "id": "bominghan@bominghan"
+      "name_i18n": {
+        "zh-CN": "伯明翰 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bominghan.png"
     },
     {
+      "id": "bominghan@bominghan_2",
       "category": "skin",
-      "id": "bominghan@bominghan_2"
+      "name_i18n": {
+        "zh-CN": "伯明翰 · 赤色的骑行者"
+      },
+      "thumbnail_uri": "shipicon/bominghan_2.png"
     },
     {
+      "id": "bominghan@bominghan_4",
       "category": "skin",
-      "id": "bominghan@bominghan_3"
+      "name_i18n": {
+        "zh-CN": "伯明翰 · 瑞雪丰年"
+      },
+      "thumbnail_uri": "shipicon/bominghan_4.png"
     },
     {
+      "id": "bominghan@bominghan_3",
       "category": "skin",
-      "id": "bominghan@bominghan_4"
+      "name_i18n": {
+        "zh-CN": "伯明翰 · 乘风破浪之时"
+      },
+      "thumbnail_uri": "shipicon/bominghan_3.png"
     },
     {
+      "id": "bominghan@bominghan_5",
       "category": "skin",
-      "id": "bominghan@bominghan_5"
+      "name_i18n": {
+        "zh-CN": "伯明翰 · Briar Maid"
+      },
+      "thumbnail_uri": "shipicon/bominghan_5.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "ougen_idol",
   "links": [
     {
+      "id": "ougen_idol@ougen_idol",
       "category": "skin",
-      "id": "ougen_idol@ougen_idol"
+      "name_i18n": {
+        "zh-CN": "欧根亲王(μ兵装) · 默认"
+      },
+      "thumbnail_uri": "shipicon/ougen_idol.png"
     }
   ],
   "name_i18n": {

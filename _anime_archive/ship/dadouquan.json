@@ -5,8 +5,12 @@
   "id": "dadouquan",
   "links": [
     {
+      "id": "dadouquan@dadouquan",
       "category": "skin",
-      "id": "dadouquan@dadouquan"
+      "name_i18n": {
+        "zh-CN": "大斗犬 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dadouquan.png"
     }
   ],
   "name_i18n": {

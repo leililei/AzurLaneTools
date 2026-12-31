@@ -5,8 +5,12 @@
   "id": "yatelanda",
   "links": [
     {
+      "id": "yatelanda@yatelanda",
       "category": "skin",
-      "id": "yatelanda@yatelanda"
+      "name_i18n": {
+        "zh-CN": "亚特兰大 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yatelanda.png"
     }
   ],
   "name_i18n": {

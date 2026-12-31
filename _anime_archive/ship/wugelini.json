@@ -5,12 +5,20 @@
   "id": "wugelini",
   "links": [
     {
+      "id": "wugelini@wugelini",
       "category": "skin",
-      "id": "wugelini@wugelini"
+      "name_i18n": {
+        "zh-CN": "乌戈里诺·维瓦尔迪 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wugelini.png"
     },
     {
+      "id": "wugelini@wugelini_2",
       "category": "skin",
-      "id": "wugelini@wugelini_2"
+      "name_i18n": {
+        "zh-CN": "乌戈里诺·维瓦尔迪 · 意外捕获·稀有款！"
+      },
+      "thumbnail_uri": "shipicon/wugelini_2.png"
     }
   ],
   "name_i18n": {

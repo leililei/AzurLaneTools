@@ -5,20 +5,36 @@
   "id": "mengbiliai",
   "links": [
     {
+      "id": "mengbiliai@mengbiliai",
       "category": "skin",
-      "id": "mengbiliai@mengbiliai"
+      "name_i18n": {
+        "zh-CN": "蒙彼利埃 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mengbiliai.png"
     },
     {
+      "id": "mengbiliai@mengbiliai_2",
       "category": "skin",
-      "id": "mengbiliai@mengbiliai_2"
+      "name_i18n": {
+        "zh-CN": "蒙彼利埃 · 雪夜之花"
+      },
+      "thumbnail_uri": "shipicon/mengbiliai_2.png"
     },
     {
+      "id": "mengbiliai@mengbiliai_3",
       "category": "skin",
-      "id": "mengbiliai@mengbiliai_3"
+      "name_i18n": {
+        "zh-CN": "蒙彼利埃 · 魔境的公主？"
+      },
+      "thumbnail_uri": "shipicon/mengbiliai_3.png"
     },
     {
+      "id": "mengbiliai@mengbiliai_4",
       "category": "skin",
-      "id": "mengbiliai@mengbiliai_4"
+      "name_i18n": {
+        "zh-CN": "蒙彼利埃 · 微醺时的降温措施"
+      },
+      "thumbnail_uri": "shipicon/mengbiliai_4.png"
     }
   ],
   "name_i18n": {

@@ -5,32 +5,60 @@
   "id": "haman",
   "links": [
     {
+      "id": "haman@haman",
       "category": "skin",
-      "id": "haman@haman"
+      "name_i18n": {
+        "zh-CN": "哈曼 · 默认"
+      },
+      "thumbnail_uri": "shipicon/haman.png"
     },
     {
+      "id": "haman@haman_2",
       "category": "skin",
-      "id": "haman@haman_2"
+      "name_i18n": {
+        "zh-CN": "哈曼 · 小小的夏日战争"
+      },
+      "thumbnail_uri": "shipicon/haman_2.png"
     },
     {
+      "id": "haman@haman_3",
       "category": "skin",
-      "id": "haman@haman_3"
+      "name_i18n": {
+        "zh-CN": "哈曼 · 舞会的傲娇妖精"
+      },
+      "thumbnail_uri": "shipicon/haman_3.png"
     },
     {
+      "id": "haman@haman_4",
       "category": "skin",
-      "id": "haman@haman_4"
+      "name_i18n": {
+        "zh-CN": "哈曼 · 兽耳喵喵拳！"
+      },
+      "thumbnail_uri": "shipicon/haman_4.png"
     },
     {
+      "id": "haman@haman_5",
       "category": "skin",
-      "id": "haman@haman_5"
+      "name_i18n": {
+        "zh-CN": "哈曼 · 圣诞Surprise！"
+      },
+      "thumbnail_uri": "shipicon/haman_5.png"
     },
     {
+      "id": "haman@haman_6",
       "category": "skin",
-      "id": "haman@haman_6"
+      "name_i18n": {
+        "zh-CN": "哈曼 · Blushing Fellow"
+      },
+      "thumbnail_uri": "shipicon/haman_6.png"
     },
     {
+      "id": "haman@haman_g",
       "category": "skin",
-      "id": "haman@haman_g"
+      "name_i18n": {
+        "zh-CN": "哈曼 · 哈曼.改"
+      },
+      "thumbnail_uri": "shipicon/haman_g.png"
     }
   ],
   "name_i18n": {

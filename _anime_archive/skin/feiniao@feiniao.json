@@ -5,8 +5,12 @@
   "id": "feiniao@feiniao",
   "links": [
     {
+      "id": "feiniao",
       "category": "ship",
-      "id": "feiniao"
+      "name_i18n": {
+        "zh-CN": "飞鸟"
+      },
+      "thumbnail_uri": "shipicon/feiniao.png"
     }
   ],
   "name_i18n": {

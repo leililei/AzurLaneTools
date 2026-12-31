@@ -5,8 +5,12 @@
   "id": "geluosite@geluosite_3",
   "links": [
     {
+      "id": "geluosite",
       "category": "ship",
-      "id": "geluosite"
+      "name_i18n": {
+        "zh-CN": "格罗斯特"
+      },
+      "thumbnail_uri": "shipicon/geluosite.png"
     }
   ],
   "name_i18n": {

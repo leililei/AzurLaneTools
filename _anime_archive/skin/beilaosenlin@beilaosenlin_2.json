@@ -5,8 +5,12 @@
   "id": "beilaosenlin@beilaosenlin_2",
   "links": [
     {
+      "id": "beilaosenlin",
       "category": "ship",
-      "id": "beilaosenlin"
+      "name_i18n": {
+        "zh-CN": "贝劳森林"
+      },
+      "thumbnail_uri": "shipicon/beilaosenlin.png"
     }
   ],
   "name_i18n": {

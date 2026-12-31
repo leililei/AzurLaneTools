@@ -5,20 +5,36 @@
   "id": "zuozhiya",
   "links": [
     {
+      "id": "zuozhiya@zuozhiya",
       "category": "skin",
-      "id": "zuozhiya@zuozhiya"
+      "name_i18n": {
+        "zh-CN": "佐治亚 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zuozhiya.png"
     },
     {
+      "id": "zuozhiya@zuozhiya_2",
       "category": "skin",
-      "id": "zuozhiya@zuozhiya_2"
+      "name_i18n": {
+        "zh-CN": "佐治亚 · 南方的黑珍珠"
+      },
+      "thumbnail_uri": "shipicon/zuozhiya_2.png"
     },
     {
+      "id": "zuozhiya@zuozhiya_4",
       "category": "skin",
-      "id": "zuozhiya@zuozhiya_4"
+      "name_i18n": {
+        "zh-CN": "佐治亚 · Lanier Swan"
+      },
+      "thumbnail_uri": "shipicon/zuozhiya_4.png"
     },
     {
+      "id": "zuozhiya@zuozhiya_6",
       "category": "skin",
-      "id": "zuozhiya@zuozhiya_6"
+      "name_i18n": {
+        "zh-CN": "佐治亚 · 雅色彩华"
+      },
+      "thumbnail_uri": "shipicon/zuozhiya_6.png"
     }
   ],
   "name_i18n": {

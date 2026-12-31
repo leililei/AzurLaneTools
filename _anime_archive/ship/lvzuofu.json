@@ -5,20 +5,36 @@
   "id": "lvzuofu",
   "links": [
     {
+      "id": "lvzuofu@lvzuofu",
       "category": "skin",
-      "id": "lvzuofu@lvzuofu"
+      "name_i18n": {
+        "zh-CN": "吕佐夫 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lvzuofu.png"
     },
     {
+      "id": "lvzuofu@lvzuofu_2",
       "category": "skin",
-      "id": "lvzuofu@lvzuofu_2"
+      "name_i18n": {
+        "zh-CN": "吕佐夫 · 永夜的赤之贵族"
+      },
+      "thumbnail_uri": "shipicon/lvzuofu_2.png"
     },
     {
+      "id": "lvzuofu@lvzuofu_3",
       "category": "skin",
-      "id": "lvzuofu@lvzuofu_3"
+      "name_i18n": {
+        "zh-CN": "吕佐夫 · 请趁热享用♪"
+      },
+      "thumbnail_uri": "shipicon/lvzuofu_3.png"
     },
     {
+      "id": "lvzuofu@lvzuofu_h",
       "category": "skin",
-      "id": "lvzuofu@lvzuofu_h"
+      "name_i18n": {
+        "zh-CN": "吕佐夫 · 纯白的睡美人"
+      },
+      "thumbnail_uri": "shipicon/lvzuofu_h.png"
     }
   ],
   "name_i18n": {

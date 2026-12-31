@@ -5,8 +5,12 @@
   "id": "aierdeliqi@aierdeliqi_h",
   "links": [
     {
+      "id": "aierdeliqi",
       "category": "ship",
-      "id": "aierdeliqi"
+      "name_i18n": {
+        "zh-CN": "埃尔德里奇"
+      },
+      "thumbnail_uri": "shipicon/aierdeliqi.png"
     }
   ],
   "name_i18n": {

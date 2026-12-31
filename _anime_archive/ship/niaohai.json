@@ -5,16 +5,28 @@
   "id": "niaohai",
   "links": [
     {
+      "id": "niaohai@niaohai",
       "category": "skin",
-      "id": "niaohai@niaohai"
+      "name_i18n": {
+        "zh-CN": "鸟海 · 默认"
+      },
+      "thumbnail_uri": "shipicon/niaohai.png"
     },
     {
+      "id": "niaohai@niaohai_2",
       "category": "skin",
-      "id": "niaohai@niaohai_2"
+      "name_i18n": {
+        "zh-CN": "鸟海 · 清心风景"
+      },
+      "thumbnail_uri": "shipicon/niaohai_2.png"
     },
     {
+      "id": "niaohai@niaohai_3",
       "category": "skin",
-      "id": "niaohai@niaohai_3"
+      "name_i18n": {
+        "zh-CN": "鸟海 · 偷心怪盗"
+      },
+      "thumbnail_uri": "shipicon/niaohai_3.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "shi@shi",
   "links": [
     {
+      "id": "shi",
       "category": "ship",
-      "id": "shi"
+      "name_i18n": {
+        "zh-CN": "狮"
+      },
+      "thumbnail_uri": "shipicon/shi.png"
     }
   ],
   "name_i18n": {

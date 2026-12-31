@@ -5,12 +5,20 @@
   "id": "buli_super",
   "links": [
     {
+      "id": "buli_super@buli_super",
       "category": "skin",
-      "id": "buli_super@buli_super"
+      "name_i18n": {
+        "zh-CN": "特装型布里MKIII · 默认"
+      },
+      "thumbnail_uri": "shipicon/buli_super.png"
     },
     {
+      "id": "buli_super@buli_super_2",
       "category": "skin",
-      "id": "buli_super@buli_super_2"
+      "name_i18n": {
+        "zh-CN": "特装型布里MKIII · BurinBurin★正义使者"
+      },
+      "thumbnail_uri": "shipicon/buli_super_2.png"
     }
   ],
   "name_i18n": {

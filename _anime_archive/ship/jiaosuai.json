@@ -5,12 +5,20 @@
   "id": "jiaosuai",
   "links": [
     {
+      "id": "jiaosuai@jiaosuai",
       "category": "skin",
-      "id": "jiaosuai@jiaosuai"
+      "name_i18n": {
+        "zh-CN": "焦苏埃·卡尔杜齐 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jiaosuai.png"
     },
     {
+      "id": "jiaosuai@jiaosuai_2",
       "category": "skin",
-      "id": "jiaosuai@jiaosuai_2"
+      "name_i18n": {
+        "zh-CN": "焦苏埃·卡尔杜齐 · 定格的诗篇"
+      },
+      "thumbnail_uri": "shipicon/jiaosuai_2.png"
     }
   ],
   "name_i18n": {

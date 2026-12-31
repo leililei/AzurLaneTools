@@ -5,8 +5,12 @@
   "id": "aheye@aheye",
   "links": [
     {
+      "id": "aheye",
       "category": "ship",
-      "id": "aheye"
+      "name_i18n": {
+        "zh-CN": "阿贺野"
+      },
+      "thumbnail_uri": "shipicon/aheye.png"
     }
   ],
   "name_i18n": {

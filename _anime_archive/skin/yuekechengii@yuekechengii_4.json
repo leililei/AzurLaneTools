@@ -5,8 +5,12 @@
   "id": "yuekechengii@yuekechengii_4",
   "links": [
     {
+      "id": "yuekechengii",
       "category": "ship",
-      "id": "yuekechengii"
+      "name_i18n": {
+        "zh-CN": "约克城II"
+      },
+      "thumbnail_uri": "shipicon/yuekechengii.png"
     }
   ],
   "name_i18n": {

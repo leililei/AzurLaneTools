@@ -5,12 +5,20 @@
   "id": "gezi",
   "links": [
     {
+      "id": "gezi@gezi",
       "category": "skin",
-      "id": "gezi@gezi"
+      "name_i18n": {
+        "zh-CN": "葛兹·冯·伯利欣根 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gezi.png"
     },
     {
+      "id": "gezi@gezi_2",
       "category": "skin",
-      "id": "gezi@gezi_2"
+      "name_i18n": {
+        "zh-CN": "葛兹·冯·伯利欣根 · 赤红之月的幻想"
+      },
+      "thumbnail_uri": "shipicon/gezi_2.png"
     }
   ],
   "name_i18n": {

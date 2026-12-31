@@ -5,8 +5,12 @@
   "id": "duwei_alter@duwei_alter",
   "links": [
     {
+      "id": "duwei_alter",
       "category": "ship",
-      "id": "duwei_alter"
+      "name_i18n": {
+        "zh-CN": "杜威·META"
+      },
+      "thumbnail_uri": "shipicon/duwei_alter.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "manchesite@manchesite_2",
   "links": [
     {
+      "id": "manchesite",
       "category": "ship",
-      "id": "manchesite"
+      "name_i18n": {
+        "zh-CN": "曼彻斯特"
+      },
+      "thumbnail_uri": "shipicon/manchesite.png"
     }
   ],
   "name_i18n": {

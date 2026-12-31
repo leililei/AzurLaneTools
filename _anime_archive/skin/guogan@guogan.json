@@ -5,8 +5,12 @@
   "id": "guogan@guogan",
   "links": [
     {
+      "id": "guogan",
       "category": "ship",
-      "id": "guogan"
+      "name_i18n": {
+        "zh-CN": "果敢"
+      },
+      "thumbnail_uri": "shipicon/guogan.png"
     }
   ],
   "name_i18n": {

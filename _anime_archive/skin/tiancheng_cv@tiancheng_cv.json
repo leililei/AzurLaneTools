@@ -5,8 +5,12 @@
   "id": "tiancheng_cv@tiancheng_cv",
   "links": [
     {
+      "id": "tiancheng_cv",
       "category": "ship",
-      "id": "tiancheng_cv"
+      "name_i18n": {
+        "zh-CN": "天城"
+      },
+      "thumbnail_uri": "shipicon/tiancheng_cv.png"
     }
   ],
   "name_i18n": {

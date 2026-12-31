@@ -5,8 +5,12 @@
   "id": "asituoliya@asituoliya_3",
   "links": [
     {
+      "id": "asituoliya",
       "category": "ship",
-      "id": "asituoliya"
+      "name_i18n": {
+        "zh-CN": "阿斯托利亚"
+      },
+      "thumbnail_uri": "shipicon/asituoliya.png"
     }
   ],
   "name_i18n": {

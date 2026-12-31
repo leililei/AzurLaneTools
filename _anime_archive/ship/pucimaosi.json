@@ -5,12 +5,20 @@
   "id": "pucimaosi",
   "links": [
     {
+      "id": "pucimaosi@pucimaosi",
       "category": "skin",
-      "id": "pucimaosi@pucimaosi"
+      "name_i18n": {
+        "zh-CN": "朴茨茅斯冒险号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/pucimaosi.png"
     },
     {
+      "id": "pucimaosi@pucimaosi_2",
       "category": "skin",
-      "id": "pucimaosi@pucimaosi_2"
+      "name_i18n": {
+        "zh-CN": "朴茨茅斯冒险号 · 精心准备的“惊喜”"
+      },
+      "thumbnail_uri": "shipicon/pucimaosi_2.png"
     }
   ],
   "name_i18n": {

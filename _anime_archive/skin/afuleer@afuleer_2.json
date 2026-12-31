@@ -5,8 +5,12 @@
   "id": "afuleer@afuleer_2",
   "links": [
     {
+      "id": "afuleer",
       "category": "ship",
-      "id": "afuleer"
+      "name_i18n": {
+        "zh-CN": "阿芙乐尔"
+      },
+      "thumbnail_uri": "shipicon/afuleer.png"
     }
   ],
   "name_i18n": {

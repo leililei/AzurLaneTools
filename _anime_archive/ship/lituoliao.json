@@ -5,24 +5,44 @@
   "id": "lituoliao",
   "links": [
     {
+      "id": "lituoliao@lituoliao",
       "category": "skin",
-      "id": "lituoliao@lituoliao"
+      "name_i18n": {
+        "zh-CN": "利托里奥 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lituoliao.png"
     },
     {
+      "id": "lituoliao@lituoliao_2",
       "category": "skin",
-      "id": "lituoliao@lituoliao_2"
+      "name_i18n": {
+        "zh-CN": "利托里奥 · 那不勒斯之光"
+      },
+      "thumbnail_uri": "shipicon/lituoliao_2.png"
     },
     {
+      "id": "lituoliao@lituoliao_3",
       "category": "skin",
-      "id": "lituoliao@lituoliao_3"
+      "name_i18n": {
+        "zh-CN": "利托里奥 · Calabria Aurea"
+      },
+      "thumbnail_uri": "shipicon/lituoliao_3.png"
     },
     {
+      "id": "lituoliao@lituoliao_4",
       "category": "skin",
-      "id": "lituoliao@lituoliao_4"
+      "name_i18n": {
+        "zh-CN": "利托里奥 · 居家私人时间"
+      },
+      "thumbnail_uri": "shipicon/lituoliao_4.png"
     },
     {
+      "id": "lituoliao@lituoliao_5",
       "category": "skin",
-      "id": "lituoliao@lituoliao_5"
+      "name_i18n": {
+        "zh-CN": "利托里奥 · 雨中的等候"
+      },
+      "thumbnail_uri": "shipicon/lituoliao_5.png"
     }
   ],
   "name_i18n": {

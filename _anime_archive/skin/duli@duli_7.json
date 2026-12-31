@@ -5,8 +5,12 @@
   "id": "duli@duli_7",
   "links": [
     {
+      "id": "duli",
       "category": "ship",
-      "id": "duli"
+      "name_i18n": {
+        "zh-CN": "独立"
+      },
+      "thumbnail_uri": "shipicon/duli.png"
     }
   ],
   "name_i18n": {

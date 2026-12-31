@@ -5,28 +5,52 @@
   "id": "aimierbeierding",
   "links": [
     {
+      "id": "aimierbeierding@aimierbeierding",
       "category": "skin",
-      "id": "aimierbeierding@aimierbeierding"
+      "name_i18n": {
+        "zh-CN": "埃米尔·贝尔汀 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aimierbeierding.png"
     },
     {
+      "id": "aimierbeierding@aimierbeierding_2",
       "category": "skin",
-      "id": "aimierbeierding@aimierbeierding_2"
+      "name_i18n": {
+        "zh-CN": "埃米尔·贝尔汀 · 蓝色海岸"
+      },
+      "thumbnail_uri": "shipicon/aimierbeierding_2.png"
     },
     {
+      "id": "aimierbeierding@aimierbeierding_3",
       "category": "skin",
-      "id": "aimierbeierding@aimierbeierding_3"
+      "name_i18n": {
+        "zh-CN": "埃米尔·贝尔汀 · 「女仆」浪漫"
+      },
+      "thumbnail_uri": "shipicon/aimierbeierding_3.png"
     },
     {
+      "id": "aimierbeierding@aimierbeierding_4",
       "category": "skin",
-      "id": "aimierbeierding@aimierbeierding_4"
+      "name_i18n": {
+        "zh-CN": "埃米尔·贝尔汀 · 芬芳的舞姬"
+      },
+      "thumbnail_uri": "shipicon/aimierbeierding_4.png"
     },
     {
+      "id": "aimierbeierding@aimierbeierding_5",
       "category": "skin",
-      "id": "aimierbeierding@aimierbeierding_5"
+      "name_i18n": {
+        "zh-CN": "埃米尔·贝尔汀 · 闪耀的“魔法”"
+      },
+      "thumbnail_uri": "shipicon/aimierbeierding_5.png"
     },
     {
+      "id": "aimierbeierding@aimierbeierding_g",
       "category": "skin",
-      "id": "aimierbeierding@aimierbeierding_g"
+      "name_i18n": {
+        "zh-CN": "埃米尔·贝尔汀 · 埃米尔·贝尔汀.改"
+      },
+      "thumbnail_uri": "shipicon/aimierbeierding_g.png"
     }
   ],
   "name_i18n": {

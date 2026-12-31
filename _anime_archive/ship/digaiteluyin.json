@@ -5,12 +5,20 @@
   "id": "digaiteluyin",
   "links": [
     {
+      "id": "digaiteluyin@digaiteluyin",
       "category": "skin",
-      "id": "digaiteluyin@digaiteluyin"
+      "name_i18n": {
+        "zh-CN": "迪盖·特鲁因 · 默认"
+      },
+      "thumbnail_uri": "shipicon/digaiteluyin.png"
     },
     {
+      "id": "digaiteluyin@digaiteluyin_2",
       "category": "skin",
-      "id": "digaiteluyin@digaiteluyin_2"
+      "name_i18n": {
+        "zh-CN": "迪盖·特鲁因 · 温泉边的捕食者"
+      },
+      "thumbnail_uri": "shipicon/digaiteluyin_2.png"
     }
   ],
   "name_i18n": {

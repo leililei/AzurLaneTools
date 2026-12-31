@@ -5,12 +5,20 @@
   "id": "ying",
   "links": [
     {
+      "id": "ying@ying",
       "category": "skin",
-      "id": "ying@ying"
+      "name_i18n": {
+        "zh-CN": "鹰 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ying.png"
     },
     {
+      "id": "ying@ying_2",
       "category": "skin",
-      "id": "ying@ying_2"
+      "name_i18n": {
+        "zh-CN": "鹰 · 实习医生伊格"
+      },
+      "thumbnail_uri": "shipicon/ying_2.png"
     }
   ],
   "name_i18n": {

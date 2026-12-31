@@ -5,12 +5,20 @@
   "id": "huangjiaxiangshu",
   "links": [
     {
+      "id": "huangjiaxiangshu@huangjiaxiangshu",
       "category": "skin",
-      "id": "huangjiaxiangshu@huangjiaxiangshu"
+      "name_i18n": {
+        "zh-CN": "皇家橡树 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huangjiaxiangshu.png"
     },
     {
+      "id": "huangjiaxiangshu@huangjiaxiangshu_2",
       "category": "skin",
-      "id": "huangjiaxiangshu@huangjiaxiangshu_2"
+      "name_i18n": {
+        "zh-CN": "皇家橡树 · 忧郁少女想要逃避"
+      },
+      "thumbnail_uri": "shipicon/huangjiaxiangshu_2.png"
     }
   ],
   "name_i18n": {

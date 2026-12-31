@@ -5,8 +5,12 @@
   "id": "yingxianzuo@yingxianzuo_2",
   "links": [
     {
+      "id": "yingxianzuo",
       "category": "ship",
-      "id": "yingxianzuo"
+      "name_i18n": {
+        "zh-CN": "英仙座"
+      },
+      "thumbnail_uri": "shipicon/yingxianzuo.png"
     }
   ],
   "name_i18n": {

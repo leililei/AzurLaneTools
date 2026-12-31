@@ -5,8 +5,12 @@
   "id": "lieren@lieren",
   "links": [
     {
+      "id": "lieren",
       "category": "ship",
-      "id": "lieren"
+      "name_i18n": {
+        "zh-CN": "猎人"
+      },
+      "thumbnail_uri": "shipicon/lieren.png"
     }
   ],
   "name_i18n": {

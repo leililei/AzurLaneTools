@@ -5,8 +5,12 @@
   "id": "dashan@dashan_3",
   "links": [
     {
+      "id": "dashan",
       "category": "ship",
-      "id": "dashan"
+      "name_i18n": {
+        "zh-CN": "大山"
+      },
+      "thumbnail_uri": "shipicon/dashan.png"
     }
   ],
   "name_i18n": {

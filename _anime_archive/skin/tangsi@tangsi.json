@@ -5,8 +5,12 @@
   "id": "tangsi@tangsi",
   "links": [
     {
+      "id": "tangsi",
       "category": "ship",
-      "id": "tangsi"
+      "name_i18n": {
+        "zh-CN": "唐斯"
+      },
+      "thumbnail_uri": "shipicon/tangsi.png"
     }
   ],
   "name_i18n": {

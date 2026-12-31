@@ -5,8 +5,12 @@
   "id": "jinqu",
   "links": [
     {
+      "id": "jinqu@jinqu",
       "category": "skin",
-      "id": "jinqu@jinqu"
+      "name_i18n": {
+        "zh-CN": "进取 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jinqu.png"
     }
   ],
   "name_i18n": {

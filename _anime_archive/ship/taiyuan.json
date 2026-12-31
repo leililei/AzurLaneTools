@@ -5,20 +5,36 @@
   "id": "taiyuan",
   "links": [
     {
+      "id": "taiyuan@taiyuan",
       "category": "skin",
-      "id": "taiyuan@taiyuan"
+      "name_i18n": {
+        "zh-CN": "太原 · 默认"
+      },
+      "thumbnail_uri": "shipicon/taiyuan.png"
     },
     {
+      "id": "taiyuan@taiyuan_2",
       "category": "skin",
-      "id": "taiyuan@taiyuan_2"
+      "name_i18n": {
+        "zh-CN": "太原 · 金蛇闹春"
+      },
+      "thumbnail_uri": "shipicon/taiyuan_2.png"
     },
     {
+      "id": "taiyuan@taiyuan_3",
       "category": "skin",
-      "id": "taiyuan@taiyuan_3"
+      "name_i18n": {
+        "zh-CN": "太原 · 共枕的心跳"
+      },
+      "thumbnail_uri": "shipicon/taiyuan_3.png"
     },
     {
+      "id": "taiyuan@taiyuan_g",
       "category": "skin",
-      "id": "taiyuan@taiyuan_g"
+      "name_i18n": {
+        "zh-CN": "太原 · 太原.改"
+      },
+      "thumbnail_uri": "shipicon/taiyuan_g.png"
     }
   ],
   "name_i18n": {

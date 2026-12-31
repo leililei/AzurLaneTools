@@ -5,8 +5,12 @@
   "id": "feiteliedadi@feiteliedadi_3",
   "links": [
     {
+      "id": "feiteliedadi",
       "category": "ship",
-      "id": "feiteliedadi"
+      "name_i18n": {
+        "zh-CN": "腓特烈大帝"
+      },
+      "thumbnail_uri": "shipicon/feiteliedadi.png"
     }
   ],
   "name_i18n": {

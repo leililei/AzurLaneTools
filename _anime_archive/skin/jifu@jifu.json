@@ -5,8 +5,12 @@
   "id": "jifu@jifu",
   "links": [
     {
+      "id": "jifu",
       "category": "ship",
-      "id": "jifu"
+      "name_i18n": {
+        "zh-CN": "基辅"
+      },
+      "thumbnail_uri": "shipicon/jifu.png"
     }
   ],
   "name_i18n": {

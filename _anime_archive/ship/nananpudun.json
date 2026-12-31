@@ -5,20 +5,36 @@
   "id": "nananpudun",
   "links": [
     {
+      "id": "nananpudun@nananpudun",
       "category": "skin",
-      "id": "nananpudun@nananpudun"
+      "name_i18n": {
+        "zh-CN": "南安普顿 · 默认"
+      },
+      "thumbnail_uri": "shipicon/nananpudun.png"
     },
     {
+      "id": "nananpudun@nananpudun_2",
       "category": "skin",
-      "id": "nananpudun@nananpudun_2"
+      "name_i18n": {
+        "zh-CN": "南安普顿 · 新年的LittleKnight"
+      },
+      "thumbnail_uri": "shipicon/nananpudun_2.png"
     },
     {
+      "id": "nananpudun@nananpudun_3",
       "category": "skin",
-      "id": "nananpudun@nananpudun_3"
+      "name_i18n": {
+        "zh-CN": "南安普顿 · 午后的休闲旋律"
+      },
+      "thumbnail_uri": "shipicon/nananpudun_3.png"
     },
     {
+      "id": "nananpudun@nananpudun_h",
       "category": "skin",
-      "id": "nananpudun@nananpudun_h"
+      "name_i18n": {
+        "zh-CN": "南安普顿 · 璀璨的启程"
+      },
+      "thumbnail_uri": "shipicon/nananpudun_h.png"
     }
   ],
   "name_i18n": {

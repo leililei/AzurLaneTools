@@ -5,8 +5,12 @@
   "id": "yuehanluojiesi@yuehanluojiesi",
   "links": [
     {
+      "id": "yuehanluojiesi",
       "category": "ship",
-      "id": "yuehanluojiesi"
+      "name_i18n": {
+        "zh-CN": "约翰·罗杰斯"
+      },
+      "thumbnail_uri": "shipicon/yuehanluojiesi.png"
     }
   ],
   "name_i18n": {

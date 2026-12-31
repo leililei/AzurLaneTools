@@ -5,8 +5,12 @@
   "id": "mingyunnvshen_alter@mingyunnvshen_alter",
   "links": [
     {
+      "id": "mingyunnvshen_alter",
       "category": "ship",
-      "id": "mingyunnvshen_alter"
+      "name_i18n": {
+        "zh-CN": "命运女神·META"
+      },
+      "thumbnail_uri": "shipicon/mingyunnvshen_alter.png"
     }
   ],
   "name_i18n": {

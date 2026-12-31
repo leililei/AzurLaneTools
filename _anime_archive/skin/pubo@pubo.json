@@ -5,8 +5,12 @@
   "id": "pubo@pubo",
   "links": [
     {
+      "id": "pubo",
       "category": "ship",
-      "id": "pubo"
+      "name_i18n": {
+        "zh-CN": "浦波"
+      },
+      "thumbnail_uri": "shipicon/pubo.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "i404@i404_3",
   "links": [
     {
+      "id": "i404",
       "category": "ship",
-      "id": "i404"
+      "name_i18n": {
+        "zh-CN": "伊404"
+      },
+      "thumbnail_uri": "shipicon/i404.png"
     }
   ],
   "name_i18n": {

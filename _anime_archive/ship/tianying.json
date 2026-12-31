@@ -5,16 +5,28 @@
   "id": "tianying",
   "links": [
     {
+      "id": "tianying@tianying",
       "category": "skin",
-      "id": "tianying@tianying"
+      "name_i18n": {
+        "zh-CN": "天鹰 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tianying.png"
     },
     {
+      "id": "tianying@tianying_2",
       "category": "skin",
-      "id": "tianying@tianying_2"
+      "name_i18n": {
+        "zh-CN": "天鹰 · 阳光与浅潮的假日"
+      },
+      "thumbnail_uri": "shipicon/tianying_2.png"
     },
     {
+      "id": "tianying@tianying_3",
       "category": "skin",
-      "id": "tianying@tianying_3"
+      "name_i18n": {
+        "zh-CN": "天鹰 · 绿苑的优雅花园"
+      },
+      "thumbnail_uri": "shipicon/tianying_3.png"
     }
   ],
   "name_i18n": {

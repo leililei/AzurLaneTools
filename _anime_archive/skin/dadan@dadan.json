@@ -5,8 +5,12 @@
   "id": "dadan@dadan",
   "links": [
     {
+      "id": "dadan",
       "category": "ship",
-      "id": "dadan"
+      "name_i18n": {
+        "zh-CN": "大胆"
+      },
+      "thumbnail_uri": "shipicon/dadan.png"
     }
   ],
   "name_i18n": {

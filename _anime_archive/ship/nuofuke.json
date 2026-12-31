@@ -5,8 +5,12 @@
   "id": "nuofuke",
   "links": [
     {
+      "id": "nuofuke@nuofuke",
       "category": "skin",
-      "id": "nuofuke@nuofuke"
+      "name_i18n": {
+        "zh-CN": "诺福克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/nuofuke.png"
     }
   ],
   "name_i18n": {

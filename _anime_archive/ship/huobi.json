@@ -5,12 +5,20 @@
   "id": "huobi",
   "links": [
     {
+      "id": "huobi@huobi",
       "category": "skin",
-      "id": "huobi@huobi"
+      "name_i18n": {
+        "zh-CN": "霍比 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huobi.png"
     },
     {
+      "id": "huobi@huobi_2",
       "category": "skin",
-      "id": "huobi@huobi_2"
+      "name_i18n": {
+        "zh-CN": "霍比 · 小小学园偶像"
+      },
+      "thumbnail_uri": "shipicon/huobi_2.png"
     }
   ],
   "name_i18n": {

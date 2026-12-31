@@ -5,8 +5,12 @@
   "id": "lieren",
   "links": [
     {
+      "id": "lieren@lieren",
       "category": "skin",
-      "id": "lieren@lieren"
+      "name_i18n": {
+        "zh-CN": "猎人 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lieren.png"
     }
   ],
   "name_i18n": {

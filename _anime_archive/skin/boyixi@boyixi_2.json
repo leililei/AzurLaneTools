@@ -5,8 +5,12 @@
   "id": "boyixi@boyixi_2",
   "links": [
     {
+      "id": "boyixi",
       "category": "ship",
-      "id": "boyixi"
+      "name_i18n": {
+        "zh-CN": "博伊西"
+      },
+      "thumbnail_uri": "shipicon/boyixi.png"
     }
   ],
   "name_i18n": {

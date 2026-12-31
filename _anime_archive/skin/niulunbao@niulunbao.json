@@ -5,8 +5,12 @@
   "id": "niulunbao@niulunbao",
   "links": [
     {
+      "id": "niulunbao",
       "category": "ship",
-      "id": "niulunbao"
+      "name_i18n": {
+        "zh-CN": "纽伦堡"
+      },
+      "thumbnail_uri": "shipicon/niulunbao.png"
     }
   ],
   "name_i18n": {

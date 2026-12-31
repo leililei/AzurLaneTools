@@ -5,8 +5,12 @@
   "id": "haiqi@haiqi",
   "links": [
     {
+      "id": "haiqi",
       "category": "ship",
-      "id": "haiqi"
+      "name_i18n": {
+        "zh-CN": "海圻"
+      },
+      "thumbnail_uri": "shipicon/haiqi.png"
     }
   ],
   "name_i18n": {

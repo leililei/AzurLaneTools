@@ -5,8 +5,12 @@
   "id": "xiyatu@xiyatu_2",
   "links": [
     {
+      "id": "xiyatu",
       "category": "ship",
-      "id": "xiyatu"
+      "name_i18n": {
+        "zh-CN": "西雅图"
+      },
+      "thumbnail_uri": "shipicon/xiyatu.png"
     }
   ],
   "name_i18n": {

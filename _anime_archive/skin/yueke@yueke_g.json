@@ -5,8 +5,12 @@
   "id": "yueke@yueke_g",
   "links": [
     {
+      "id": "yueke",
       "category": "ship",
-      "id": "yueke"
+      "name_i18n": {
+        "zh-CN": "约克"
+      },
+      "thumbnail_uri": "shipicon/yueke.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "tujizhe@tujizhe_g",
   "links": [
     {
+      "id": "tujizhe",
       "category": "ship",
-      "id": "tujizhe"
+      "name_i18n": {
+        "zh-CN": "突击者"
+      },
+      "thumbnail_uri": "shipicon/tujizhe.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "kongxiang",
   "links": [
     {
+      "id": "kongxiang@kongxiang",
       "category": "skin",
-      "id": "kongxiang@kongxiang"
+      "name_i18n": {
+        "zh-CN": "空想 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kongxiang.png"
     },
     {
+      "id": "kongxiang@kongxiang_2",
       "category": "skin",
-      "id": "kongxiang@kongxiang_2"
+      "name_i18n": {
+        "zh-CN": "空想 · 怦然心动！"
+      },
+      "thumbnail_uri": "shipicon/kongxiang_2.png"
     },
     {
+      "id": "kongxiang@kongxiang_3",
       "category": "skin",
-      "id": "kongxiang@kongxiang_3"
+      "name_i18n": {
+        "zh-CN": "空想 · 怦然心动！"
+      },
+      "thumbnail_uri": "shipicon/kongxiang_3.png"
     }
   ],
   "name_i18n": {

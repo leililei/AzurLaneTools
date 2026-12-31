@@ -5,8 +5,12 @@
   "id": "bulunnusi@bulunnusi_3",
   "links": [
     {
+      "id": "bulunnusi",
       "category": "ship",
-      "id": "bulunnusi"
+      "name_i18n": {
+        "zh-CN": "布伦努斯"
+      },
+      "thumbnail_uri": "shipicon/bulunnusi.png"
     }
   ],
   "name_i18n": {

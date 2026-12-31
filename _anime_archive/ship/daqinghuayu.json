@@ -5,16 +5,28 @@
   "id": "daqinghuayu",
   "links": [
     {
+      "id": "daqinghuayu@daqinghuayu",
       "category": "skin",
-      "id": "daqinghuayu@daqinghuayu"
+      "name_i18n": {
+        "zh-CN": "大青花鱼 · 默认"
+      },
+      "thumbnail_uri": "shipicon/daqinghuayu.png"
     },
     {
+      "id": "daqinghuayu@daqinghuayu_4",
       "category": "skin",
-      "id": "daqinghuayu@daqinghuayu_3"
+      "name_i18n": {
+        "zh-CN": "大青花鱼 · 黑裙下的「秘密」"
+      },
+      "thumbnail_uri": "shipicon/daqinghuayu_4.png"
     },
     {
+      "id": "daqinghuayu@daqinghuayu_3",
       "category": "skin",
-      "id": "daqinghuayu@daqinghuayu_4"
+      "name_i18n": {
+        "zh-CN": "大青花鱼 · 箱子里的“惊喜”"
+      },
+      "thumbnail_uri": "shipicon/daqinghuayu_3.png"
     }
   ],
   "name_i18n": {

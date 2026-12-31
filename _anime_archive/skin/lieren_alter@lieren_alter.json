@@ -5,8 +5,12 @@
   "id": "lieren_alter@lieren_alter",
   "links": [
     {
+      "id": "lieren_alter",
       "category": "ship",
-      "id": "lieren_alter"
+      "name_i18n": {
+        "zh-CN": "猎人·META"
+      },
+      "thumbnail_uri": "shipicon/lieren_alter.png"
     }
   ],
   "name_i18n": {

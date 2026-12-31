@@ -5,16 +5,28 @@
   "id": "laisha",
   "links": [
     {
+      "id": "laisha@laisha",
       "category": "skin",
-      "id": "laisha@laisha"
+      "name_i18n": {
+        "zh-CN": "莱莎琳·斯托特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/laisha.png"
     },
     {
+      "id": "laisha@laisha_2",
       "category": "skin",
-      "id": "laisha@laisha_2"
+      "name_i18n": {
+        "zh-CN": "莱莎琳·斯托特 · 熬夜的炼金术士"
+      },
+      "thumbnail_uri": "shipicon/laisha_2.png"
     },
     {
+      "id": "laisha@laisha_3",
       "category": "skin",
-      "id": "laisha@laisha_3"
+      "name_i18n": {
+        "zh-CN": "莱莎琳·斯托特 · 料理挑战！"
+      },
+      "thumbnail_uri": "shipicon/laisha_3.png"
     }
   ],
   "name_i18n": {

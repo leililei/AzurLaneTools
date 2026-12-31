@@ -5,12 +5,20 @@
   "id": "bola",
   "links": [
     {
+      "id": "bola@bola",
       "category": "skin",
-      "id": "bola@bola"
+      "name_i18n": {
+        "zh-CN": "波拉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bola.png"
     },
     {
+      "id": "bola@bola_2",
       "category": "skin",
-      "id": "bola@bola_2"
+      "name_i18n": {
+        "zh-CN": "波拉 · 水边的事故？"
+      },
+      "thumbnail_uri": "shipicon/bola_2.png"
     }
   ],
   "name_i18n": {

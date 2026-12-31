@@ -5,8 +5,12 @@
   "id": "buqu@buqu_4",
   "links": [
     {
+      "id": "buqu",
       "category": "ship",
-      "id": "buqu"
+      "name_i18n": {
+        "zh-CN": "不屈"
+      },
+      "thumbnail_uri": "shipicon/buqu.png"
     }
   ],
   "name_i18n": {

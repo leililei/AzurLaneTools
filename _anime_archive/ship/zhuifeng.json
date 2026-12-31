@@ -5,16 +5,28 @@
   "id": "zhuifeng",
   "links": [
     {
+      "id": "zhuifeng@zhuifeng",
       "category": "skin",
-      "id": "zhuifeng@zhuifeng"
+      "name_i18n": {
+        "zh-CN": "追风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhuifeng.png"
     },
     {
+      "id": "zhuifeng@zhuifeng_3",
       "category": "skin",
-      "id": "zhuifeng@zhuifeng_2"
+      "name_i18n": {
+        "zh-CN": "追风 · 夏日的全力一击"
+      },
+      "thumbnail_uri": "shipicon/zhuifeng_3.png"
     },
     {
+      "id": "zhuifeng@zhuifeng_2",
       "category": "skin",
-      "id": "zhuifeng@zhuifeng_3"
+      "name_i18n": {
+        "zh-CN": "追风 · 纸砚墨梅"
+      },
+      "thumbnail_uri": "shipicon/zhuifeng_2.png"
     }
   ],
   "name_i18n": {

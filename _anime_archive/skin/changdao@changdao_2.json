@@ -5,8 +5,12 @@
   "id": "changdao@changdao_2",
   "links": [
     {
+      "id": "changdao",
       "category": "ship",
-      "id": "changdao"
+      "name_i18n": {
+        "zh-CN": "长岛"
+      },
+      "thumbnail_uri": "shipicon/changdao.png"
     }
   ],
   "name_i18n": {

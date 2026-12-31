@@ -5,8 +5,12 @@
   "id": "xinyue_jp",
   "links": [
     {
+      "id": "xinyue_jp@xinyue_jp",
       "category": "skin",
-      "id": "xinyue_jp@xinyue_jp"
+      "name_i18n": {
+        "zh-CN": "新月 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xinyue_jp.png"
     }
   ],
   "name_i18n": {

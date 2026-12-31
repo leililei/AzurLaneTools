@@ -5,12 +5,20 @@
   "id": "huali",
   "links": [
     {
+      "id": "huali@huali",
       "category": "skin",
-      "id": "huali@huali"
+      "name_i18n": {
+        "zh-CN": "华丽 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huali.png"
     },
     {
+      "id": "huali@huali_2",
       "category": "skin",
-      "id": "huali@huali_2"
+      "name_i18n": {
+        "zh-CN": "华丽 · 唇齿之间"
+      },
+      "thumbnail_uri": "shipicon/huali_2.png"
     }
   ],
   "name_i18n": {

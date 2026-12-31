@@ -5,8 +5,12 @@
   "id": "maoxianhao@maoxianhao",
   "links": [
     {
+      "id": "maoxianhao",
       "category": "ship",
-      "id": "maoxianhao"
+      "name_i18n": {
+        "zh-CN": "冒险号"
+      },
+      "thumbnail_uri": "shipicon/maoxianhao.png"
     }
   ],
   "name_i18n": {

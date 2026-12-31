@@ -5,8 +5,12 @@
   "id": "saiwasituoboer@saiwasituoboer_2",
   "links": [
     {
+      "id": "saiwasituoboer",
       "category": "ship",
-      "id": "saiwasituoboer"
+      "name_i18n": {
+        "zh-CN": "塞瓦斯托波尔"
+      },
+      "thumbnail_uri": "shipicon/saiwasituoboer.png"
     }
   ],
   "name_i18n": {

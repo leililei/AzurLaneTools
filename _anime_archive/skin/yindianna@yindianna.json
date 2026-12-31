@@ -5,8 +5,12 @@
   "id": "yindianna@yindianna",
   "links": [
     {
+      "id": "yindianna",
       "category": "ship",
-      "id": "yindianna"
+      "name_i18n": {
+        "zh-CN": "印第安纳"
+      },
+      "thumbnail_uri": "shipicon/yindianna.png"
     }
   ],
   "name_i18n": {

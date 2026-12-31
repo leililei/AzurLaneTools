@@ -5,12 +5,20 @@
   "id": "yuehanluojiesi",
   "links": [
     {
+      "id": "yuehanluojiesi@yuehanluojiesi",
       "category": "skin",
-      "id": "yuehanluojiesi@yuehanluojiesi"
+      "name_i18n": {
+        "zh-CN": "约翰·罗杰斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yuehanluojiesi.png"
     },
     {
+      "id": "yuehanluojiesi@yuehanluojiesi_2",
       "category": "skin",
-      "id": "yuehanluojiesi@yuehanluojiesi_2"
+      "name_i18n": {
+        "zh-CN": "约翰·罗杰斯 · 赛车女郎休憩中"
+      },
+      "thumbnail_uri": "shipicon/yuehanluojiesi_2.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "aikesaite@aikesaite_g",
   "links": [
     {
+      "id": "aikesaite",
       "category": "ship",
-      "id": "aikesaite"
+      "name_i18n": {
+        "zh-CN": "埃克塞特"
+      },
+      "thumbnail_uri": "shipicon/aikesaite.png"
     }
   ],
   "name_i18n": {

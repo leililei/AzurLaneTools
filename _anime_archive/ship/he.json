@@ -5,12 +5,20 @@
   "id": "he",
   "links": [
     {
+      "id": "he@he",
       "category": "skin",
-      "id": "he@he"
+      "name_i18n": {
+        "zh-CN": "貉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/he.png"
     },
     {
+      "id": "he@he_2",
       "category": "skin",
-      "id": "he@he_2"
+      "name_i18n": {
+        "zh-CN": "貉 · 金色的步行道"
+      },
+      "thumbnail_uri": "shipicon/he_2.png"
     }
   ],
   "name_i18n": {

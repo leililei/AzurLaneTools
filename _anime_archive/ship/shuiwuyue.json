@@ -5,8 +5,12 @@
   "id": "shuiwuyue",
   "links": [
     {
+      "id": "shuiwuyue@shuiwuyue",
       "category": "skin",
-      "id": "shuiwuyue@shuiwuyue"
+      "name_i18n": {
+        "zh-CN": "水无月 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shuiwuyue.png"
     }
   ],
   "name_i18n": {

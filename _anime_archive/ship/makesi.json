@@ -5,12 +5,20 @@
   "id": "makesi",
   "links": [
     {
+      "id": "makesi@makesi",
       "category": "skin",
-      "id": "makesi@makesi"
+      "name_i18n": {
+        "zh-CN": "马克斯·殷麦曼 · 默认"
+      },
+      "thumbnail_uri": "shipicon/makesi.png"
     },
     {
+      "id": "makesi@makesi_2",
       "category": "skin",
-      "id": "makesi@makesi_2"
+      "name_i18n": {
+        "zh-CN": "马克斯·殷麦曼 · 宝藏与守护之龙"
+      },
+      "thumbnail_uri": "shipicon/makesi_2.png"
     }
   ],
   "name_i18n": {

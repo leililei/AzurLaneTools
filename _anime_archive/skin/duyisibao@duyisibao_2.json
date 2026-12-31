@@ -5,8 +5,12 @@
   "id": "duyisibao@duyisibao_2",
   "links": [
     {
+      "id": "duyisibao",
       "category": "ship",
-      "id": "duyisibao"
+      "name_i18n": {
+        "zh-CN": "杜伊斯堡"
+      },
+      "thumbnail_uri": "shipicon/duyisibao.png"
     }
   ],
   "name_i18n": {

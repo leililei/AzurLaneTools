@@ -5,12 +5,20 @@
   "id": "niulunbao",
   "links": [
     {
+      "id": "niulunbao@niulunbao",
       "category": "skin",
-      "id": "niulunbao@niulunbao"
+      "name_i18n": {
+        "zh-CN": "纽伦堡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/niulunbao.png"
     },
     {
+      "id": "niulunbao@niulunbao_2",
       "category": "skin",
-      "id": "niulunbao@niulunbao_2"
+      "name_i18n": {
+        "zh-CN": "纽伦堡 · 正月的漫游"
+      },
+      "thumbnail_uri": "shipicon/niulunbao_2.png"
     }
   ],
   "name_i18n": {

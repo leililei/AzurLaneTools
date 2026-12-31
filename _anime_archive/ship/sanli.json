@@ -5,32 +5,60 @@
   "id": "sanli",
   "links": [
     {
+      "id": "sanli@sanli",
       "category": "skin",
-      "id": "sanli@sanli"
+      "name_i18n": {
+        "zh-CN": "三笠 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sanli.png"
     },
     {
+      "id": "sanli@sanli_2",
       "category": "skin",
-      "id": "sanli@sanli_2"
+      "name_i18n": {
+        "zh-CN": "三笠 · 樱都之风"
+      },
+      "thumbnail_uri": "shipicon/sanli_2.png"
     },
     {
+      "id": "sanli@sanli_4",
       "category": "skin",
-      "id": "sanli@sanli_3"
+      "name_i18n": {
+        "zh-CN": "三笠 · 赏樱日和"
+      },
+      "thumbnail_uri": "shipicon/sanli_4.png"
     },
     {
+      "id": "sanli@sanli_5",
       "category": "skin",
-      "id": "sanli@sanli_4"
+      "name_i18n": {
+        "zh-CN": "三笠 · 养精蓄锐的假日"
+      },
+      "thumbnail_uri": "shipicon/sanli_5.png"
     },
     {
+      "id": "sanli@sanli_3",
       "category": "skin",
-      "id": "sanli@sanli_5"
+      "name_i18n": {
+        "zh-CN": "三笠 · 大前辈招待中"
+      },
+      "thumbnail_uri": "shipicon/sanli_3.png"
     },
     {
+      "id": "sanli@sanli_6",
       "category": "skin",
-      "id": "sanli@sanli_6"
+      "name_i18n": {
+        "zh-CN": "三笠 · 湛蓝回眸"
+      },
+      "thumbnail_uri": "shipicon/sanli_6.png"
     },
     {
+      "id": "sanli@sanli_h",
       "category": "skin",
-      "id": "sanli@sanli_h"
+      "name_i18n": {
+        "zh-CN": "三笠 · 无垢舰裳"
+      },
+      "thumbnail_uri": "shipicon/sanli_h.png"
     }
   ],
   "name_i18n": {

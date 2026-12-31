@@ -5,8 +5,12 @@
   "id": "jiluofu_alter@jiluofu_alter",
   "links": [
     {
+      "id": "jiluofu_alter",
       "category": "ship",
-      "id": "jiluofu_alter"
+      "name_i18n": {
+        "zh-CN": "基洛夫·META"
+      },
+      "thumbnail_uri": "shipicon/jiluofu_alter.png"
     }
   ],
   "name_i18n": {

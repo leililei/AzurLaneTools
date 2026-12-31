@@ -5,12 +5,20 @@
   "id": "waerpalaisuo",
   "links": [
     {
+      "id": "waerpalaisuo@waerpalaisuo",
       "category": "skin",
-      "id": "waerpalaisuo@waerpalaisuo"
+      "name_i18n": {
+        "zh-CN": "瓦尔帕莱索 · 默认"
+      },
+      "thumbnail_uri": "shipicon/waerpalaisuo.png"
     },
     {
+      "id": "waerpalaisuo@waerpalaisuo_3",
       "category": "skin",
-      "id": "waerpalaisuo@waerpalaisuo_3"
+      "name_i18n": {
+        "zh-CN": "瓦尔帕莱索 · 独享偏爱"
+      },
+      "thumbnail_uri": "shipicon/waerpalaisuo_3.png"
     }
   ],
   "name_i18n": {

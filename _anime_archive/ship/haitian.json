@@ -5,28 +5,52 @@
   "id": "haitian",
   "links": [
     {
+      "id": "haitian@haitian",
       "category": "skin",
-      "id": "haitian@haitian"
+      "name_i18n": {
+        "zh-CN": "海天 · 默认"
+      },
+      "thumbnail_uri": "shipicon/haitian.png"
     },
     {
+      "id": "haitian@haitian_2",
       "category": "skin",
-      "id": "haitian@haitian_2"
+      "name_i18n": {
+        "zh-CN": "海天 · 书香水榭"
+      },
+      "thumbnail_uri": "shipicon/haitian_2.png"
     },
     {
+      "id": "haitian@haitian_3",
       "category": "skin",
-      "id": "haitian@haitian_3"
+      "name_i18n": {
+        "zh-CN": "海天 · 翩若飞仙"
+      },
+      "thumbnail_uri": "shipicon/haitian_3.png"
     },
     {
+      "id": "haitian@haitian_4",
       "category": "skin",
-      "id": "haitian@haitian_4"
+      "name_i18n": {
+        "zh-CN": "海天 · 秋夜漫游"
+      },
+      "thumbnail_uri": "shipicon/haitian_4.png"
     },
     {
+      "id": "haitian@haitian_5",
       "category": "skin",
-      "id": "haitian@haitian_5"
+      "name_i18n": {
+        "zh-CN": "海天 · 巧手凝情伴香酥"
+      },
+      "thumbnail_uri": "shipicon/haitian_5.png"
     },
     {
+      "id": "haitian@haitian_h",
       "category": "skin",
-      "id": "haitian@haitian_h"
+      "name_i18n": {
+        "zh-CN": "海天 · 鸾凤和鸣"
+      },
+      "thumbnail_uri": "shipicon/haitian_h.png"
     }
   ],
   "name_i18n": {

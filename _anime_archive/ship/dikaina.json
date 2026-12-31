@@ -5,12 +5,20 @@
   "id": "dikaina",
   "links": [
     {
+      "id": "dikaina@dikaina",
       "category": "skin",
-      "id": "dikaina@dikaina"
+      "name_i18n": {
+        "zh-CN": "迪凯纳 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dikaina.png"
     },
     {
+      "id": "dikaina@dikaina_2",
       "category": "skin",
-      "id": "dikaina@dikaina_2"
+      "name_i18n": {
+        "zh-CN": "迪凯纳 · 深红的热夜"
+      },
+      "thumbnail_uri": "shipicon/dikaina_2.png"
     }
   ],
   "name_i18n": {

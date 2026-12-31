@@ -5,8 +5,12 @@
   "id": "andelieyaduoliya@andelieyaduoliya",
   "links": [
     {
+      "id": "andelieyaduoliya",
       "category": "ship",
-      "id": "andelieyaduoliya"
+      "name_i18n": {
+        "zh-CN": "安德烈亚·多利亚"
+      },
+      "thumbnail_uri": "shipicon/andelieyaduoliya.png"
     }
   ],
   "name_i18n": {

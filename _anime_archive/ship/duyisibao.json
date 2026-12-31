@@ -5,12 +5,20 @@
   "id": "duyisibao",
   "links": [
     {
+      "id": "duyisibao@duyisibao",
       "category": "skin",
-      "id": "duyisibao@duyisibao"
+      "name_i18n": {
+        "zh-CN": "杜伊斯堡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/duyisibao.png"
     },
     {
+      "id": "duyisibao@duyisibao_2",
       "category": "skin",
-      "id": "duyisibao@duyisibao_2"
+      "name_i18n": {
+        "zh-CN": "杜伊斯堡 · 两人的秘密特训！"
+      },
+      "thumbnail_uri": "shipicon/duyisibao_2.png"
     }
   ],
   "name_i18n": {

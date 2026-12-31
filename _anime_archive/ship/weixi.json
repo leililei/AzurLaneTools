@@ -5,24 +5,44 @@
   "id": "weixi",
   "links": [
     {
+      "id": "weixi@weixi",
       "category": "skin",
-      "id": "weixi@weixi"
+      "name_i18n": {
+        "zh-CN": "威悉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/weixi.png"
     },
     {
+      "id": "weixi@weixi_3",
       "category": "skin",
-      "id": "weixi@weixi_2"
+      "name_i18n": {
+        "zh-CN": "威悉 · 暗金绣色"
+      },
+      "thumbnail_uri": "shipicon/weixi_3.png"
     },
     {
+      "id": "weixi@weixi_2",
       "category": "skin",
-      "id": "weixi@weixi_3"
+      "name_i18n": {
+        "zh-CN": "威悉 · 黯调铅华"
+      },
+      "thumbnail_uri": "shipicon/weixi_2.png"
     },
     {
+      "id": "weixi@weixi_4",
       "category": "skin",
-      "id": "weixi@weixi_4"
+      "name_i18n": {
+        "zh-CN": "威悉 · 碧波粼粼的乐园"
+      },
+      "thumbnail_uri": "shipicon/weixi_4.png"
     },
     {
+      "id": "weixi@weixi_5",
       "category": "skin",
-      "id": "weixi@weixi_5"
+      "name_i18n": {
+        "zh-CN": "威悉 · Offtime Cafe"
+      },
+      "thumbnail_uri": "shipicon/weixi_5.png"
     }
   ],
   "name_i18n": {

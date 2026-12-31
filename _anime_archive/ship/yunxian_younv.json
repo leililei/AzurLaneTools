@@ -5,8 +5,12 @@
   "id": "yunxian_younv",
   "links": [
     {
+      "id": "yunxian_younv@yunxian_younv",
       "category": "skin",
-      "id": "yunxian_younv@yunxian_younv"
+      "name_i18n": {
+        "zh-CN": "小云仙 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yunxian_younv.png"
     }
   ],
   "name_i18n": {

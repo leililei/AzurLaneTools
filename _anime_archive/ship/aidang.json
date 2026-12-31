@@ -5,32 +5,60 @@
   "id": "aidang",
   "links": [
     {
+      "id": "aidang@aidang",
       "category": "skin",
-      "id": "aidang@aidang"
+      "name_i18n": {
+        "zh-CN": "爱宕 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aidang.png"
     },
     {
+      "id": "aidang@aidang_2",
       "category": "skin",
-      "id": "aidang@aidang_2"
+      "name_i18n": {
+        "zh-CN": "爱宕 · 盛夏进行曲"
+      },
+      "thumbnail_uri": "shipicon/aidang_2.png"
     },
     {
+      "id": "aidang@aidang_3",
       "category": "skin",
-      "id": "aidang@aidang_3"
+      "name_i18n": {
+        "zh-CN": "爱宕 · 冬季风物诗"
+      },
+      "thumbnail_uri": "shipicon/aidang_3.png"
     },
     {
+      "id": "aidang@aidang_4",
       "category": "skin",
-      "id": "aidang@aidang_4"
+      "name_i18n": {
+        "zh-CN": "爱宕 · 学园幻想曲"
+      },
+      "thumbnail_uri": "shipicon/aidang_4.png"
     },
     {
+      "id": "aidang@aidang_5",
       "category": "skin",
-      "id": "aidang@aidang_5"
+      "name_i18n": {
+        "zh-CN": "爱宕 · 巅峰时速"
+      },
+      "thumbnail_uri": "shipicon/aidang_5.png"
     },
     {
+      "id": "aidang@aidang_6",
       "category": "skin",
-      "id": "aidang@aidang_6"
+      "name_i18n": {
+        "zh-CN": "爱宕 · 满月之夜的狼"
+      },
+      "thumbnail_uri": "shipicon/aidang_6.png"
     },
     {
+      "id": "aidang@aidang_h",
       "category": "skin",
-      "id": "aidang@aidang_h"
+      "name_i18n": {
+        "zh-CN": "爱宕 · 白花的誓言"
+      },
+      "thumbnail_uri": "shipicon/aidang_h.png"
     }
   ],
   "name_i18n": {

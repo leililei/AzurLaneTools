@@ -5,8 +5,12 @@
   "id": "adaerbote@adaerbote",
   "links": [
     {
+      "id": "adaerbote",
       "category": "ship",
-      "id": "adaerbote"
+      "name_i18n": {
+        "zh-CN": "阿达尔伯特亲王"
+      },
+      "thumbnail_uri": "shipicon/adaerbote.png"
     }
   ],
   "name_i18n": {

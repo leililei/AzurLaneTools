@@ -5,12 +5,20 @@
   "id": "shixiang",
   "links": [
     {
+      "id": "shixiang@shixiang",
       "category": "skin",
-      "id": "shixiang@shixiang"
+      "name_i18n": {
+        "zh-CN": "夜刀神十香 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shixiang.png"
     },
     {
+      "id": "shixiang@shixiang_2",
       "category": "skin",
-      "id": "shixiang@shixiang_2"
+      "name_i18n": {
+        "zh-CN": "夜刀神十香 · 小憩时光"
+      },
+      "thumbnail_uri": "shipicon/shixiang_2.png"
     }
   ],
   "name_i18n": {

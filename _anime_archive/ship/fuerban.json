@@ -5,28 +5,52 @@
   "id": "fuerban",
   "links": [
     {
+      "id": "fuerban@fuerban",
       "category": "skin",
-      "id": "fuerban@fuerban"
+      "name_i18n": {
+        "zh-CN": "福尔班 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fuerban.png"
     },
     {
+      "id": "fuerban@fuerban_2",
       "category": "skin",
-      "id": "fuerban@fuerban_2"
+      "name_i18n": {
+        "zh-CN": "福尔班 · 纯白花语"
+      },
+      "thumbnail_uri": "shipicon/fuerban_2.png"
     },
     {
+      "id": "fuerban@fuerban_3",
       "category": "skin",
-      "id": "fuerban@fuerban_3"
+      "name_i18n": {
+        "zh-CN": "福尔班 · 学园的见习骑士"
+      },
+      "thumbnail_uri": "shipicon/fuerban_3.png"
     },
     {
+      "id": "fuerban@fuerban_4",
       "category": "skin",
-      "id": "fuerban@fuerban_4"
+      "name_i18n": {
+        "zh-CN": "福尔班 · 香槟盛宴"
+      },
+      "thumbnail_uri": "shipicon/fuerban_4.png"
     },
     {
+      "id": "fuerban@fuerban_h",
       "category": "skin",
-      "id": "fuerban@fuerban_g"
+      "name_i18n": {
+        "zh-CN": "福尔班 · 誓约的神圣花束"
+      },
+      "thumbnail_uri": "shipicon/fuerban_h.png"
     },
     {
+      "id": "fuerban@fuerban_g",
       "category": "skin",
-      "id": "fuerban@fuerban_h"
+      "name_i18n": {
+        "zh-CN": "福尔班 · 福尔班.改"
+      },
+      "thumbnail_uri": "shipicon/fuerban_g.png"
     }
   ],
   "name_i18n": {

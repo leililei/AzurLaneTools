@@ -5,8 +5,12 @@
   "id": "xipeierhaijunshangjiang_alter@xipeierhaijunshangjiang_alter",
   "links": [
     {
+      "id": "xipeierhaijunshangjiang_alter",
       "category": "ship",
-      "id": "xipeierhaijunshangjiang_alter"
+      "name_i18n": {
+        "zh-CN": "希佩尔海军上将·META"
+      },
+      "thumbnail_uri": "shipicon/xipeierhaijunshangjiang_alter.png"
     }
   ],
   "name_i18n": {

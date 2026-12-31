@@ -5,8 +5,12 @@
   "id": "monika_doa@monika_doa",
   "links": [
     {
+      "id": "monika_doa",
       "category": "ship",
-      "id": "monika_doa"
+      "name_i18n": {
+        "zh-CN": "莫妮卡"
+      },
+      "thumbnail_uri": "shipicon/monika_doa.png"
     }
   ],
   "name_i18n": {

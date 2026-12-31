@@ -5,8 +5,12 @@
   "id": "chicheng_younv",
   "links": [
     {
+      "id": "chicheng_younv@chicheng_younv",
       "category": "skin",
-      "id": "chicheng_younv@chicheng_younv"
+      "name_i18n": {
+        "zh-CN": "小赤城 · 默认"
+      },
+      "thumbnail_uri": "shipicon/chicheng_younv.png"
     }
   ],
   "name_i18n": {

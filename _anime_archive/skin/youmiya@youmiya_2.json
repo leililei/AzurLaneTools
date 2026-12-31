@@ -5,8 +5,12 @@
   "id": "youmiya@youmiya_2",
   "links": [
     {
+      "id": "youmiya",
       "category": "ship",
-      "id": "youmiya"
+      "name_i18n": {
+        "zh-CN": "优米雅·利斯菲尔德"
+      },
+      "thumbnail_uri": "shipicon/youmiya.png"
     }
   ],
   "name_i18n": {

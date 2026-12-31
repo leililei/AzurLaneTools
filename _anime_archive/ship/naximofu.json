@@ -5,20 +5,36 @@
   "id": "naximofu",
   "links": [
     {
+      "id": "naximofu@naximofu",
       "category": "skin",
-      "id": "naximofu@naximofu"
+      "name_i18n": {
+        "zh-CN": "纳希莫夫海军上将 · 默认"
+      },
+      "thumbnail_uri": "shipicon/naximofu.png"
     },
     {
+      "id": "naximofu@naximofu_2",
       "category": "skin",
-      "id": "naximofu@naximofu_2"
+      "name_i18n": {
+        "zh-CN": "纳希莫夫海军上将 · 聚光灯下的初体验"
+      },
+      "thumbnail_uri": "shipicon/naximofu_2.png"
     },
     {
+      "id": "naximofu@naximofu_3",
       "category": "skin",
-      "id": "naximofu@naximofu_3"
+      "name_i18n": {
+        "zh-CN": "纳希莫夫海军上将 · 新启之日"
+      },
+      "thumbnail_uri": "shipicon/naximofu_3.png"
     },
     {
+      "id": "naximofu@naximofu_4",
       "category": "skin",
-      "id": "naximofu@naximofu_4"
+      "name_i18n": {
+        "zh-CN": "纳希莫夫海军上将 · 机械师的满分应援"
+      },
+      "thumbnail_uri": "shipicon/naximofu_4.png"
     }
   ],
   "name_i18n": {

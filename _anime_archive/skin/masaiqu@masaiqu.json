@@ -5,8 +5,12 @@
   "id": "masaiqu@masaiqu",
   "links": [
     {
+      "id": "masaiqu",
       "category": "ship",
-      "id": "masaiqu"
+      "name_i18n": {
+        "zh-CN": "马赛曲"
+      },
+      "thumbnail_uri": "shipicon/masaiqu.png"
     }
   ],
   "name_i18n": {

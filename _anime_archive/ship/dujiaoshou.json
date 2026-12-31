@@ -5,56 +5,108 @@
   "id": "dujiaoshou",
   "links": [
     {
+      "id": "dujiaoshou@dujiaoshou",
       "category": "skin",
-      "id": "dujiaoshou@dujiaoshou"
+      "name_i18n": {
+        "zh-CN": "独角兽 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou.png"
     },
     {
+      "id": "dujiaoshou@dujiaoshou_2",
       "category": "skin",
-      "id": "dujiaoshou@dujiaoshou_10"
+      "name_i18n": {
+        "zh-CN": "独角兽 · 小小的星之歌姬"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou_2.png"
     },
     {
+      "id": "dujiaoshou@dujiaoshou_3",
       "category": "skin",
-      "id": "dujiaoshou@dujiaoshou_11"
+      "name_i18n": {
+        "zh-CN": "独角兽 · 春之礼"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou_3.png"
     },
     {
+      "id": "dujiaoshou@dujiaoshou_4",
       "category": "skin",
-      "id": "dujiaoshou@dujiaoshou_2"
+      "name_i18n": {
+        "zh-CN": "独角兽 · 憧憬的约会日"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou_4.png"
     },
     {
+      "id": "dujiaoshou@dujiaoshou_5",
       "category": "skin",
-      "id": "dujiaoshou@dujiaoshou_3"
+      "name_i18n": {
+        "zh-CN": "独角兽 · 祈愿的雪与梅"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou_5.png"
     },
     {
+      "id": "dujiaoshou@dujiaoshou_6",
       "category": "skin",
-      "id": "dujiaoshou@dujiaoshou_4"
+      "name_i18n": {
+        "zh-CN": "独角兽 · 天使的My Night"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou_6.png"
     },
     {
+      "id": "dujiaoshou@dujiaoshou_7",
       "category": "skin",
-      "id": "dujiaoshou@dujiaoshou_5"
+      "name_i18n": {
+        "zh-CN": "独角兽 · 清凉阅读时光"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou_7.png"
     },
     {
+      "id": "dujiaoshou@dujiaoshou_8",
       "category": "skin",
-      "id": "dujiaoshou@dujiaoshou_6"
+      "name_i18n": {
+        "zh-CN": "独角兽 · 天使的护理时间"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou_8.png"
     },
     {
+      "id": "dujiaoshou@dujiaoshou_h",
       "category": "skin",
-      "id": "dujiaoshou@dujiaoshou_7"
+      "name_i18n": {
+        "zh-CN": "独角兽 · 梦想的纯白誓约"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou_h.png"
     },
     {
+      "id": "dujiaoshou@dujiaoshou_g",
       "category": "skin",
-      "id": "dujiaoshou@dujiaoshou_8"
+      "name_i18n": {
+        "zh-CN": "独角兽 · 独角兽.改"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou_g.png"
     },
     {
+      "id": "dujiaoshou@dujiaoshou_9",
       "category": "skin",
-      "id": "dujiaoshou@dujiaoshou_9"
+      "name_i18n": {
+        "zh-CN": "独角兽 · 幸福乐章"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou_9.png"
     },
     {
+      "id": "dujiaoshou@dujiaoshou_10",
       "category": "skin",
-      "id": "dujiaoshou@dujiaoshou_g"
+      "name_i18n": {
+        "zh-CN": "独角兽 · 纯白守护天使"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou_10.png"
     },
     {
+      "id": "dujiaoshou@dujiaoshou_11",
       "category": "skin",
-      "id": "dujiaoshou@dujiaoshou_h"
+      "name_i18n": {
+        "zh-CN": "独角兽 · Champion of Unicorn"
+      },
+      "thumbnail_uri": "shipicon/dujiaoshou_11.png"
     }
   ],
   "name_i18n": {

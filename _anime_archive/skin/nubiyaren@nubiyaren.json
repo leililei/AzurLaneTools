@@ -5,8 +5,12 @@
   "id": "nubiyaren@nubiyaren",
   "links": [
     {
+      "id": "nubiyaren",
       "category": "ship",
-      "id": "nubiyaren"
+      "name_i18n": {
+        "zh-CN": "努比亚人"
+      },
+      "thumbnail_uri": "shipicon/nubiyaren.png"
     }
   ],
   "name_i18n": {

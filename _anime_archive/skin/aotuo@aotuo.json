@@ -5,8 +5,12 @@
   "id": "aotuo@aotuo",
   "links": [
     {
+      "id": "aotuo",
       "category": "ship",
-      "id": "aotuo"
+      "name_i18n": {
+        "zh-CN": "奥托·冯·阿尔文斯莱本"
+      },
+      "thumbnail_uri": "shipicon/aotuo.png"
     }
   ],
   "name_i18n": {

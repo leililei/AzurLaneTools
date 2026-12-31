@@ -5,12 +5,20 @@
   "id": "nandaketa",
   "links": [
     {
+      "id": "nandaketa@nandaketa",
       "category": "skin",
-      "id": "nandaketa@nandaketa"
+      "name_i18n": {
+        "zh-CN": "南达科他 · 默认"
+      },
+      "thumbnail_uri": "shipicon/nandaketa.png"
     },
     {
+      "id": "nandaketa@nandaketa_2",
       "category": "skin",
-      "id": "nandaketa@nandaketa_2"
+      "name_i18n": {
+        "zh-CN": "南达科他 · 剧场上的独奏"
+      },
+      "thumbnail_uri": "shipicon/nandaketa_2.png"
     }
   ],
   "name_i18n": {

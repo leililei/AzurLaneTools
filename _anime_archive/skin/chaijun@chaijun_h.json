@@ -5,8 +5,12 @@
   "id": "chaijun@chaijun_h",
   "links": [
     {
+      "id": "chaijun",
       "category": "ship",
-      "id": "chaijun"
+      "name_i18n": {
+        "zh-CN": "柴郡"
+      },
+      "thumbnail_uri": "shipicon/chaijun.png"
     }
   ],
   "name_i18n": {

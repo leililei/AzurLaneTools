@@ -5,8 +5,12 @@
   "id": "malilan@malilan_g",
   "links": [
     {
+      "id": "malilan",
       "category": "ship",
-      "id": "malilan"
+      "name_i18n": {
+        "zh-CN": "马里兰"
+      },
+      "thumbnail_uri": "shipicon/malilan.png"
     }
   ],
   "name_i18n": {

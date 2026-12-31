@@ -5,16 +5,28 @@
   "id": "weiqita",
   "links": [
     {
+      "id": "weiqita@weiqita",
       "category": "skin",
-      "id": "weiqita@weiqita"
+      "name_i18n": {
+        "zh-CN": "威奇塔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/weiqita.png"
     },
     {
+      "id": "weiqita@weiqita_2",
       "category": "skin",
-      "id": "weiqita@weiqita_2"
+      "name_i18n": {
+        "zh-CN": "威奇塔 · “将军”的晚宴"
+      },
+      "thumbnail_uri": "shipicon/weiqita_2.png"
     },
     {
+      "id": "weiqita@weiqita_3",
       "category": "skin",
-      "id": "weiqita@weiqita_3"
+      "name_i18n": {
+        "zh-CN": "威奇塔 · 万圣的支配者？"
+      },
+      "thumbnail_uri": "shipicon/weiqita_3.png"
     }
   ],
   "name_i18n": {

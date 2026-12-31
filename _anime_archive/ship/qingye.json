@@ -5,8 +5,12 @@
   "id": "qingye",
   "links": [
     {
+      "id": "qingye@qingye",
       "category": "skin",
-      "id": "qingye@qingye"
+      "name_i18n": {
+        "zh-CN": "青叶 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qingye.png"
     }
   ],
   "name_i18n": {

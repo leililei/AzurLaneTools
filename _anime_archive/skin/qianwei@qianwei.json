@@ -5,8 +5,12 @@
   "id": "qianwei@qianwei",
   "links": [
     {
+      "id": "qianwei",
       "category": "ship",
-      "id": "qianwei"
+      "name_i18n": {
+        "zh-CN": "前卫"
+      },
+      "thumbnail_uri": "shipicon/qianwei.png"
     }
   ],
   "name_i18n": {

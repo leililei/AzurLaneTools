@@ -5,8 +5,12 @@
   "id": "shenfeng@shenfeng_g",
   "links": [
     {
+      "id": "shenfeng",
       "category": "ship",
-      "id": "shenfeng"
+      "name_i18n": {
+        "zh-CN": "神风"
+      },
+      "thumbnail_uri": "shipicon/shenfeng.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "bensen@bensen",
   "links": [
     {
+      "id": "bensen",
       "category": "ship",
-      "id": "bensen"
+      "name_i18n": {
+        "zh-CN": "本森"
+      },
+      "thumbnail_uri": "shipicon/bensen.png"
     }
   ],
   "name_i18n": {

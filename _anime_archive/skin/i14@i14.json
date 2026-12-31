@@ -5,8 +5,12 @@
   "id": "i14@i14",
   "links": [
     {
+      "id": "i14",
       "category": "ship",
-      "id": "i14"
+      "name_i18n": {
+        "zh-CN": "伊14"
+      },
+      "thumbnail_uri": "shipicon/i14.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "yuanchou",
   "links": [
     {
+      "id": "yuanchou@yuanchou",
       "category": "skin",
-      "id": "yuanchou@yuanchou"
+      "name_i18n": {
+        "zh-CN": "怨仇 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yuanchou.png"
     },
     {
+      "id": "yuanchou@yuanchou_2",
       "category": "skin",
-      "id": "yuanchou@yuanchou_2"
+      "name_i18n": {
+        "zh-CN": "怨仇 · 办公室的“意外”"
+      },
+      "thumbnail_uri": "shipicon/yuanchou_2.png"
     },
     {
+      "id": "yuanchou@yuanchou_3",
       "category": "skin",
-      "id": "yuanchou@yuanchou_3"
+      "name_i18n": {
+        "zh-CN": "怨仇 · 杯盏盈芳华"
+      },
+      "thumbnail_uri": "shipicon/yuanchou_3.png"
     }
   ],
   "name_i18n": {

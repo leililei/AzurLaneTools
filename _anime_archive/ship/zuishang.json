@@ -5,12 +5,20 @@
   "id": "zuishang",
   "links": [
     {
+      "id": "zuishang@zuishang",
       "category": "skin",
-      "id": "zuishang@zuishang"
+      "name_i18n": {
+        "zh-CN": "最上 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zuishang.png"
     },
     {
+      "id": "zuishang@zuishang_g",
       "category": "skin",
-      "id": "zuishang@zuishang_g"
+      "name_i18n": {
+        "zh-CN": "最上 · 最上.改"
+      },
+      "thumbnail_uri": "shipicon/zuishang_g.png"
     }
   ],
   "name_i18n": {

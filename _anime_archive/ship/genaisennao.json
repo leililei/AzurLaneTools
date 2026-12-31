@@ -5,12 +5,20 @@
   "id": "genaisennao",
   "links": [
     {
+      "id": "genaisennao@genaisennao",
       "category": "skin",
-      "id": "genaisennao@genaisennao"
+      "name_i18n": {
+        "zh-CN": "格奈森瑙 · 默认"
+      },
+      "thumbnail_uri": "shipicon/genaisennao.png"
     },
     {
+      "id": "genaisennao@genaisennao_2",
       "category": "skin",
-      "id": "genaisennao@genaisennao_2"
+      "name_i18n": {
+        "zh-CN": "格奈森瑙 · 梦魇魅影"
+      },
+      "thumbnail_uri": "shipicon/genaisennao_2.png"
     }
   ],
   "name_i18n": {

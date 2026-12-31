@@ -5,12 +5,20 @@
   "id": "hongliang",
   "links": [
     {
+      "id": "hongliang@hongliang",
       "category": "skin",
-      "id": "hongliang@hongliang"
+      "name_i18n": {
+        "zh-CN": "洪亮 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hongliang.png"
     },
     {
+      "id": "hongliang@hongliang_2",
       "category": "skin",
-      "id": "hongliang@hongliang_2"
+      "name_i18n": {
+        "zh-CN": "洪亮 · 清晨的呼唤！"
+      },
+      "thumbnail_uri": "shipicon/hongliang_2.png"
     }
   ],
   "name_i18n": {

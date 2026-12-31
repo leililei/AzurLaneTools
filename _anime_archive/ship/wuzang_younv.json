@@ -5,8 +5,12 @@
   "id": "wuzang_younv",
   "links": [
     {
+      "id": "wuzang_younv@wuzang_younv",
       "category": "skin",
-      "id": "wuzang_younv@wuzang_younv"
+      "name_i18n": {
+        "zh-CN": "小武藏 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wuzang_younv.png"
     }
   ],
   "name_i18n": {

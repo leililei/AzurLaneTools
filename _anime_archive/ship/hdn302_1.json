@@ -5,12 +5,20 @@
   "id": "hdn302_1",
   "links": [
     {
+      "id": "hdn302_1@hdn302_1",
       "category": "skin",
-      "id": "hdn302_1@hdn302_1"
+      "name_i18n": {
+        "zh-CN": "群白之心 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hdn302_1.png"
     },
     {
+      "id": "hdn302_1@hdn302_2",
       "category": "skin",
-      "id": "hdn302_1@hdn302_2"
+      "name_i18n": {
+        "zh-CN": "群白之心 · 女神的羞怯"
+      },
+      "thumbnail_uri": "shipicon/hdn302_2.png"
     }
   ],
   "name_i18n": {

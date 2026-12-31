@@ -5,20 +5,36 @@
   "id": "diliyasite",
   "links": [
     {
+      "id": "diliyasite@diliyasite",
       "category": "skin",
-      "id": "diliyasite@diliyasite"
+      "name_i18n": {
+        "zh-CN": "的里雅斯特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/diliyasite.png"
     },
     {
+      "id": "diliyasite@diliyasite_2",
       "category": "skin",
-      "id": "diliyasite@diliyasite_2"
+      "name_i18n": {
+        "zh-CN": "的里雅斯特 · 期待的便当时间？"
+      },
+      "thumbnail_uri": "shipicon/diliyasite_2.png"
     },
     {
+      "id": "diliyasite@diliyasite_3",
       "category": "skin",
-      "id": "diliyasite@diliyasite_3"
+      "name_i18n": {
+        "zh-CN": "的里雅斯特 · 热气蒸腾温泉夜"
+      },
+      "thumbnail_uri": "shipicon/diliyasite_3.png"
     },
     {
+      "id": "diliyasite@diliyasite_4",
       "category": "skin",
-      "id": "diliyasite@diliyasite_4"
+      "name_i18n": {
+        "zh-CN": "的里雅斯特 · 墨雅夜韵"
+      },
+      "thumbnail_uri": "shipicon/diliyasite_4.png"
     }
   ],
   "name_i18n": {

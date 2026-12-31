@@ -5,8 +5,12 @@
   "id": "makeboluo@makeboluo_2",
   "links": [
     {
+      "id": "makeboluo",
       "category": "ship",
-      "id": "makeboluo"
+      "name_i18n": {
+        "zh-CN": "马可波罗"
+      },
+      "thumbnail_uri": "shipicon/makeboluo.png"
     }
   ],
   "name_i18n": {

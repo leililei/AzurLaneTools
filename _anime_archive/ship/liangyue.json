@@ -5,16 +5,28 @@
   "id": "liangyue",
   "links": [
     {
+      "id": "liangyue@liangyue",
       "category": "skin",
-      "id": "liangyue@liangyue"
+      "name_i18n": {
+        "zh-CN": "凉月 · 默认"
+      },
+      "thumbnail_uri": "shipicon/liangyue.png"
     },
     {
+      "id": "liangyue@liangyue_2",
       "category": "skin",
-      "id": "liangyue@liangyue_2"
+      "name_i18n": {
+        "zh-CN": "凉月 · 凉月、伴你在海边！"
+      },
+      "thumbnail_uri": "shipicon/liangyue_2.png"
     },
     {
+      "id": "liangyue@liangyue_3",
       "category": "skin",
-      "id": "liangyue@liangyue_3"
+      "name_i18n": {
+        "zh-CN": "凉月 · 新年板羽球大战！"
+      },
+      "thumbnail_uri": "shipicon/liangyue_3.png"
     }
   ],
   "name_i18n": {

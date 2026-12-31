@@ -5,20 +5,36 @@
   "id": "junhe",
   "links": [
     {
+      "id": "junhe@junhe",
       "category": "skin",
-      "id": "junhe@junhe"
+      "name_i18n": {
+        "zh-CN": "骏河 · 默认"
+      },
+      "thumbnail_uri": "shipicon/junhe.png"
     },
     {
+      "id": "junhe@junhe_5",
       "category": "skin",
-      "id": "junhe@junhe_3"
+      "name_i18n": {
+        "zh-CN": "骏河 · 百花庆云"
+      },
+      "thumbnail_uri": "shipicon/junhe_5.png"
     },
     {
+      "id": "junhe@junhe_3",
       "category": "skin",
-      "id": "junhe@junhe_4"
+      "name_i18n": {
+        "zh-CN": "骏河 · 偶遇的优等生"
+      },
+      "thumbnail_uri": "shipicon/junhe_3.png"
     },
     {
+      "id": "junhe@junhe_4",
       "category": "skin",
-      "id": "junhe@junhe_5"
+      "name_i18n": {
+        "zh-CN": "骏河 · “不情愿”的圣夜祭"
+      },
+      "thumbnail_uri": "shipicon/junhe_4.png"
     }
   ],
   "name_i18n": {

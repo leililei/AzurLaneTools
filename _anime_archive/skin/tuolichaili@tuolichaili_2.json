@@ -5,8 +5,12 @@
   "id": "tuolichaili@tuolichaili_2",
   "links": [
     {
+      "id": "tuolichaili",
       "category": "ship",
-      "id": "tuolichaili"
+      "name_i18n": {
+        "zh-CN": "托里拆利"
+      },
+      "thumbnail_uri": "shipicon/tuolichaili.png"
     }
   ],
   "name_i18n": {

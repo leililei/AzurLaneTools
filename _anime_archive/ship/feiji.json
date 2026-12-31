@@ -5,12 +5,20 @@
   "id": "feiji",
   "links": [
     {
+      "id": "feiji@feiji",
       "category": "skin",
-      "id": "feiji@feiji"
+      "name_i18n": {
+        "zh-CN": "斐济 · 默认"
+      },
+      "thumbnail_uri": "shipicon/feiji.png"
     },
     {
+      "id": "feiji@feiji_2",
       "category": "skin",
-      "id": "feiji@feiji_2"
+      "name_i18n": {
+        "zh-CN": "斐济 · 时尚风情？"
+      },
+      "thumbnail_uri": "shipicon/feiji_2.png"
     }
   ],
   "name_i18n": {

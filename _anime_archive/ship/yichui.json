@@ -5,28 +5,52 @@
   "id": "yichui",
   "links": [
     {
+      "id": "yichui@yichui",
       "category": "skin",
-      "id": "yichui@yichui"
+      "name_i18n": {
+        "zh-CN": "伊吹 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yichui.png"
     },
     {
+      "id": "yichui@yichui_2",
       "category": "skin",
-      "id": "yichui@yichui_2"
+      "name_i18n": {
+        "zh-CN": "伊吹 · 永梦的青女"
+      },
+      "thumbnail_uri": "shipicon/yichui_2.png"
     },
     {
+      "id": "yichui@yichui_3",
       "category": "skin",
-      "id": "yichui@yichui_3"
+      "name_i18n": {
+        "zh-CN": "伊吹 · 轻扬的风花"
+      },
+      "thumbnail_uri": "shipicon/yichui_3.png"
     },
     {
+      "id": "yichui@yichui_4",
       "category": "skin",
-      "id": "yichui@yichui_4"
+      "name_i18n": {
+        "zh-CN": "伊吹 · 新桃换旧符"
+      },
+      "thumbnail_uri": "shipicon/yichui_4.png"
     },
     {
+      "id": "yichui@yichui_5",
       "category": "skin",
-      "id": "yichui@yichui_5"
+      "name_i18n": {
+        "zh-CN": "伊吹 · 恬静无为"
+      },
+      "thumbnail_uri": "shipicon/yichui_5.png"
     },
     {
+      "id": "yichui@yichui_7",
       "category": "skin",
-      "id": "yichui@yichui_7"
+      "name_i18n": {
+        "zh-CN": "伊吹 · 夏日恋迹"
+      },
+      "thumbnail_uri": "shipicon/yichui_7.png"
     }
   ],
   "name_i18n": {

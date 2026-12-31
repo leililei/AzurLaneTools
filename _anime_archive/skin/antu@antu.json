@@ -5,8 +5,12 @@
   "id": "antu@antu",
   "links": [
     {
+      "id": "antu",
       "category": "ship",
-      "id": "antu"
+      "name_i18n": {
+        "zh-CN": "安土"
+      },
+      "thumbnail_uri": "shipicon/antu.png"
     }
   ],
   "name_i18n": {

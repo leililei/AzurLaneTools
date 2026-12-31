@@ -5,8 +5,12 @@
   "id": "yanzhan@yanzhan_g",
   "links": [
     {
+      "id": "yanzhan",
       "category": "ship",
-      "id": "yanzhan"
+      "name_i18n": {
+        "zh-CN": "厌战"
+      },
+      "thumbnail_uri": "shipicon/yanzhan.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "chaijun_younv@chaijun_younv",
   "links": [
     {
+      "id": "chaijun_younv",
       "category": "ship",
-      "id": "chaijun_younv"
+      "name_i18n": {
+        "zh-CN": "小柴郡"
+      },
+      "thumbnail_uri": "shipicon/chaijun_younv.png"
     }
   ],
   "name_i18n": {

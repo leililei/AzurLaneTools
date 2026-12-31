@@ -5,12 +5,20 @@
   "id": "qishibaoluo",
   "links": [
     {
+      "id": "qishibaoluo@qishibaoluo",
       "category": "skin",
-      "id": "qishibaoluo@qishibaoluo"
+      "name_i18n": {
+        "zh-CN": "骑士保罗 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qishibaoluo.png"
     },
     {
+      "id": "qishibaoluo@qishibaoluo_2",
       "category": "skin",
-      "id": "qishibaoluo@qishibaoluo_2"
+      "name_i18n": {
+        "zh-CN": "骑士保罗 · 吧台下，避难中——"
+      },
+      "thumbnail_uri": "shipicon/qishibaoluo_2.png"
     }
   ],
   "name_i18n": {

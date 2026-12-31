@@ -5,12 +5,20 @@
   "id": "hairong",
   "links": [
     {
+      "id": "hairong@hairong",
       "category": "skin",
-      "id": "hairong@hairong"
+      "name_i18n": {
+        "zh-CN": "海容 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hairong.png"
     },
     {
+      "id": "hairong@hairong_2",
       "category": "skin",
-      "id": "hairong@hairong_2"
+      "name_i18n": {
+        "zh-CN": "海容 · 枫染印象"
+      },
+      "thumbnail_uri": "shipicon/hairong_2.png"
     }
   ],
   "name_i18n": {

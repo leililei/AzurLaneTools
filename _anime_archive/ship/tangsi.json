@@ -5,16 +5,28 @@
   "id": "tangsi",
   "links": [
     {
+      "id": "tangsi@tangsi",
       "category": "skin",
-      "id": "tangsi@tangsi"
+      "name_i18n": {
+        "zh-CN": "唐斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tangsi.png"
     },
     {
+      "id": "tangsi@tangsi_2",
       "category": "skin",
-      "id": "tangsi@tangsi_2"
+      "name_i18n": {
+        "zh-CN": "唐斯 · 捣蛋的帮手？"
+      },
+      "thumbnail_uri": "shipicon/tangsi_2.png"
     },
     {
+      "id": "tangsi@tangsi_g",
       "category": "skin",
-      "id": "tangsi@tangsi_g"
+      "name_i18n": {
+        "zh-CN": "唐斯 · 唐斯.改"
+      },
+      "thumbnail_uri": "shipicon/tangsi_g.png"
     }
   ],
   "name_i18n": {

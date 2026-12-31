@@ -5,8 +5,12 @@
   "id": "ruihe@ruihe_3",
   "links": [
     {
+      "id": "ruihe",
       "category": "ship",
-      "id": "ruihe"
+      "name_i18n": {
+        "zh-CN": "瑞鹤"
+      },
+      "thumbnail_uri": "shipicon/ruihe.png"
     }
   ],
   "name_i18n": {

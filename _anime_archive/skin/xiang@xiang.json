@@ -5,8 +5,12 @@
   "id": "xiang@xiang",
   "links": [
     {
+      "id": "xiang",
       "category": "ship",
-      "id": "xiang"
+      "name_i18n": {
+        "zh-CN": "响"
+      },
+      "thumbnail_uri": "shipicon/xiang.png"
     }
   ],
   "name_i18n": {

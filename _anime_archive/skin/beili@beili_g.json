@@ -5,8 +5,12 @@
   "id": "beili@beili_g",
   "links": [
     {
+      "id": "beili",
       "category": "ship",
-      "id": "beili"
+      "name_i18n": {
+        "zh-CN": "贝利"
+      },
+      "thumbnail_uri": "shipicon/beili.png"
     }
   ],
   "name_i18n": {

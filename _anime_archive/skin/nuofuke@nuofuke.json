@@ -5,8 +5,12 @@
   "id": "nuofuke@nuofuke",
   "links": [
     {
+      "id": "nuofuke",
       "category": "ship",
-      "id": "nuofuke"
+      "name_i18n": {
+        "zh-CN": "诺福克"
+      },
+      "thumbnail_uri": "shipicon/nuofuke.png"
     }
   ],
   "name_i18n": {

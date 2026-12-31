@@ -5,8 +5,12 @@
   "id": "xiefeierde_alter@xiefeierde_alter",
   "links": [
     {
+      "id": "xiefeierde_alter",
       "category": "ship",
-      "id": "xiefeierde_alter"
+      "name_i18n": {
+        "zh-CN": "谢菲尔德·META"
+      },
+      "thumbnail_uri": "shipicon/xiefeierde_alter.png"
     }
   ],
   "name_i18n": {

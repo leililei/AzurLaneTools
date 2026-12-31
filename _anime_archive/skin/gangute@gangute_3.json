@@ -5,8 +5,12 @@
   "id": "gangute@gangute_3",
   "links": [
     {
+      "id": "gangute",
       "category": "ship",
-      "id": "gangute"
+      "name_i18n": {
+        "zh-CN": "甘古特"
+      },
+      "thumbnail_uri": "shipicon/gangute.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "wuju",
   "links": [
     {
+      "id": "wuju@wuju",
       "category": "skin",
-      "id": "wuju@wuju"
+      "name_i18n": {
+        "zh-CN": "无惧 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wuju.png"
     },
     {
+      "id": "wuju@wuju_2",
       "category": "skin",
-      "id": "wuju@wuju_2"
+      "name_i18n": {
+        "zh-CN": "无惧 · 炙焰冲刺！"
+      },
+      "thumbnail_uri": "shipicon/wuju_2.png"
     }
   ],
   "name_i18n": {

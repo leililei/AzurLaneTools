@@ -5,8 +5,12 @@
   "id": "bulukelin",
   "links": [
     {
+      "id": "bulukelin@bulukelin",
       "category": "skin",
-      "id": "bulukelin@bulukelin"
+      "name_i18n": {
+        "zh-CN": "布鲁克林 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bulukelin.png"
     }
   ],
   "name_i18n": {

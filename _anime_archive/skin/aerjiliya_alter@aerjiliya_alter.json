@@ -5,8 +5,12 @@
   "id": "aerjiliya_alter@aerjiliya_alter",
   "links": [
     {
+      "id": "aerjiliya_alter",
       "category": "ship",
-      "id": "aerjiliya_alter"
+      "name_i18n": {
+        "zh-CN": "阿尔及利亚·META"
+      },
+      "thumbnail_uri": "shipicon/aerjiliya_alter.png"
     }
   ],
   "name_i18n": {

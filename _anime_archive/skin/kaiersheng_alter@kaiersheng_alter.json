@@ -5,8 +5,12 @@
   "id": "kaiersheng_alter@kaiersheng_alter",
   "links": [
     {
+      "id": "kaiersheng_alter",
       "category": "ship",
-      "id": "kaiersheng_alter"
+      "name_i18n": {
+        "zh-CN": "凯尔圣·META"
+      },
+      "thumbnail_uri": "shipicon/kaiersheng_alter.png"
     }
   ],
   "name_i18n": {

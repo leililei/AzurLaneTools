@@ -5,8 +5,12 @@
   "id": "zhuzi_doa@zhuzi_doa",
   "links": [
     {
+      "id": "zhuzi_doa",
       "category": "ship",
-      "id": "zhuzi_doa"
+      "name_i18n": {
+        "zh-CN": "筑紫"
+      },
+      "thumbnail_uri": "shipicon/zhuzi_doa.png"
     }
   ],
   "name_i18n": {

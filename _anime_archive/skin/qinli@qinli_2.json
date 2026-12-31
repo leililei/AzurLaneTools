@@ -5,8 +5,12 @@
   "id": "qinli@qinli_2",
   "links": [
     {
+      "id": "qinli",
       "category": "ship",
-      "id": "qinli"
+      "name_i18n": {
+        "zh-CN": "五河琴里"
+      },
+      "thumbnail_uri": "shipicon/qinli.png"
     }
   ],
   "name_i18n": {

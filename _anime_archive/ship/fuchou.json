@@ -5,12 +5,20 @@
   "id": "fuchou",
   "links": [
     {
+      "id": "fuchou@fuchou",
       "category": "skin",
-      "id": "fuchou@fuchou"
+      "name_i18n": {
+        "zh-CN": "复仇 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fuchou.png"
     },
     {
+      "id": "fuchou@fuchou_2",
       "category": "skin",
-      "id": "fuchou@fuchou_2"
+      "name_i18n": {
+        "zh-CN": "复仇 · 进击的冒失女仆"
+      },
+      "thumbnail_uri": "shipicon/fuchou_2.png"
     }
   ],
   "name_i18n": {

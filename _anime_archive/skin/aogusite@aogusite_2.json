@@ -5,8 +5,12 @@
   "id": "aogusite@aogusite_2",
   "links": [
     {
+      "id": "aogusite",
       "category": "ship",
-      "id": "aogusite"
+      "name_i18n": {
+        "zh-CN": "奥古斯特·冯·帕塞瓦尔"
+      },
+      "thumbnail_uri": "shipicon/aogusite.png"
     }
   ],
   "name_i18n": {

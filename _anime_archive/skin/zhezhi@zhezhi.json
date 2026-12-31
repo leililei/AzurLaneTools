@@ -5,8 +5,12 @@
   "id": "zhezhi@zhezhi",
   "links": [
     {
+      "id": "zhezhi",
       "category": "ship",
-      "id": "zhezhi"
+      "name_i18n": {
+        "zh-CN": "鸢一折纸"
+      },
+      "thumbnail_uri": "shipicon/zhezhi.png"
     }
   ],
   "name_i18n": {

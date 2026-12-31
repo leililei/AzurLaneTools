@@ -5,16 +5,28 @@
   "id": "qian",
   "links": [
     {
+      "id": "qian@qian",
       "category": "skin",
-      "id": "qian@qian"
+      "name_i18n": {
+        "zh-CN": "新条茜 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qian.png"
     },
     {
+      "id": "qian@qian_2",
       "category": "skin",
-      "id": "qian@qian_2"
+      "name_i18n": {
+        "zh-CN": "新条茜 · 两人独处的休息日"
+      },
+      "thumbnail_uri": "shipicon/qian_2.png"
     },
     {
+      "id": "qian@qian_3",
       "category": "skin",
-      "id": "qian@qian_3"
+      "name_i18n": {
+        "zh-CN": "新条茜 · 秘密房间"
+      },
+      "thumbnail_uri": "shipicon/qian_3.png"
     }
   ],
   "name_i18n": {

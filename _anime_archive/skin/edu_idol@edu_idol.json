@@ -5,8 +5,12 @@
   "id": "edu_idol@edu_idol",
   "links": [
     {
+      "id": "edu_idol",
       "category": "ship",
-      "id": "edu_idol"
+      "name_i18n": {
+        "zh-CN": "恶毒(μ兵装)"
+      },
+      "thumbnail_uri": "shipicon/edu_idol.png"
     }
   ],
   "name_i18n": {

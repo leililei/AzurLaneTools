@@ -5,28 +5,52 @@
   "id": "feiteliedadi",
   "links": [
     {
+      "id": "feiteliedadi@feiteliedadi",
       "category": "skin",
-      "id": "feiteliedadi@feiteliedadi"
+      "name_i18n": {
+        "zh-CN": "腓特烈大帝 · 默认"
+      },
+      "thumbnail_uri": "shipicon/feiteliedadi.png"
     },
     {
+      "id": "feiteliedadi@feiteliedadi_2",
       "category": "skin",
-      "id": "feiteliedadi@feiteliedadi_2"
+      "name_i18n": {
+        "zh-CN": "腓特烈大帝 · 雅乐的黯衣"
+      },
+      "thumbnail_uri": "shipicon/feiteliedadi_2.png"
     },
     {
+      "id": "feiteliedadi@feiteliedadi_3",
       "category": "skin",
-      "id": "feiteliedadi@feiteliedadi_3"
+      "name_i18n": {
+        "zh-CN": "腓特烈大帝 · 相会于盛夏之夜"
+      },
+      "thumbnail_uri": "shipicon/feiteliedadi_3.png"
     },
     {
+      "id": "feiteliedadi@feiteliedadi_4",
       "category": "skin",
-      "id": "feiteliedadi@feiteliedadi_4"
+      "name_i18n": {
+        "zh-CN": "腓特烈大帝 · 红封之礼"
+      },
+      "thumbnail_uri": "shipicon/feiteliedadi_4.png"
     },
     {
+      "id": "feiteliedadi@feiteliedadi_5",
       "category": "skin",
-      "id": "feiteliedadi@feiteliedadi_5"
+      "name_i18n": {
+        "zh-CN": "腓特烈大帝 · 携心夜烛"
+      },
+      "thumbnail_uri": "shipicon/feiteliedadi_5.png"
     },
     {
+      "id": "feiteliedadi@feiteliedadi_h",
       "category": "skin",
-      "id": "feiteliedadi@feiteliedadi_h"
+      "name_i18n": {
+        "zh-CN": "腓特烈大帝 · 摇篮的Zeremonie"
+      },
+      "thumbnail_uri": "shipicon/feiteliedadi_h.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "bulisituoer_alter@bulisituoer_alter",
   "links": [
     {
+      "id": "bulisituoer_alter",
       "category": "ship",
-      "id": "bulisituoer_alter"
+      "name_i18n": {
+        "zh-CN": "布里斯托尔·META"
+      },
+      "thumbnail_uri": "shipicon/bulisituoer_alter.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "kelaimengsuo_alter@kelaimengsuo_alter",
   "links": [
     {
+      "id": "kelaimengsuo_alter",
       "category": "ship",
-      "id": "kelaimengsuo_alter"
+      "name_i18n": {
+        "zh-CN": "克莱蒙梭·META"
+      },
+      "thumbnail_uri": "shipicon/kelaimengsuo_alter.png"
     }
   ],
   "name_i18n": {

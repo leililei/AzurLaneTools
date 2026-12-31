@@ -5,12 +5,20 @@
   "id": "lulutiye",
   "links": [
     {
+      "id": "lulutiye@lulutiye",
       "category": "skin",
-      "id": "lulutiye@lulutiye"
+      "name_i18n": {
+        "zh-CN": "露露缇耶 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lulutiye.png"
     },
     {
+      "id": "lulutiye@lulutiye_2",
       "category": "skin",
-      "id": "lulutiye@lulutiye_2"
+      "name_i18n": {
+        "zh-CN": "露露缇耶 · 露露缇耶(传颂之物)"
+      },
+      "thumbnail_uri": "shipicon/lulutiye_2.png"
     }
   ],
   "name_i18n": {

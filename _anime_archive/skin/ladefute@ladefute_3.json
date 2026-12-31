@@ -5,8 +5,12 @@
   "id": "ladefute@ladefute_3",
   "links": [
     {
+      "id": "ladefute",
       "category": "ship",
-      "id": "ladefute"
+      "name_i18n": {
+        "zh-CN": "拉德福特"
+      },
+      "thumbnail_uri": "shipicon/ladefute.png"
     }
   ],
   "name_i18n": {

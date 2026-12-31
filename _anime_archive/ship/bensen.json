@@ -5,12 +5,20 @@
   "id": "bensen",
   "links": [
     {
+      "id": "bensen@bensen",
       "category": "skin",
-      "id": "bensen@bensen"
+      "name_i18n": {
+        "zh-CN": "本森 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bensen.png"
     },
     {
+      "id": "bensen@bensen_2",
       "category": "skin",
-      "id": "bensen@bensen_2"
+      "name_i18n": {
+        "zh-CN": "本森 · 万圣兔兔美少女！"
+      },
+      "thumbnail_uri": "shipicon/bensen_2.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "gecheng",
   "links": [
     {
+      "id": "gecheng@gecheng",
       "category": "skin",
-      "id": "gecheng@gecheng"
+      "name_i18n": {
+        "zh-CN": "葛城 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gecheng.png"
     },
     {
+      "id": "gecheng@gecheng_2",
       "category": "skin",
-      "id": "gecheng@gecheng_2"
+      "name_i18n": {
+        "zh-CN": "葛城 · 黎明辉祭"
+      },
+      "thumbnail_uri": "shipicon/gecheng_2.png"
     },
     {
+      "id": "gecheng@gecheng_3",
       "category": "skin",
-      "id": "gecheng@gecheng_3"
+      "name_i18n": {
+        "zh-CN": "葛城 · 浅水游闲"
+      },
+      "thumbnail_uri": "shipicon/gecheng_3.png"
     }
   ],
   "name_i18n": {

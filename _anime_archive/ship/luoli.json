@@ -5,8 +5,12 @@
   "id": "luoli",
   "links": [
     {
+      "id": "luoli@luoli",
       "category": "skin",
-      "id": "luoli@luoli"
+      "name_i18n": {
+        "zh-CN": "罗利 · 默认"
+      },
+      "thumbnail_uri": "shipicon/luoli.png"
     }
   ],
   "name_i18n": {

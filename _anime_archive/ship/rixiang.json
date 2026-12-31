@@ -5,12 +5,20 @@
   "id": "rixiang",
   "links": [
     {
+      "id": "rixiang@rixiang",
       "category": "skin",
-      "id": "rixiang@rixiang"
+      "name_i18n": {
+        "zh-CN": "日向 · 默认"
+      },
+      "thumbnail_uri": "shipicon/rixiang.png"
     },
     {
+      "id": "rixiang@rixiang_g",
       "category": "skin",
-      "id": "rixiang@rixiang_g"
+      "name_i18n": {
+        "zh-CN": "日向 · 日向.改"
+      },
+      "thumbnail_uri": "shipicon/rixiang_g.png"
     }
   ],
   "name_i18n": {

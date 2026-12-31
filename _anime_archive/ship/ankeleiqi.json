@@ -5,24 +5,44 @@
   "id": "ankeleiqi",
   "links": [
     {
+      "id": "ankeleiqi@ankeleiqi",
       "category": "skin",
-      "id": "ankeleiqi@ankeleiqi"
+      "name_i18n": {
+        "zh-CN": "安克雷奇 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ankeleiqi.png"
     },
     {
+      "id": "ankeleiqi@ankeleiqi_2",
       "category": "skin",
-      "id": "ankeleiqi@ankeleiqi_2"
+      "name_i18n": {
+        "zh-CN": "安克雷奇 · 海豚、海洋、游泳课"
+      },
+      "thumbnail_uri": "shipicon/ankeleiqi_2.png"
     },
     {
+      "id": "ankeleiqi@ankeleiqi_3",
       "category": "skin",
-      "id": "ankeleiqi@ankeleiqi_3"
+      "name_i18n": {
+        "zh-CN": "安克雷奇 · 舟畔共明月"
+      },
+      "thumbnail_uri": "shipicon/ankeleiqi_3.png"
     },
     {
+      "id": "ankeleiqi@ankeleiqi_4",
       "category": "skin",
-      "id": "ankeleiqi@ankeleiqi_4"
+      "name_i18n": {
+        "zh-CN": "安克雷奇 · 香甜牛奶味之夜"
+      },
+      "thumbnail_uri": "shipicon/ankeleiqi_4.png"
     },
     {
+      "id": "ankeleiqi@ankeleiqi_h",
       "category": "skin",
-      "id": "ankeleiqi@ankeleiqi_h"
+      "name_i18n": {
+        "zh-CN": "安克雷奇 · 落日与烟花的誓言"
+      },
+      "thumbnail_uri": "shipicon/ankeleiqi_h.png"
     }
   ],
   "name_i18n": {

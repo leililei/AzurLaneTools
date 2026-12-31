@@ -5,12 +5,20 @@
   "id": "nana_tolove",
   "links": [
     {
+      "id": "nana_tolove@nana_tolove",
       "category": "skin",
-      "id": "nana_tolove@nana_tolove"
+      "name_i18n": {
+        "zh-CN": "娜娜·阿丝达·戴比路克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/nana_tolove.png"
     },
     {
+      "id": "nana_tolove@nana_2_tolove",
       "category": "skin",
-      "id": "nana_tolove@nana_2_tolove"
+      "name_i18n": {
+        "zh-CN": "娜娜·阿丝达·戴比路克 · 游戏时刻"
+      },
+      "thumbnail_uri": "shipicon/nana_2_tolove.png"
     }
   ],
   "name_i18n": {

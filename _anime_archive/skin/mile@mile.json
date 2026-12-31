@@ -5,8 +5,12 @@
   "id": "mile@mile",
   "links": [
     {
+      "id": "mile",
       "category": "ship",
-      "id": "mile"
+      "name_i18n": {
+        "zh-CN": "米勒"
+      },
+      "thumbnail_uri": "shipicon/mile.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "xizhang@xizhang_g",
   "links": [
     {
+      "id": "xizhang",
       "category": "ship",
-      "id": "xizhang"
+      "name_i18n": {
+        "zh-CN": "夕张"
+      },
+      "thumbnail_uri": "shipicon/xizhang.png"
     }
   ],
   "name_i18n": {

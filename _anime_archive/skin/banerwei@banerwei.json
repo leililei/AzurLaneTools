@@ -5,8 +5,12 @@
   "id": "banerwei@banerwei",
   "links": [
     {
+      "id": "banerwei",
       "category": "ship",
-      "id": "banerwei"
+      "name_i18n": {
+        "zh-CN": "伴尔维"
+      },
+      "thumbnail_uri": "shipicon/banerwei.png"
     }
   ],
   "name_i18n": {

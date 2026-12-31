@@ -5,8 +5,12 @@
   "id": "xiefeierde_idol@xiefeierde_idol",
   "links": [
     {
+      "id": "xiefeierde_idol",
       "category": "ship",
-      "id": "xiefeierde_idol"
+      "name_i18n": {
+        "zh-CN": "谢菲尔德(μ兵装)"
+      },
+      "thumbnail_uri": "shipicon/xiefeierde_idol.png"
     }
   ],
   "name_i18n": {

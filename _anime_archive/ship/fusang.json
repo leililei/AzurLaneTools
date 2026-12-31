@@ -5,24 +5,44 @@
   "id": "fusang",
   "links": [
     {
+      "id": "fusang@fusang",
       "category": "skin",
-      "id": "fusang@fusang"
+      "name_i18n": {
+        "zh-CN": "扶桑 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fusang.png"
     },
     {
+      "id": "fusang@fusang_2",
       "category": "skin",
-      "id": "fusang@fusang_2"
+      "name_i18n": {
+        "zh-CN": "扶桑 · 春之祝"
+      },
+      "thumbnail_uri": "shipicon/fusang_2.png"
     },
     {
+      "id": "fusang@fusang_3",
       "category": "skin",
-      "id": "fusang@fusang_3"
+      "name_i18n": {
+        "zh-CN": "扶桑 · 家有贤妻？"
+      },
+      "thumbnail_uri": "shipicon/fusang_3.png"
     },
     {
+      "id": "fusang@fusang_h",
       "category": "skin",
-      "id": "fusang@fusang_g"
+      "name_i18n": {
+        "zh-CN": "扶桑 · 愿思君所思，想君所想"
+      },
+      "thumbnail_uri": "shipicon/fusang_h.png"
     },
     {
+      "id": "fusang@fusang_g",
       "category": "skin",
-      "id": "fusang@fusang_h"
+      "name_i18n": {
+        "zh-CN": "扶桑 · 扶桑.改"
+      },
+      "thumbnail_uri": "shipicon/fusang_g.png"
     }
   ],
   "name_i18n": {

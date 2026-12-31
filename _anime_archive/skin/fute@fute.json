@@ -5,8 +5,12 @@
   "id": "fute@fute",
   "links": [
     {
+      "id": "fute",
       "category": "ship",
-      "id": "fute"
+      "name_i18n": {
+        "zh-CN": "富特"
+      },
+      "thumbnail_uri": "shipicon/fute.png"
     }
   ],
   "name_i18n": {

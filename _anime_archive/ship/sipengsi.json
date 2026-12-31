@@ -5,8 +5,12 @@
   "id": "sipengsi",
   "links": [
     {
+      "id": "sipengsi@sipengsi",
       "category": "skin",
-      "id": "sipengsi@sipengsi"
+      "name_i18n": {
+        "zh-CN": "斯彭斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sipengsi.png"
     }
   ],
   "name_i18n": {

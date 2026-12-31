@@ -5,16 +5,28 @@
   "id": "yuhei",
   "links": [
     {
+      "id": "yuhei@yuhei",
       "category": "skin",
-      "id": "yuhei@yuhei"
+      "name_i18n": {
+        "zh-CN": "羽黑 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yuhei.png"
     },
     {
+      "id": "yuhei@yuhei_2",
       "category": "skin",
-      "id": "yuhei@yuhei_2"
+      "name_i18n": {
+        "zh-CN": "羽黑 · 因祸得福？"
+      },
+      "thumbnail_uri": "shipicon/yuhei_2.png"
     },
     {
+      "id": "yuhei@yuhei_3",
       "category": "skin",
-      "id": "yuhei@yuhei_3"
+      "name_i18n": {
+        "zh-CN": "羽黑 · 误入“笼”中"
+      },
+      "thumbnail_uri": "shipicon/yuhei_3.png"
     }
   ],
   "name_i18n": {

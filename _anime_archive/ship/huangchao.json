@@ -5,12 +5,20 @@
   "id": "huangchao",
   "links": [
     {
+      "id": "huangchao@huangchao",
       "category": "skin",
-      "id": "huangchao@huangchao"
+      "name_i18n": {
+        "zh-CN": "荒潮 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huangchao.png"
     },
     {
+      "id": "huangchao@huangchao_3",
       "category": "skin",
-      "id": "huangchao@huangchao_3"
+      "name_i18n": {
+        "zh-CN": "荒潮 · 映照花火"
+      },
+      "thumbnail_uri": "shipicon/huangchao_3.png"
     }
   ],
   "name_i18n": {

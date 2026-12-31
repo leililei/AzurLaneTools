@@ -5,20 +5,36 @@
   "id": "adaerbote",
   "links": [
     {
+      "id": "adaerbote@adaerbote",
       "category": "skin",
-      "id": "adaerbote@adaerbote"
+      "name_i18n": {
+        "zh-CN": "阿达尔伯特亲王 · 默认"
+      },
+      "thumbnail_uri": "shipicon/adaerbote.png"
     },
     {
+      "id": "adaerbote@adaerbote_2",
       "category": "skin",
-      "id": "adaerbote@adaerbote_2"
+      "name_i18n": {
+        "zh-CN": "阿达尔伯特亲王 · 闭店后的特别时光"
+      },
+      "thumbnail_uri": "shipicon/adaerbote_2.png"
     },
     {
+      "id": "adaerbote@adaerbote_3",
       "category": "skin",
-      "id": "adaerbote@adaerbote_3"
+      "name_i18n": {
+        "zh-CN": "阿达尔伯特亲王 · 浴室中的小小意外"
+      },
+      "thumbnail_uri": "shipicon/adaerbote_3.png"
     },
     {
+      "id": "adaerbote@adaerbote_4",
       "category": "skin",
-      "id": "adaerbote@adaerbote_4"
+      "name_i18n": {
+        "zh-CN": "阿达尔伯特亲王 · 黑与白的魔术师"
+      },
+      "thumbnail_uri": "shipicon/adaerbote_4.png"
     }
   ],
   "name_i18n": {

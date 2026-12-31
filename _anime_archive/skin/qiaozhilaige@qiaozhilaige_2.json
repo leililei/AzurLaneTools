@@ -5,8 +5,12 @@
   "id": "qiaozhilaige@qiaozhilaige_2",
   "links": [
     {
+      "id": "qiaozhilaige",
       "category": "ship",
-      "id": "qiaozhilaige"
+      "name_i18n": {
+        "zh-CN": "乔治·莱格"
+      },
+      "thumbnail_uri": "shipicon/qiaozhilaige.png"
     }
   ],
   "name_i18n": {

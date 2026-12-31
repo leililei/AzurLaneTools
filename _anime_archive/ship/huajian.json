@@ -5,12 +5,20 @@
   "id": "huajian",
   "links": [
     {
+      "id": "huajian@huajian",
       "category": "skin",
-      "id": "huajian@huajian"
+      "name_i18n": {
+        "zh-CN": "花剑 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huajian.png"
     },
     {
+      "id": "huajian@huajian_2",
       "category": "skin",
-      "id": "huajian@huajian_2"
+      "name_i18n": {
+        "zh-CN": "花剑 · 幸运之夜"
+      },
+      "thumbnail_uri": "shipicon/huajian_2.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "hdn101@hdn101",
   "links": [
     {
+      "id": "hdn101",
       "category": "ship",
-      "id": "hdn101"
+      "name_i18n": {
+        "zh-CN": "涅普顿"
+      },
+      "thumbnail_uri": "shipicon/hdn101.png"
     }
   ],
   "name_i18n": {

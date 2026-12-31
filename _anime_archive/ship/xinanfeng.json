@@ -5,12 +5,20 @@
   "id": "xinanfeng",
   "links": [
     {
+      "id": "xinanfeng@xinanfeng",
       "category": "skin",
-      "id": "xinanfeng@xinanfeng"
+      "name_i18n": {
+        "zh-CN": "西南风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xinanfeng.png"
     },
     {
+      "id": "xinanfeng@xinanfeng_2",
       "category": "skin",
-      "id": "xinanfeng@xinanfeng_2"
+      "name_i18n": {
+        "zh-CN": "西南风 · 水手向西南进发！"
+      },
+      "thumbnail_uri": "shipicon/xinanfeng_2.png"
     }
   ],
   "name_i18n": {

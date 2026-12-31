@@ -5,8 +5,12 @@
   "id": "maliyahuanghou@maliyahuanghou",
   "links": [
     {
+      "id": "maliyahuanghou",
       "category": "ship",
-      "id": "maliyahuanghou"
+      "name_i18n": {
+        "zh-CN": "玛丽亚皇后"
+      },
+      "thumbnail_uri": "shipicon/maliyahuanghou.png"
     }
   ],
   "name_i18n": {

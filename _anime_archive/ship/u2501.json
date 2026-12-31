@@ -5,12 +5,20 @@
   "id": "u2501",
   "links": [
     {
+      "id": "u2501@u2501",
       "category": "skin",
-      "id": "u2501@u2501"
+      "name_i18n": {
+        "zh-CN": "U-2501 · 默认"
+      },
+      "thumbnail_uri": "shipicon/u2501.png"
     },
     {
+      "id": "u2501@u2501_2",
       "category": "skin",
-      "id": "u2501@u2501_2"
+      "name_i18n": {
+        "zh-CN": "U-2501 · 水幕后的珍宝"
+      },
+      "thumbnail_uri": "shipicon/u2501_2.png"
     }
   ],
   "name_i18n": {

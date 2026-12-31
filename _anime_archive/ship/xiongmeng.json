@@ -5,12 +5,20 @@
   "id": "xiongmeng",
   "links": [
     {
+      "id": "xiongmeng@xiongmeng",
       "category": "skin",
-      "id": "xiongmeng@xiongmeng"
+      "name_i18n": {
+        "zh-CN": "凶猛 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiongmeng.png"
     },
     {
+      "id": "xiongmeng@xiongmeng_2",
       "category": "skin",
-      "id": "xiongmeng@xiongmeng_2"
+      "name_i18n": {
+        "zh-CN": "凶猛 · 艺术反叛"
+      },
+      "thumbnail_uri": "shipicon/xiongmeng_2.png"
     }
   ],
   "name_i18n": {

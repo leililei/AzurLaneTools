@@ -5,68 +5,132 @@
   "id": "lingbo",
   "links": [
     {
+      "id": "lingbo@lingbo",
       "category": "skin",
-      "id": "lingbo@lingbo"
+      "name_i18n": {
+        "zh-CN": "绫波 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lingbo.png"
     },
     {
+      "id": "lingbo@lingbo_2",
       "category": "skin",
-      "id": "lingbo@lingbo_10"
+      "name_i18n": {
+        "zh-CN": "绫波 · 待宵的魔女"
+      },
+      "thumbnail_uri": "shipicon/lingbo_2.png"
     },
     {
+      "id": "lingbo@lingbo_4",
       "category": "skin",
-      "id": "lingbo@lingbo_11"
+      "name_i18n": {
+        "zh-CN": "绫波 · 乐队型鬼神"
+      },
+      "thumbnail_uri": "shipicon/lingbo_4.png"
     },
     {
+      "id": "lingbo@lingbo_5",
       "category": "skin",
-      "id": "lingbo@lingbo_13"
+      "name_i18n": {
+        "zh-CN": "绫波 · 新岁之鬼神"
+      },
+      "thumbnail_uri": "shipicon/lingbo_5.png"
     },
     {
+      "id": "lingbo@lingbo_6",
       "category": "skin",
-      "id": "lingbo@lingbo_14"
+      "name_i18n": {
+        "zh-CN": "绫波 · 一式水手风制服"
+      },
+      "thumbnail_uri": "shipicon/lingbo_6.png"
     },
     {
+      "id": "lingbo@lingbo_9",
       "category": "skin",
-      "id": "lingbo@lingbo_15"
+      "name_i18n": {
+        "zh-CN": "绫波 · 特殊潜入作战披风"
+      },
+      "thumbnail_uri": "shipicon/lingbo_9.png"
     },
     {
+      "id": "lingbo@lingbo_7",
       "category": "skin",
-      "id": "lingbo@lingbo_16"
+      "name_i18n": {
+        "zh-CN": "绫波 · 冷静偶像·迷惑中"
+      },
+      "thumbnail_uri": "shipicon/lingbo_7.png"
     },
     {
+      "id": "lingbo@lingbo_h",
       "category": "skin",
-      "id": "lingbo@lingbo_2"
+      "name_i18n": {
+        "zh-CN": "绫波 · 鬼神之华裳"
+      },
+      "thumbnail_uri": "shipicon/lingbo_h.png"
     },
     {
+      "id": "lingbo@lingbo_g",
       "category": "skin",
-      "id": "lingbo@lingbo_4"
+      "name_i18n": {
+        "zh-CN": "绫波 · 绫波.改"
+      },
+      "thumbnail_uri": "shipicon/lingbo_g.png"
     },
     {
+      "id": "lingbo@lingbo_8",
       "category": "skin",
-      "id": "lingbo@lingbo_5"
+      "name_i18n": {
+        "zh-CN": "绫波 · 新年的愿望"
+      },
+      "thumbnail_uri": "shipicon/lingbo_8.png"
     },
     {
+      "id": "lingbo@lingbo_10",
       "category": "skin",
-      "id": "lingbo@lingbo_6"
+      "name_i18n": {
+        "zh-CN": "绫波 · 黯然礼装"
+      },
+      "thumbnail_uri": "shipicon/lingbo_10.png"
     },
     {
+      "id": "lingbo@lingbo_11",
       "category": "skin",
-      "id": "lingbo@lingbo_7"
+      "name_i18n": {
+        "zh-CN": "绫波 · 微速战斗姿势"
+      },
+      "thumbnail_uri": "shipicon/lingbo_11.png"
     },
     {
+      "id": "lingbo@lingbo_13",
       "category": "skin",
-      "id": "lingbo@lingbo_8"
+      "name_i18n": {
+        "zh-CN": "绫波 · 苍墨武鉴"
+      },
+      "thumbnail_uri": "shipicon/lingbo_13.png"
     },
     {
+      "id": "lingbo@lingbo_14",
       "category": "skin",
-      "id": "lingbo@lingbo_9"
+      "name_i18n": {
+        "zh-CN": "绫波 · 可乐，加上努力？"
+      },
+      "thumbnail_uri": "shipicon/lingbo_14.png"
     },
     {
+      "id": "lingbo@lingbo_15",
       "category": "skin",
-      "id": "lingbo@lingbo_g"
+      "name_i18n": {
+        "zh-CN": "绫波 · 跃动飞踢！"
+      },
+      "thumbnail_uri": "shipicon/lingbo_15.png"
     },
     {
+      "id": "lingbo@lingbo_16",
       "category": "skin",
-      "id": "lingbo@lingbo_h"
+      "name_i18n": {
+        "zh-CN": "绫波 · 深蓝邀约"
+      },
+      "thumbnail_uri": "shipicon/lingbo_16.png"
     }
   ],
   "name_i18n": {

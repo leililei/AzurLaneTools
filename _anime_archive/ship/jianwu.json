@@ -5,20 +5,36 @@
   "id": "jianwu",
   "links": [
     {
+      "id": "jianwu@jianwu",
       "category": "skin",
-      "id": "jianwu@jianwu"
+      "name_i18n": {
+        "zh-CN": "建武 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jianwu.png"
     },
     {
+      "id": "jianwu@jianwu_2",
       "category": "skin",
-      "id": "jianwu@jianwu_2"
+      "name_i18n": {
+        "zh-CN": "建武 · 妆点，只为今夜"
+      },
+      "thumbnail_uri": "shipicon/jianwu_2.png"
     },
     {
+      "id": "jianwu@jianwu_3",
       "category": "skin",
-      "id": "jianwu@jianwu_3"
+      "name_i18n": {
+        "zh-CN": "建武 · 妆点，只为今夜"
+      },
+      "thumbnail_uri": "shipicon/jianwu_3.png"
     },
     {
+      "id": "jianwu@jianwu_4",
       "category": "skin",
-      "id": "jianwu@jianwu_4"
+      "name_i18n": {
+        "zh-CN": "建武 · 彻夜的杰作"
+      },
+      "thumbnail_uri": "shipicon/jianwu_4.png"
     }
   ],
   "name_i18n": {

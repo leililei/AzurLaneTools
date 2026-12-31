@@ -5,16 +5,28 @@
   "id": "lafeier",
   "links": [
     {
+      "id": "lafeier@lafeier",
       "category": "skin",
-      "id": "lafeier@lafeier"
+      "name_i18n": {
+        "zh-CN": "拉斐尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lafeier.png"
     },
     {
+      "id": "lafeier@lafeier_2",
       "category": "skin",
-      "id": "lafeier@lafeier_2"
+      "name_i18n": {
+        "zh-CN": "拉斐尔 · 爱与美的秘密珍藏"
+      },
+      "thumbnail_uri": "shipicon/lafeier_2.png"
     },
     {
+      "id": "lafeier@lafeier_3",
       "category": "skin",
-      "id": "lafeier@lafeier_3"
+      "name_i18n": {
+        "zh-CN": "拉斐尔 · 共绘的魔术杰作"
+      },
+      "thumbnail_uri": "shipicon/lafeier_3.png"
     }
   ],
   "name_i18n": {

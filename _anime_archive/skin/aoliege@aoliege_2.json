@@ -5,8 +5,12 @@
   "id": "aoliege@aoliege_2",
   "links": [
     {
+      "id": "aoliege",
       "category": "ship",
-      "id": "aoliege"
+      "name_i18n": {
+        "zh-CN": "奥列格"
+      },
+      "thumbnail_uri": "shipicon/aoliege.png"
     }
   ],
   "name_i18n": {

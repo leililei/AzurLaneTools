@@ -5,8 +5,12 @@
   "id": "yamei@yamei_2",
   "links": [
     {
+      "id": "yamei",
       "category": "ship",
-      "id": "yamei"
+      "name_i18n": {
+        "zh-CN": "双海亚美"
+      },
+      "thumbnail_uri": "shipicon/yamei.png"
     }
   ],
   "name_i18n": {

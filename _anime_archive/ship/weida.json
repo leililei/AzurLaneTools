@@ -5,12 +5,20 @@
   "id": "weida",
   "links": [
     {
+      "id": "weida@weida",
       "category": "skin",
-      "id": "weida@weida"
+      "name_i18n": {
+        "zh-CN": "维达号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/weida.png"
     },
     {
+      "id": "weida@weida_2",
       "category": "skin",
-      "id": "weida@weida_2"
+      "name_i18n": {
+        "zh-CN": "维达号 · 慵懒的黑天使"
+      },
+      "thumbnail_uri": "shipicon/weida_2.png"
     }
   ],
   "name_i18n": {

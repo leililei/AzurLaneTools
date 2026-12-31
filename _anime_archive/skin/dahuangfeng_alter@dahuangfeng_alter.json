@@ -5,8 +5,12 @@
   "id": "dahuangfeng_alter@dahuangfeng_alter",
   "links": [
     {
+      "id": "dahuangfeng_alter",
       "category": "ship",
-      "id": "dahuangfeng_alter"
+      "name_i18n": {
+        "zh-CN": "大黄蜂·META"
+      },
+      "thumbnail_uri": "shipicon/dahuangfeng_alter.png"
     }
   ],
   "name_i18n": {

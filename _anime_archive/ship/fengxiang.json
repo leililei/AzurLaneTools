@@ -5,12 +5,20 @@
   "id": "fengxiang",
   "links": [
     {
+      "id": "fengxiang@fengxiang",
       "category": "skin",
-      "id": "fengxiang@fengxiang"
+      "name_i18n": {
+        "zh-CN": "凤翔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fengxiang.png"
     },
     {
+      "id": "fengxiang@fengxiang_2",
       "category": "skin",
-      "id": "fengxiang@fengxiang_2"
+      "name_i18n": {
+        "zh-CN": "凤翔 · 秋枕梦"
+      },
+      "thumbnail_uri": "shipicon/fengxiang_2.png"
     }
   ],
   "name_i18n": {

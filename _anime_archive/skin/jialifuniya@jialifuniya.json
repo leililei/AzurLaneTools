@@ -5,8 +5,12 @@
   "id": "jialifuniya@jialifuniya",
   "links": [
     {
+      "id": "jialifuniya",
       "category": "ship",
-      "id": "jialifuniya"
+      "name_i18n": {
+        "zh-CN": "加利福尼亚"
+      },
+      "thumbnail_uri": "shipicon/jialifuniya.png"
     }
   ],
   "name_i18n": {

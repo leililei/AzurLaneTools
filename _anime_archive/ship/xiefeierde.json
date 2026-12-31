@@ -5,28 +5,52 @@
   "id": "xiefeierde",
   "links": [
     {
+      "id": "xiefeierde@xiefeierde",
       "category": "skin",
-      "id": "xiefeierde@xiefeierde"
+      "name_i18n": {
+        "zh-CN": "谢菲尔德 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiefeierde.png"
     },
     {
+      "id": "xiefeierde@xiefeierde_2",
       "category": "skin",
-      "id": "xiefeierde@xiefeierde_2"
+      "name_i18n": {
+        "zh-CN": "谢菲尔德 · 二重生活？"
+      },
+      "thumbnail_uri": "shipicon/xiefeierde_2.png"
     },
     {
+      "id": "xiefeierde@xiefeierde_3",
       "category": "skin",
-      "id": "xiefeierde@xiefeierde_3"
+      "name_i18n": {
+        "zh-CN": "谢菲尔德 · 小憩一刻"
+      },
+      "thumbnail_uri": "shipicon/xiefeierde_3.png"
     },
     {
+      "id": "xiefeierde@xiefeierde_4",
       "category": "skin",
-      "id": "xiefeierde@xiefeierde_4"
+      "name_i18n": {
+        "zh-CN": "谢菲尔德 · 黑鸦的晚宴"
+      },
+      "thumbnail_uri": "shipicon/xiefeierde_4.png"
     },
     {
+      "id": "xiefeierde@xiefeierde_5",
       "category": "skin",
-      "id": "xiefeierde@xiefeierde_5"
+      "name_i18n": {
+        "zh-CN": "谢菲尔德 · BulletBorne"
+      },
+      "thumbnail_uri": "shipicon/xiefeierde_5.png"
     },
     {
+      "id": "xiefeierde@xiefeierde_6",
       "category": "skin",
-      "id": "xiefeierde@xiefeierde_6"
+      "name_i18n": {
+        "zh-CN": "谢菲尔德 · 神秘决战"
+      },
+      "thumbnail_uri": "shipicon/xiefeierde_6.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "i56",
   "links": [
     {
+      "id": "i56@i56",
       "category": "skin",
-      "id": "i56@i56"
+      "name_i18n": {
+        "zh-CN": "伊56 · 默认"
+      },
+      "thumbnail_uri": "shipicon/i56.png"
     },
     {
+      "id": "i56@i56_2",
       "category": "skin",
-      "id": "i56@i56_2"
+      "name_i18n": {
+        "zh-CN": "伊56 · 角落的向日葵"
+      },
+      "thumbnail_uri": "shipicon/i56_2.png"
     }
   ],
   "name_i18n": {

@@ -5,24 +5,44 @@
   "id": "weiershiqinwang",
   "links": [
     {
+      "id": "weiershiqinwang@weiershiqinwang",
       "category": "skin",
-      "id": "weiershiqinwang@weiershiqinwang"
+      "name_i18n": {
+        "zh-CN": "威尔士亲王 · 默认"
+      },
+      "thumbnail_uri": "shipicon/weiershiqinwang.png"
     },
     {
+      "id": "weiershiqinwang@weiershiqinwang_2",
       "category": "skin",
-      "id": "weiershiqinwang@weiershiqinwang_2"
+      "name_i18n": {
+        "zh-CN": "威尔士亲王 · 阳光照耀着温莎"
+      },
+      "thumbnail_uri": "shipicon/weiershiqinwang_2.png"
     },
     {
+      "id": "weiershiqinwang@weiershiqinwang_4",
       "category": "skin",
-      "id": "weiershiqinwang@weiershiqinwang_3"
+      "name_i18n": {
+        "zh-CN": "威尔士亲王 · 皇家式风流"
+      },
+      "thumbnail_uri": "shipicon/weiershiqinwang_4.png"
     },
     {
+      "id": "weiershiqinwang@weiershiqinwang_3",
       "category": "skin",
-      "id": "weiershiqinwang@weiershiqinwang_4"
+      "name_i18n": {
+        "zh-CN": "威尔士亲王 · 桂冠的胜利竞速"
+      },
+      "thumbnail_uri": "shipicon/weiershiqinwang_3.png"
     },
     {
+      "id": "weiershiqinwang@weiershiqinwang_5",
       "category": "skin",
-      "id": "weiershiqinwang@weiershiqinwang_5"
+      "name_i18n": {
+        "zh-CN": "威尔士亲王 · 骑士旋律，少女星空"
+      },
+      "thumbnail_uri": "shipicon/weiershiqinwang_5.png"
     }
   ],
   "name_i18n": {

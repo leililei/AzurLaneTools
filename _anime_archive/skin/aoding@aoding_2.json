@@ -5,8 +5,12 @@
   "id": "aoding@aoding_2",
   "links": [
     {
+      "id": "aoding",
       "category": "ship",
-      "id": "aoding"
+      "name_i18n": {
+        "zh-CN": "奥丁"
+      },
+      "thumbnail_uri": "shipicon/aoding.png"
     }
   ],
   "name_i18n": {

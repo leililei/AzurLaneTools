@@ -5,8 +5,12 @@
   "id": "guying@guying_g",
   "links": [
     {
+      "id": "guying",
       "category": "ship",
-      "id": "guying"
+      "name_i18n": {
+        "zh-CN": "古鹰"
+      },
+      "thumbnail_uri": "shipicon/guying.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "kashan@kashan_2",
   "links": [
     {
+      "id": "kashan",
       "category": "ship",
-      "id": "kashan"
+      "name_i18n": {
+        "zh-CN": "喀山"
+      },
+      "thumbnail_uri": "shipicon/kashan.png"
     }
   ],
   "name_i18n": {

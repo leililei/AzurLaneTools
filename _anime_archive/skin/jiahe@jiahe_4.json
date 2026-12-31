@@ -5,8 +5,12 @@
   "id": "jiahe@jiahe_4",
   "links": [
     {
+      "id": "jiahe",
       "category": "ship",
-      "id": "jiahe"
+      "name_i18n": {
+        "zh-CN": "加贺"
+      },
+      "thumbnail_uri": "shipicon/jiahe.png"
     }
   ],
   "name_i18n": {

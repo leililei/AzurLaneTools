@@ -5,16 +5,28 @@
   "id": "moermansike",
   "links": [
     {
+      "id": "moermansike@moermansike",
       "category": "skin",
-      "id": "moermansike@moermansike"
+      "name_i18n": {
+        "zh-CN": "摩尔曼斯克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/moermansike.png"
     },
     {
+      "id": "moermansike@moermansike_2",
       "category": "skin",
-      "id": "moermansike@moermansike_2"
+      "name_i18n": {
+        "zh-CN": "摩尔曼斯克 · 纯白雪景"
+      },
+      "thumbnail_uri": "shipicon/moermansike_2.png"
     },
     {
+      "id": "moermansike@moermansike_3",
       "category": "skin",
-      "id": "moermansike@moermansike_3"
+      "name_i18n": {
+        "zh-CN": "摩尔曼斯克 · 一室幽香"
+      },
+      "thumbnail_uri": "shipicon/moermansike_3.png"
     }
   ],
   "name_i18n": {

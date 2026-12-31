@@ -5,8 +5,12 @@
   "id": "beianpudun@beianpudun",
   "links": [
     {
+      "id": "beianpudun",
       "category": "ship",
-      "id": "beianpudun"
+      "name_i18n": {
+        "zh-CN": "北安普敦"
+      },
+      "thumbnail_uri": "shipicon/beianpudun.png"
     }
   ],
   "name_i18n": {

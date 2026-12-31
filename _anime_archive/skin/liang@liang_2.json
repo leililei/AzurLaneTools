@@ -5,8 +5,12 @@
   "id": "liang@liang_2",
   "links": [
     {
+      "id": "liang",
       "category": "ship",
-      "id": "liang"
+      "name_i18n": {
+        "zh-CN": "里昂"
+      },
+      "thumbnail_uri": "shipicon/liang.png"
     }
   ],
   "name_i18n": {

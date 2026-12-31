@@ -5,8 +5,12 @@
   "id": "shaenhuosite@shaenhuosite",
   "links": [
     {
+      "id": "shaenhuosite",
       "category": "ship",
-      "id": "shaenhuosite"
+      "name_i18n": {
+        "zh-CN": "沙恩霍斯特"
+      },
+      "thumbnail_uri": "shipicon/shaenhuosite.png"
     }
   ],
   "name_i18n": {

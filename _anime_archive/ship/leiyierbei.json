@@ -5,12 +5,20 @@
   "id": "leiyierbei",
   "links": [
     {
+      "id": "leiyierbei@leiyierbei",
       "category": "skin",
-      "id": "leiyierbei@leiyierbei"
+      "name_i18n": {
+        "zh-CN": "雷伊尔·贝号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/leiyierbei.png"
     },
     {
+      "id": "leiyierbei@leiyierbei_2",
       "category": "skin",
-      "id": "leiyierbei@leiyierbei_2"
+      "name_i18n": {
+        "zh-CN": "雷伊尔·贝号 · 偶像天使☆闪耀练习中！"
+      },
+      "thumbnail_uri": "shipicon/leiyierbei_2.png"
     }
   ],
   "name_i18n": {

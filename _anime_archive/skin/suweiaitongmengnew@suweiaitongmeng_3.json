@@ -5,8 +5,12 @@
   "id": "suweiaitongmengnew@suweiaitongmeng_3",
   "links": [
     {
+      "id": "suweiaitongmengnew",
       "category": "ship",
-      "id": "suweiaitongmengnew"
+      "name_i18n": {
+        "zh-CN": "苏维埃同盟"
+      },
+      "thumbnail_uri": "shipicon/suweiaitongmengnew.png"
     }
   ],
   "name_i18n": {

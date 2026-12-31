@@ -5,8 +5,12 @@
   "id": "aisijimo@aisijimo",
   "links": [
     {
+      "id": "aisijimo",
       "category": "ship",
-      "id": "aisijimo"
+      "name_i18n": {
+        "zh-CN": "爱斯基摩人"
+      },
+      "thumbnail_uri": "shipicon/aisijimo.png"
     }
   ],
   "name_i18n": {

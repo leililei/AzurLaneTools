@@ -5,8 +5,12 @@
   "id": "lian@lian",
   "links": [
     {
+      "id": "lian",
       "category": "ship",
-      "id": "lian"
+      "name_i18n": {
+        "zh-CN": "莲"
+      },
+      "thumbnail_uri": "shipicon/lian.png"
     }
   ],
   "name_i18n": {

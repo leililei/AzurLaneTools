@@ -5,8 +5,12 @@
   "id": "zhenming@zhenming_3",
   "links": [
     {
+      "id": "zhenming",
       "category": "ship",
-      "id": "zhenming"
+      "name_i18n": {
+        "zh-CN": "榛名"
+      },
+      "thumbnail_uri": "shipicon/zhenming.png"
     }
   ],
   "name_i18n": {

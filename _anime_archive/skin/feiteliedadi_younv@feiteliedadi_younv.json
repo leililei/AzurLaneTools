@@ -5,8 +5,12 @@
   "id": "feiteliedadi_younv@feiteliedadi_younv",
   "links": [
     {
+      "id": "feiteliedadi_younv",
       "category": "ship",
-      "id": "feiteliedadi_younv"
+      "name_i18n": {
+        "zh-CN": "小腓特烈"
+      },
+      "thumbnail_uri": "shipicon/feiteliedadi_younv.png"
     }
   ],
   "name_i18n": {

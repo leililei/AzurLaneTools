@@ -5,12 +5,20 @@
   "id": "huixing",
   "links": [
     {
+      "id": "huixing@huixing",
       "category": "skin",
-      "id": "huixing@huixing"
+      "name_i18n": {
+        "zh-CN": "彗星 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huixing.png"
     },
     {
+      "id": "huixing@huixing_g",
       "category": "skin",
-      "id": "huixing@huixing_g"
+      "name_i18n": {
+        "zh-CN": "彗星 · 彗星.改"
+      },
+      "thumbnail_uri": "shipicon/huixing_g.png"
     }
   ],
   "name_i18n": {

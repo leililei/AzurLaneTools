@@ -5,20 +5,36 @@
   "id": "tashigan",
   "links": [
     {
+      "id": "tashigan@tashigan",
       "category": "skin",
-      "id": "tashigan@tashigan"
+      "name_i18n": {
+        "zh-CN": "塔什干 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tashigan.png"
     },
     {
+      "id": "tashigan@tashigan_2",
       "category": "skin",
-      "id": "tashigan@tashigan_2"
+      "name_i18n": {
+        "zh-CN": "塔什干 · 受缚的巡洋舰"
+      },
+      "thumbnail_uri": "shipicon/tashigan_2.png"
     },
     {
+      "id": "tashigan@tashigan_3",
       "category": "skin",
-      "id": "tashigan@tashigan_3"
+      "name_i18n": {
+        "zh-CN": "塔什干 · 天蓝色的休息日"
+      },
+      "thumbnail_uri": "shipicon/tashigan_3.png"
     },
     {
+      "id": "tashigan@tashigan_4",
       "category": "skin",
-      "id": "tashigan@tashigan_4"
+      "name_i18n": {
+        "zh-CN": "塔什干 · 独属于你的邀约"
+      },
+      "thumbnail_uri": "shipicon/tashigan_4.png"
     }
   ],
   "name_i18n": {

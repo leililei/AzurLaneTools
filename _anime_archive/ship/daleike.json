@@ -5,12 +5,20 @@
   "id": "daleike",
   "links": [
     {
+      "id": "daleike@daleike",
       "category": "skin",
-      "id": "daleike@daleike"
+      "name_i18n": {
+        "zh-CN": "尼科洛索·达雷科 · 默认"
+      },
+      "thumbnail_uri": "shipicon/daleike.png"
     },
     {
+      "id": "daleike@daleike_2",
       "category": "skin",
-      "id": "daleike@daleike_2"
+      "name_i18n": {
+        "zh-CN": "尼科洛索·达雷科 · 出航前的余兴"
+      },
+      "thumbnail_uri": "shipicon/daleike_2.png"
     }
   ],
   "name_i18n": {

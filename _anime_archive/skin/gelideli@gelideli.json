@@ -5,8 +5,12 @@
   "id": "gelideli@gelideli",
   "links": [
     {
+      "id": "gelideli",
       "category": "ship",
-      "id": "gelideli"
+      "name_i18n": {
+        "zh-CN": "格里德利"
+      },
+      "thumbnail_uri": "shipicon/gelideli.png"
     }
   ],
   "name_i18n": {

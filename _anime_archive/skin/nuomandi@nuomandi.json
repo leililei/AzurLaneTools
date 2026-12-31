@@ -5,8 +5,12 @@
   "id": "nuomandi@nuomandi",
   "links": [
     {
+      "id": "nuomandi",
       "category": "ship",
-      "id": "nuomandi"
+      "name_i18n": {
+        "zh-CN": "诺曼底"
+      },
+      "thumbnail_uri": "shipicon/nuomandi.png"
     }
   ],
   "name_i18n": {

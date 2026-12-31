@@ -5,8 +5,12 @@
   "id": "guanghui_idol@guanghui_idol",
   "links": [
     {
+      "id": "guanghui_idol",
       "category": "ship",
-      "id": "guanghui_idol"
+      "name_i18n": {
+        "zh-CN": "光辉(μ兵装)"
+      },
+      "thumbnail_uri": "shipicon/guanghui_idol.png"
     }
   ],
   "name_i18n": {

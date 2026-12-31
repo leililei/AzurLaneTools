@@ -5,12 +5,20 @@
   "id": "congmang",
   "links": [
     {
+      "id": "congmang@congmang",
       "category": "skin",
-      "id": "congmang@congmang"
+      "name_i18n": {
+        "zh-CN": "匆忙 · 默认"
+      },
+      "thumbnail_uri": "shipicon/congmang.png"
     },
     {
+      "id": "congmang@congmang_2",
       "category": "skin",
-      "id": "congmang@congmang_2"
+      "name_i18n": {
+        "zh-CN": "匆忙 · 人偶藏馆"
+      },
+      "thumbnail_uri": "shipicon/congmang_2.png"
     }
   ],
   "name_i18n": {

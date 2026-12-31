@@ -5,8 +5,12 @@
   "id": "beiyade@beiyade_2",
   "links": [
     {
+      "id": "beiyade",
       "category": "ship",
-      "id": "beiyade"
+      "name_i18n": {
+        "zh-CN": "贝亚德"
+      },
+      "thumbnail_uri": "shipicon/beiyade.png"
     }
   ],
   "name_i18n": {

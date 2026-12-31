@@ -5,8 +5,12 @@
   "id": "chicheng_idol",
   "links": [
     {
+      "id": "chicheng_idol@chicheng_idol",
       "category": "skin",
-      "id": "chicheng_idol@chicheng_idol"
+      "name_i18n": {
+        "zh-CN": "赤城(μ兵装) · 默认"
+      },
+      "thumbnail_uri": "shipicon/chicheng_idol.png"
     }
   ],
   "name_i18n": {

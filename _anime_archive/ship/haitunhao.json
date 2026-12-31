@@ -5,12 +5,20 @@
   "id": "haitunhao",
   "links": [
     {
+      "id": "haitunhao@haitunhao",
       "category": "skin",
-      "id": "haitunhao@haitunhao"
+      "name_i18n": {
+        "zh-CN": "海豚号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/haitunhao.png"
     },
     {
+      "id": "haitunhao@haitunhao_2",
       "category": "skin",
-      "id": "haitunhao@haitunhao_2"
+      "name_i18n": {
+        "zh-CN": "海豚号 · 复苏的魔咒"
+      },
+      "thumbnail_uri": "shipicon/haitunhao_2.png"
     }
   ],
   "name_i18n": {

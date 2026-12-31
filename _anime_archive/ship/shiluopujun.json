@@ -5,12 +5,20 @@
   "id": "shiluopujun",
   "links": [
     {
+      "id": "shiluopujun@shiluopujun",
       "category": "skin",
-      "id": "shiluopujun@shiluopujun"
+      "name_i18n": {
+        "zh-CN": "什罗普郡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shiluopujun.png"
     },
     {
+      "id": "shiluopujun@shiluopujun_g",
       "category": "skin",
-      "id": "shiluopujun@shiluopujun_g"
+      "name_i18n": {
+        "zh-CN": "什罗普郡 · 什罗普郡.改"
+      },
+      "thumbnail_uri": "shipicon/shiluopujun_g.png"
     }
   ],
   "name_i18n": {

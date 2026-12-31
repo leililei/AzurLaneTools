@@ -5,44 +5,84 @@
   "id": "beierfasite",
   "links": [
     {
+      "id": "beierfasite@beierfasite",
       "category": "skin",
-      "id": "beierfasite@beierfasite"
+      "name_i18n": {
+        "zh-CN": "贝尔法斯特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/beierfasite.png"
     },
     {
+      "id": "beierfasite@beierfasite_2",
       "category": "skin",
-      "id": "beierfasite@beierfasite_2"
+      "name_i18n": {
+        "zh-CN": "贝尔法斯特 · 彩云之玫瑰"
+      },
+      "thumbnail_uri": "shipicon/beierfasite_2.png"
     },
     {
+      "id": "beierfasite@beierfasite_5",
       "category": "skin",
-      "id": "beierfasite@beierfasite_3"
+      "name_i18n": {
+        "zh-CN": "贝尔法斯特 · 凛冽的钢之从者"
+      },
+      "thumbnail_uri": "shipicon/beierfasite_5.png"
     },
     {
+      "id": "beierfasite@beierfasite_3",
       "category": "skin",
-      "id": "beierfasite@beierfasite_4"
+      "name_i18n": {
+        "zh-CN": "贝尔法斯特 · 优雅而高贵的从者"
+      },
+      "thumbnail_uri": "shipicon/beierfasite_3.png"
     },
     {
+      "id": "beierfasite@beierfasite_4",
       "category": "skin",
-      "id": "beierfasite@beierfasite_5"
+      "name_i18n": {
+        "zh-CN": "贝尔法斯特 · 女仆长的购物日"
+      },
+      "thumbnail_uri": "shipicon/beierfasite_4.png"
     },
     {
+      "id": "beierfasite@beierfasite_7",
       "category": "skin",
-      "id": "beierfasite@beierfasite_7"
+      "name_i18n": {
+        "zh-CN": "贝尔法斯特 · 完美的代理店长"
+      },
+      "thumbnail_uri": "shipicon/beierfasite_7.png"
     },
     {
+      "id": "beierfasite@beierfasite_8",
       "category": "skin",
-      "id": "beierfasite@beierfasite_8"
+      "name_i18n": {
+        "zh-CN": "贝尔法斯特 · 倾城之华扇"
+      },
+      "thumbnail_uri": "shipicon/beierfasite_8.png"
     },
     {
+      "id": "beierfasite@beierfasite_9",
       "category": "skin",
-      "id": "beierfasite@beierfasite_9"
+      "name_i18n": {
+        "zh-CN": "贝尔法斯特 · 至福的侍奉"
+      },
+      "thumbnail_uri": "shipicon/beierfasite_9.png"
     },
     {
+      "id": "beierfasite@beierfasite_h",
       "category": "skin",
-      "id": "beierfasite@beierfasite_g"
+      "name_i18n": {
+        "zh-CN": "贝尔法斯特 · 克拉达的誓约"
+      },
+      "thumbnail_uri": "shipicon/beierfasite_h.png"
     },
     {
+      "id": "beierfasite@beierfasite_g",
       "category": "skin",
-      "id": "beierfasite@beierfasite_h"
+      "name_i18n": {
+        "zh-CN": "贝尔法斯特 · 贝尔法斯特·改"
+      },
+      "thumbnail_uri": "shipicon/beierfasite_g.png"
     }
   ],
   "name_i18n": {

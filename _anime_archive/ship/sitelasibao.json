@@ -5,12 +5,20 @@
   "id": "sitelasibao",
   "links": [
     {
+      "id": "sitelasibao@sitelasibao",
       "category": "skin",
-      "id": "sitelasibao@sitelasibao"
+      "name_i18n": {
+        "zh-CN": "斯特拉斯堡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sitelasibao.png"
     },
     {
+      "id": "sitelasibao@sitelasibao_2",
       "category": "skin",
-      "id": "sitelasibao@sitelasibao_2"
+      "name_i18n": {
+        "zh-CN": "斯特拉斯堡 · 赛场上的电子妖精"
+      },
+      "thumbnail_uri": "shipicon/sitelasibao_2.png"
     }
   ],
   "name_i18n": {

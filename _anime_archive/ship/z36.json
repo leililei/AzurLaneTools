@@ -5,8 +5,12 @@
   "id": "z36",
   "links": [
     {
+      "id": "z36@z36",
       "category": "skin",
-      "id": "z36@z36"
+      "name_i18n": {
+        "zh-CN": "Z36 · 默认"
+      },
+      "thumbnail_uri": "shipicon/z36.png"
     }
   ],
   "name_i18n": {

@@ -5,52 +5,100 @@
   "id": "salatuojia",
   "links": [
     {
+      "id": "salatuojia@salatuojia",
       "category": "skin",
-      "id": "salatuojia@salatuojia"
+      "name_i18n": {
+        "zh-CN": "萨拉托加 · 默认"
+      },
+      "thumbnail_uri": "shipicon/salatuojia.png"
     },
     {
+      "id": "salatuojia@salatuojia_2",
       "category": "skin",
-      "id": "salatuojia@salatuojia_10"
+      "name_i18n": {
+        "zh-CN": "萨拉托加 · 七海的憩日"
+      },
+      "thumbnail_uri": "shipicon/salatuojia_2.png"
     },
     {
+      "id": "salatuojia@salatuojia_3",
       "category": "skin",
-      "id": "salatuojia@salatuojia_2"
+      "name_i18n": {
+        "zh-CN": "萨拉托加 · 异国的偶像？"
+      },
+      "thumbnail_uri": "shipicon/salatuojia_3.png"
     },
     {
+      "id": "salatuojia@salatuojia_4",
       "category": "skin",
-      "id": "salatuojia@salatuojia_3"
+      "name_i18n": {
+        "zh-CN": "萨拉托加 · 虚拟偶像？"
+      },
+      "thumbnail_uri": "shipicon/salatuojia_4.png"
     },
     {
+      "id": "salatuojia@salatuojia_5",
       "category": "skin",
-      "id": "salatuojia@salatuojia_4"
+      "name_i18n": {
+        "zh-CN": "萨拉托加 · 碧海的偶像"
+      },
+      "thumbnail_uri": "shipicon/salatuojia_5.png"
     },
     {
+      "id": "salatuojia@salatuojia_6",
       "category": "skin",
-      "id": "salatuojia@salatuojia_5"
+      "name_i18n": {
+        "zh-CN": "萨拉托加 · 圣夜的偶像"
+      },
+      "thumbnail_uri": "shipicon/salatuojia_6.png"
     },
     {
+      "id": "salatuojia@salatuojia_7",
       "category": "skin",
-      "id": "salatuojia@salatuojia_6"
+      "name_i18n": {
+        "zh-CN": "萨拉托加 · 偶像迎春！"
+      },
+      "thumbnail_uri": "shipicon/salatuojia_7.png"
     },
     {
+      "id": "salatuojia@salatuojia_8",
       "category": "skin",
-      "id": "salatuojia@salatuojia_7"
+      "name_i18n": {
+        "zh-CN": "萨拉托加 · 悠哉野餐时光"
+      },
+      "thumbnail_uri": "shipicon/salatuojia_8.png"
     },
     {
+      "id": "salatuojia@salatuojia_h",
       "category": "skin",
-      "id": "salatuojia@salatuojia_8"
+      "name_i18n": {
+        "zh-CN": "萨拉托加 · 敲响幸福之钟"
+      },
+      "thumbnail_uri": "shipicon/salatuojia_h.png"
     },
     {
+      "id": "salatuojia@salatuojia_g",
       "category": "skin",
-      "id": "salatuojia@salatuojia_9"
+      "name_i18n": {
+        "zh-CN": "萨拉托加 · 萨拉托加.改"
+      },
+      "thumbnail_uri": "shipicon/salatuojia_g.png"
     },
     {
+      "id": "salatuojia@salatuojia_9",
       "category": "skin",
-      "id": "salatuojia@salatuojia_g"
+      "name_i18n": {
+        "zh-CN": "萨拉托加 · 杯面大使？"
+      },
+      "thumbnail_uri": "shipicon/salatuojia_9.png"
     },
     {
+      "id": "salatuojia@salatuojia_10",
       "category": "skin",
-      "id": "salatuojia@salatuojia_h"
+      "name_i18n": {
+        "zh-CN": "萨拉托加 · 晨曦下的苍色"
+      },
+      "thumbnail_uri": "shipicon/salatuojia_10.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "kelong",
   "links": [
     {
+      "id": "kelong@kelong",
       "category": "skin",
-      "id": "kelong@kelong"
+      "name_i18n": {
+        "zh-CN": "科隆 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kelong.png"
     },
     {
+      "id": "kelong@kelong_g",
       "category": "skin",
-      "id": "kelong@kelong_g"
+      "name_i18n": {
+        "zh-CN": "科隆 · 科隆.改"
+      },
+      "thumbnail_uri": "shipicon/kelong_g.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "fuerjia@fuerjia_2",
   "links": [
     {
+      "id": "fuerjia",
       "category": "ship",
-      "id": "fuerjia"
+      "name_i18n": {
+        "zh-CN": "伏尔加"
+      },
+      "thumbnail_uri": "shipicon/fuerjia.png"
     }
   ],
   "name_i18n": {

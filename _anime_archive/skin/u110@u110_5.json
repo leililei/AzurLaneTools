@@ -5,8 +5,12 @@
   "id": "u110@u110_5",
   "links": [
     {
+      "id": "u110",
       "category": "ship",
-      "id": "u110"
+      "name_i18n": {
+        "zh-CN": "U-110"
+      },
+      "thumbnail_uri": "shipicon/u110.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "wenyue",
   "links": [
     {
+      "id": "wenyue@wenyue",
       "category": "skin",
-      "id": "wenyue@wenyue"
+      "name_i18n": {
+        "zh-CN": "文月 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wenyue.png"
     },
     {
+      "id": "wenyue@wenyue_2",
       "category": "skin",
-      "id": "wenyue@wenyue_2"
+      "name_i18n": {
+        "zh-CN": "文月 · 迷糊的妖精"
+      },
+      "thumbnail_uri": "shipicon/wenyue_2.png"
     }
   ],
   "name_i18n": {

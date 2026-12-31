@@ -5,8 +5,12 @@
   "id": "huanchang@huanchang_2",
   "links": [
     {
+      "id": "huanchang",
       "category": "ship",
-      "id": "huanchang"
+      "name_i18n": {
+        "zh-CN": "寰昌"
+      },
+      "thumbnail_uri": "shipicon/huanchang.png"
     }
   ],
   "name_i18n": {

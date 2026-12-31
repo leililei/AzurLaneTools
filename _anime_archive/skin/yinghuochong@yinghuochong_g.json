@@ -5,8 +5,12 @@
   "id": "yinghuochong@yinghuochong_g",
   "links": [
     {
+      "id": "yinghuochong",
       "category": "ship",
-      "id": "yinghuochong"
+      "name_i18n": {
+        "zh-CN": "萤火虫"
+      },
+      "thumbnail_uri": "shipicon/yinghuochong.png"
     }
   ],
   "name_i18n": {

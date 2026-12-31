@@ -5,8 +5,12 @@
   "id": "yuekecheng_alter@yuekecheng_alter",
   "links": [
     {
+      "id": "yuekecheng_alter",
       "category": "ship",
-      "id": "yuekecheng_alter"
+      "name_i18n": {
+        "zh-CN": "约克城·META"
+      },
+      "thumbnail_uri": "shipicon/yuekecheng_alter.png"
     }
   ],
   "name_i18n": {

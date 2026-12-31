@@ -5,16 +5,28 @@
   "id": "fuluoxiluofu",
   "links": [
     {
+      "id": "fuluoxiluofu@fuluoxiluofu",
       "category": "skin",
-      "id": "fuluoxiluofu@fuluoxiluofu"
+      "name_i18n": {
+        "zh-CN": "伏罗希洛夫 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fuluoxiluofu.png"
     },
     {
+      "id": "fuluoxiluofu@fuluoxiluofu_2",
       "category": "skin",
-      "id": "fuluoxiluofu@fuluoxiluofu_2"
+      "name_i18n": {
+        "zh-CN": "伏罗希洛夫 · 山间暖雪"
+      },
+      "thumbnail_uri": "shipicon/fuluoxiluofu_2.png"
     },
     {
+      "id": "fuluoxiluofu@fuluoxiluofu_3",
       "category": "skin",
-      "id": "fuluoxiluofu@fuluoxiluofu_3"
+      "name_i18n": {
+        "zh-CN": "伏罗希洛夫 · 特殊的亲密预演"
+      },
+      "thumbnail_uri": "shipicon/fuluoxiluofu_3.png"
     }
   ],
   "name_i18n": {

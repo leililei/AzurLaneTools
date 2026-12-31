@@ -5,12 +5,20 @@
   "id": "huti",
   "links": [
     {
+      "id": "huti@huti",
       "category": "skin",
-      "id": "huti@huti"
+      "name_i18n": {
+        "zh-CN": "狐提 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huti.png"
     },
     {
+      "id": "huti@huti_g",
       "category": "skin",
-      "id": "huti@huti_g"
+      "name_i18n": {
+        "zh-CN": "狐提 · 狐提.改"
+      },
+      "thumbnail_uri": "shipicon/huti_g.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "xiangbin@xiangbin_2",
   "links": [
     {
+      "id": "xiangbin",
       "category": "ship",
-      "id": "xiangbin"
+      "name_i18n": {
+        "zh-CN": "香槟"
+      },
+      "thumbnail_uri": "shipicon/xiangbin.png"
     }
   ],
   "name_i18n": {

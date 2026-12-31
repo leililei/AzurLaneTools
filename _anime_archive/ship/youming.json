@@ -5,16 +5,28 @@
   "id": "youming",
   "links": [
     {
+      "id": "youming@youming",
       "category": "skin",
-      "id": "youming@youming"
+      "name_i18n": {
+        "zh-CN": "有明 · 默认"
+      },
+      "thumbnail_uri": "shipicon/youming.png"
     },
     {
+      "id": "youming@youming_2",
       "category": "skin",
-      "id": "youming@youming_2"
+      "name_i18n": {
+        "zh-CN": "有明 · 四季团圆"
+      },
+      "thumbnail_uri": "shipicon/youming_2.png"
     },
     {
+      "id": "youming@youming_g",
       "category": "skin",
-      "id": "youming@youming_g"
+      "name_i18n": {
+        "zh-CN": "有明 · 有明.改"
+      },
+      "thumbnail_uri": "shipicon/youming_g.png"
     }
   ],
   "name_i18n": {

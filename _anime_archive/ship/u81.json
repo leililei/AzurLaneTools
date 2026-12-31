@@ -5,16 +5,28 @@
   "id": "u81",
   "links": [
     {
+      "id": "u81@u81",
       "category": "skin",
-      "id": "u81@u81"
+      "name_i18n": {
+        "zh-CN": "U-81 · 默认"
+      },
+      "thumbnail_uri": "shipicon/u81.png"
     },
     {
+      "id": "u81@u81_2",
       "category": "skin",
-      "id": "u81@u81_2"
+      "name_i18n": {
+        "zh-CN": "U-81 · 静谧小夜曲"
+      },
+      "thumbnail_uri": "shipicon/u81_2.png"
     },
     {
+      "id": "u81@u81_3",
       "category": "skin",
-      "id": "u81@u81_3"
+      "name_i18n": {
+        "zh-CN": "U-81 · 灯映满月"
+      },
+      "thumbnail_uri": "shipicon/u81_3.png"
     }
   ],
   "name_i18n": {

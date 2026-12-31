@@ -5,8 +5,12 @@
   "id": "tiancheng_younv@tiancheng_younv",
   "links": [
     {
+      "id": "tiancheng_younv",
       "category": "ship",
-      "id": "tiancheng_younv"
+      "name_i18n": {
+        "zh-CN": "小天城"
+      },
+      "thumbnail_uri": "shipicon/tiancheng_younv.png"
     }
   ],
   "name_i18n": {

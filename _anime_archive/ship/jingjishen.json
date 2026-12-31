@@ -5,12 +5,20 @@
   "id": "jingjishen",
   "links": [
     {
+      "id": "jingjishen@jingjishen",
       "category": "skin",
-      "id": "jingjishen@jingjishen"
+      "name_i18n": {
+        "zh-CN": "竞技神 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jingjishen.png"
     },
     {
+      "id": "jingjishen@jingjishen_g",
       "category": "skin",
-      "id": "jingjishen@jingjishen_g"
+      "name_i18n": {
+        "zh-CN": "竞技神 · 竞技神.改"
+      },
+      "thumbnail_uri": "shipicon/jingjishen_g.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "aijiangcv",
   "links": [
     {
+      "id": "aijiangcv@aijiangcv",
       "category": "skin",
-      "id": "aijiangcv@aijiangcv"
+      "name_i18n": {
+        "zh-CN": "绊爱·Anniversary · 默认"
+      },
+      "thumbnail_uri": "shipicon/aijiangcv.png"
     }
   ],
   "name_i18n": {

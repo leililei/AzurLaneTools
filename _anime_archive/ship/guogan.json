@@ -5,12 +5,20 @@
   "id": "guogan",
   "links": [
     {
+      "id": "guogan@guogan",
       "category": "skin",
-      "id": "guogan@guogan"
+      "name_i18n": {
+        "zh-CN": "果敢 · 默认"
+      },
+      "thumbnail_uri": "shipicon/guogan.png"
     },
     {
+      "id": "guogan@guogan_2",
       "category": "skin",
-      "id": "guogan@guogan_2"
+      "name_i18n": {
+        "zh-CN": "果敢 · 伞下的守护"
+      },
+      "thumbnail_uri": "shipicon/guogan_2.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "ekelahema",
   "links": [
     {
+      "id": "ekelahema@ekelahema",
       "category": "skin",
-      "id": "ekelahema@ekelahema"
+      "name_i18n": {
+        "zh-CN": "俄克拉荷马 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ekelahema.png"
     },
     {
+      "id": "ekelahema@ekelahema_2",
       "category": "skin",
-      "id": "ekelahema@ekelahema_2"
+      "name_i18n": {
+        "zh-CN": "俄克拉荷马 · 炸裂变身大作战！"
+      },
+      "thumbnail_uri": "shipicon/ekelahema_2.png"
     },
     {
+      "id": "ekelahema@ekelahema_g",
       "category": "skin",
-      "id": "ekelahema@ekelahema_g"
+      "name_i18n": {
+        "zh-CN": "俄克拉荷马 · 俄克拉荷马.改"
+      },
+      "thumbnail_uri": "shipicon/ekelahema_g.png"
     }
   ],
   "name_i18n": {

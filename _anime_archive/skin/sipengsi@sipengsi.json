@@ -5,8 +5,12 @@
   "id": "sipengsi@sipengsi",
   "links": [
     {
+      "id": "sipengsi",
       "category": "ship",
-      "id": "sipengsi"
+      "name_i18n": {
+        "zh-CN": "斯彭斯"
+      },
+      "thumbnail_uri": "shipicon/sipengsi.png"
     }
   ],
   "name_i18n": {

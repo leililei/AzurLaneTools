@@ -5,16 +5,28 @@
   "id": "neihuada",
   "links": [
     {
+      "id": "neihuada@neihuada",
       "category": "skin",
-      "id": "neihuada@neihuada"
+      "name_i18n": {
+        "zh-CN": "内华达 · 默认"
+      },
+      "thumbnail_uri": "shipicon/neihuada.png"
     },
     {
+      "id": "neihuada@neihuada_2",
       "category": "skin",
-      "id": "neihuada@neihuada_2"
+      "name_i18n": {
+        "zh-CN": "内华达 · 华贵的盛宴"
+      },
+      "thumbnail_uri": "shipicon/neihuada_2.png"
     },
     {
+      "id": "neihuada@neihuada_g",
       "category": "skin",
-      "id": "neihuada@neihuada_g"
+      "name_i18n": {
+        "zh-CN": "内华达 · 内华达.改"
+      },
+      "thumbnail_uri": "shipicon/neihuada_g.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "feiteliedadi_younv",
   "links": [
     {
+      "id": "feiteliedadi_younv@feiteliedadi_younv",
       "category": "skin",
-      "id": "feiteliedadi_younv@feiteliedadi_younv"
+      "name_i18n": {
+        "zh-CN": "小腓特烈 · 默认"
+      },
+      "thumbnail_uri": "shipicon/feiteliedadi_younv.png"
     }
   ],
   "name_i18n": {

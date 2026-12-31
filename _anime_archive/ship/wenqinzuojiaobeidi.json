@@ -5,12 +5,20 @@
   "id": "wenqinzuojiaobeidi",
   "links": [
     {
+      "id": "wenqinzuojiaobeidi@wenqinzuojiaobeidi",
       "category": "skin",
-      "id": "wenqinzuojiaobeidi@wenqinzuojiaobeidi"
+      "name_i18n": {
+        "zh-CN": "文琴佐·焦贝蒂 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wenqinzuojiaobeidi.png"
     },
     {
+      "id": "wenqinzuojiaobeidi@wenqinzuojiaobeidi_3",
       "category": "skin",
-      "id": "wenqinzuojiaobeidi@wenqinzuojiaobeidi_3"
+      "name_i18n": {
+        "zh-CN": "文琴佐·焦贝蒂 · “淑女”的邀约"
+      },
+      "thumbnail_uri": "shipicon/wenqinzuojiaobeidi_3.png"
     }
   ],
   "name_i18n": {

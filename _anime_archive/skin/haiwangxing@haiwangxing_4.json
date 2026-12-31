@@ -5,8 +5,12 @@
   "id": "haiwangxing@haiwangxing_4",
   "links": [
     {
+      "id": "haiwangxing",
       "category": "ship",
-      "id": "haiwangxing"
+      "name_i18n": {
+        "zh-CN": "海王星"
+      },
+      "thumbnail_uri": "shipicon/haiwangxing.png"
     }
   ],
   "name_i18n": {

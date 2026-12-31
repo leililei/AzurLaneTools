@@ -5,20 +5,36 @@
   "id": "aheye",
   "links": [
     {
+      "id": "aheye@aheye",
       "category": "skin",
-      "id": "aheye@aheye"
+      "name_i18n": {
+        "zh-CN": "阿贺野 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aheye.png"
     },
     {
+      "id": "aheye@aheye_3",
       "category": "skin",
-      "id": "aheye@aheye_2"
+      "name_i18n": {
+        "zh-CN": "阿贺野 · 圣夜的小小捉弄"
+      },
+      "thumbnail_uri": "shipicon/aheye_3.png"
     },
     {
+      "id": "aheye@aheye_2",
       "category": "skin",
-      "id": "aheye@aheye_3"
+      "name_i18n": {
+        "zh-CN": "阿贺野 · 约会游戏？"
+      },
+      "thumbnail_uri": "shipicon/aheye_2.png"
     },
     {
+      "id": "aheye@aheye_4",
       "category": "skin",
-      "id": "aheye@aheye_4"
+      "name_i18n": {
+        "zh-CN": "阿贺野 · 告白的蓝闪蝶"
+      },
+      "thumbnail_uri": "shipicon/aheye_4.png"
     }
   ],
   "name_i18n": {

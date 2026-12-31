@@ -5,16 +5,28 @@
   "id": "susaikesi",
   "links": [
     {
+      "id": "susaikesi@susaikesi",
       "category": "skin",
-      "id": "susaikesi@susaikesi"
+      "name_i18n": {
+        "zh-CN": "苏塞克斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/susaikesi.png"
     },
     {
+      "id": "susaikesi@susaikesi_2",
       "category": "skin",
-      "id": "susaikesi@susaikesi_2"
+      "name_i18n": {
+        "zh-CN": "苏塞克斯 · 艳阳与郁金香"
+      },
+      "thumbnail_uri": "shipicon/susaikesi_2.png"
     },
     {
+      "id": "susaikesi@susaikesi_3",
       "category": "skin",
-      "id": "susaikesi@susaikesi_3"
+      "name_i18n": {
+        "zh-CN": "苏塞克斯 · 葡萄酒与红玫瑰"
+      },
+      "thumbnail_uri": "shipicon/susaikesi_3.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "hdn301",
   "links": [
     {
+      "id": "hdn301@hdn301",
       "category": "skin",
-      "id": "hdn301@hdn301"
+      "name_i18n": {
+        "zh-CN": "布兰 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hdn301.png"
     }
   ],
   "name_i18n": {

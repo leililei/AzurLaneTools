@@ -5,8 +5,12 @@
   "id": "keerke@keerke",
   "links": [
     {
+      "id": "keerke",
       "category": "ship",
-      "id": "keerke"
+      "name_i18n": {
+        "zh-CN": "科尔克"
+      },
+      "thumbnail_uri": "shipicon/keerke.png"
     }
   ],
   "name_i18n": {

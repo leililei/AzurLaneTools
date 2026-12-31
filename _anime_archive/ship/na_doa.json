@@ -5,12 +5,20 @@
   "id": "na_doa",
   "links": [
     {
+      "id": "na_doa@na_doa",
       "category": "skin",
-      "id": "na_doa@na_doa"
+      "name_i18n": {
+        "zh-CN": "雫 · 默认"
+      },
+      "thumbnail_uri": "shipicon/na_doa.png"
     },
     {
+      "id": "na_doa@na_2_doa",
       "category": "skin",
-      "id": "na_doa@na_2_doa"
+      "name_i18n": {
+        "zh-CN": "雫 · 于潮间嬉戏的少女"
+      },
+      "thumbnail_uri": "shipicon/na_2_doa.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "vtuber_mio@vtuber_mio",
   "links": [
     {
+      "id": "vtuber_mio",
       "category": "ship",
-      "id": "vtuber_mio"
+      "name_i18n": {
+        "zh-CN": "大神澪"
+      },
+      "thumbnail_uri": "shipicon/vtuber_mio.png"
     }
   ],
   "name_i18n": {

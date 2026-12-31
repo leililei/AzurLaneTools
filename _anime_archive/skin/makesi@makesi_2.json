@@ -5,8 +5,12 @@
   "id": "makesi@makesi_2",
   "links": [
     {
+      "id": "makesi",
       "category": "ship",
-      "id": "makesi"
+      "name_i18n": {
+        "zh-CN": "马克斯·殷麦曼"
+      },
+      "thumbnail_uri": "shipicon/makesi.png"
     }
   ],
   "name_i18n": {

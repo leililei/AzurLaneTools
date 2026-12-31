@@ -5,16 +5,28 @@
   "id": "kaiersheng",
   "links": [
     {
+      "id": "kaiersheng@kaiersheng",
       "category": "skin",
-      "id": "kaiersheng@kaiersheng"
+      "name_i18n": {
+        "zh-CN": "凯尔圣 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kaiersheng.png"
     },
     {
+      "id": "kaiersheng@kaiersheng_2",
       "category": "skin",
-      "id": "kaiersheng@kaiersheng_2"
+      "name_i18n": {
+        "zh-CN": "凯尔圣 · 阳光下的跑者"
+      },
+      "thumbnail_uri": "shipicon/kaiersheng_2.png"
     },
     {
+      "id": "kaiersheng@kaiersheng_3",
       "category": "skin",
-      "id": "kaiersheng@kaiersheng_3"
+      "name_i18n": {
+        "zh-CN": "凯尔圣 · 神圣的怜悯并非恶事？"
+      },
+      "thumbnail_uri": "shipicon/kaiersheng_3.png"
     }
   ],
   "name_i18n": {

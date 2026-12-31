@@ -5,8 +5,12 @@
   "id": "daiduo_idol",
   "links": [
     {
+      "id": "daiduo_idol@daiduo_idol",
       "category": "skin",
-      "id": "daiduo_idol@daiduo_idol"
+      "name_i18n": {
+        "zh-CN": "黛朵(μ兵装) · 默认"
+      },
+      "thumbnail_uri": "shipicon/daiduo_idol.png"
     }
   ],
   "name_i18n": {

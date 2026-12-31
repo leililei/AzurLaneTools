@@ -5,8 +5,12 @@
   "id": "aomaha",
   "links": [
     {
+      "id": "aomaha@aomaha",
       "category": "skin",
-      "id": "aomaha@aomaha"
+      "name_i18n": {
+        "zh-CN": "奥马哈 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aomaha.png"
     }
   ],
   "name_i18n": {

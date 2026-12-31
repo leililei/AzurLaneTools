@@ -5,12 +5,20 @@
   "id": "qianzao",
   "links": [
     {
+      "id": "qianzao@qianzao",
       "category": "skin",
-      "id": "qianzao@qianzao"
+      "name_i18n": {
+        "zh-CN": "如月千早 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qianzao.png"
     },
     {
+      "id": "qianzao@qianzao_2",
       "category": "skin",
-      "id": "qianzao@qianzao_2"
+      "name_i18n": {
+        "zh-CN": "如月千早 · 水月镜花"
+      },
+      "thumbnail_uri": "shipicon/qianzao_2.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "qifeng",
   "links": [
     {
+      "id": "qifeng@qifeng",
       "category": "skin",
-      "id": "qifeng@qifeng"
+      "name_i18n": {
+        "zh-CN": "旗风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qifeng.png"
     }
   ],
   "name_i18n": {

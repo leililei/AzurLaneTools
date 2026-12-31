@@ -5,8 +5,12 @@
   "id": "qingye@qingye",
   "links": [
     {
+      "id": "qingye",
       "category": "ship",
-      "id": "qingye"
+      "name_i18n": {
+        "zh-CN": "青叶"
+      },
+      "thumbnail_uri": "shipicon/qingye.png"
     }
   ],
   "name_i18n": {

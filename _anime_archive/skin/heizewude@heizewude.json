@@ -5,8 +5,12 @@
   "id": "heizewude@heizewude",
   "links": [
     {
+      "id": "heizewude",
       "category": "ship",
-      "id": "heizewude"
+      "name_i18n": {
+        "zh-CN": "黑泽伍德"
+      },
+      "thumbnail_uri": "shipicon/heizewude.png"
     }
   ],
   "name_i18n": {

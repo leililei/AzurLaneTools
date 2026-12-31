@@ -5,20 +5,36 @@
   "id": "talin",
   "links": [
     {
+      "id": "talin@talin",
       "category": "skin",
-      "id": "talin@talin"
+      "name_i18n": {
+        "zh-CN": "塔林 · 默认"
+      },
+      "thumbnail_uri": "shipicon/talin.png"
     },
     {
+      "id": "talin@talin_3",
       "category": "skin",
-      "id": "talin@talin_2"
+      "name_i18n": {
+        "zh-CN": "塔林 · Pilsner·Nostalgic"
+      },
+      "thumbnail_uri": "shipicon/talin_3.png"
     },
     {
+      "id": "talin@talin_2",
       "category": "skin",
-      "id": "talin@talin_3"
+      "name_i18n": {
+        "zh-CN": "塔林 · 是！长官！"
+      },
+      "thumbnail_uri": "shipicon/talin_2.png"
     },
     {
+      "id": "talin@talin_4",
       "category": "skin",
-      "id": "talin@talin_4"
+      "name_i18n": {
+        "zh-CN": "塔林 · 情满月圆"
+      },
+      "thumbnail_uri": "shipicon/talin_4.png"
     }
   ],
   "name_i18n": {

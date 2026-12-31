@@ -5,16 +5,28 @@
   "id": "yinghuochong",
   "links": [
     {
+      "id": "yinghuochong@yinghuochong",
       "category": "skin",
-      "id": "yinghuochong@yinghuochong"
+      "name_i18n": {
+        "zh-CN": "萤火虫 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yinghuochong.png"
     },
     {
+      "id": "yinghuochong@yinghuochong_2",
       "category": "skin",
-      "id": "yinghuochong@yinghuochong_2"
+      "name_i18n": {
+        "zh-CN": "萤火虫 · 铁面无私萤火虫！"
+      },
+      "thumbnail_uri": "shipicon/yinghuochong_2.png"
     },
     {
+      "id": "yinghuochong@yinghuochong_g",
       "category": "skin",
-      "id": "yinghuochong@yinghuochong_g"
+      "name_i18n": {
+        "zh-CN": "萤火虫 · 萤火虫.改"
+      },
+      "thumbnail_uri": "shipicon/yinghuochong_g.png"
     }
   ],
   "name_i18n": {

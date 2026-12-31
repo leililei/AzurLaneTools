@@ -5,8 +5,12 @@
   "id": "lilisha@lilisha_2",
   "links": [
     {
+      "id": "lilisha",
       "category": "ship",
-      "id": "lilisha"
+      "name_i18n": {
+        "zh-CN": "莉莉艾露 天使空降队/理理沙"
+      },
+      "thumbnail_uri": "shipicon/lilisha.png"
     }
   ],
   "name_i18n": {

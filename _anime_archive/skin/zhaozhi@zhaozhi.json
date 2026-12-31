@@ -5,8 +5,12 @@
   "id": "zhaozhi@zhaozhi",
   "links": [
     {
+      "id": "zhaozhi",
       "category": "ship",
-      "id": "zhaozhi"
+      "name_i18n": {
+        "zh-CN": "朝凪"
+      },
+      "thumbnail_uri": "shipicon/zhaozhi.png"
     }
   ],
   "name_i18n": {

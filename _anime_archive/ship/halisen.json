@@ -5,12 +5,20 @@
   "id": "halisen",
   "links": [
     {
+      "id": "halisen@halisen",
       "category": "skin",
-      "id": "halisen@halisen"
+      "name_i18n": {
+        "zh-CN": "哈里森 · 默认"
+      },
+      "thumbnail_uri": "shipicon/halisen.png"
     },
     {
+      "id": "halisen@halisen_2",
       "category": "skin",
-      "id": "halisen@halisen_2"
+      "name_i18n": {
+        "zh-CN": "哈里森 · 提前开始的追逐赛？"
+      },
+      "thumbnail_uri": "shipicon/halisen_2.png"
     }
   ],
   "name_i18n": {

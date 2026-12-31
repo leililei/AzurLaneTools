@@ -5,8 +5,12 @@
   "id": "geliqiya@geliqiya",
   "links": [
     {
+      "id": "geliqiya",
       "category": "ship",
-      "id": "geliqiya"
+      "name_i18n": {
+        "zh-CN": "戈里齐亚"
+      },
+      "thumbnail_uri": "shipicon/geliqiya.png"
     }
   ],
   "name_i18n": {

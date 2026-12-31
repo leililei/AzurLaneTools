@@ -5,8 +5,12 @@
   "id": "kalvbudisi@kalvbudisi",
   "links": [
     {
+      "id": "kalvbudisi",
       "category": "ship",
-      "id": "kalvbudisi"
+      "name_i18n": {
+        "zh-CN": "卡律布狄斯"
+      },
+      "thumbnail_uri": "shipicon/kalvbudisi.png"
     }
   ],
   "name_i18n": {

@@ -5,20 +5,36 @@
   "id": "beili",
   "links": [
     {
+      "id": "beili@beili",
       "category": "skin",
-      "id": "beili@beili"
+      "name_i18n": {
+        "zh-CN": "贝利 · 默认"
+      },
+      "thumbnail_uri": "shipicon/beili.png"
     },
     {
+      "id": "beili@beili_2",
       "category": "skin",
-      "id": "beili@beili_2"
+      "name_i18n": {
+        "zh-CN": "贝利 · 捣蛋黑兔"
+      },
+      "thumbnail_uri": "shipicon/beili_2.png"
     },
     {
+      "id": "beili@beili_3",
       "category": "skin",
-      "id": "beili@beili_3"
+      "name_i18n": {
+        "zh-CN": "贝利 · 圣诞兔兔驾到！"
+      },
+      "thumbnail_uri": "shipicon/beili_3.png"
     },
     {
+      "id": "beili@beili_g",
       "category": "skin",
-      "id": "beili@beili_g"
+      "name_i18n": {
+        "zh-CN": "贝利 · 贝利.改"
+      },
+      "thumbnail_uri": "shipicon/beili_g.png"
     }
   ],
   "name_i18n": {

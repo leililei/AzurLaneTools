@@ -5,8 +5,12 @@
   "id": "qinchao@qinchao",
   "links": [
     {
+      "id": "qinchao",
       "category": "ship",
-      "id": "qinchao"
+      "name_i18n": {
+        "zh-CN": "亲潮"
+      },
+      "thumbnail_uri": "shipicon/qinchao.png"
     }
   ],
   "name_i18n": {

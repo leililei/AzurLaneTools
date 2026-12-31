@@ -5,16 +5,28 @@
   "id": "kebu",
   "links": [
     {
+      "id": "kebu@kebu",
       "category": "skin",
-      "id": "kebu@kebu"
+      "name_i18n": {
+        "zh-CN": "可怖 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kebu.png"
     },
     {
+      "id": "kebu@kebu_3",
       "category": "skin",
-      "id": "kebu@kebu_2"
+      "name_i18n": {
+        "zh-CN": "可怖 · 静寂，微眠，安宁之白"
+      },
+      "thumbnail_uri": "shipicon/kebu_3.png"
     },
     {
+      "id": "kebu@kebu_2",
       "category": "skin",
-      "id": "kebu@kebu_3"
+      "name_i18n": {
+        "zh-CN": "可怖 · 阳光、大海、圣洁之青"
+      },
+      "thumbnail_uri": "shipicon/kebu_2.png"
     }
   ],
   "name_i18n": {

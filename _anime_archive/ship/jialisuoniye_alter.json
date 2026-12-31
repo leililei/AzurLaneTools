@@ -5,8 +5,12 @@
   "id": "jialisuoniye_alter",
   "links": [
     {
+      "id": "jialisuoniye_alter@jialisuoniye_alter",
       "category": "skin",
-      "id": "jialisuoniye_alter@jialisuoniye_alter"
+      "name_i18n": {
+        "zh-CN": "拉·加利索尼埃·META · 默认"
+      },
+      "thumbnail_uri": "shipicon/jialisuoniye_alter.png"
     }
   ],
   "name_i18n": {

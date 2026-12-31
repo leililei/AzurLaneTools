@@ -5,12 +5,20 @@
   "id": "kongbu",
   "links": [
     {
+      "id": "kongbu@kongbu",
       "category": "skin",
-      "id": "kongbu@kongbu"
+      "name_i18n": {
+        "zh-CN": "恐怖 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kongbu.png"
     },
     {
+      "id": "kongbu@kongbu_2",
       "category": "skin",
-      "id": "kongbu@kongbu_2"
+      "name_i18n": {
+        "zh-CN": "恐怖 · 万圣夜的恐怖"
+      },
+      "thumbnail_uri": "shipicon/kongbu_2.png"
     }
   ],
   "name_i18n": {

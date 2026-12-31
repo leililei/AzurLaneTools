@@ -5,8 +5,12 @@
   "id": "haichou@haichou_2",
   "links": [
     {
+      "id": "haichou",
       "category": "ship",
-      "id": "haichou"
+      "name_i18n": {
+        "zh-CN": "海筹"
+      },
+      "thumbnail_uri": "shipicon/haichou.png"
     }
   ],
   "name_i18n": {

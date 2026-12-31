@@ -5,40 +5,76 @@
   "id": "ougen",
   "links": [
     {
+      "id": "ougen@ougen",
       "category": "skin",
-      "id": "ougen@ougen"
+      "name_i18n": {
+        "zh-CN": "欧根亲王 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ougen.png"
     },
     {
+      "id": "ougen@ougen_2",
       "category": "skin",
-      "id": "ougen@ougen_2"
+      "name_i18n": {
+        "zh-CN": "欧根亲王 · 永不褪色的笑容"
+      },
+      "thumbnail_uri": "shipicon/ougen_2.png"
     },
     {
+      "id": "ougen@ougen_3",
       "category": "skin",
-      "id": "ougen@ougen_3"
+      "name_i18n": {
+        "zh-CN": "欧根亲王 · 百花缭乱"
+      },
+      "thumbnail_uri": "shipicon/ougen_3.png"
     },
     {
+      "id": "ougen@ougen_4",
       "category": "skin",
-      "id": "ougen@ougen_4"
+      "name_i18n": {
+        "zh-CN": "欧根亲王 · Wein Kornblume"
+      },
+      "thumbnail_uri": "shipicon/ougen_4.png"
     },
     {
+      "id": "ougen@ougen_5",
       "category": "skin",
-      "id": "ougen@ougen_5"
+      "name_i18n": {
+        "zh-CN": "欧根亲王 · Final Lap"
+      },
+      "thumbnail_uri": "shipicon/ougen_5.png"
     },
     {
+      "id": "ougen@ougen_6",
       "category": "skin",
-      "id": "ougen@ougen_6"
+      "name_i18n": {
+        "zh-CN": "欧根亲王 · 沉醉于夜"
+      },
+      "thumbnail_uri": "shipicon/ougen_6.png"
     },
     {
+      "id": "ougen@ougen_7",
       "category": "skin",
-      "id": "ougen@ougen_7"
+      "name_i18n": {
+        "zh-CN": "欧根亲王 · 闪耀达阵！"
+      },
+      "thumbnail_uri": "shipicon/ougen_7.png"
     },
     {
+      "id": "ougen@ougen_8",
       "category": "skin",
-      "id": "ougen@ougen_8"
+      "name_i18n": {
+        "zh-CN": "欧根亲王 · 微醺与试探的距离"
+      },
+      "thumbnail_uri": "shipicon/ougen_8.png"
     },
     {
+      "id": "ougen@ougen_h",
       "category": "skin",
-      "id": "ougen@ougen_h"
+      "name_i18n": {
+        "zh-CN": "欧根亲王 · 命运交响曲"
+      },
+      "thumbnail_uri": "shipicon/ougen_h.png"
     }
   ],
   "name_i18n": {

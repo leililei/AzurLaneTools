@@ -5,8 +5,12 @@
   "id": "huangjiacaifu@huangjiacaifu_2",
   "links": [
     {
+      "id": "huangjiacaifu",
       "category": "ship",
-      "id": "huangjiacaifu"
+      "name_i18n": {
+        "zh-CN": "皇家财富号"
+      },
+      "thumbnail_uri": "shipicon/huangjiacaifu.png"
     }
   ],
   "name_i18n": {

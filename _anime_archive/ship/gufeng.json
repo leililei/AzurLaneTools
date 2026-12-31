@@ -5,20 +5,36 @@
   "id": "gufeng",
   "links": [
     {
+      "id": "gufeng@gufeng",
       "category": "skin",
-      "id": "gufeng@gufeng"
+      "name_i18n": {
+        "zh-CN": "谷风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gufeng.png"
     },
     {
+      "id": "gufeng@gufeng_2",
       "category": "skin",
-      "id": "gufeng@gufeng_2"
+      "name_i18n": {
+        "zh-CN": "谷风 · 海边的迷路少女"
+      },
+      "thumbnail_uri": "shipicon/gufeng_2.png"
     },
     {
+      "id": "gufeng@gufeng_4",
       "category": "skin",
-      "id": "gufeng@gufeng_4"
+      "name_i18n": {
+        "zh-CN": "谷风 · 闪闪发光大扫除"
+      },
+      "thumbnail_uri": "shipicon/gufeng_4.png"
     },
     {
+      "id": "gufeng@gufeng_g",
       "category": "skin",
-      "id": "gufeng@gufeng_g"
+      "name_i18n": {
+        "zh-CN": "谷风 · 谷风.改"
+      },
+      "thumbnail_uri": "shipicon/gufeng_g.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "aerfuleiduo@aerfuleiduo",
   "links": [
     {
+      "id": "aerfuleiduo",
       "category": "ship",
-      "id": "aerfuleiduo"
+      "name_i18n": {
+        "zh-CN": "阿尔弗雷多·奥里亚尼"
+      },
+      "thumbnail_uri": "shipicon/aerfuleiduo.png"
     }
   ],
   "name_i18n": {

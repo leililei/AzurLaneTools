@@ -5,16 +5,28 @@
   "id": "xiaoyue",
   "links": [
     {
+      "id": "xiaoyue@xiaoyue",
       "category": "skin",
-      "id": "xiaoyue@xiaoyue"
+      "name_i18n": {
+        "zh-CN": "宵月 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiaoyue.png"
     },
     {
+      "id": "xiaoyue@xiaoyue_2",
       "category": "skin",
-      "id": "xiaoyue@xiaoyue_2"
+      "name_i18n": {
+        "zh-CN": "宵月 · 运动会的准备"
+      },
+      "thumbnail_uri": "shipicon/xiaoyue_2.png"
     },
     {
+      "id": "xiaoyue@xiaoyue_3",
       "category": "skin",
-      "id": "xiaoyue@xiaoyue_3"
+      "name_i18n": {
+        "zh-CN": "宵月 · 爆竹除岁"
+      },
+      "thumbnail_uri": "shipicon/xiaoyue_3.png"
     }
   ],
   "name_i18n": {

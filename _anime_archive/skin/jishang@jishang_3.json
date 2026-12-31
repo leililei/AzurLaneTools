@@ -5,8 +5,12 @@
   "id": "jishang@jishang_3",
   "links": [
     {
+      "id": "jishang",
       "category": "ship",
-      "id": "jishang"
+      "name_i18n": {
+        "zh-CN": "吉尚"
+      },
+      "thumbnail_uri": "shipicon/jishang.png"
     }
   ],
   "name_i18n": {

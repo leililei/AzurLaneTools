@@ -5,16 +5,28 @@
   "id": "diguo",
   "links": [
     {
+      "id": "diguo@diguo",
       "category": "skin",
-      "id": "diguo@diguo"
+      "name_i18n": {
+        "zh-CN": "帝国 · 默认"
+      },
+      "thumbnail_uri": "shipicon/diguo.png"
     },
     {
+      "id": "diguo@diguo_2",
       "category": "skin",
-      "id": "diguo@diguo_2"
+      "name_i18n": {
+        "zh-CN": "帝国 · 图书管理员的倦怠"
+      },
+      "thumbnail_uri": "shipicon/diguo_2.png"
     },
     {
+      "id": "diguo@diguo_3",
       "category": "skin",
-      "id": "diguo@diguo_3"
+      "name_i18n": {
+        "zh-CN": "帝国 · 醉忘今宵"
+      },
+      "thumbnail_uri": "shipicon/diguo_3.png"
     }
   ],
   "name_i18n": {

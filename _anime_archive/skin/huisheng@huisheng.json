@@ -5,8 +5,12 @@
   "id": "huisheng@huisheng",
   "links": [
     {
+      "id": "huisheng",
       "category": "ship",
-      "id": "huisheng"
+      "name_i18n": {
+        "zh-CN": "回声"
+      },
+      "thumbnail_uri": "shipicon/huisheng.png"
     }
   ],
   "name_i18n": {

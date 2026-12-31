@@ -5,24 +5,44 @@
   "id": "yanzhan",
   "links": [
     {
+      "id": "yanzhan@yanzhan",
       "category": "skin",
-      "id": "yanzhan@yanzhan"
+      "name_i18n": {
+        "zh-CN": "厌战 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yanzhan.png"
     },
     {
+      "id": "yanzhan@yanzhan_2",
       "category": "skin",
-      "id": "yanzhan@yanzhan_2"
+      "name_i18n": {
+        "zh-CN": "厌战 · 战士的圣诞任务"
+      },
+      "thumbnail_uri": "shipicon/yanzhan_2.png"
     },
     {
+      "id": "yanzhan@yanzhan_3",
       "category": "skin",
-      "id": "yanzhan@yanzhan_3"
+      "name_i18n": {
+        "zh-CN": "厌战 · Under Pleasure"
+      },
+      "thumbnail_uri": "shipicon/yanzhan_3.png"
     },
     {
+      "id": "yanzhan@yanzhan_4",
       "category": "skin",
-      "id": "yanzhan@yanzhan_4"
+      "name_i18n": {
+        "zh-CN": "厌战 · 西瓜两断"
+      },
+      "thumbnail_uri": "shipicon/yanzhan_4.png"
     },
     {
+      "id": "yanzhan@yanzhan_g",
       "category": "skin",
-      "id": "yanzhan@yanzhan_g"
+      "name_i18n": {
+        "zh-CN": "厌战 · 厌战.改"
+      },
+      "thumbnail_uri": "shipicon/yanzhan_g.png"
     }
   ],
   "name_i18n": {

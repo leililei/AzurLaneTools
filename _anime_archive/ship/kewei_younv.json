@@ -5,8 +5,12 @@
   "id": "kewei_younv",
   "links": [
     {
+      "id": "kewei_younv@kewei_younv",
       "category": "skin",
-      "id": "kewei_younv@kewei_younv"
+      "name_i18n": {
+        "zh-CN": "小可畏 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kewei_younv.png"
     }
   ],
   "name_i18n": {

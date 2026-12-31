@@ -5,8 +5,12 @@
   "id": "molisen@molisen_3",
   "links": [
     {
+      "id": "molisen",
       "category": "ship",
-      "id": "molisen"
+      "name_i18n": {
+        "zh-CN": "莫里森"
+      },
+      "thumbnail_uri": "shipicon/molisen.png"
     }
   ],
   "name_i18n": {

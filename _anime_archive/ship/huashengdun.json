@@ -5,16 +5,28 @@
   "id": "huashengdun",
   "links": [
     {
+      "id": "huashengdun@huashengdun",
       "category": "skin",
-      "id": "huashengdun@huashengdun"
+      "name_i18n": {
+        "zh-CN": "华盛顿 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huashengdun.png"
     },
     {
+      "id": "huashengdun@huashengdun_2",
       "category": "skin",
-      "id": "huashengdun@huashengdun_2"
+      "name_i18n": {
+        "zh-CN": "华盛顿 · 微笑嘉年华"
+      },
+      "thumbnail_uri": "shipicon/huashengdun_2.png"
     },
     {
+      "id": "huashengdun@huashengdun_3",
       "category": "skin",
-      "id": "huashengdun@huashengdun_3"
+      "name_i18n": {
+        "zh-CN": "华盛顿 · 夜间巡诊"
+      },
+      "thumbnail_uri": "shipicon/huashengdun_3.png"
     }
   ],
   "name_i18n": {

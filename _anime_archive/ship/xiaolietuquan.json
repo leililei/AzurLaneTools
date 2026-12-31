@@ -5,8 +5,12 @@
   "id": "xiaolietuquan",
   "links": [
     {
+      "id": "xiaolietuquan@xiaolietuquan",
       "category": "skin",
-      "id": "xiaolietuquan@xiaolietuquan"
+      "name_i18n": {
+        "zh-CN": "小猎兔犬 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiaolietuquan.png"
     }
   ],
   "name_i18n": {

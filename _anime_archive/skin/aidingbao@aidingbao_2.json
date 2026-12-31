@@ -5,8 +5,12 @@
   "id": "aidingbao@aidingbao_2",
   "links": [
     {
+      "id": "aidingbao",
       "category": "ship",
-      "id": "aidingbao"
+      "name_i18n": {
+        "zh-CN": "爱丁堡"
+      },
+      "thumbnail_uri": "shipicon/aidingbao.png"
     }
   ],
   "name_i18n": {

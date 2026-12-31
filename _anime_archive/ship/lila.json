@@ -5,12 +5,20 @@
   "id": "lila",
   "links": [
     {
+      "id": "lila@lila",
       "category": "skin",
-      "id": "lila@lila"
+      "name_i18n": {
+        "zh-CN": "莉拉·德西亚斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lila.png"
     },
     {
+      "id": "lila@lila_2",
       "category": "skin",
-      "id": "lila@lila_2"
+      "name_i18n": {
+        "zh-CN": "莉拉·德西亚斯 · 月下的邂逅"
+      },
+      "thumbnail_uri": "shipicon/lila_2.png"
     }
   ],
   "name_i18n": {

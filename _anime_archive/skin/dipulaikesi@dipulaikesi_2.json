@@ -5,8 +5,12 @@
   "id": "dipulaikesi@dipulaikesi_2",
   "links": [
     {
+      "id": "dipulaikesi",
       "category": "ship",
-      "id": "dipulaikesi"
+      "name_i18n": {
+        "zh-CN": "迪普莱克斯"
+      },
+      "thumbnail_uri": "shipicon/dipulaikesi.png"
     }
   ],
   "name_i18n": {

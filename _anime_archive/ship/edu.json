@@ -5,20 +5,36 @@
   "id": "edu",
   "links": [
     {
+      "id": "edu@edu",
       "category": "skin",
-      "id": "edu@edu"
+      "name_i18n": {
+        "zh-CN": "恶毒 · 默认"
+      },
+      "thumbnail_uri": "shipicon/edu.png"
     },
     {
+      "id": "edu@edu_2",
       "category": "skin",
-      "id": "edu@edu_2"
+      "name_i18n": {
+        "zh-CN": "恶毒 · 懒懒的星期天"
+      },
+      "thumbnail_uri": "shipicon/edu_2.png"
     },
     {
+      "id": "edu@edu_3",
       "category": "skin",
-      "id": "edu@edu_3"
+      "name_i18n": {
+        "zh-CN": "恶毒 · 秘密基地的Mercredi"
+      },
+      "thumbnail_uri": "shipicon/edu_3.png"
     },
     {
+      "id": "edu@edu_4",
       "category": "skin",
-      "id": "edu@edu_4"
+      "name_i18n": {
+        "zh-CN": "恶毒 · 懒懒的白兔"
+      },
+      "thumbnail_uri": "shipicon/edu_4.png"
     }
   ],
   "name_i18n": {

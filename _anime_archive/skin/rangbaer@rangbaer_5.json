@@ -5,8 +5,12 @@
   "id": "rangbaer@rangbaer_5",
   "links": [
     {
+      "id": "rangbaer",
       "category": "ship",
-      "id": "rangbaer"
+      "name_i18n": {
+        "zh-CN": "让·巴尔"
+      },
+      "thumbnail_uri": "shipicon/rangbaer.png"
     }
   ],
   "name_i18n": {

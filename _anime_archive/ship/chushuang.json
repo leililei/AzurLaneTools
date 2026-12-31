@@ -5,16 +5,28 @@
   "id": "chushuang",
   "links": [
     {
+      "id": "chushuang@chushuang",
       "category": "skin",
-      "id": "chushuang@chushuang"
+      "name_i18n": {
+        "zh-CN": "初霜 · 默认"
+      },
+      "thumbnail_uri": "shipicon/chushuang.png"
     },
     {
+      "id": "chushuang@chushuang_2",
       "category": "skin",
-      "id": "chushuang@chushuang_2"
+      "name_i18n": {
+        "zh-CN": "初霜 · 吉时祝宴"
+      },
+      "thumbnail_uri": "shipicon/chushuang_2.png"
     },
     {
+      "id": "chushuang@chushuang_g",
       "category": "skin",
-      "id": "chushuang@chushuang_g"
+      "name_i18n": {
+        "zh-CN": "初霜 · 初霜.改"
+      },
+      "thumbnail_uri": "shipicon/chushuang_g.png"
     }
   ],
   "name_i18n": {

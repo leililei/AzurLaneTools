@@ -5,8 +5,12 @@
   "id": "xiusidunii@xiusidunii",
   "links": [
     {
+      "id": "xiusidunii",
       "category": "ship",
-      "id": "xiusidunii"
+      "name_i18n": {
+        "zh-CN": "休斯敦II"
+      },
+      "thumbnail_uri": "shipicon/xiusidunii.png"
     }
   ],
   "name_i18n": {

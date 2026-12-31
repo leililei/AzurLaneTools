@@ -5,12 +5,20 @@
   "id": "tianhou",
   "links": [
     {
+      "id": "tianhou@tianhou",
       "category": "skin",
-      "id": "tianhou@tianhou"
+      "name_i18n": {
+        "zh-CN": "天后 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tianhou.png"
     },
     {
+      "id": "tianhou@tianhou_2",
       "category": "skin",
-      "id": "tianhou@tianhou_2"
+      "name_i18n": {
+        "zh-CN": "天后 · 美味的祭典？"
+      },
+      "thumbnail_uri": "shipicon/tianhou_2.png"
     }
   ],
   "name_i18n": {

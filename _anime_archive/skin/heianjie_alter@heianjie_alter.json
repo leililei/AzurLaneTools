@@ -5,8 +5,12 @@
   "id": "heianjie_alter@heianjie_alter",
   "links": [
     {
+      "id": "heianjie_alter",
       "category": "ship",
-      "id": "heianjie_alter"
+      "name_i18n": {
+        "zh-CN": "黑暗界·META"
+      },
+      "thumbnail_uri": "shipicon/heianjie_alter.png"
     }
   ],
   "name_i18n": {

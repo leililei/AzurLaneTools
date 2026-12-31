@@ -5,28 +5,52 @@
   "id": "u110",
   "links": [
     {
+      "id": "u110@u110",
       "category": "skin",
-      "id": "u110@u110"
+      "name_i18n": {
+        "zh-CN": "U-110 · 默认"
+      },
+      "thumbnail_uri": "shipicon/u110.png"
     },
     {
+      "id": "u110@u110_2",
       "category": "skin",
-      "id": "u110@u110_2"
+      "name_i18n": {
+        "zh-CN": "U-110 · Kleiner Hai"
+      },
+      "thumbnail_uri": "shipicon/u110_2.png"
     },
     {
+      "id": "u110@u110_3",
       "category": "skin",
-      "id": "u110@u110_3"
+      "name_i18n": {
+        "zh-CN": "U-110 · 鲨鱼小可爱"
+      },
+      "thumbnail_uri": "shipicon/u110_3.png"
     },
     {
+      "id": "u110@u110_4",
       "category": "skin",
-      "id": "u110@u110_4"
+      "name_i18n": {
+        "zh-CN": "U-110 · Girlish Idolish"
+      },
+      "thumbnail_uri": "shipicon/u110_4.png"
     },
     {
+      "id": "u110@u110_5",
       "category": "skin",
-      "id": "u110@u110_5"
+      "name_i18n": {
+        "zh-CN": "U-110 · 小鲨鱼的初梦"
+      },
+      "thumbnail_uri": "shipicon/u110_5.png"
     },
     {
+      "id": "u110@u110_6",
       "category": "skin",
-      "id": "u110@u110_6"
+      "name_i18n": {
+        "zh-CN": "U-110 · 雪地小鲨鱼"
+      },
+      "thumbnail_uri": "shipicon/u110_6.png"
     }
   ],
   "name_i18n": {

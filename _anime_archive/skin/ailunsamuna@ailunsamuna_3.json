@@ -5,8 +5,12 @@
   "id": "ailunsamuna@ailunsamuna_3",
   "links": [
     {
+      "id": "ailunsamuna",
       "category": "ship",
-      "id": "ailunsamuna"
+      "name_i18n": {
+        "zh-CN": "艾伦·萨姆纳"
+      },
+      "thumbnail_uri": "shipicon/ailunsamuna.png"
     }
   ],
   "name_i18n": {

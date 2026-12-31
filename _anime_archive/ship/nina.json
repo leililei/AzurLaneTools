@@ -5,12 +5,20 @@
   "id": "nina",
   "links": [
     {
+      "id": "nina@nina",
       "category": "skin",
-      "id": "nina@nina"
+      "name_i18n": {
+        "zh-CN": "妮娜·弗里德 · 默认"
+      },
+      "thumbnail_uri": "shipicon/nina.png"
     },
     {
+      "id": "nina@nina_2",
       "category": "skin",
-      "id": "nina@nina_2"
+      "name_i18n": {
+        "zh-CN": "妮娜·弗里德 · Cafe & Diner mode"
+      },
+      "thumbnail_uri": "shipicon/nina_2.png"
     }
   ],
   "name_i18n": {

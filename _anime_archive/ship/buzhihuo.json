@@ -5,16 +5,28 @@
   "id": "buzhihuo",
   "links": [
     {
+      "id": "buzhihuo@buzhihuo",
       "category": "skin",
-      "id": "buzhihuo@buzhihuo"
+      "name_i18n": {
+        "zh-CN": "不知火 · 默认"
+      },
+      "thumbnail_uri": "shipicon/buzhihuo.png"
     },
     {
+      "id": "buzhihuo@buzhihuo_2",
       "category": "skin",
-      "id": "buzhihuo@buzhihuo_2"
+      "name_i18n": {
+        "zh-CN": "不知火 · 月饼、不来一点吗？"
+      },
+      "thumbnail_uri": "shipicon/buzhihuo_2.png"
     },
     {
+      "id": "buzhihuo@buzhihuo_g",
       "category": "skin",
-      "id": "buzhihuo@buzhihuo_g"
+      "name_i18n": {
+        "zh-CN": "不知火 · 不知火.改"
+      },
+      "thumbnail_uri": "shipicon/buzhihuo_g.png"
     }
   ],
   "name_i18n": {

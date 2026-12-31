@@ -5,8 +5,12 @@
   "id": "luna_doa@luna_2_doa",
   "links": [
     {
+      "id": "luna_doa",
       "category": "ship",
-      "id": "luna_doa"
+      "name_i18n": {
+        "zh-CN": "露娜"
+      },
+      "thumbnail_uri": "shipicon/luna_doa.png"
     }
   ],
   "name_i18n": {

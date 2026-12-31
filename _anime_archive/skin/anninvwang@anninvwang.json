@@ -5,8 +5,12 @@
   "id": "anninvwang@anninvwang",
   "links": [
     {
+      "id": "anninvwang",
       "category": "ship",
-      "id": "anninvwang"
+      "name_i18n": {
+        "zh-CN": "安妮女王复仇号"
+      },
+      "thumbnail_uri": "shipicon/anninvwang.png"
     }
   ],
   "name_i18n": {

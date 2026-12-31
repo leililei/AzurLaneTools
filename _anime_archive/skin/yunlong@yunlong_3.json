@@ -5,8 +5,12 @@
   "id": "yunlong@yunlong_3",
   "links": [
     {
+      "id": "yunlong",
       "category": "ship",
-      "id": "yunlong"
+      "name_i18n": {
+        "zh-CN": "云龙"
+      },
+      "thumbnail_uri": "shipicon/yunlong.png"
     }
   ],
   "name_i18n": {

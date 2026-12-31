@@ -5,16 +5,28 @@
   "id": "u410",
   "links": [
     {
+      "id": "u410@u410",
       "category": "skin",
-      "id": "u410@u410"
+      "name_i18n": {
+        "zh-CN": "U-410 · 默认"
+      },
+      "thumbnail_uri": "shipicon/u410.png"
     },
     {
+      "id": "u410@u410_2",
       "category": "skin",
-      "id": "u410@u410_2"
+      "name_i18n": {
+        "zh-CN": "U-410 · 寒梅映春"
+      },
+      "thumbnail_uri": "shipicon/u410_2.png"
     },
     {
+      "id": "u410@u410_3",
       "category": "skin",
-      "id": "u410@u410_3"
+      "name_i18n": {
+        "zh-CN": "U-410 · 悠然应援练习"
+      },
+      "thumbnail_uri": "shipicon/u410_3.png"
     }
   ],
   "name_i18n": {

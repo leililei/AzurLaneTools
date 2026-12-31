@@ -5,8 +5,12 @@
   "id": "baoduoliuhua@baoduoliuhua_2",
   "links": [
     {
+      "id": "baoduoliuhua",
       "category": "ship",
-      "id": "baoduoliuhua"
+      "name_i18n": {
+        "zh-CN": "宝多六花"
+      },
+      "thumbnail_uri": "shipicon/baoduoliuhua.png"
     }
   ],
   "name_i18n": {

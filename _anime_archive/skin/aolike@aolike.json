@@ -5,8 +5,12 @@
   "id": "aolike@aolike",
   "links": [
     {
+      "id": "aolike",
       "category": "ship",
-      "id": "aolike"
+      "name_i18n": {
+        "zh-CN": "奥利克"
+      },
+      "thumbnail_uri": "shipicon/aolike.png"
     }
   ],
   "name_i18n": {

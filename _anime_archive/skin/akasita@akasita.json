@@ -5,8 +5,12 @@
   "id": "akasita@akasita",
   "links": [
     {
+      "id": "akasita",
       "category": "ship",
-      "id": "akasita"
+      "name_i18n": {
+        "zh-CN": "阿卡司塔"
+      },
+      "thumbnail_uri": "shipicon/akasita.png"
     }
   ],
   "name_i18n": {

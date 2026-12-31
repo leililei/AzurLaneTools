@@ -5,16 +5,28 @@
   "id": "maliluosi_doa",
   "links": [
     {
+      "id": "maliluosi_doa@maliluosi_doa",
       "category": "skin",
-      "id": "maliluosi_doa@maliluosi_doa"
+      "name_i18n": {
+        "zh-CN": "玛莉萝丝 · 默认"
+      },
+      "thumbnail_uri": "shipicon/maliluosi_doa.png"
     },
     {
+      "id": "maliluosi_doa@maliluosi_2_doa",
       "category": "skin",
-      "id": "maliluosi_doa@maliluosi_2_doa"
+      "name_i18n": {
+        "zh-CN": "玛莉萝丝 · 浪花与小恶魔从者"
+      },
+      "thumbnail_uri": "shipicon/maliluosi_2_doa.png"
     },
     {
+      "id": "maliluosi_doa@maliluosi_3_doa",
       "category": "skin",
-      "id": "maliluosi_doa@maliluosi_3_doa"
+      "name_i18n": {
+        "zh-CN": "玛莉萝丝 · 热气蒸腾的女神"
+      },
+      "thumbnail_uri": "shipicon/maliluosi_3_doa.png"
     }
   ],
   "name_i18n": {

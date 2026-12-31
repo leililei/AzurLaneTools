@@ -5,8 +5,12 @@
   "id": "tiejiaohao@tiejiaohao_2",
   "links": [
     {
+      "id": "tiejiaohao",
       "category": "ship",
-      "id": "tiejiaohao"
+      "name_i18n": {
+        "zh-CN": "铁角号"
+      },
+      "thumbnail_uri": "shipicon/tiejiaohao.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "yibei@yibei_3",
   "links": [
     {
+      "id": "yibei",
       "category": "ship",
-      "id": "yibei"
+      "name_i18n": {
+        "zh-CN": "易北"
+      },
+      "thumbnail_uri": "shipicon/yibei.png"
     }
   ],
   "name_i18n": {

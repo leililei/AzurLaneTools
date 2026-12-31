@@ -5,12 +5,20 @@
   "id": "banjiu",
   "links": [
     {
+      "id": "banjiu@banjiu",
       "category": "skin",
-      "id": "banjiu@banjiu"
+      "name_i18n": {
+        "zh-CN": "斑鸠 · 默认"
+      },
+      "thumbnail_uri": "shipicon/banjiu.png"
     },
     {
+      "id": "banjiu@banjiu_2",
       "category": "skin",
-      "id": "banjiu@banjiu_2"
+      "name_i18n": {
+        "zh-CN": "斑鸠 · 片刻小憩"
+      },
+      "thumbnail_uri": "shipicon/banjiu_2.png"
     }
   ],
   "name_i18n": {

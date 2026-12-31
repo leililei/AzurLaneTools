@@ -5,8 +5,12 @@
   "id": "gaoxiong@gaoxiong",
   "links": [
     {
+      "id": "gaoxiong",
       "category": "ship",
-      "id": "gaoxiong"
+      "name_i18n": {
+        "zh-CN": "高雄"
+      },
+      "thumbnail_uri": "shipicon/gaoxiong.png"
     }
   ],
   "name_i18n": {

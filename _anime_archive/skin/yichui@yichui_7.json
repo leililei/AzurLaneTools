@@ -5,8 +5,12 @@
   "id": "yichui@yichui_7",
   "links": [
     {
+      "id": "yichui",
       "category": "ship",
-      "id": "yichui"
+      "name_i18n": {
+        "zh-CN": "伊吹"
+      },
+      "thumbnail_uri": "shipicon/yichui.png"
     }
   ],
   "name_i18n": {

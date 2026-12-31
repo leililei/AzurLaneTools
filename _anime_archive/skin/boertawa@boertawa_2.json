@@ -5,8 +5,12 @@
   "id": "boertawa@boertawa_2",
   "links": [
     {
+      "id": "boertawa",
       "category": "ship",
-      "id": "boertawa"
+      "name_i18n": {
+        "zh-CN": "波尔塔瓦"
+      },
+      "thumbnail_uri": "shipicon/boertawa.png"
     }
   ],
   "name_i18n": {

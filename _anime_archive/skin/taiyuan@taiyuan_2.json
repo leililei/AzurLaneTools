@@ -5,8 +5,12 @@
   "id": "taiyuan@taiyuan_2",
   "links": [
     {
+      "id": "taiyuan",
       "category": "ship",
-      "id": "taiyuan"
+      "name_i18n": {
+        "zh-CN": "太原"
+      },
+      "thumbnail_uri": "shipicon/taiyuan.png"
     }
   ],
   "name_i18n": {

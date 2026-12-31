@@ -5,8 +5,12 @@
   "id": "kalangshitade@kalangshitade_2",
   "links": [
     {
+      "id": "kalangshitade",
       "category": "ship",
-      "id": "kalangshitade"
+      "name_i18n": {
+        "zh-CN": "喀琅施塔得"
+      },
+      "thumbnail_uri": "shipicon/kalangshitade.png"
     }
   ],
   "name_i18n": {

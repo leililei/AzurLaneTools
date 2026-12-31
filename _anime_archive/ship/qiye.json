@@ -5,48 +5,92 @@
   "id": "qiye",
   "links": [
     {
+      "id": "qiye@qiye",
       "category": "skin",
-      "id": "qiye@qiye"
+      "name_i18n": {
+        "zh-CN": "企业 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qiye.png"
     },
     {
+      "id": "qiye@qiye_2",
       "category": "skin",
-      "id": "qiye@qiye_10"
+      "name_i18n": {
+        "zh-CN": "企业 · 驯鹿之主"
+      },
+      "thumbnail_uri": "shipicon/qiye_2.png"
     },
     {
+      "id": "qiye@qiye_3",
       "category": "skin",
-      "id": "qiye@qiye_2"
+      "name_i18n": {
+        "zh-CN": "企业 · 傲春之牡丹"
+      },
+      "thumbnail_uri": "shipicon/qiye_3.png"
     },
     {
+      "id": "qiye@qiye_4",
       "category": "skin",
-      "id": "qiye@qiye_3"
+      "name_i18n": {
+        "zh-CN": "企业 · Anniversary Drive！"
+      },
+      "thumbnail_uri": "shipicon/qiye_4.png"
     },
     {
+      "id": "qiye@qiye_5",
       "category": "skin",
-      "id": "qiye@qiye_4"
+      "name_i18n": {
+        "zh-CN": "企业 · 翱翔的自由之翼"
+      },
+      "thumbnail_uri": "shipicon/qiye_5.png"
     },
     {
+      "id": "qiye@qiye_6",
       "category": "skin",
-      "id": "qiye@qiye_5"
+      "name_i18n": {
+        "zh-CN": "企业 · 英雄的礼服"
+      },
+      "thumbnail_uri": "shipicon/qiye_6.png"
     },
     {
+      "id": "qiye@qiye_7",
       "category": "skin",
-      "id": "qiye@qiye_6"
+      "name_i18n": {
+        "zh-CN": "企业 · Wind Catcher"
+      },
+      "thumbnail_uri": "shipicon/qiye_7.png"
     },
     {
+      "id": "qiye@qiye_8",
       "category": "skin",
-      "id": "qiye@qiye_7"
+      "name_i18n": {
+        "zh-CN": "企业 · 旅行的启程"
+      },
+      "thumbnail_uri": "shipicon/qiye_8.png"
     },
     {
+      "id": "qiye@qiye_h",
       "category": "skin",
-      "id": "qiye@qiye_8"
+      "name_i18n": {
+        "zh-CN": "企业 · 誓约的星光"
+      },
+      "thumbnail_uri": "shipicon/qiye_h.png"
     },
     {
+      "id": "qiye@qiye_9",
       "category": "skin",
-      "id": "qiye@qiye_9"
+      "name_i18n": {
+        "zh-CN": "企业 · 天际的潜水者"
+      },
+      "thumbnail_uri": "shipicon/qiye_9.png"
     },
     {
+      "id": "qiye@qiye_10",
       "category": "skin",
-      "id": "qiye@qiye_h"
+      "name_i18n": {
+        "zh-CN": "企业 · 雨霁于心晴之时"
+      },
+      "thumbnail_uri": "shipicon/qiye_10.png"
     }
   ],
   "name_i18n": {

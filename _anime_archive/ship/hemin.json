@@ -5,32 +5,60 @@
   "id": "hemin",
   "links": [
     {
+      "id": "hemin@hemin",
       "category": "skin",
-      "id": "hemin@hemin"
+      "name_i18n": {
+        "zh-CN": "赫敏 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hemin.png"
     },
     {
+      "id": "hemin@hemin_3",
       "category": "skin",
-      "id": "hemin@hemin_2"
+      "name_i18n": {
+        "zh-CN": "赫敏 · 温柔的纯白天使"
+      },
+      "thumbnail_uri": "shipicon/hemin_3.png"
     },
     {
+      "id": "hemin@hemin_2",
       "category": "skin",
-      "id": "hemin@hemin_3"
+      "name_i18n": {
+        "zh-CN": "赫敏 · 纯白的悠闲假日"
+      },
+      "thumbnail_uri": "shipicon/hemin_2.png"
     },
     {
+      "id": "hemin@hemin_4",
       "category": "skin",
-      "id": "hemin@hemin_4"
+      "name_i18n": {
+        "zh-CN": "赫敏 · 女仆的优雅午后"
+      },
+      "thumbnail_uri": "shipicon/hemin_4.png"
     },
     {
+      "id": "hemin@hemin_5",
       "category": "skin",
-      "id": "hemin@hemin_5"
+      "name_i18n": {
+        "zh-CN": "赫敏 · 百草堂少女"
+      },
+      "thumbnail_uri": "shipicon/hemin_5.png"
     },
     {
+      "id": "hemin@hemin_6",
       "category": "skin",
-      "id": "hemin@hemin_6"
+      "name_i18n": {
+        "zh-CN": "赫敏 · 甜蜜的浓醇冬日"
+      },
+      "thumbnail_uri": "shipicon/hemin_6.png"
     },
     {
+      "id": "hemin@hemin_h",
       "category": "skin",
-      "id": "hemin@hemin_h"
+      "name_i18n": {
+        "zh-CN": "赫敏 · 晨曦的誓言"
+      },
+      "thumbnail_uri": "shipicon/hemin_h.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "kasaer",
   "links": [
     {
+      "id": "kasaer@kasaer",
       "category": "skin",
-      "id": "kasaer@kasaer"
+      "name_i18n": {
+        "zh-CN": "卡萨尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kasaer.png"
     },
     {
+      "id": "kasaer@kasaer_2",
       "category": "skin",
-      "id": "kasaer@kasaer_2"
+      "name_i18n": {
+        "zh-CN": "卡萨尔 · 今夜，大闹一场！"
+      },
+      "thumbnail_uri": "shipicon/kasaer_2.png"
     }
   ],
   "name_i18n": {

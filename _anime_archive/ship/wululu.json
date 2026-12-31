@@ -5,12 +5,20 @@
   "id": "wululu",
   "links": [
     {
+      "id": "wululu@wululu",
       "category": "skin",
-      "id": "wululu@wululu"
+      "name_i18n": {
+        "zh-CN": "乌璐露 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wululu.png"
     },
     {
+      "id": "wululu@wululu_2",
       "category": "skin",
-      "id": "wululu@wululu_2"
+      "name_i18n": {
+        "zh-CN": "乌璐露 · 乌璐露(传颂之物)"
+      },
+      "thumbnail_uri": "shipicon/wululu_2.png"
     }
   ],
   "name_i18n": {

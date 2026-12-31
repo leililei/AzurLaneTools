@@ -5,12 +5,20 @@
   "id": "huan_doa",
   "links": [
     {
+      "id": "huan_doa@huan_doa",
       "category": "skin",
-      "id": "huan_doa@huan_doa"
+      "name_i18n": {
+        "zh-CN": "环 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huan_doa.png"
     },
     {
+      "id": "huan_doa@huan_2_doa",
       "category": "skin",
-      "id": "huan_doa@huan_2_doa"
+      "name_i18n": {
+        "zh-CN": "环 · 女神的沐浴时间"
+      },
+      "thumbnail_uri": "shipicon/huan_2_doa.png"
     }
   ],
   "name_i18n": {

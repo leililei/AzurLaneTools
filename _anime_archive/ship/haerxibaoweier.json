@@ -5,12 +5,20 @@
   "id": "haerxibaoweier",
   "links": [
     {
+      "id": "haerxibaoweier@haerxibaoweier",
       "category": "skin",
-      "id": "haerxibaoweier@haerxibaoweier"
+      "name_i18n": {
+        "zh-CN": "哈尔西·鲍威尔 · 哈尔西鲍威尔"
+      },
+      "thumbnail_uri": "shipicon/haerxibaoweier.png"
     },
     {
+      "id": "haerxibaoweier@haerxibaoweier_3",
       "category": "skin",
-      "id": "haerxibaoweier@haerxibaoweier_3"
+      "name_i18n": {
+        "zh-CN": "哈尔西·鲍威尔 · 春节小福星！"
+      },
+      "thumbnail_uri": "shipicon/haerxibaoweier_3.png"
     }
   ],
   "name_i18n": {

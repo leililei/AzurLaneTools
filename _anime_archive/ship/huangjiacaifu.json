@@ -5,16 +5,28 @@
   "id": "huangjiacaifu",
   "links": [
     {
+      "id": "huangjiacaifu@huangjiacaifu",
       "category": "skin",
-      "id": "huangjiacaifu@huangjiacaifu"
+      "name_i18n": {
+        "zh-CN": "皇家财富号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huangjiacaifu.png"
     },
     {
+      "id": "huangjiacaifu@huangjiacaifu_2",
       "category": "skin",
-      "id": "huangjiacaifu@huangjiacaifu_2"
+      "name_i18n": {
+        "zh-CN": "皇家财富号 · 邪神（?）的“美餐”"
+      },
+      "thumbnail_uri": "shipicon/huangjiacaifu_2.png"
     },
     {
+      "id": "huangjiacaifu@huangjiacaifu_3",
       "category": "skin",
-      "id": "huangjiacaifu@huangjiacaifu_3"
+      "name_i18n": {
+        "zh-CN": "皇家财富号 · 海边的约定"
+      },
+      "thumbnail_uri": "shipicon/huangjiacaifu_3.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "luyisiweier@luyisiweier",
   "links": [
     {
+      "id": "luyisiweier",
       "category": "ship",
-      "id": "luyisiweier"
+      "name_i18n": {
+        "zh-CN": "路易斯维尔"
+      },
+      "thumbnail_uri": "shipicon/luyisiweier.png"
     }
   ],
   "name_i18n": {

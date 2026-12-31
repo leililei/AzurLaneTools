@@ -5,8 +5,12 @@
   "id": "heizewude",
   "links": [
     {
+      "id": "heizewude@heizewude",
       "category": "skin",
-      "id": "heizewude@heizewude"
+      "name_i18n": {
+        "zh-CN": "黑泽伍德 · 默认"
+      },
+      "thumbnail_uri": "shipicon/heizewude.png"
     }
   ],
   "name_i18n": {

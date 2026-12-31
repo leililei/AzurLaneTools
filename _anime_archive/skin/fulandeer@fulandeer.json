@@ -5,8 +5,12 @@
   "id": "fulandeer@fulandeer",
   "links": [
     {
+      "id": "fulandeer",
       "category": "ship",
-      "id": "fulandeer"
+      "name_i18n": {
+        "zh-CN": "弗兰德尔"
+      },
+      "thumbnail_uri": "shipicon/fulandeer.png"
     }
   ],
   "name_i18n": {

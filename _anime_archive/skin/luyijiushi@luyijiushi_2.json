@@ -5,8 +5,12 @@
   "id": "luyijiushi@luyijiushi_2",
   "links": [
     {
+      "id": "luyijiushi",
       "category": "ship",
-      "id": "luyijiushi"
+      "name_i18n": {
+        "zh-CN": "路易九世"
+      },
+      "thumbnail_uri": "shipicon/luyijiushi.png"
     }
   ],
   "name_i18n": {

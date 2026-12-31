@@ -5,16 +5,28 @@
   "id": "niukasier",
   "links": [
     {
+      "id": "niukasier@niukasier",
       "category": "skin",
-      "id": "niukasier@niukasier"
+      "name_i18n": {
+        "zh-CN": "纽卡斯尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/niukasier.png"
     },
     {
+      "id": "niukasier@niukasier_2",
       "category": "skin",
-      "id": "niukasier@niukasier_2"
+      "name_i18n": {
+        "zh-CN": "纽卡斯尔 · 木槿风情"
+      },
+      "thumbnail_uri": "shipicon/niukasier_2.png"
     },
     {
+      "id": "niukasier@niukasier_g",
       "category": "skin",
-      "id": "niukasier@niukasier_g"
+      "name_i18n": {
+        "zh-CN": "纽卡斯尔 · 纽卡斯尔.改"
+      },
+      "thumbnail_uri": "shipicon/niukasier_g.png"
     }
   ],
   "name_i18n": {

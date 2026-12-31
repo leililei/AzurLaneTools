@@ -5,8 +5,12 @@
   "id": "qianzao@qianzao_2",
   "links": [
     {
+      "id": "qianzao",
       "category": "ship",
-      "id": "qianzao"
+      "name_i18n": {
+        "zh-CN": "如月千早"
+      },
+      "thumbnail_uri": "shipicon/qianzao.png"
     }
   ],
   "name_i18n": {

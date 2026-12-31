@@ -5,16 +5,28 @@
   "id": "tiancheng",
   "links": [
     {
+      "id": "tiancheng@tiancheng",
       "category": "skin",
-      "id": "tiancheng@tiancheng"
+      "name_i18n": {
+        "zh-CN": "天城 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tiancheng.png"
     },
     {
+      "id": "tiancheng@tiancheng_2",
       "category": "skin",
-      "id": "tiancheng@tiancheng_2"
+      "name_i18n": {
+        "zh-CN": "天城 · 走水静莲"
+      },
+      "thumbnail_uri": "shipicon/tiancheng_2.png"
     },
     {
+      "id": "tiancheng@tiancheng_3",
       "category": "skin",
-      "id": "tiancheng@tiancheng_3"
+      "name_i18n": {
+        "zh-CN": "天城 · 红鸢的闲暇片刻"
+      },
+      "thumbnail_uri": "shipicon/tiancheng_3.png"
     }
   ],
   "name_i18n": {

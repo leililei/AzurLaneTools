@@ -5,8 +5,12 @@
   "id": "wenqinzuojiaobeidi@wenqinzuojiaobeidi",
   "links": [
     {
+      "id": "wenqinzuojiaobeidi",
       "category": "ship",
-      "id": "wenqinzuojiaobeidi"
+      "name_i18n": {
+        "zh-CN": "文琴佐·焦贝蒂"
+      },
+      "thumbnail_uri": "shipicon/wenqinzuojiaobeidi.png"
     }
   ],
   "name_i18n": {

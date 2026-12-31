@@ -5,8 +5,12 @@
   "id": "xingdengbao@xingdengbao_2",
   "links": [
     {
+      "id": "xingdengbao",
       "category": "ship",
-      "id": "xingdengbao"
+      "name_i18n": {
+        "zh-CN": "兴登堡"
+      },
+      "thumbnail_uri": "shipicon/xingdengbao.png"
     }
   ],
   "name_i18n": {

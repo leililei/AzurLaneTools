@@ -5,8 +5,12 @@
   "id": "sitanli",
   "links": [
     {
+      "id": "sitanli@sitanli",
       "category": "skin",
-      "id": "sitanli@sitanli"
+      "name_i18n": {
+        "zh-CN": "斯坦利 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sitanli.png"
     }
   ],
   "name_i18n": {

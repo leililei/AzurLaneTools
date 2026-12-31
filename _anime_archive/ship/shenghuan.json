@@ -5,12 +5,20 @@
   "id": "shenghuan",
   "links": [
     {
+      "id": "shenghuan@shenghuan",
       "category": "skin",
-      "id": "shenghuan@shenghuan"
+      "name_i18n": {
+        "zh-CN": "圣胡安 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shenghuan.png"
     },
     {
+      "id": "shenghuan@shenghuan_2",
       "category": "skin",
-      "id": "shenghuan@shenghuan_2"
+      "name_i18n": {
+        "zh-CN": "圣胡安 · Loinging Princess"
+      },
+      "thumbnail_uri": "shipicon/shenghuan_2.png"
     }
   ],
   "name_i18n": {

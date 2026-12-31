@@ -5,8 +5,12 @@
   "id": "haman@haman",
   "links": [
     {
+      "id": "haman",
       "category": "ship",
-      "id": "haman"
+      "name_i18n": {
+        "zh-CN": "哈曼"
+      },
+      "thumbnail_uri": "shipicon/haman.png"
     }
   ],
   "name_i18n": {

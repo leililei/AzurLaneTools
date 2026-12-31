@@ -5,12 +5,20 @@
   "id": "aimannuaier",
   "links": [
     {
+      "id": "aimannuaier@aimannuaier",
       "category": "skin",
-      "id": "aimannuaier@aimannuaier"
+      "name_i18n": {
+        "zh-CN": "埃曼努埃尔·佩萨格诺 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aimannuaier.png"
     },
     {
+      "id": "aimannuaier@aimannuaier_2",
       "category": "skin",
-      "id": "aimannuaier@aimannuaier_2"
+      "name_i18n": {
+        "zh-CN": "埃曼努埃尔·佩萨格诺 · 后台准备时间"
+      },
+      "thumbnail_uri": "shipicon/aimannuaier_2.png"
     }
   ],
   "name_i18n": {

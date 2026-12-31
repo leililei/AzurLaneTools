@@ -5,8 +5,12 @@
   "id": "baixue@baixue",
   "links": [
     {
+      "id": "baixue",
       "category": "ship",
-      "id": "baixue"
+      "name_i18n": {
+        "zh-CN": "白雪"
+      },
+      "thumbnail_uri": "shipicon/baixue.png"
     }
   ],
   "name_i18n": {

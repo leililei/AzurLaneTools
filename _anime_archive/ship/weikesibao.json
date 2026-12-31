@@ -5,16 +5,28 @@
   "id": "weikesibao",
   "links": [
     {
+      "id": "weikesibao@weikesibao",
       "category": "skin",
-      "id": "weikesibao@weikesibao"
+      "name_i18n": {
+        "zh-CN": "维克斯堡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/weikesibao.png"
     },
     {
+      "id": "weikesibao@weikesibao_2",
       "category": "skin",
-      "id": "weikesibao@weikesibao_2"
+      "name_i18n": {
+        "zh-CN": "维克斯堡 · 闪亮的赛车偶像"
+      },
+      "thumbnail_uri": "shipicon/weikesibao_2.png"
     },
     {
+      "id": "weikesibao@weikesibao_3",
       "category": "skin",
-      "id": "weikesibao@weikesibao_3"
+      "name_i18n": {
+        "zh-CN": "维克斯堡 · 闪亮的赛车偶像"
+      },
+      "thumbnail_uri": "shipicon/weikesibao_3.png"
     }
   ],
   "name_i18n": {

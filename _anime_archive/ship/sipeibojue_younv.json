@@ -5,8 +5,12 @@
   "id": "sipeibojue_younv",
   "links": [
     {
+      "id": "sipeibojue_younv@sipeibojue_younv",
       "category": "skin",
-      "id": "sipeibojue_younv@sipeibojue_younv"
+      "name_i18n": {
+        "zh-CN": "小斯佩 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sipeibojue_younv.png"
     }
   ],
   "name_i18n": {

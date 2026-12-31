@@ -5,12 +5,20 @@
   "id": "malani",
   "links": [
     {
+      "id": "malani@malani",
       "category": "skin",
-      "id": "malani@malani"
+      "name_i18n": {
+        "zh-CN": "马拉尼 · 默认"
+      },
+      "thumbnail_uri": "shipicon/malani.png"
     },
     {
+      "id": "malani@malani_3",
       "category": "skin",
-      "id": "malani@malani_3"
+      "name_i18n": {
+        "zh-CN": "马拉尼 · 东煌之仪"
+      },
+      "thumbnail_uri": "shipicon/malani_3.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "jiyi",
   "links": [
     {
+      "id": "jiyi@jiyi",
       "category": "skin",
-      "id": "jiyi@jiyi"
+      "name_i18n": {
+        "zh-CN": "纪伊 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jiyi.png"
     },
     {
+      "id": "jiyi@jiyi_2",
       "category": "skin",
-      "id": "jiyi@jiyi_2"
+      "name_i18n": {
+        "zh-CN": "纪伊 · 水边的诱惑"
+      },
+      "thumbnail_uri": "shipicon/jiyi_2.png"
     }
   ],
   "name_i18n": {

@@ -5,40 +5,76 @@
   "id": "shancheng",
   "links": [
     {
+      "id": "shancheng@shancheng",
       "category": "skin",
-      "id": "shancheng@shancheng"
+      "name_i18n": {
+        "zh-CN": "山城 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shancheng.png"
     },
     {
+      "id": "shancheng@shancheng_2",
       "category": "skin",
-      "id": "shancheng@shancheng_2"
+      "name_i18n": {
+        "zh-CN": "山城 · 季夏攻势？"
+      },
+      "thumbnail_uri": "shipicon/shancheng_2.png"
     },
     {
+      "id": "shancheng@shancheng_3",
       "category": "skin",
-      "id": "shancheng@shancheng_3"
+      "name_i18n": {
+        "zh-CN": "山城 · 圣诞攻势！"
+      },
+      "thumbnail_uri": "shipicon/shancheng_3.png"
     },
     {
+      "id": "shancheng@shancheng_4",
       "category": "skin",
-      "id": "shancheng@shancheng_4"
+      "name_i18n": {
+        "zh-CN": "山城 · 盛装的黑猫"
+      },
+      "thumbnail_uri": "shipicon/shancheng_4.png"
     },
     {
+      "id": "shancheng@shancheng_7",
       "category": "skin",
-      "id": "shancheng@shancheng_6"
+      "name_i18n": {
+        "zh-CN": "山城 · 看板娘攻势！？"
+      },
+      "thumbnail_uri": "shipicon/shancheng_7.png"
     },
     {
+      "id": "shancheng@shancheng_8",
       "category": "skin",
-      "id": "shancheng@shancheng_7"
+      "name_i18n": {
+        "zh-CN": "山城 · 假日攻势！"
+      },
+      "thumbnail_uri": "shipicon/shancheng_8.png"
     },
     {
+      "id": "shancheng@shancheng_6",
       "category": "skin",
-      "id": "shancheng@shancheng_8"
+      "name_i18n": {
+        "zh-CN": "山城 · 制服攻势！"
+      },
+      "thumbnail_uri": "shipicon/shancheng_6.png"
     },
     {
+      "id": "shancheng@shancheng_h",
       "category": "skin",
-      "id": "shancheng@shancheng_g"
+      "name_i18n": {
+        "zh-CN": "山城 · 花嫁攻势！"
+      },
+      "thumbnail_uri": "shipicon/shancheng_h.png"
     },
     {
+      "id": "shancheng@shancheng_g",
       "category": "skin",
-      "id": "shancheng@shancheng_h"
+      "name_i18n": {
+        "zh-CN": "山城 · 山城.改"
+      },
+      "thumbnail_uri": "shipicon/shancheng_g.png"
     }
   ],
   "name_i18n": {

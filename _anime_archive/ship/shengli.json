@@ -5,20 +5,36 @@
   "id": "shengli",
   "links": [
     {
+      "id": "shengli@shengli",
       "category": "skin",
-      "id": "shengli@shengli"
+      "name_i18n": {
+        "zh-CN": "胜利 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shengli.png"
     },
     {
+      "id": "shengli@shengli_2",
       "category": "skin",
-      "id": "shengli@shengli_2"
+      "name_i18n": {
+        "zh-CN": "胜利 · 女神的休憩日"
+      },
+      "thumbnail_uri": "shipicon/shengli_2.png"
     },
     {
+      "id": "shengli@shengli_3",
       "category": "skin",
-      "id": "shengli@shengli_3"
+      "name_i18n": {
+        "zh-CN": "胜利 · 春之女神的引导"
+      },
+      "thumbnail_uri": "shipicon/shengli_3.png"
     },
     {
+      "id": "shengli@shengli_4",
       "category": "skin",
-      "id": "shengli@shengli_4"
+      "name_i18n": {
+        "zh-CN": "胜利 · 晚夏良宵"
+      },
+      "thumbnail_uri": "shipicon/shengli_4.png"
     }
   ],
   "name_i18n": {

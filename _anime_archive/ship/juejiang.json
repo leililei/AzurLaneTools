@@ -5,12 +5,20 @@
   "id": "juejiang",
   "links": [
     {
+      "id": "juejiang@juejiang",
       "category": "skin",
-      "id": "juejiang@juejiang"
+      "name_i18n": {
+        "zh-CN": "倔强 · 默认"
+      },
+      "thumbnail_uri": "shipicon/juejiang.png"
     },
     {
+      "id": "juejiang@juejiang_2",
       "category": "skin",
-      "id": "juejiang@juejiang_2"
+      "name_i18n": {
+        "zh-CN": "倔强 · 沙滩上的魔法使(?)"
+      },
+      "thumbnail_uri": "shipicon/juejiang_2.png"
     }
   ],
   "name_i18n": {

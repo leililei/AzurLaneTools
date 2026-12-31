@@ -5,8 +5,12 @@
   "id": "guangrong_alter@guangrong_alter",
   "links": [
     {
+      "id": "guangrong_alter",
       "category": "ship",
-      "id": "guangrong_alter"
+      "name_i18n": {
+        "zh-CN": "光荣·META"
+      },
+      "thumbnail_uri": "shipicon/guangrong_alter.png"
     }
   ],
   "name_i18n": {

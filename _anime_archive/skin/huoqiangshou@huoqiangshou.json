@@ -5,8 +5,12 @@
   "id": "huoqiangshou@huoqiangshou",
   "links": [
     {
+      "id": "huoqiangshou",
       "category": "ship",
-      "id": "huoqiangshou"
+      "name_i18n": {
+        "zh-CN": "火枪手"
+      },
+      "thumbnail_uri": "shipicon/huoqiangshou.png"
     }
   ],
   "name_i18n": {

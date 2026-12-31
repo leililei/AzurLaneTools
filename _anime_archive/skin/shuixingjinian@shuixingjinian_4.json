@@ -5,8 +5,12 @@
   "id": "shuixingjinian@shuixingjinian_4",
   "links": [
     {
+      "id": "shuixingjinian",
       "category": "ship",
-      "id": "shuixingjinian"
+      "name_i18n": {
+        "zh-CN": "水星纪念"
+      },
+      "thumbnail_uri": "shipicon/shuixingjinian.png"
     }
   ],
   "name_i18n": {

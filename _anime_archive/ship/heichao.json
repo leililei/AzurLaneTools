@@ -5,8 +5,12 @@
   "id": "heichao",
   "links": [
     {
+      "id": "heichao@heichao",
       "category": "skin",
-      "id": "heichao@heichao"
+      "name_i18n": {
+        "zh-CN": "黑潮 · 默认"
+      },
+      "thumbnail_uri": "shipicon/heichao.png"
     }
   ],
   "name_i18n": {

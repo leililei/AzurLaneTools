@@ -5,8 +5,12 @@
   "id": "aierbin@aierbin_3",
   "links": [
     {
+      "id": "aierbin",
       "category": "ship",
-      "id": "aierbin"
+      "name_i18n": {
+        "zh-CN": "埃尔宾"
+      },
+      "thumbnail_uri": "shipicon/aierbin.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "taertu@taertu",
   "links": [
     {
+      "id": "taertu",
       "category": "ship",
-      "id": "taertu"
+      "name_i18n": {
+        "zh-CN": "塔尔图"
+      },
+      "thumbnail_uri": "shipicon/taertu.png"
     }
   ],
   "name_i18n": {

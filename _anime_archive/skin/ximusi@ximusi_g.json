@@ -5,8 +5,12 @@
   "id": "ximusi@ximusi_g",
   "links": [
     {
+      "id": "ximusi",
       "category": "ship",
-      "id": "ximusi"
+      "name_i18n": {
+        "zh-CN": "西姆斯"
+      },
+      "thumbnail_uri": "shipicon/ximusi.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "aruituosha",
   "links": [
     {
+      "id": "aruituosha@aruituosha",
       "category": "skin",
-      "id": "aruituosha@aruituosha"
+      "name_i18n": {
+        "zh-CN": "阿瑞托莎 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aruituosha.png"
     }
   ],
   "name_i18n": {

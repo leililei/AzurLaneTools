@@ -5,8 +5,12 @@
   "id": "yilisi_doa@yilisi_2_doa",
   "links": [
     {
+      "id": "yilisi_doa",
       "category": "ship",
-      "id": "yilisi_doa"
+      "name_i18n": {
+        "zh-CN": "伊莉丝"
+      },
+      "thumbnail_uri": "shipicon/yilisi_doa.png"
     }
   ],
   "name_i18n": {

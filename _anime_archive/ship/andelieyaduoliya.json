@@ -5,12 +5,20 @@
   "id": "andelieyaduoliya",
   "links": [
     {
+      "id": "andelieyaduoliya@andelieyaduoliya",
       "category": "skin",
-      "id": "andelieyaduoliya@andelieyaduoliya"
+      "name_i18n": {
+        "zh-CN": "安德烈亚·多利亚 · 默认"
+      },
+      "thumbnail_uri": "shipicon/andelieyaduoliya.png"
     },
     {
+      "id": "andelieyaduoliya@andelieyaduoliya_2",
       "category": "skin",
-      "id": "andelieyaduoliya@andelieyaduoliya_2"
+      "name_i18n": {
+        "zh-CN": "安德烈亚·多利亚 · 安心舒适之旅"
+      },
+      "thumbnail_uri": "shipicon/andelieyaduoliya_2.png"
     }
   ],
   "name_i18n": {

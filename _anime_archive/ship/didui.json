@@ -5,12 +5,20 @@
   "id": "didui",
   "links": [
     {
+      "id": "didui@didui",
       "category": "skin",
-      "id": "didui@didui"
+      "name_i18n": {
+        "zh-CN": "敌对 · 默认"
+      },
+      "thumbnail_uri": "shipicon/didui.png"
     },
     {
+      "id": "didui@didui_2",
       "category": "skin",
-      "id": "didui@didui_2"
+      "name_i18n": {
+        "zh-CN": "敌对 · 水畔的守望之光"
+      },
+      "thumbnail_uri": "shipicon/didui_2.png"
     }
   ],
   "name_i18n": {

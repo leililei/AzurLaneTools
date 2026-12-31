@@ -5,20 +5,36 @@
   "id": "naerxun",
   "links": [
     {
+      "id": "naerxun@naerxun",
       "category": "skin",
-      "id": "naerxun@naerxun"
+      "name_i18n": {
+        "zh-CN": "纳尔逊 · 默认"
+      },
+      "thumbnail_uri": "shipicon/naerxun.png"
     },
     {
+      "id": "naerxun@naerxun_2",
       "category": "skin",
-      "id": "naerxun@naerxun_2"
+      "name_i18n": {
+        "zh-CN": "纳尔逊 · 月之魔女"
+      },
+      "thumbnail_uri": "shipicon/naerxun_2.png"
     },
     {
+      "id": "naerxun@naerxun_3",
       "category": "skin",
-      "id": "naerxun@naerxun_3"
+      "name_i18n": {
+        "zh-CN": "纳尔逊 · 蓝金的夏夜之光"
+      },
+      "thumbnail_uri": "shipicon/naerxun_3.png"
     },
     {
+      "id": "naerxun@naerxun_g",
       "category": "skin",
-      "id": "naerxun@naerxun_g"
+      "name_i18n": {
+        "zh-CN": "纳尔逊 · 纳尔逊.改"
+      },
+      "thumbnail_uri": "shipicon/naerxun_g.png"
     }
   ],
   "name_i18n": {

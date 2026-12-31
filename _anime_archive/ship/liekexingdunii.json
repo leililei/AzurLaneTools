@@ -5,12 +5,20 @@
   "id": "liekexingdunii",
   "links": [
     {
+      "id": "liekexingdunii@liekexingdunii",
       "category": "skin",
-      "id": "liekexingdunii@liekexingdunii"
+      "name_i18n": {
+        "zh-CN": "列克星敦II · 默认"
+      },
+      "thumbnail_uri": "shipicon/liekexingdunii.png"
     },
     {
+      "id": "liekexingdunii@liekexingdunii_2",
       "category": "skin",
-      "id": "liekexingdunii@liekexingdunii_2"
+      "name_i18n": {
+        "zh-CN": "列克星敦II · 轻飘飘的拂拭时光"
+      },
+      "thumbnail_uri": "shipicon/liekexingdunii_2.png"
     }
   ],
   "name_i18n": {

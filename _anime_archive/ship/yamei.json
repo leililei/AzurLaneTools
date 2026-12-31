@@ -5,12 +5,20 @@
   "id": "yamei",
   "links": [
     {
+      "id": "yamei@yamei",
       "category": "skin",
-      "id": "yamei@yamei"
+      "name_i18n": {
+        "zh-CN": "双海亚美 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yamei.png"
     },
     {
+      "id": "yamei@yamei_2",
       "category": "skin",
-      "id": "yamei@yamei_2"
+      "name_i18n": {
+        "zh-CN": "双海亚美 · 大太鼓、夏之华"
+      },
+      "thumbnail_uri": "shipicon/yamei_2.png"
     }
   ],
   "name_i18n": {

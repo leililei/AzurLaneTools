@@ -5,20 +5,36 @@
   "id": "bailu",
   "links": [
     {
+      "id": "bailu@bailu",
       "category": "skin",
-      "id": "bailu@bailu"
+      "name_i18n": {
+        "zh-CN": "白露 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bailu.png"
     },
     {
+      "id": "bailu@bailu_2",
       "category": "skin",
-      "id": "bailu@bailu_2"
+      "name_i18n": {
+        "zh-CN": "白露 · 要来点鱼雷吗？"
+      },
+      "thumbnail_uri": "shipicon/bailu_2.png"
     },
     {
+      "id": "bailu@bailu_3",
       "category": "skin",
-      "id": "bailu@bailu_3"
+      "name_i18n": {
+        "zh-CN": "白露 · 雪融烟火夜"
+      },
+      "thumbnail_uri": "shipicon/bailu_3.png"
     },
     {
+      "id": "bailu@bailu_g",
       "category": "skin",
-      "id": "bailu@bailu_g"
+      "name_i18n": {
+        "zh-CN": "白露 · 白露.改"
+      },
+      "thumbnail_uri": "shipicon/bailu_g.png"
     }
   ],
   "name_i18n": {

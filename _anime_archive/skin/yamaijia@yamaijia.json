@@ -5,8 +5,12 @@
   "id": "yamaijia@yamaijia",
   "links": [
     {
+      "id": "yamaijia",
       "category": "ship",
-      "id": "yamaijia"
+      "name_i18n": {
+        "zh-CN": "牙买加"
+      },
+      "thumbnail_uri": "shipicon/yamaijia.png"
     }
   ],
   "name_i18n": {

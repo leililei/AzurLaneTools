@@ -5,8 +5,12 @@
   "id": "waerpalaisuo@waerpalaisuo",
   "links": [
     {
+      "id": "waerpalaisuo",
       "category": "ship",
-      "id": "waerpalaisuo"
+      "name_i18n": {
+        "zh-CN": "瓦尔帕莱索"
+      },
+      "thumbnail_uri": "shipicon/waerpalaisuo.png"
     }
   ],
   "name_i18n": {

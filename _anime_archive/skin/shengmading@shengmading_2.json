@@ -5,8 +5,12 @@
   "id": "shengmading@shengmading_2",
   "links": [
     {
+      "id": "shengmading",
       "category": "ship",
-      "id": "shengmading"
+      "name_i18n": {
+        "zh-CN": "圣马丁号"
+      },
+      "thumbnail_uri": "shipicon/shengmading.png"
     }
   ],
   "name_i18n": {

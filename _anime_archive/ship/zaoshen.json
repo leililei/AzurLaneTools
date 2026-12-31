@@ -5,12 +5,20 @@
   "id": "zaoshen",
   "links": [
     {
+      "id": "zaoshen@zaoshen",
       "category": "skin",
-      "id": "zaoshen@zaoshen"
+      "name_i18n": {
+        "zh-CN": "女灶神 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zaoshen.png"
     },
     {
+      "id": "zaoshen@zaoshen_2",
       "category": "skin",
-      "id": "zaoshen@zaoshen_2"
+      "name_i18n": {
+        "zh-CN": "女灶神 · 清凉的赫斯提亚"
+      },
+      "thumbnail_uri": "shipicon/zaoshen_2.png"
     }
   ],
   "name_i18n": {

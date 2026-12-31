@@ -5,32 +5,60 @@
   "id": "changmen",
   "links": [
     {
+      "id": "changmen@changmen",
       "category": "skin",
-      "id": "changmen@changmen"
+      "name_i18n": {
+        "zh-CN": "长门 · 默认"
+      },
+      "thumbnail_uri": "shipicon/changmen.png"
     },
     {
+      "id": "changmen@changmen_2",
       "category": "skin",
-      "id": "changmen@changmen_2"
+      "name_i18n": {
+        "zh-CN": "长门 · 神子的休憩"
+      },
+      "thumbnail_uri": "shipicon/changmen_2.png"
     },
     {
+      "id": "changmen@changmen_3",
       "category": "skin",
-      "id": "changmen@changmen_3"
+      "name_i18n": {
+        "zh-CN": "长门 · 御狐的辉振袖"
+      },
+      "thumbnail_uri": "shipicon/changmen_3.png"
     },
     {
+      "id": "changmen@changmen_4",
       "category": "skin",
-      "id": "changmen@changmen_4"
+      "name_i18n": {
+        "zh-CN": "长门 · 神子的闲暇一刻"
+      },
+      "thumbnail_uri": "shipicon/changmen_4.png"
     },
     {
+      "id": "changmen@changmen_5",
       "category": "skin",
-      "id": "changmen@changmen_5"
+      "name_i18n": {
+        "zh-CN": "长门 · 神子的华服"
+      },
+      "thumbnail_uri": "shipicon/changmen_5.png"
     },
     {
+      "id": "changmen@changmen_6",
       "category": "skin",
-      "id": "changmen@changmen_6"
+      "name_i18n": {
+        "zh-CN": "长门 · 牵心结缘"
+      },
+      "thumbnail_uri": "shipicon/changmen_6.png"
     },
     {
+      "id": "changmen@changmen_h",
       "category": "skin",
-      "id": "changmen@changmen_h"
+      "name_i18n": {
+        "zh-CN": "长门 · 御狐的白装束"
+      },
+      "thumbnail_uri": "shipicon/changmen_h.png"
     }
   ],
   "name_i18n": {

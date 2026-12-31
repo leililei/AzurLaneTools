@@ -5,24 +5,44 @@
   "id": "bailong",
   "links": [
     {
+      "id": "bailong@bailong",
       "category": "skin",
-      "id": "bailong@bailong"
+      "name_i18n": {
+        "zh-CN": "白龙 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bailong.png"
     },
     {
+      "id": "bailong@bailong_2",
       "category": "skin",
-      "id": "bailong@bailong_2"
+      "name_i18n": {
+        "zh-CN": "白龙 · 快刀女仆？"
+      },
+      "thumbnail_uri": "shipicon/bailong_2.png"
     },
     {
+      "id": "bailong@bailong_3",
       "category": "skin",
-      "id": "bailong@bailong_3"
+      "name_i18n": {
+        "zh-CN": "白龙 · 丝竹喧阗"
+      },
+      "thumbnail_uri": "shipicon/bailong_3.png"
     },
     {
+      "id": "bailong@bailong_4",
       "category": "skin",
-      "id": "bailong@bailong_4"
+      "name_i18n": {
+        "zh-CN": "白龙 · 龙雕百炼"
+      },
+      "thumbnail_uri": "shipicon/bailong_4.png"
     },
     {
+      "id": "bailong@bailong_5",
       "category": "skin",
-      "id": "bailong@bailong_5"
+      "name_i18n": {
+        "zh-CN": "白龙 · 薄织四叠"
+      },
+      "thumbnail_uri": "shipicon/bailong_5.png"
     }
   ],
   "name_i18n": {

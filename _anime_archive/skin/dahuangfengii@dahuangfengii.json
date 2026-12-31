@@ -5,8 +5,12 @@
   "id": "dahuangfengii@dahuangfengii",
   "links": [
     {
+      "id": "dahuangfengii",
       "category": "ship",
-      "id": "dahuangfengii"
+      "name_i18n": {
+        "zh-CN": "大黄蜂II"
+      },
+      "thumbnail_uri": "shipicon/dahuangfengii.png"
     }
   ],
   "name_i18n": {

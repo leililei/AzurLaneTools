@@ -5,8 +5,12 @@
   "id": "hdn401",
   "links": [
     {
+      "id": "hdn401@hdn401",
       "category": "skin",
-      "id": "hdn401@hdn401"
+      "name_i18n": {
+        "zh-CN": "贝露 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hdn401.png"
     }
   ],
   "name_i18n": {

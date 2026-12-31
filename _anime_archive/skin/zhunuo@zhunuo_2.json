@@ -5,8 +5,12 @@
   "id": "zhunuo@zhunuo_2",
   "links": [
     {
+      "id": "zhunuo",
       "category": "ship",
-      "id": "zhunuo"
+      "name_i18n": {
+        "zh-CN": "朱诺"
+      },
+      "thumbnail_uri": "shipicon/zhunuo.png"
     }
   ],
   "name_i18n": {

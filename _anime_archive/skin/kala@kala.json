@@ -5,8 +5,12 @@
   "id": "kala@kala",
   "links": [
     {
+      "id": "kala",
       "category": "ship",
-      "id": "kala"
+      "name_i18n": {
+        "zh-CN": "卡菈·伊迪亚斯"
+      },
+      "thumbnail_uri": "shipicon/kala.png"
     }
   ],
   "name_i18n": {

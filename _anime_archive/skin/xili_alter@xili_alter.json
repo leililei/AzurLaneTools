@@ -5,8 +5,12 @@
   "id": "xili_alter@xili_alter",
   "links": [
     {
+      "id": "xili_alter",
       "category": "ship",
-      "id": "xili_alter"
+      "name_i18n": {
+        "zh-CN": "夕立·META"
+      },
+      "thumbnail_uri": "shipicon/xili_alter.png"
     }
   ],
   "name_i18n": {

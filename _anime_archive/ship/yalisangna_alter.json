@@ -5,8 +5,12 @@
   "id": "yalisangna_alter",
   "links": [
     {
+      "id": "yalisangna_alter@yalisangna_alter",
       "category": "skin",
-      "id": "yalisangna_alter@yalisangna_alter"
+      "name_i18n": {
+        "zh-CN": "亚利桑那·META · 默认"
+      },
+      "thumbnail_uri": "shipicon/yalisangna_alter.png"
     }
   ],
   "name_i18n": {

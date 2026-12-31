@@ -5,16 +5,28 @@
   "id": "kaisa",
   "links": [
     {
+      "id": "kaisa@kaisa",
       "category": "skin",
-      "id": "kaisa@kaisa"
+      "name_i18n": {
+        "zh-CN": "朱利奥·凯撒 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kaisa.png"
     },
     {
+      "id": "kaisa@kaisa_2",
       "category": "skin",
-      "id": "kaisa@kaisa_2"
+      "name_i18n": {
+        "zh-CN": "朱利奥·凯撒 · 锻炼达人？"
+      },
+      "thumbnail_uri": "shipicon/kaisa_2.png"
     },
     {
+      "id": "kaisa@kaisa_3",
       "category": "skin",
-      "id": "kaisa@kaisa_3"
+      "name_i18n": {
+        "zh-CN": "朱利奥·凯撒 · 阳光下的Alta marea"
+      },
+      "thumbnail_uri": "shipicon/kaisa_3.png"
     }
   ],
   "name_i18n": {

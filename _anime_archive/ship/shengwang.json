@@ -5,12 +5,20 @@
   "id": "shengwang",
   "links": [
     {
+      "id": "shengwang@shengwang",
       "category": "skin",
-      "id": "shengwang@shengwang"
+      "name_i18n": {
+        "zh-CN": "声望 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shengwang.png"
     },
     {
+      "id": "shengwang@shengwang_2",
       "category": "skin",
-      "id": "shengwang@shengwang_2"
+      "name_i18n": {
+        "zh-CN": "声望 · 韵致深雅"
+      },
+      "thumbnail_uri": "shipicon/shengwang_2.png"
     }
   ],
   "name_i18n": {

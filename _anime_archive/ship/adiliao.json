@@ -5,16 +5,28 @@
   "id": "adiliao",
   "links": [
     {
+      "id": "adiliao@adiliao",
       "category": "skin",
-      "id": "adiliao@adiliao"
+      "name_i18n": {
+        "zh-CN": "阿蒂利奥·雷戈洛 · 默认"
+      },
+      "thumbnail_uri": "shipicon/adiliao.png"
     },
     {
+      "id": "adiliao@adiliao_2",
       "category": "skin",
-      "id": "adiliao@adiliao_2"
+      "name_i18n": {
+        "zh-CN": "阿蒂利奥·雷戈洛 · 灵感之巢"
+      },
+      "thumbnail_uri": "shipicon/adiliao_2.png"
     },
     {
+      "id": "adiliao@adiliao_3",
       "category": "skin",
-      "id": "adiliao@adiliao_3"
+      "name_i18n": {
+        "zh-CN": "阿蒂利奥·雷戈洛 · 云端降落的天使"
+      },
+      "thumbnail_uri": "shipicon/adiliao_3.png"
     }
   ],
   "name_i18n": {

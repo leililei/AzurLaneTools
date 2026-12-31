@@ -5,8 +5,12 @@
   "id": "boerzhanuo@boerzhanuo_2",
   "links": [
     {
+      "id": "boerzhanuo",
       "category": "ship",
-      "id": "boerzhanuo"
+      "name_i18n": {
+        "zh-CN": "博尔扎诺"
+      },
+      "thumbnail_uri": "shipicon/boerzhanuo.png"
     }
   ],
   "name_i18n": {

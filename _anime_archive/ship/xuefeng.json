@@ -5,20 +5,36 @@
   "id": "xuefeng",
   "links": [
     {
+      "id": "xuefeng@xuefeng",
       "category": "skin",
-      "id": "xuefeng@xuefeng"
+      "name_i18n": {
+        "zh-CN": "雪风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xuefeng.png"
     },
     {
+      "id": "xuefeng@xuefeng_2",
       "category": "skin",
-      "id": "xuefeng@xuefeng_2"
+      "name_i18n": {
+        "zh-CN": "雪风 · 秋千上的雪风大人"
+      },
+      "thumbnail_uri": "shipicon/xuefeng_2.png"
     },
     {
+      "id": "xuefeng@xuefeng_3",
       "category": "skin",
-      "id": "xuefeng@xuefeng_3"
+      "name_i18n": {
+        "zh-CN": "雪风 · 冬之雪风"
+      },
+      "thumbnail_uri": "shipicon/xuefeng_3.png"
     },
     {
+      "id": "xuefeng@xuefeng_h",
       "category": "skin",
-      "id": "xuefeng@xuefeng_h"
+      "name_i18n": {
+        "zh-CN": "雪风 · 春日的暖风"
+      },
+      "thumbnail_uri": "shipicon/xuefeng_h.png"
     }
   ],
   "name_i18n": {

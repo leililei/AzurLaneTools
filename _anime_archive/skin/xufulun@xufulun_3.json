@@ -5,8 +5,12 @@
   "id": "xufulun@xufulun_3",
   "links": [
     {
+      "id": "xufulun",
       "category": "ship",
-      "id": "xufulun"
+      "name_i18n": {
+        "zh-CN": "絮弗伦"
+      },
+      "thumbnail_uri": "shipicon/xufulun.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "changshehao",
   "links": [
     {
+      "id": "changshehao@changshehao",
       "category": "skin",
-      "id": "changshehao@changshehao"
+      "name_i18n": {
+        "zh-CN": "长蛇号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/changshehao.png"
     },
     {
+      "id": "changshehao@changshehao_2",
       "category": "skin",
-      "id": "changshehao@changshehao_2"
+      "name_i18n": {
+        "zh-CN": "长蛇号 · 纯白的捕食者"
+      },
+      "thumbnail_uri": "shipicon/changshehao_2.png"
     }
   ],
   "name_i18n": {

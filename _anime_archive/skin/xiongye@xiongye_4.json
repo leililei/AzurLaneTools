@@ -5,8 +5,12 @@
   "id": "xiongye@xiongye_4",
   "links": [
     {
+      "id": "xiongye",
       "category": "ship",
-      "id": "xiongye"
+      "name_i18n": {
+        "zh-CN": "熊野"
+      },
+      "thumbnail_uri": "shipicon/xiongye.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "shengnvzhende@shengnvzhende_2",
   "links": [
     {
+      "id": "shengnvzhende",
       "category": "ship",
-      "id": "shengnvzhende"
+      "name_i18n": {
+        "zh-CN": "圣女贞德"
+      },
+      "thumbnail_uri": "shipicon/shengnvzhende.png"
     }
   ],
   "name_i18n": {

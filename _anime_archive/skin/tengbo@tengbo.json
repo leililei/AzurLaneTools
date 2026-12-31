@@ -5,8 +5,12 @@
   "id": "tengbo@tengbo",
   "links": [
     {
+      "id": "tengbo",
       "category": "ship",
-      "id": "tengbo"
+      "name_i18n": {
+        "zh-CN": "藤波"
+      },
+      "thumbnail_uri": "shipicon/tengbo.png"
     }
   ],
   "name_i18n": {

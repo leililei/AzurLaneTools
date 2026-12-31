@@ -5,8 +5,12 @@
   "id": "zexi",
   "links": [
     {
+      "id": "zexi@zexi",
       "category": "skin",
-      "id": "zexi@zexi"
+      "name_i18n": {
+        "zh-CN": "泽西 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zexi.png"
     }
   ],
   "name_i18n": {

@@ -5,28 +5,52 @@
   "id": "heitaizi",
   "links": [
     {
+      "id": "heitaizi@heitaizi",
       "category": "skin",
-      "id": "heitaizi@heitaizi"
+      "name_i18n": {
+        "zh-CN": "黑太子 · 默认"
+      },
+      "thumbnail_uri": "shipicon/heitaizi.png"
     },
     {
+      "id": "heitaizi@heitaizi_2",
       "category": "skin",
-      "id": "heitaizi@heitaizi_2"
+      "name_i18n": {
+        "zh-CN": "黑太子 · White Princess"
+      },
+      "thumbnail_uri": "shipicon/heitaizi_2.png"
     },
     {
+      "id": "heitaizi@heitaizi_3",
       "category": "skin",
-      "id": "heitaizi@heitaizi_3"
+      "name_i18n": {
+        "zh-CN": "黑太子 · Fairmaid·Spring"
+      },
+      "thumbnail_uri": "shipicon/heitaizi_3.png"
     },
     {
+      "id": "heitaizi@heitaizi_4",
       "category": "skin",
-      "id": "heitaizi@heitaizi_4"
+      "name_i18n": {
+        "zh-CN": "黑太子 · Pop The Cork"
+      },
+      "thumbnail_uri": "shipicon/heitaizi_4.png"
     },
     {
+      "id": "heitaizi@heitaizi_5",
       "category": "skin",
-      "id": "heitaizi@heitaizi_5"
+      "name_i18n": {
+        "zh-CN": "黑太子 · 迷糊的侍者？"
+      },
+      "thumbnail_uri": "shipicon/heitaizi_5.png"
     },
     {
+      "id": "heitaizi@heitaizi_h",
       "category": "skin",
-      "id": "heitaizi@heitaizi_h"
+      "name_i18n": {
+        "zh-CN": "黑太子 · Love's Greeting（爱的礼赞）"
+      },
+      "thumbnail_uri": "shipicon/heitaizi_h.png"
     }
   ],
   "name_i18n": {

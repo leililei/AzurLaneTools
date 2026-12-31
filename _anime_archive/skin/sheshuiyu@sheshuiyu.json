@@ -5,8 +5,12 @@
   "id": "sheshuiyu@sheshuiyu",
   "links": [
     {
+      "id": "sheshuiyu",
       "category": "ship",
-      "id": "sheshuiyu"
+      "name_i18n": {
+        "zh-CN": "射水鱼"
+      },
+      "thumbnail_uri": "shipicon/sheshuiyu.png"
     }
   ],
   "name_i18n": {

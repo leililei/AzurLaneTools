@@ -5,8 +5,12 @@
   "id": "aruituosha@aruituosha",
   "links": [
     {
+      "id": "aruituosha",
       "category": "ship",
-      "id": "aruituosha"
+      "name_i18n": {
+        "zh-CN": "阿瑞托莎"
+      },
+      "thumbnail_uri": "shipicon/aruituosha.png"
     }
   ],
   "name_i18n": {

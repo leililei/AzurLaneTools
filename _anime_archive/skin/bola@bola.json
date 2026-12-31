@@ -5,8 +5,12 @@
   "id": "bola@bola",
   "links": [
     {
+      "id": "bola",
       "category": "ship",
-      "id": "bola"
+      "name_i18n": {
+        "zh-CN": "波拉"
+      },
+      "thumbnail_uri": "shipicon/bola.png"
     }
   ],
   "name_i18n": {

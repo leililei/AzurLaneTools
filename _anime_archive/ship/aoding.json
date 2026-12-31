@@ -5,12 +5,20 @@
   "id": "aoding",
   "links": [
     {
+      "id": "aoding@aoding",
       "category": "skin",
-      "id": "aoding@aoding"
+      "name_i18n": {
+        "zh-CN": "奥丁 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aoding.png"
     },
     {
+      "id": "aoding@aoding_2",
       "category": "skin",
-      "id": "aoding@aoding_2"
+      "name_i18n": {
+        "zh-CN": "奥丁 · 挥毫苍雪"
+      },
+      "thumbnail_uri": "shipicon/aoding_2.png"
     }
   ],
   "name_i18n": {

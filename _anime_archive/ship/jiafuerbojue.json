@@ -5,12 +5,20 @@
   "id": "jiafuerbojue",
   "links": [
     {
+      "id": "jiafuerbojue@jiafuerbojue",
       "category": "skin",
-      "id": "jiafuerbojue@jiafuerbojue"
+      "name_i18n": {
+        "zh-CN": "加富尔伯爵 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jiafuerbojue.png"
     },
     {
+      "id": "jiafuerbojue@jiafuerbojue_2",
       "category": "skin",
-      "id": "jiafuerbojue@jiafuerbojue_2"
+      "name_i18n": {
+        "zh-CN": "加富尔伯爵 · 激战的盛夏海滩"
+      },
+      "thumbnail_uri": "shipicon/jiafuerbojue_2.png"
     }
   ],
   "name_i18n": {

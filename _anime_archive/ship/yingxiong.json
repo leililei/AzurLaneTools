@@ -5,12 +5,20 @@
   "id": "yingxiong",
   "links": [
     {
+      "id": "yingxiong@yingxiong",
       "category": "skin",
-      "id": "yingxiong@yingxiong"
+      "name_i18n": {
+        "zh-CN": "英雄 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yingxiong.png"
     },
     {
+      "id": "yingxiong@yingxiong_2",
       "category": "skin",
-      "id": "yingxiong@yingxiong_2"
+      "name_i18n": {
+        "zh-CN": "英雄 · 邻座的小恶魔"
+      },
+      "thumbnail_uri": "shipicon/yingxiong_2.png"
     }
   ],
   "name_i18n": {

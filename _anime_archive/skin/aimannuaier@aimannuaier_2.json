@@ -5,8 +5,12 @@
   "id": "aimannuaier@aimannuaier_2",
   "links": [
     {
+      "id": "aimannuaier",
       "category": "ship",
-      "id": "aimannuaier"
+      "name_i18n": {
+        "zh-CN": "埃曼努埃尔·佩萨格诺"
+      },
+      "thumbnail_uri": "shipicon/aimannuaier.png"
     }
   ],
   "name_i18n": {

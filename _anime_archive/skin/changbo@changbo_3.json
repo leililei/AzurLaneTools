@@ -5,8 +5,12 @@
   "id": "changbo@changbo_3",
   "links": [
     {
+      "id": "changbo",
       "category": "ship",
-      "id": "changbo"
+      "name_i18n": {
+        "zh-CN": "长波"
+      },
+      "thumbnail_uri": "shipicon/changbo.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "longwu@longwu_2",
   "links": [
     {
+      "id": "longwu",
       "category": "ship",
-      "id": "longwu"
+      "name_i18n": {
+        "zh-CN": "龙武"
+      },
+      "thumbnail_uri": "shipicon/longwu.png"
     }
   ],
   "name_i18n": {

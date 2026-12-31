@@ -5,8 +5,12 @@
   "id": "huixing@huixing_g",
   "links": [
     {
+      "id": "huixing",
       "category": "ship",
-      "id": "huixing"
+      "name_i18n": {
+        "zh-CN": "彗星"
+      },
+      "thumbnail_uri": "shipicon/huixing.png"
     }
   ],
   "name_i18n": {

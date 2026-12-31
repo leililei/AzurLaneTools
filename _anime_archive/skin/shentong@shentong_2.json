@@ -5,8 +5,12 @@
   "id": "shentong@shentong_2",
   "links": [
     {
+      "id": "shentong",
       "category": "ship",
-      "id": "shentong"
+      "name_i18n": {
+        "zh-CN": "神通"
+      },
+      "thumbnail_uri": "shipicon/shentong.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "yingyong",
   "links": [
     {
+      "id": "yingyong@yingyong",
       "category": "skin",
-      "id": "yingyong@yingyong"
+      "name_i18n": {
+        "zh-CN": "英勇 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yingyong.png"
     },
     {
+      "id": "yingyong@yingyong_2",
       "category": "skin",
-      "id": "yingyong@yingyong_2"
+      "name_i18n": {
+        "zh-CN": "英勇 · 小护士的时间"
+      },
+      "thumbnail_uri": "shipicon/yingyong_2.png"
     },
     {
+      "id": "yingyong@yingyong_3",
       "category": "skin",
-      "id": "yingyong@yingyong_3"
+      "name_i18n": {
+        "zh-CN": "英勇 · 英勇女王陛下？"
+      },
+      "thumbnail_uri": "shipicon/yingyong_3.png"
     }
   ],
   "name_i18n": {

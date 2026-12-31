@@ -5,8 +5,12 @@
   "id": "lulutiye@lulutiye_2",
   "links": [
     {
+      "id": "lulutiye",
       "category": "ship",
-      "id": "lulutiye"
+      "name_i18n": {
+        "zh-CN": "露露缇耶"
+      },
+      "thumbnail_uri": "shipicon/lulutiye.png"
     }
   ],
   "name_i18n": {

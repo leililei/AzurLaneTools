@@ -5,8 +5,12 @@
   "id": "nananpudun@nananpudun_2",
   "links": [
     {
+      "id": "nananpudun",
       "category": "ship",
-      "id": "nananpudun"
+      "name_i18n": {
+        "zh-CN": "南安普顿"
+      },
+      "thumbnail_uri": "shipicon/nananpudun.png"
     }
   ],
   "name_i18n": {

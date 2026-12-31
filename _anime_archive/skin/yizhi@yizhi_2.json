@@ -5,8 +5,12 @@
   "id": "yizhi@yizhi_2",
   "links": [
     {
+      "id": "yizhi",
       "category": "ship",
-      "id": "yizhi"
+      "name_i18n": {
+        "zh-CN": "水濑伊织"
+      },
+      "thumbnail_uri": "shipicon/yizhi.png"
     }
   ],
   "name_i18n": {

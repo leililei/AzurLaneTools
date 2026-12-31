@@ -5,8 +5,12 @@
   "id": "yingwuluo@yingwuluo_3",
   "links": [
     {
+      "id": "yingwuluo",
       "category": "ship",
-      "id": "yingwuluo"
+      "name_i18n": {
+        "zh-CN": "鹦鹉螺"
+      },
+      "thumbnail_uri": "shipicon/yingwuluo.png"
     }
   ],
   "name_i18n": {

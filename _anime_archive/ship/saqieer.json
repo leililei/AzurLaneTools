@@ -5,8 +5,12 @@
   "id": "saqieer",
   "links": [
     {
+      "id": "saqieer@saqieer",
       "category": "skin",
-      "id": "saqieer@saqieer"
+      "name_i18n": {
+        "zh-CN": "撒切尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/saqieer.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "kelaite@kelaite",
   "links": [
     {
+      "id": "kelaite",
       "category": "ship",
-      "id": "kelaite"
+      "name_i18n": {
+        "zh-CN": "柯莱特"
+      },
+      "thumbnail_uri": "shipicon/kelaite.png"
     }
   ],
   "name_i18n": {

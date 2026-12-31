@@ -5,12 +5,20 @@
   "id": "xibeifeng",
   "links": [
     {
+      "id": "xibeifeng@xibeifeng",
       "category": "skin",
-      "id": "xibeifeng@xibeifeng"
+      "name_i18n": {
+        "zh-CN": "西北风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xibeifeng.png"
     },
     {
+      "id": "xibeifeng@xibeifeng_2",
       "category": "skin",
-      "id": "xibeifeng@xibeifeng_2"
+      "name_i18n": {
+        "zh-CN": "西北风 · 独处的沙滩一角"
+      },
+      "thumbnail_uri": "shipicon/xibeifeng_2.png"
     }
   ],
   "name_i18n": {

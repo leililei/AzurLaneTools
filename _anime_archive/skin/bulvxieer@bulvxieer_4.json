@@ -5,8 +5,12 @@
   "id": "bulvxieer@bulvxieer_4",
   "links": [
     {
+      "id": "bulvxieer",
       "category": "ship",
-      "id": "bulvxieer"
+      "name_i18n": {
+        "zh-CN": "布吕歇尔"
+      },
+      "thumbnail_uri": "shipicon/bulvxieer.png"
     }
   ],
   "name_i18n": {

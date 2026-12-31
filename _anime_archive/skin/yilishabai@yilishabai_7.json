@@ -5,8 +5,12 @@
   "id": "yilishabai@yilishabai_7",
   "links": [
     {
+      "id": "yilishabai",
       "category": "ship",
-      "id": "yilishabai"
+      "name_i18n": {
+        "zh-CN": "伊丽莎白女王"
+      },
+      "thumbnail_uri": "shipicon/yilishabai.png"
     }
   ],
   "name_i18n": {

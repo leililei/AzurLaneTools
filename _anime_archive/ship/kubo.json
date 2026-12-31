@@ -5,16 +5,28 @@
   "id": "kubo",
   "links": [
     {
+      "id": "kubo@kubo",
       "category": "skin",
-      "id": "kubo@kubo"
+      "name_i18n": {
+        "zh-CN": "库珀 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kubo.png"
     },
     {
+      "id": "kubo@kubo_2",
       "category": "skin",
-      "id": "kubo@kubo_2"
+      "name_i18n": {
+        "zh-CN": "库珀 · 烈日的网球场"
+      },
+      "thumbnail_uri": "shipicon/kubo_2.png"
     },
     {
+      "id": "kubo@kubo_3",
       "category": "skin",
-      "id": "kubo@kubo_3"
+      "name_i18n": {
+        "zh-CN": "库珀 · 圣夜的温暖馈赠"
+      },
+      "thumbnail_uri": "shipicon/kubo_3.png"
     }
   ],
   "name_i18n": {

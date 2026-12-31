@@ -5,8 +5,12 @@
   "id": "sanriyue@sanriyue_2",
   "links": [
     {
+      "id": "sanriyue",
       "category": "ship",
-      "id": "sanriyue"
+      "name_i18n": {
+        "zh-CN": "三日月"
+      },
+      "thumbnail_uri": "shipicon/sanriyue.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "moluotuofu",
   "links": [
     {
+      "id": "moluotuofu@moluotuofu",
       "category": "skin",
-      "id": "moluotuofu@moluotuofu"
+      "name_i18n": {
+        "zh-CN": "莫洛托夫 · 默认"
+      },
+      "thumbnail_uri": "shipicon/moluotuofu.png"
     },
     {
+      "id": "moluotuofu@moluotuofu_2",
       "category": "skin",
-      "id": "moluotuofu@moluotuofu_2"
+      "name_i18n": {
+        "zh-CN": "莫洛托夫 · 水上微醺"
+      },
+      "thumbnail_uri": "shipicon/moluotuofu_2.png"
     }
   ],
   "name_i18n": {

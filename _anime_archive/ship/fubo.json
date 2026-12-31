@@ -5,12 +5,20 @@
   "id": "fubo",
   "links": [
     {
+      "id": "fubo@fubo",
       "category": "skin",
-      "id": "fubo@fubo"
+      "name_i18n": {
+        "zh-CN": "伏波 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fubo.png"
     },
     {
+      "id": "fubo@fubo_2",
       "category": "skin",
-      "id": "fubo@fubo_2"
+      "name_i18n": {
+        "zh-CN": "伏波 · 淘趣闹新春"
+      },
+      "thumbnail_uri": "shipicon/fubo_2.png"
     }
   ],
   "name_i18n": {

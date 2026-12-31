@@ -5,8 +5,12 @@
   "id": "kaersilue@kaersilue_g",
   "links": [
     {
+      "id": "kaersilue",
       "category": "ship",
-      "id": "kaersilue"
+      "name_i18n": {
+        "zh-CN": "卡尔斯鲁厄"
+      },
+      "thumbnail_uri": "shipicon/kaersilue.png"
     }
   ],
   "name_i18n": {

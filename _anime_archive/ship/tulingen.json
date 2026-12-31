@@ -5,12 +5,20 @@
   "id": "tulingen",
   "links": [
     {
+      "id": "tulingen@tulingen",
       "category": "skin",
-      "id": "tulingen@tulingen"
+      "name_i18n": {
+        "zh-CN": "图林根 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tulingen.png"
     },
     {
+      "id": "tulingen@tulingen_2",
       "category": "skin",
-      "id": "tulingen@tulingen_2"
+      "name_i18n": {
+        "zh-CN": "图林根 · 月下的大清扫"
+      },
+      "thumbnail_uri": "shipicon/tulingen_2.png"
     }
   ],
   "name_i18n": {

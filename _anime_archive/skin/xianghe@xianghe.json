@@ -5,8 +5,12 @@
   "id": "xianghe@xianghe",
   "links": [
     {
+      "id": "xianghe",
       "category": "ship",
-      "id": "xianghe"
+      "name_i18n": {
+        "zh-CN": "翔鹤"
+      },
+      "thumbnail_uri": "shipicon/xianghe.png"
     }
   ],
   "name_i18n": {

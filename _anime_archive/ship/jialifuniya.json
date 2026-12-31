@@ -5,8 +5,12 @@
   "id": "jialifuniya",
   "links": [
     {
+      "id": "jialifuniya@jialifuniya",
       "category": "skin",
-      "id": "jialifuniya@jialifuniya"
+      "name_i18n": {
+        "zh-CN": "加利福尼亚 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jialifuniya.png"
     }
   ],
   "name_i18n": {

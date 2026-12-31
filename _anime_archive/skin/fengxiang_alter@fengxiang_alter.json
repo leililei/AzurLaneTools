@@ -5,8 +5,12 @@
   "id": "fengxiang_alter@fengxiang_alter",
   "links": [
     {
+      "id": "fengxiang_alter",
       "category": "ship",
-      "id": "fengxiang_alter"
+      "name_i18n": {
+        "zh-CN": "凤翔·META"
+      },
+      "thumbnail_uri": "shipicon/fengxiang_alter.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "kin",
   "links": [
     {
+      "id": "kin@kin",
       "category": "skin",
-      "id": "kin@kin"
+      "name_i18n": {
+        "zh-CN": "试作型布里MKII · 默认"
+      },
+      "thumbnail_uri": "shipicon/kin.png"
     },
     {
+      "id": "kin@kin_2",
       "category": "skin",
-      "id": "kin@kin_2"
+      "name_i18n": {
+        "zh-CN": "试作型布里MKII · 试作型先进兵装(摄影用)"
+      },
+      "thumbnail_uri": "shipicon/kin_2.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "balaka@balaka_2",
   "links": [
     {
+      "id": "balaka",
       "category": "ship",
-      "id": "balaka"
+      "name_i18n": {
+        "zh-CN": "巴拉卡少校"
+      },
+      "thumbnail_uri": "shipicon/balaka.png"
     }
   ],
   "name_i18n": {

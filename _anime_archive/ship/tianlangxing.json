@@ -5,28 +5,52 @@
   "id": "tianlangxing",
   "links": [
     {
+      "id": "tianlangxing@tianlangxing",
       "category": "skin",
-      "id": "tianlangxing@tianlangxing"
+      "name_i18n": {
+        "zh-CN": "天狼星 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tianlangxing.png"
     },
     {
+      "id": "tianlangxing@tianlangxing_2",
       "category": "skin",
-      "id": "tianlangxing@tianlangxing_2"
+      "name_i18n": {
+        "zh-CN": "天狼星 · 纯白蔷薇"
+      },
+      "thumbnail_uri": "shipicon/tianlangxing_2.png"
     },
     {
+      "id": "tianlangxing@tianlangxing_3",
       "category": "skin",
-      "id": "tianlangxing@tianlangxing_3"
+      "name_i18n": {
+        "zh-CN": "天狼星 · 盛夏的Seirios"
+      },
+      "thumbnail_uri": "shipicon/tianlangxing_3.png"
     },
     {
+      "id": "tianlangxing@tianlangxing_4",
       "category": "skin",
-      "id": "tianlangxing@tianlangxing_4"
+      "name_i18n": {
+        "zh-CN": "天狼星 · 碧波青云"
+      },
+      "thumbnail_uri": "shipicon/tianlangxing_4.png"
     },
     {
+      "id": "tianlangxing@tianlangxing_5",
       "category": "skin",
-      "id": "tianlangxing@tianlangxing_5"
+      "name_i18n": {
+        "zh-CN": "天狼星 · 至高乐园的白兔"
+      },
+      "thumbnail_uri": "shipicon/tianlangxing_5.png"
     },
     {
+      "id": "tianlangxing@tianlangxing_h",
       "category": "skin",
-      "id": "tianlangxing@tianlangxing_h"
+      "name_i18n": {
+        "zh-CN": "天狼星 · Alba Sirius"
+      },
+      "thumbnail_uri": "shipicon/tianlangxing_h.png"
     }
   ],
   "name_i18n": {

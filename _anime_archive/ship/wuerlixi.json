@@ -5,24 +5,44 @@
   "id": "wuerlixi",
   "links": [
     {
+      "id": "wuerlixi@wuerlixi",
       "category": "skin",
-      "id": "wuerlixi@wuerlixi"
+      "name_i18n": {
+        "zh-CN": "乌尔里希·冯·胡滕 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wuerlixi.png"
     },
     {
+      "id": "wuerlixi@wuerlixi_2",
       "category": "skin",
-      "id": "wuerlixi@wuerlixi_2"
+      "name_i18n": {
+        "zh-CN": "乌尔里希·冯·胡滕 · Mädchen Trümmer"
+      },
+      "thumbnail_uri": "shipicon/wuerlixi_2.png"
     },
     {
+      "id": "wuerlixi@wuerlixi_3",
       "category": "skin",
-      "id": "wuerlixi@wuerlixi_3"
+      "name_i18n": {
+        "zh-CN": "乌尔里希·冯·胡滕 · 一骑绝尘"
+      },
+      "thumbnail_uri": "shipicon/wuerlixi_3.png"
     },
     {
+      "id": "wuerlixi@wuerlixi_4",
       "category": "skin",
-      "id": "wuerlixi@wuerlixi_4"
+      "name_i18n": {
+        "zh-CN": "乌尔里希·冯·胡滕 · 在教室中等待"
+      },
+      "thumbnail_uri": "shipicon/wuerlixi_4.png"
     },
     {
+      "id": "wuerlixi@wuerlixi_h",
       "category": "skin",
-      "id": "wuerlixi@wuerlixi_h"
+      "name_i18n": {
+        "zh-CN": "乌尔里希·冯·胡滕 · Liebestrank（迷魂酒/爱情魔药）"
+      },
+      "thumbnail_uri": "shipicon/wuerlixi_h.png"
     }
   ],
   "name_i18n": {

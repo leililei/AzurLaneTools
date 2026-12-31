@@ -5,16 +5,28 @@
   "id": "anninvwang",
   "links": [
     {
+      "id": "anninvwang@anninvwang",
       "category": "skin",
-      "id": "anninvwang@anninvwang"
+      "name_i18n": {
+        "zh-CN": "安妮女王复仇号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/anninvwang.png"
     },
     {
+      "id": "anninvwang@anninvwang_2",
       "category": "skin",
-      "id": "anninvwang@anninvwang_2"
+      "name_i18n": {
+        "zh-CN": "安妮女王复仇号 · 隐秘之拥的呼唤"
+      },
+      "thumbnail_uri": "shipicon/anninvwang_2.png"
     },
     {
+      "id": "anninvwang@anninvwang_3",
       "category": "skin",
-      "id": "anninvwang@anninvwang_3"
+      "name_i18n": {
+        "zh-CN": "安妮女王复仇号 · 堕翼之诱"
+      },
+      "thumbnail_uri": "shipicon/anninvwang_3.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "saiwasituoboer",
   "links": [
     {
+      "id": "saiwasituoboer@saiwasituoboer",
       "category": "skin",
-      "id": "saiwasituoboer@saiwasituoboer"
+      "name_i18n": {
+        "zh-CN": "塞瓦斯托波尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/saiwasituoboer.png"
     },
     {
+      "id": "saiwasituoboer@saiwasituoboer_2",
       "category": "skin",
-      "id": "saiwasituoboer@saiwasituoboer_2"
+      "name_i18n": {
+        "zh-CN": "塞瓦斯托波尔 · 不止微醺？"
+      },
+      "thumbnail_uri": "shipicon/saiwasituoboer_2.png"
     }
   ],
   "name_i18n": {

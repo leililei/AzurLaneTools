@@ -5,20 +5,36 @@
   "id": "suweiaitongmengnew",
   "links": [
     {
+      "id": "suweiaitongmengnew@suweiaitongmengnew",
       "category": "skin",
-      "id": "suweiaitongmengnew@suweiaitongmengnew"
+      "name_i18n": {
+        "zh-CN": "苏维埃同盟 · 默认"
+      },
+      "thumbnail_uri": "shipicon/suweiaitongmengnew.png"
     },
     {
+      "id": "suweiaitongmengnew@suweiaitongmeng_2",
       "category": "skin",
-      "id": "suweiaitongmengnew@suweiaitongmeng_2"
+      "name_i18n": {
+        "zh-CN": "苏维埃同盟 · 天幕危机"
+      },
+      "thumbnail_uri": "shipicon/suweiaitongmeng_2.png"
     },
     {
+      "id": "suweiaitongmengnew@suweiaitongmeng_3",
       "category": "skin",
-      "id": "suweiaitongmengnew@suweiaitongmeng_3"
+      "name_i18n": {
+        "zh-CN": "苏维埃同盟 · 缠丝审讯"
+      },
+      "thumbnail_uri": "shipicon/suweiaitongmeng_3.png"
     },
     {
+      "id": "suweiaitongmengnew@suweiaitongmeng_4",
       "category": "skin",
-      "id": "suweiaitongmengnew@suweiaitongmeng_4"
+      "name_i18n": {
+        "zh-CN": "苏维埃同盟 · 缠丝审讯"
+      },
+      "thumbnail_uri": "shipicon/suweiaitongmeng_4.png"
     }
   ],
   "name_i18n": {

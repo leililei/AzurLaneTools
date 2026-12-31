@@ -5,8 +5,12 @@
   "id": "leigensibao@leigensibao",
   "links": [
     {
+      "id": "leigensibao",
       "category": "ship",
-      "id": "leigensibao"
+      "name_i18n": {
+        "zh-CN": "雷根斯堡"
+      },
+      "thumbnail_uri": "shipicon/leigensibao.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "leiming",
   "links": [
     {
+      "id": "leiming@leiming",
       "category": "skin",
-      "id": "leiming@leiming"
+      "name_i18n": {
+        "zh-CN": "雷鸣 · 默认"
+      },
+      "thumbnail_uri": "shipicon/leiming.png"
     },
     {
+      "id": "leiming@leiming_2",
       "category": "skin",
-      "id": "leiming@leiming_2"
+      "name_i18n": {
+        "zh-CN": "雷鸣 · 梦幻的阅读时光"
+      },
+      "thumbnail_uri": "shipicon/leiming_2.png"
     }
   ],
   "name_i18n": {

@@ -5,20 +5,36 @@
   "id": "pulinsidun",
   "links": [
     {
+      "id": "pulinsidun@pulinsidun",
       "category": "skin",
-      "id": "pulinsidun@pulinsidun"
+      "name_i18n": {
+        "zh-CN": "普林斯顿 · 默认"
+      },
+      "thumbnail_uri": "shipicon/pulinsidun.png"
     },
     {
+      "id": "pulinsidun@pulinsidun_2",
       "category": "skin",
-      "id": "pulinsidun@pulinsidun_2"
+      "name_i18n": {
+        "zh-CN": "普林斯顿 · 浅海的特别训练"
+      },
+      "thumbnail_uri": "shipicon/pulinsidun_2.png"
     },
     {
+      "id": "pulinsidun@pulinsidun_3",
       "category": "skin",
-      "id": "pulinsidun@pulinsidun_3"
+      "name_i18n": {
+        "zh-CN": "普林斯顿 · 心跳的糖果乐园"
+      },
+      "thumbnail_uri": "shipicon/pulinsidun_3.png"
     },
     {
+      "id": "pulinsidun@pulinsidun_4",
       "category": "skin",
-      "id": "pulinsidun@pulinsidun_4"
+      "name_i18n": {
+        "zh-CN": "普林斯顿 · 驯鹿小姐的献礼"
+      },
+      "thumbnail_uri": "shipicon/pulinsidun_4.png"
     }
   ],
   "name_i18n": {

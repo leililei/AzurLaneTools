@@ -5,8 +5,12 @@
   "id": "rixiang@rixiang",
   "links": [
     {
+      "id": "rixiang",
       "category": "ship",
-      "id": "rixiang"
+      "name_i18n": {
+        "zh-CN": "日向"
+      },
+      "thumbnail_uri": "shipicon/rixiang.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "shancheng_alter@shancheng_alter",
   "links": [
     {
+      "id": "shancheng_alter",
       "category": "ship",
-      "id": "shancheng_alter"
+      "name_i18n": {
+        "zh-CN": "山城·META"
+      },
+      "thumbnail_uri": "shipicon/shancheng_alter.png"
     }
   ],
   "name_i18n": {

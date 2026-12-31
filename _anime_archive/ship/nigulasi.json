@@ -5,28 +5,52 @@
   "id": "nigulasi",
   "links": [
     {
+      "id": "nigulasi@nigulasi",
       "category": "skin",
-      "id": "nigulasi@nigulasi"
+      "name_i18n": {
+        "zh-CN": "尼古拉斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/nigulasi.png"
     },
     {
+      "id": "nigulasi@nigulasi_2",
       "category": "skin",
-      "id": "nigulasi@nigulasi_2"
+      "name_i18n": {
+        "zh-CN": "尼古拉斯 · 尼古纳斯"
+      },
+      "thumbnail_uri": "shipicon/nigulasi_2.png"
     },
     {
+      "id": "nigulasi@nigulasi_3",
       "category": "skin",
-      "id": "nigulasi@nigulasi_3"
+      "name_i18n": {
+        "zh-CN": "尼古拉斯 · 装错的圣诞礼物"
+      },
+      "thumbnail_uri": "shipicon/nigulasi_3.png"
     },
     {
+      "id": "nigulasi@nigulasi_4",
       "category": "skin",
-      "id": "nigulasi@nigulasi_4"
+      "name_i18n": {
+        "zh-CN": "尼古拉斯 · 夏日清扫运动"
+      },
+      "thumbnail_uri": "shipicon/nigulasi_4.png"
     },
     {
+      "id": "nigulasi@nigulasi_5",
       "category": "skin",
-      "id": "nigulasi@nigulasi_5"
+      "name_i18n": {
+        "zh-CN": "尼古拉斯 · 放学后的“惊喜”？"
+      },
+      "thumbnail_uri": "shipicon/nigulasi_5.png"
     },
     {
+      "id": "nigulasi@nigulasi_g",
       "category": "skin",
-      "id": "nigulasi@nigulasi_g"
+      "name_i18n": {
+        "zh-CN": "尼古拉斯 · 尼古拉斯.改"
+      },
+      "thumbnail_uri": "shipicon/nigulasi_g.png"
     }
   ],
   "name_i18n": {

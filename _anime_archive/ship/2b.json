@@ -5,12 +5,20 @@
   "id": "2b",
   "links": [
     {
+      "id": "2b@2b",
       "category": "skin",
-      "id": "2b@2b"
+      "name_i18n": {
+        "zh-CN": "2B · 默认"
+      },
+      "thumbnail_uri": "shipicon/2b.png"
     },
     {
+      "id": "2b@2b_2",
       "category": "skin",
-      "id": "2b@2b_2"
+      "name_i18n": {
+        "zh-CN": "2B · 须臾的休憩"
+      },
+      "thumbnail_uri": "shipicon/2b_2.png"
     }
   ],
   "name_i18n": {

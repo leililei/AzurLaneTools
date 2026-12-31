@@ -5,12 +5,20 @@
   "id": "yindianna",
   "links": [
     {
+      "id": "yindianna@yindianna",
       "category": "skin",
-      "id": "yindianna@yindianna"
+      "name_i18n": {
+        "zh-CN": "印第安纳 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yindianna.png"
     },
     {
+      "id": "yindianna@yindianna_2",
       "category": "skin",
-      "id": "yindianna@yindianna_2"
+      "name_i18n": {
+        "zh-CN": "印第安纳 · 酒馆大劫案"
+      },
+      "thumbnail_uri": "shipicon/yindianna_2.png"
     }
   ],
   "name_i18n": {

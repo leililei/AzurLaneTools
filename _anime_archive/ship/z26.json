@@ -5,12 +5,20 @@
   "id": "z26",
   "links": [
     {
+      "id": "z26@z26",
       "category": "skin",
-      "id": "z26@z26"
+      "name_i18n": {
+        "zh-CN": "Z26 · 默认"
+      },
+      "thumbnail_uri": "shipicon/z26.png"
     },
     {
+      "id": "z26@z26_2",
       "category": "skin",
-      "id": "z26@z26_2"
+      "name_i18n": {
+        "zh-CN": "Z26 · 友好的分享时间"
+      },
+      "thumbnail_uri": "shipicon/z26_2.png"
     }
   ],
   "name_i18n": {

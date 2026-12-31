@@ -5,12 +5,20 @@
   "id": "qianjian",
   "links": [
     {
+      "id": "qianjian@qianjian",
       "category": "skin",
-      "id": "qianjian@qianjian"
+      "name_i18n": {
+        "zh-CN": "浅间 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qianjian.png"
     },
     {
+      "id": "qianjian@qianjian_2",
       "category": "skin",
-      "id": "qianjian@qianjian_2"
+      "name_i18n": {
+        "zh-CN": "浅间 · 绽放于至深之夜"
+      },
+      "thumbnail_uri": "shipicon/qianjian_2.png"
     }
   ],
   "name_i18n": {

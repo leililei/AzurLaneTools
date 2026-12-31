@@ -5,8 +5,12 @@
   "id": "anshan@anshan_2",
   "links": [
     {
+      "id": "anshan",
       "category": "ship",
-      "id": "anshan"
+      "name_i18n": {
+        "zh-CN": "鞍山"
+      },
+      "thumbnail_uri": "shipicon/anshan.png"
     }
   ],
   "name_i18n": {

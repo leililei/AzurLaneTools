@@ -5,8 +5,12 @@
   "id": "gezi@gezi",
   "links": [
     {
+      "id": "gezi",
       "category": "ship",
-      "id": "gezi"
+      "name_i18n": {
+        "zh-CN": "葛兹·冯·伯利欣根"
+      },
+      "thumbnail_uri": "shipicon/gezi.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "ying@ying_2",
   "links": [
     {
+      "id": "ying",
       "category": "ship",
-      "id": "ying"
+      "name_i18n": {
+        "zh-CN": "鹰"
+      },
+      "thumbnail_uri": "shipicon/ying.png"
     }
   ],
   "name_i18n": {

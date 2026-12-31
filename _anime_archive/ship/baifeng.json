@@ -5,16 +5,28 @@
   "id": "baifeng",
   "links": [
     {
+      "id": "baifeng@baifeng",
       "category": "skin",
-      "id": "baifeng@baifeng"
+      "name_i18n": {
+        "zh-CN": "白凤 · 默认"
+      },
+      "thumbnail_uri": "shipicon/baifeng.png"
     },
     {
+      "id": "baifeng@baifeng_2",
       "category": "skin",
-      "id": "baifeng@baifeng_2"
+      "name_i18n": {
+        "zh-CN": "白凤 · 缭乱之花的忍者游戏"
+      },
+      "thumbnail_uri": "shipicon/baifeng_2.png"
     },
     {
+      "id": "baifeng@baifeng_3",
       "category": "skin",
-      "id": "baifeng@baifeng_3"
+      "name_i18n": {
+        "zh-CN": "白凤 · 晴雨狐嫁"
+      },
+      "thumbnail_uri": "shipicon/baifeng_3.png"
     }
   ],
   "name_i18n": {

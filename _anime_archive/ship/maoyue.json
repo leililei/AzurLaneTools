@@ -5,12 +5,20 @@
   "id": "maoyue",
   "links": [
     {
+      "id": "maoyue@maoyue",
       "category": "skin",
-      "id": "maoyue@maoyue"
+      "name_i18n": {
+        "zh-CN": "卯月 · 默认"
+      },
+      "thumbnail_uri": "shipicon/maoyue.png"
     },
     {
+      "id": "maoyue@maoyue_2",
       "category": "skin",
-      "id": "maoyue@maoyue_2"
+      "name_i18n": {
+        "zh-CN": "卯月 · 贪睡的天使"
+      },
+      "thumbnail_uri": "shipicon/maoyue_2.png"
     }
   ],
   "name_i18n": {

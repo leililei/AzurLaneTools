@@ -5,28 +5,52 @@
   "id": "mingshi",
   "links": [
     {
+      "id": "mingshi@mingshi",
       "category": "skin",
-      "id": "mingshi@mingshi"
+      "name_i18n": {
+        "zh-CN": "明石 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mingshi.png"
     },
     {
+      "id": "mingshi@mingshi_2",
       "category": "skin",
-      "id": "mingshi@mingshi_2"
+      "name_i18n": {
+        "zh-CN": "明石 · 正月，浴衣，赤字"
+      },
+      "thumbnail_uri": "shipicon/mingshi_2.png"
     },
     {
+      "id": "mingshi@mingshi_3",
       "category": "skin",
-      "id": "mingshi@mingshi_3"
+      "name_i18n": {
+        "zh-CN": "明石 · 黑猫来袭！"
+      },
+      "thumbnail_uri": "shipicon/mingshi_3.png"
     },
     {
+      "id": "mingshi@mingshi_4",
       "category": "skin",
-      "id": "mingshi@mingshi_4"
+      "name_i18n": {
+        "zh-CN": "明石 · 明石_在A1摊位喵！"
+      },
+      "thumbnail_uri": "shipicon/mingshi_4.png"
     },
     {
+      "id": "mingshi@mingshi_5",
       "category": "skin",
-      "id": "mingshi@mingshi_5"
+      "name_i18n": {
+        "zh-CN": "明石 · 欢迎光临Sofmap！"
+      },
+      "thumbnail_uri": "shipicon/mingshi_5.png"
     },
     {
+      "id": "mingshi@mingshi_h",
       "category": "skin",
-      "id": "mingshi@mingshi_h"
+      "name_i18n": {
+        "zh-CN": "明石 · 白猫的报恩"
+      },
+      "thumbnail_uri": "shipicon/mingshi_h.png"
     }
   ],
   "name_i18n": {

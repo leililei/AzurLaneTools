@@ -5,16 +5,28 @@
   "id": "qisheng",
   "links": [
     {
+      "id": "qisheng@qisheng",
       "category": "skin",
-      "id": "qisheng@qisheng"
+      "name_i18n": {
+        "zh-CN": "七省 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qisheng.png"
     },
     {
+      "id": "qisheng@qisheng_2",
       "category": "skin",
-      "id": "qisheng@qisheng_2"
+      "name_i18n": {
+        "zh-CN": "七省 · 相依偎的温度"
+      },
+      "thumbnail_uri": "shipicon/qisheng_2.png"
     },
     {
+      "id": "qisheng@qisheng_3",
       "category": "skin",
-      "id": "qisheng@qisheng_3"
+      "name_i18n": {
+        "zh-CN": "七省 · 秽翼天使"
+      },
+      "thumbnail_uri": "shipicon/qisheng_3.png"
     }
   ],
   "name_i18n": {

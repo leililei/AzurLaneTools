@@ -5,12 +5,20 @@
   "id": "pasadina",
   "links": [
     {
+      "id": "pasadina@pasadina",
       "category": "skin",
-      "id": "pasadina@pasadina"
+      "name_i18n": {
+        "zh-CN": "帕萨迪纳 · 默认"
+      },
+      "thumbnail_uri": "shipicon/pasadina.png"
     },
     {
+      "id": "pasadina@pasadina_2",
       "category": "skin",
-      "id": "pasadina@pasadina_2"
+      "name_i18n": {
+        "zh-CN": "帕萨迪纳 · 惊喜游戏间"
+      },
+      "thumbnail_uri": "shipicon/pasadina_2.png"
     }
   ],
   "name_i18n": {

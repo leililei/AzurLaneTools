@@ -5,8 +5,12 @@
   "id": "aomaha@aomaha",
   "links": [
     {
+      "id": "aomaha",
       "category": "ship",
-      "id": "aomaha"
+      "name_i18n": {
+        "zh-CN": "奥马哈"
+      },
+      "thumbnail_uri": "shipicon/aomaha.png"
     }
   ],
   "name_i18n": {

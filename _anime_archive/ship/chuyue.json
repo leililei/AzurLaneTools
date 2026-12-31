@@ -5,20 +5,36 @@
   "id": "chuyue",
   "links": [
     {
+      "id": "chuyue@chuyue",
       "category": "skin",
-      "id": "chuyue@chuyue"
+      "name_i18n": {
+        "zh-CN": "初月 · 默认"
+      },
+      "thumbnail_uri": "shipicon/chuyue.png"
     },
     {
+      "id": "chuyue@chuyue_2",
       "category": "skin",
-      "id": "chuyue@chuyue_2"
+      "name_i18n": {
+        "zh-CN": "初月 · 八月恋夏"
+      },
+      "thumbnail_uri": "shipicon/chuyue_2.png"
     },
     {
+      "id": "chuyue@chuyue_3",
       "category": "skin",
-      "id": "chuyue@chuyue_3"
+      "name_i18n": {
+        "zh-CN": "初月 · 节日的奢华时光♪"
+      },
+      "thumbnail_uri": "shipicon/chuyue_3.png"
     },
     {
+      "id": "chuyue@chuyue_h",
       "category": "skin",
-      "id": "chuyue@chuyue_h"
+      "name_i18n": {
+        "zh-CN": "初月 · 红桥映雪"
+      },
+      "thumbnail_uri": "shipicon/chuyue_h.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "mayebuleize@mayebuleize_2",
   "links": [
     {
+      "id": "mayebuleize",
       "category": "ship",
-      "id": "mayebuleize"
+      "name_i18n": {
+        "zh-CN": "马耶·布雷泽"
+      },
+      "thumbnail_uri": "shipicon/mayebuleize.png"
     }
   ],
   "name_i18n": {

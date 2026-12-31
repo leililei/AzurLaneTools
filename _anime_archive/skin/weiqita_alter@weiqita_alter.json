@@ -5,8 +5,12 @@
   "id": "weiqita_alter@weiqita_alter",
   "links": [
     {
+      "id": "weiqita_alter",
       "category": "ship",
-      "id": "weiqita_alter"
+      "name_i18n": {
+        "zh-CN": "威奇塔·META"
+      },
+      "thumbnail_uri": "shipicon/weiqita_alter.png"
     }
   ],
   "name_i18n": {

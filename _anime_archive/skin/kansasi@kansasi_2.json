@@ -5,8 +5,12 @@
   "id": "kansasi@kansasi_2",
   "links": [
     {
+      "id": "kansasi",
       "category": "ship",
-      "id": "kansasi"
+      "name_i18n": {
+        "zh-CN": "堪萨斯"
+      },
+      "thumbnail_uri": "shipicon/kansasi.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "xiliansi_tolove@xiliansi_tolove",
   "links": [
     {
+      "id": "xiliansi_tolove",
       "category": "ship",
-      "id": "xiliansi_tolove"
+      "name_i18n": {
+        "zh-CN": "西连寺春菜"
+      },
+      "thumbnail_uri": "shipicon/xiliansi_tolove.png"
     }
   ],
   "name_i18n": {

@@ -5,24 +5,44 @@
   "id": "jianye",
   "links": [
     {
+      "id": "jianye@jianye",
       "category": "skin",
-      "id": "jianye@jianye"
+      "name_i18n": {
+        "zh-CN": "樫野 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jianye.png"
     },
     {
+      "id": "jianye@jianye_2",
       "category": "skin",
-      "id": "jianye@jianye_2"
+      "name_i18n": {
+        "zh-CN": "樫野 · 温泉放松时间"
+      },
+      "thumbnail_uri": "shipicon/jianye_2.png"
     },
     {
+      "id": "jianye@jianye_3",
       "category": "skin",
-      "id": "jianye@jianye_3"
+      "name_i18n": {
+        "zh-CN": "樫野 · 绊倒的迷糊女仆"
+      },
+      "thumbnail_uri": "shipicon/jianye_3.png"
     },
     {
+      "id": "jianye@jianye_4",
       "category": "skin",
-      "id": "jianye@jianye_4"
+      "name_i18n": {
+        "zh-CN": "樫野 · 花绽之乐章"
+      },
+      "thumbnail_uri": "shipicon/jianye_4.png"
     },
     {
+      "id": "jianye@jianye_5",
       "category": "skin",
-      "id": "jianye@jianye_5"
+      "name_i18n": {
+        "zh-CN": "樫野 · 新鲜与甜蜜！"
+      },
+      "thumbnail_uri": "shipicon/jianye_5.png"
     }
   ],
   "name_i18n": {

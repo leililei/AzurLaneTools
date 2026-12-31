@@ -5,8 +5,12 @@
   "id": "tianlangxing@tianlangxing_5",
   "links": [
     {
+      "id": "tianlangxing",
       "category": "ship",
-      "id": "tianlangxing"
+      "name_i18n": {
+        "zh-CN": "天狼星"
+      },
+      "thumbnail_uri": "shipicon/tianlangxing.png"
     }
   ],
   "name_i18n": {

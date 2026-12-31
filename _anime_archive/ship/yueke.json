@@ -5,24 +5,44 @@
   "id": "yueke",
   "links": [
     {
+      "id": "yueke@yueke",
       "category": "skin",
-      "id": "yueke@yueke"
+      "name_i18n": {
+        "zh-CN": "约克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yueke.png"
     },
     {
+      "id": "yueke@yueke_2",
       "category": "skin",
-      "id": "yueke@yueke_2"
+      "name_i18n": {
+        "zh-CN": "约克 · 真理探寻者/truth seeker"
+      },
+      "thumbnail_uri": "shipicon/yueke_2.png"
     },
     {
+      "id": "yueke@yueke_3",
       "category": "skin",
-      "id": "yueke@yueke_3"
+      "name_i18n": {
+        "zh-CN": "约克 · 碧波的召唤者"
+      },
+      "thumbnail_uri": "shipicon/yueke_3.png"
     },
     {
+      "id": "yueke@yueke_h",
       "category": "skin",
-      "id": "yueke@yueke_g"
+      "name_i18n": {
+        "zh-CN": "约克 · 莹白誓约"
+      },
+      "thumbnail_uri": "shipicon/yueke_h.png"
     },
     {
+      "id": "yueke@yueke_g",
       "category": "skin",
-      "id": "yueke@yueke_h"
+      "name_i18n": {
+        "zh-CN": "约克 · 约克.改"
+      },
+      "thumbnail_uri": "shipicon/yueke_g.png"
     }
   ],
   "name_i18n": {

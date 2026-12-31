@@ -5,8 +5,12 @@
   "id": "gaoliang@gaoliang",
   "links": [
     {
+      "id": "gaoliang",
       "category": "ship",
-      "id": "gaoliang"
+      "name_i18n": {
+        "zh-CN": "高梁"
+      },
+      "thumbnail_uri": "shipicon/gaoliang.png"
     }
   ],
   "name_i18n": {

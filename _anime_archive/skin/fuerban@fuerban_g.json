@@ -5,8 +5,12 @@
   "id": "fuerban@fuerban_g",
   "links": [
     {
+      "id": "fuerban",
       "category": "ship",
-      "id": "fuerban"
+      "name_i18n": {
+        "zh-CN": "福尔班"
+      },
+      "thumbnail_uri": "shipicon/fuerban.png"
     }
   ],
   "name_i18n": {

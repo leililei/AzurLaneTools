@@ -5,8 +5,12 @@
   "id": "mengmeng_tolove@mengmeng_2_tolove",
   "links": [
     {
+      "id": "mengmeng_tolove",
       "category": "ship",
-      "id": "mengmeng_tolove"
+      "name_i18n": {
+        "zh-CN": "梦梦·贝莉雅·戴比路克"
+      },
+      "thumbnail_uri": "shipicon/mengmeng_tolove.png"
     }
   ],
   "name_i18n": {

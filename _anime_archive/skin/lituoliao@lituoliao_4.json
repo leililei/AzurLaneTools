@@ -5,8 +5,12 @@
   "id": "lituoliao@lituoliao_4",
   "links": [
     {
+      "id": "lituoliao",
       "category": "ship",
-      "id": "lituoliao"
+      "name_i18n": {
+        "zh-CN": "利托里奥"
+      },
+      "thumbnail_uri": "shipicon/lituoliao.png"
     }
   ],
   "name_i18n": {

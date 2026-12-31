@@ -5,8 +5,12 @@
   "id": "didui@didui_2",
   "links": [
     {
+      "id": "didui",
       "category": "ship",
-      "id": "didui"
+      "name_i18n": {
+        "zh-CN": "敌对"
+      },
+      "thumbnail_uri": "shipicon/didui.png"
     }
   ],
   "name_i18n": {

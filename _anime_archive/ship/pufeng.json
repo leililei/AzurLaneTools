@@ -5,16 +5,28 @@
   "id": "pufeng",
   "links": [
     {
+      "id": "pufeng@pufeng",
       "category": "skin",
-      "id": "pufeng@pufeng"
+      "name_i18n": {
+        "zh-CN": "浦风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/pufeng.png"
     },
     {
+      "id": "pufeng@pufeng_2",
       "category": "skin",
-      "id": "pufeng@pufeng_2"
+      "name_i18n": {
+        "zh-CN": "浦风 · 圣诞大将军"
+      },
+      "thumbnail_uri": "shipicon/pufeng_2.png"
     },
     {
+      "id": "pufeng@pufeng_3",
       "category": "skin",
-      "id": "pufeng@pufeng_3"
+      "name_i18n": {
+        "zh-CN": "浦风 · 战国乐队！"
+      },
+      "thumbnail_uri": "shipicon/pufeng_3.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "miaofeng@miaofeng",
   "links": [
     {
+      "id": "miaofeng",
       "category": "ship",
-      "id": "miaofeng"
+      "name_i18n": {
+        "zh-CN": "妙风"
+      },
+      "thumbnail_uri": "shipicon/miaofeng.png"
     }
   ],
   "name_i18n": {

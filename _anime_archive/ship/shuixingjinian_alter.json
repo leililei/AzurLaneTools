@@ -5,8 +5,12 @@
   "id": "shuixingjinian_alter",
   "links": [
     {
+      "id": "shuixingjinian_alter@shuixingjinian_alter",
       "category": "skin",
-      "id": "shuixingjinian_alter@shuixingjinian_alter"
+      "name_i18n": {
+        "zh-CN": "水星纪念·META · 默认"
+      },
+      "thumbnail_uri": "shipicon/shuixingjinian_alter.png"
     }
   ],
   "name_i18n": {

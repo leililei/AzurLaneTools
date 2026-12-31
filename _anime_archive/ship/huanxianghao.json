@@ -5,12 +5,20 @@
   "id": "huanxianghao",
   "links": [
     {
+      "id": "huanxianghao@huanxianghao",
       "category": "skin",
-      "id": "huanxianghao@huanxianghao"
+      "name_i18n": {
+        "zh-CN": "幻想号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huanxianghao.png"
     },
     {
+      "id": "huanxianghao@huanxianghao_2",
       "category": "skin",
-      "id": "huanxianghao@huanxianghao_2"
+      "name_i18n": {
+        "zh-CN": "幻想号 · 颤动心房的“恐怖”"
+      },
+      "thumbnail_uri": "shipicon/huanxianghao_2.png"
     }
   ],
   "name_i18n": {

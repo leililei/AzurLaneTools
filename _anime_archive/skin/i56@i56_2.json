@@ -5,8 +5,12 @@
   "id": "i56@i56_2",
   "links": [
     {
+      "id": "i56",
       "category": "ship",
-      "id": "i56"
+      "name_i18n": {
+        "zh-CN": "伊56"
+      },
+      "thumbnail_uri": "shipicon/i56.png"
     }
   ],
   "name_i18n": {

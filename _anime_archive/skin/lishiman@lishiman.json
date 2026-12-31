@@ -5,8 +5,12 @@
   "id": "lishiman@lishiman",
   "links": [
     {
+      "id": "lishiman",
       "category": "ship",
-      "id": "lishiman"
+      "name_i18n": {
+        "zh-CN": "里士满"
+      },
+      "thumbnail_uri": "shipicon/lishiman.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "nigulasi@nigulasi_4",
   "links": [
     {
+      "id": "nigulasi",
       "category": "ship",
-      "id": "nigulasi"
+      "name_i18n": {
+        "zh-CN": "尼古拉斯"
+      },
+      "thumbnail_uri": "shipicon/nigulasi.png"
     }
   ],
   "name_i18n": {

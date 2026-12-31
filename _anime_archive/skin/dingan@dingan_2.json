@@ -5,8 +5,12 @@
   "id": "dingan@dingan_2",
   "links": [
     {
+      "id": "dingan",
       "category": "ship",
-      "id": "dingan"
+      "name_i18n": {
+        "zh-CN": "定安"
+      },
+      "thumbnail_uri": "shipicon/dingan.png"
     }
   ],
   "name_i18n": {

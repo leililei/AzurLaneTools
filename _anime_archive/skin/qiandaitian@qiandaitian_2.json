@@ -5,8 +5,12 @@
   "id": "qiandaitian@qiandaitian_2",
   "links": [
     {
+      "id": "qiandaitian",
       "category": "ship",
-      "id": "qiandaitian"
+      "name_i18n": {
+        "zh-CN": "千代田"
+      },
+      "thumbnail_uri": "shipicon/qiandaitian.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "u522",
   "links": [
     {
+      "id": "u522@u522",
       "category": "skin",
-      "id": "u522@u522"
+      "name_i18n": {
+        "zh-CN": "U-522 · 默认"
+      },
+      "thumbnail_uri": "shipicon/u522.png"
     }
   ],
   "name_i18n": {

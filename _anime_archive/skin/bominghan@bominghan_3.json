@@ -5,8 +5,12 @@
   "id": "bominghan@bominghan_3",
   "links": [
     {
+      "id": "bominghan",
       "category": "ship",
-      "id": "bominghan"
+      "name_i18n": {
+        "zh-CN": "伯明翰"
+      },
+      "thumbnail_uri": "shipicon/bominghan.png"
     }
   ],
   "name_i18n": {

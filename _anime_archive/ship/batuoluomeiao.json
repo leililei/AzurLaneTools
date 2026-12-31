@@ -5,12 +5,20 @@
   "id": "batuoluomeiao",
   "links": [
     {
+      "id": "batuoluomeiao@batuoluomeiao",
       "category": "skin",
-      "id": "batuoluomeiao@batuoluomeiao"
+      "name_i18n": {
+        "zh-CN": "巴托洛梅奥·科莱奥尼 · 默认"
+      },
+      "thumbnail_uri": "shipicon/batuoluomeiao.png"
     },
     {
+      "id": "batuoluomeiao@batuoluomeiao_2",
       "category": "skin",
-      "id": "batuoluomeiao@batuoluomeiao_2"
+      "name_i18n": {
+        "zh-CN": "巴托洛梅奥·科莱奥尼 · 艳后的浪漫攻心计"
+      },
+      "thumbnail_uri": "shipicon/batuoluomeiao_2.png"
     }
   ],
   "name_i18n": {

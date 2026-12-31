@@ -5,12 +5,20 @@
   "id": "sali",
   "links": [
     {
+      "id": "sali@sali",
       "category": "skin",
-      "id": "sali@sali"
+      "name_i18n": {
+        "zh-CN": "萨里 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sali.png"
     },
     {
+      "id": "sali@sali_2",
       "category": "skin",
-      "id": "sali@sali_2"
+      "name_i18n": {
+        "zh-CN": "萨里 · 失序的迷糊时刻"
+      },
+      "thumbnail_uri": "shipicon/sali_2.png"
     }
   ],
   "name_i18n": {

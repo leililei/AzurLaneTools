@@ -5,8 +5,12 @@
   "id": "jinluhao@jinluhao_3",
   "links": [
     {
+      "id": "jinluhao",
       "category": "ship",
-      "id": "jinluhao"
+      "name_i18n": {
+        "zh-CN": "金鹿号"
+      },
+      "thumbnail_uri": "shipicon/jinluhao.png"
     }
   ],
   "name_i18n": {

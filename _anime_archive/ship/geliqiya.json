@@ -5,16 +5,28 @@
   "id": "geliqiya",
   "links": [
     {
+      "id": "geliqiya@geliqiya",
       "category": "skin",
-      "id": "geliqiya@geliqiya"
+      "name_i18n": {
+        "zh-CN": "戈里齐亚 · 默认"
+      },
+      "thumbnail_uri": "shipicon/geliqiya.png"
     },
     {
+      "id": "geliqiya@geliqiya_2",
       "category": "skin",
-      "id": "geliqiya@geliqiya_2"
+      "name_i18n": {
+        "zh-CN": "戈里齐亚 · 办公室的“隔阂”"
+      },
+      "thumbnail_uri": "shipicon/geliqiya_2.png"
     },
     {
+      "id": "geliqiya@geliqiya_3",
       "category": "skin",
-      "id": "geliqiya@geliqiya_3"
+      "name_i18n": {
+        "zh-CN": "戈里齐亚 · 间谍行动大失败！"
+      },
+      "thumbnail_uri": "shipicon/geliqiya_3.png"
     }
   ],
   "name_i18n": {

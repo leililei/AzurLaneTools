@@ -5,8 +5,12 @@
   "id": "qiansui@qiansui",
   "links": [
     {
+      "id": "qiansui",
       "category": "ship",
-      "id": "qiansui"
+      "name_i18n": {
+        "zh-CN": "千岁"
+      },
+      "thumbnail_uri": "shipicon/qiansui.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "kaxin",
   "links": [
     {
+      "id": "kaxin@kaxin",
       "category": "skin",
-      "id": "kaxin@kaxin"
+      "name_i18n": {
+        "zh-CN": "卡辛 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kaxin.png"
     },
     {
+      "id": "kaxin@kaxin_2",
       "category": "skin",
-      "id": "kaxin@kaxin_2"
+      "name_i18n": {
+        "zh-CN": "卡辛 · 购物车大小姐"
+      },
+      "thumbnail_uri": "shipicon/kaxin_2.png"
     },
     {
+      "id": "kaxin@kaxin_g",
       "category": "skin",
-      "id": "kaxin@kaxin_g"
+      "name_i18n": {
+        "zh-CN": "卡辛 · 卡辛.改"
+      },
+      "thumbnail_uri": "shipicon/kaxin_g.png"
     }
   ],
   "name_i18n": {

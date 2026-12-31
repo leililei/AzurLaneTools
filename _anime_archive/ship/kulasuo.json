@@ -5,16 +5,28 @@
   "id": "kulasuo",
   "links": [
     {
+      "id": "kulasuo@kulasuo",
       "category": "skin",
-      "id": "kulasuo@kulasuo"
+      "name_i18n": {
+        "zh-CN": "库拉索 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kulasuo.png"
     },
     {
+      "id": "kulasuo@kulasuo_2",
       "category": "skin",
-      "id": "kulasuo@kulasuo_2"
+      "name_i18n": {
+        "zh-CN": "库拉索 · 东煌之雅"
+      },
+      "thumbnail_uri": "shipicon/kulasuo_2.png"
     },
     {
+      "id": "kulasuo@kulasuo_g",
       "category": "skin",
-      "id": "kulasuo@kulasuo_g"
+      "name_i18n": {
+        "zh-CN": "库拉索 · 库拉索.改"
+      },
+      "thumbnail_uri": "shipicon/kulasuo_g.png"
     }
   ],
   "name_i18n": {

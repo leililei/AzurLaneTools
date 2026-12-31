@@ -5,20 +5,36 @@
   "id": "yuekecheng",
   "links": [
     {
+      "id": "yuekecheng@yuekecheng",
       "category": "skin",
-      "id": "yuekecheng@yuekecheng"
+      "name_i18n": {
+        "zh-CN": "约克城 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yuekecheng.png"
     },
     {
+      "id": "yuekecheng@yuekecheng_2",
       "category": "skin",
-      "id": "yuekecheng@yuekecheng_2"
+      "name_i18n": {
+        "zh-CN": "约克城 · 优雅与朦胧之夜"
+      },
+      "thumbnail_uri": "shipicon/yuekecheng_2.png"
     },
     {
+      "id": "yuekecheng@yuekecheng_3",
       "category": "skin",
-      "id": "yuekecheng@yuekecheng_3"
+      "name_i18n": {
+        "zh-CN": "约克城 · 圣者之翼"
+      },
+      "thumbnail_uri": "shipicon/yuekecheng_3.png"
     },
     {
+      "id": "yuekecheng@yuekecheng_h",
       "category": "skin",
-      "id": "yuekecheng@yuekecheng_h"
+      "name_i18n": {
+        "zh-CN": "约克城 · 微风拂煦的未来"
+      },
+      "thumbnail_uri": "shipicon/yuekecheng_h.png"
     }
   ],
   "name_i18n": {

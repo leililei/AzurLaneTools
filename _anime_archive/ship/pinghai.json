@@ -5,40 +5,76 @@
   "id": "pinghai",
   "links": [
     {
+      "id": "pinghai@pinghai",
       "category": "skin",
-      "id": "pinghai@pinghai"
+      "name_i18n": {
+        "zh-CN": "平海 · 默认"
+      },
+      "thumbnail_uri": "shipicon/pinghai.png"
     },
     {
+      "id": "pinghai@pinghai_2",
       "category": "skin",
-      "id": "pinghai@pinghai_2"
+      "name_i18n": {
+        "zh-CN": "平海 · 游兴之夏"
+      },
+      "thumbnail_uri": "shipicon/pinghai_2.png"
     },
     {
+      "id": "pinghai@pinghai_3",
       "category": "skin",
-      "id": "pinghai@pinghai_3"
+      "name_i18n": {
+        "zh-CN": "平海 · 桂花月兔"
+      },
+      "thumbnail_uri": "shipicon/pinghai_3.png"
     },
     {
+      "id": "pinghai@pinghai_4",
       "category": "skin",
-      "id": "pinghai@pinghai_4"
+      "name_i18n": {
+        "zh-CN": "平海 · 东煌姐妹！·P"
+      },
+      "thumbnail_uri": "shipicon/pinghai_4.png"
     },
     {
+      "id": "pinghai@pinghai_5",
       "category": "skin",
-      "id": "pinghai@pinghai_5"
+      "name_i18n": {
+        "zh-CN": "平海 · 美食大远征！"
+      },
+      "thumbnail_uri": "shipicon/pinghai_5.png"
     },
     {
+      "id": "pinghai@pinghai_6",
       "category": "skin",
-      "id": "pinghai@pinghai_6"
+      "name_i18n": {
+        "zh-CN": "平海 · 甜蜜嫣红"
+      },
+      "thumbnail_uri": "shipicon/pinghai_6.png"
     },
     {
+      "id": "pinghai@pinghai_7",
       "category": "skin",
-      "id": "pinghai@pinghai_7"
+      "name_i18n": {
+        "zh-CN": "平海 · 二宝的伙伴！"
+      },
+      "thumbnail_uri": "shipicon/pinghai_7.png"
     },
     {
+      "id": "pinghai@pinghai_8",
       "category": "skin",
-      "id": "pinghai@pinghai_8"
+      "name_i18n": {
+        "zh-CN": "平海 · 热闹的盛宴准备"
+      },
+      "thumbnail_uri": "shipicon/pinghai_8.png"
     },
     {
+      "id": "pinghai@pinghai_g",
       "category": "skin",
-      "id": "pinghai@pinghai_g"
+      "name_i18n": {
+        "zh-CN": "平海 · 平海.改"
+      },
+      "thumbnail_uri": "shipicon/pinghai_g.png"
     }
   ],
   "name_i18n": {

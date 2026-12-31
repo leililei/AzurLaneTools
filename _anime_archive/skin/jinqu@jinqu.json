@@ -5,8 +5,12 @@
   "id": "jinqu@jinqu",
   "links": [
     {
+      "id": "jinqu",
       "category": "ship",
-      "id": "jinqu"
+      "name_i18n": {
+        "zh-CN": "进取"
+      },
+      "thumbnail_uri": "shipicon/jinqu.png"
     }
   ],
   "name_i18n": {

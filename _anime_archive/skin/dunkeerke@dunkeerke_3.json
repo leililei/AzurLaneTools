@@ -5,8 +5,12 @@
   "id": "dunkeerke@dunkeerke_3",
   "links": [
     {
+      "id": "dunkeerke",
       "category": "ship",
-      "id": "dunkeerke"
+      "name_i18n": {
+        "zh-CN": "敦刻尔克"
+      },
+      "thumbnail_uri": "shipicon/dunkeerke.png"
     }
   ],
   "name_i18n": {

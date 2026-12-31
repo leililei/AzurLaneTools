@@ -5,8 +5,12 @@
   "id": "jian@jian_2",
   "links": [
     {
+      "id": "jian",
       "category": "ship",
-      "id": "jian"
+      "name_i18n": {
+        "zh-CN": "济安"
+      },
+      "thumbnail_uri": "shipicon/jian.png"
     }
   ],
   "name_i18n": {

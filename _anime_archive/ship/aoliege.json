@@ -5,12 +5,20 @@
   "id": "aoliege",
   "links": [
     {
+      "id": "aoliege@aoliege",
       "category": "skin",
-      "id": "aoliege@aoliege"
+      "name_i18n": {
+        "zh-CN": "奥列格 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aoliege.png"
     },
     {
+      "id": "aoliege@aoliege_2",
       "category": "skin",
-      "id": "aoliege@aoliege_2"
+      "name_i18n": {
+        "zh-CN": "奥列格 · 壁炉旁的慵懒时光"
+      },
+      "thumbnail_uri": "shipicon/aoliege_2.png"
     }
   ],
   "name_i18n": {

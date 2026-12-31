@@ -5,8 +5,12 @@
   "id": "safuke@safuke_g",
   "links": [
     {
+      "id": "safuke",
       "category": "ship",
-      "id": "safuke"
+      "name_i18n": {
+        "zh-CN": "萨福克"
+      },
+      "thumbnail_uri": "shipicon/safuke.png"
     }
   ],
   "name_i18n": {

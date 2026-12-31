@@ -5,8 +5,12 @@
   "id": "neihuada@neihuada_2",
   "links": [
     {
+      "id": "neihuada",
       "category": "ship",
-      "id": "neihuada"
+      "name_i18n": {
+        "zh-CN": "内华达"
+      },
+      "thumbnail_uri": "shipicon/neihuada.png"
     }
   ],
   "name_i18n": {

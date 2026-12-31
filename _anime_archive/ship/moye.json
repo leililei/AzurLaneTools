@@ -5,12 +5,20 @@
   "id": "moye",
   "links": [
     {
+      "id": "moye@moye",
       "category": "skin",
-      "id": "moye@moye"
+      "name_i18n": {
+        "zh-CN": "摩耶 · 默认"
+      },
+      "thumbnail_uri": "shipicon/moye.png"
     },
     {
+      "id": "moye@moye_2",
       "category": "skin",
-      "id": "moye@moye_2"
+      "name_i18n": {
+        "zh-CN": "摩耶 · 凛然的猎心杀手"
+      },
+      "thumbnail_uri": "shipicon/moye_2.png"
     }
   ],
   "name_i18n": {

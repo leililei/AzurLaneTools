@@ -5,8 +5,12 @@
   "id": "fulankelin@fulankelin",
   "links": [
     {
+      "id": "fulankelin",
       "category": "ship",
-      "id": "fulankelin"
+      "name_i18n": {
+        "zh-CN": "富兰克林"
+      },
+      "thumbnail_uri": "shipicon/fulankelin.png"
     }
   ],
   "name_i18n": {

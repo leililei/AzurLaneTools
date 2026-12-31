@@ -5,16 +5,28 @@
   "id": "i25",
   "links": [
     {
+      "id": "i25@i25",
       "category": "skin",
-      "id": "i25@i25"
+      "name_i18n": {
+        "zh-CN": "伊25 · 默认"
+      },
+      "thumbnail_uri": "shipicon/i25.png"
     },
     {
+      "id": "i25@i25_2",
       "category": "skin",
-      "id": "i25@i25_2"
+      "name_i18n": {
+        "zh-CN": "伊25 · 兔兔与珊瑚礁"
+      },
+      "thumbnail_uri": "shipicon/i25_2.png"
     },
     {
+      "id": "i25@i25_3",
       "category": "skin",
-      "id": "i25@i25_3"
+      "name_i18n": {
+        "zh-CN": "伊25 · 甘美的新春祝福"
+      },
+      "thumbnail_uri": "shipicon/i25_3.png"
     }
   ],
   "name_i18n": {

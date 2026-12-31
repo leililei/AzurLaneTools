@@ -5,8 +5,12 @@
   "id": "shixiang@shixiang_2",
   "links": [
     {
+      "id": "shixiang",
       "category": "ship",
-      "id": "shixiang"
+      "name_i18n": {
+        "zh-CN": "夜刀神十香"
+      },
+      "thumbnail_uri": "shipicon/shixiang.png"
     }
   ],
   "name_i18n": {

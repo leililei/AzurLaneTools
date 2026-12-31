@@ -5,12 +5,20 @@
   "id": "laimuhao",
   "links": [
     {
+      "id": "laimuhao@laimuhao",
       "category": "skin",
-      "id": "laimuhao@laimuhao"
+      "name_i18n": {
+        "zh-CN": "莱姆号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/laimuhao.png"
     },
     {
+      "id": "laimuhao@laimuhao_2",
       "category": "skin",
-      "id": "laimuhao@laimuhao_2"
+      "name_i18n": {
+        "zh-CN": "莱姆号 · 魔蚀下的悸动"
+      },
+      "thumbnail_uri": "shipicon/laimuhao_2.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "jingang@jingang",
   "links": [
     {
+      "id": "jingang",
       "category": "ship",
-      "id": "jingang"
+      "name_i18n": {
+        "zh-CN": "金刚"
+      },
+      "thumbnail_uri": "shipicon/jingang.png"
     }
   ],
   "name_i18n": {

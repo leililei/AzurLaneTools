@@ -5,8 +5,12 @@
   "id": "yongqi@yongqi",
   "links": [
     {
+      "id": "yongqi",
       "category": "ship",
-      "id": "yongqi"
+      "name_i18n": {
+        "zh-CN": "勇气"
+      },
+      "thumbnail_uri": "shipicon/yongqi.png"
     }
   ],
   "name_i18n": {

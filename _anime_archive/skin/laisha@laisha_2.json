@@ -5,8 +5,12 @@
   "id": "laisha@laisha_2",
   "links": [
     {
+      "id": "laisha",
       "category": "ship",
-      "id": "laisha"
+      "name_i18n": {
+        "zh-CN": "莱莎琳·斯托特"
+      },
+      "thumbnail_uri": "shipicon/laisha.png"
     }
   ],
   "name_i18n": {

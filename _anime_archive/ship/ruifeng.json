@@ -5,12 +5,20 @@
   "id": "ruifeng",
   "links": [
     {
+      "id": "ruifeng@ruifeng",
       "category": "skin",
-      "id": "ruifeng@ruifeng"
+      "name_i18n": {
+        "zh-CN": "瑞凤 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ruifeng.png"
     },
     {
+      "id": "ruifeng@ruifeng_2",
       "category": "skin",
-      "id": "ruifeng@ruifeng_2"
+      "name_i18n": {
+        "zh-CN": "瑞凤 · 幸运气球分发员"
+      },
+      "thumbnail_uri": "shipicon/ruifeng_2.png"
     }
   ],
   "name_i18n": {

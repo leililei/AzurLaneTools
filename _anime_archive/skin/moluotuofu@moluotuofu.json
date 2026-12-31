@@ -5,8 +5,12 @@
   "id": "moluotuofu@moluotuofu",
   "links": [
     {
+      "id": "moluotuofu",
       "category": "ship",
-      "id": "moluotuofu"
+      "name_i18n": {
+        "zh-CN": "莫洛托夫"
+      },
+      "thumbnail_uri": "shipicon/moluotuofu.png"
     }
   ],
   "name_i18n": {

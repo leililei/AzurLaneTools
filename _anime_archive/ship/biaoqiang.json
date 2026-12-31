@@ -5,52 +5,100 @@
   "id": "biaoqiang",
   "links": [
     {
+      "id": "biaoqiang@biaoqiang",
       "category": "skin",
-      "id": "biaoqiang@biaoqiang"
+      "name_i18n": {
+        "zh-CN": "标枪 · 默认"
+      },
+      "thumbnail_uri": "shipicon/biaoqiang.png"
     },
     {
+      "id": "biaoqiang@biaoqiang_2",
       "category": "skin",
-      "id": "biaoqiang@biaoqiang_10"
+      "name_i18n": {
+        "zh-CN": "标枪 · 22娘"
+      },
+      "thumbnail_uri": "shipicon/biaoqiang_2.png"
     },
     {
+      "id": "biaoqiang@biaoqiang_3",
       "category": "skin",
-      "id": "biaoqiang@biaoqiang_2"
+      "name_i18n": {
+        "zh-CN": "标枪 · 沙滩野餐会"
+      },
+      "thumbnail_uri": "shipicon/biaoqiang_3.png"
     },
     {
+      "id": "biaoqiang@biaoqiang_4",
       "category": "skin",
-      "id": "biaoqiang@biaoqiang_3"
+      "name_i18n": {
+        "zh-CN": "标枪 · 一起成为服务生！"
+      },
+      "thumbnail_uri": "shipicon/biaoqiang_4.png"
     },
     {
+      "id": "biaoqiang@biaoqiang_5",
       "category": "skin",
-      "id": "biaoqiang@biaoqiang_4"
+      "name_i18n": {
+        "zh-CN": "标枪 · 微速前进！"
+      },
+      "thumbnail_uri": "shipicon/biaoqiang_5.png"
     },
     {
+      "id": "biaoqiang@biaoqiang_7",
       "category": "skin",
-      "id": "biaoqiang@biaoqiang_5"
+      "name_i18n": {
+        "zh-CN": "标枪 · 枕头大战！"
+      },
+      "thumbnail_uri": "shipicon/biaoqiang_7.png"
     },
     {
+      "id": "biaoqiang@biaoqiang_6",
       "category": "skin",
-      "id": "biaoqiang@biaoqiang_6"
+      "name_i18n": {
+        "zh-CN": "标枪 · 王道偶像·元气120！"
+      },
+      "thumbnail_uri": "shipicon/biaoqiang_6.png"
     },
     {
+      "id": "biaoqiang@biaoqiang_8",
       "category": "skin",
-      "id": "biaoqiang@biaoqiang_7"
+      "name_i18n": {
+        "zh-CN": "标枪 · 成就达成？！"
+      },
+      "thumbnail_uri": "shipicon/biaoqiang_8.png"
     },
     {
+      "id": "biaoqiang@biaoqiang_h",
       "category": "skin",
-      "id": "biaoqiang@biaoqiang_8"
+      "name_i18n": {
+        "zh-CN": "标枪 · 幸福纯白"
+      },
+      "thumbnail_uri": "shipicon/biaoqiang_h.png"
     },
     {
+      "id": "biaoqiang@biaoqiang_g",
       "category": "skin",
-      "id": "biaoqiang@biaoqiang_9"
+      "name_i18n": {
+        "zh-CN": "标枪 · 标枪.改"
+      },
+      "thumbnail_uri": "shipicon/biaoqiang_g.png"
     },
     {
+      "id": "biaoqiang@biaoqiang_9",
       "category": "skin",
-      "id": "biaoqiang@biaoqiang_g"
+      "name_i18n": {
+        "zh-CN": "标枪 · 夜宴的新风格？"
+      },
+      "thumbnail_uri": "shipicon/biaoqiang_9.png"
     },
     {
+      "id": "biaoqiang@biaoqiang_10",
       "category": "skin",
-      "id": "biaoqiang@biaoqiang_h"
+      "name_i18n": {
+        "zh-CN": "标枪 · PINKLOVE★Heart Lancer"
+      },
+      "thumbnail_uri": "shipicon/biaoqiang_10.png"
     }
   ],
   "name_i18n": {

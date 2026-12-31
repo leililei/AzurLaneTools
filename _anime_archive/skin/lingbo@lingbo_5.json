@@ -5,8 +5,12 @@
   "id": "lingbo@lingbo_5",
   "links": [
     {
+      "id": "lingbo",
       "category": "ship",
-      "id": "lingbo"
+      "name_i18n": {
+        "zh-CN": "绫波"
+      },
+      "thumbnail_uri": "shipicon/lingbo.png"
     }
   ],
   "name_i18n": {

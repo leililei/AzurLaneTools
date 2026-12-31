@@ -5,12 +5,20 @@
   "id": "erdaimu",
   "links": [
     {
+      "id": "erdaimu@erdaimu",
       "category": "skin",
-      "id": "erdaimu@erdaimu"
+      "name_i18n": {
+        "zh-CN": "第二代 · 默认"
+      },
+      "thumbnail_uri": "shipicon/erdaimu.png"
     },
     {
+      "id": "erdaimu@erdaimu_2",
       "category": "skin",
-      "id": "erdaimu@erdaimu_2"
+      "name_i18n": {
+        "zh-CN": "第二代 · 私人时间"
+      },
+      "thumbnail_uri": "shipicon/erdaimu_2.png"
     }
   ],
   "name_i18n": {

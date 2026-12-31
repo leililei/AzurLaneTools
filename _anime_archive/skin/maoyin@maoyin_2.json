@@ -5,8 +5,12 @@
   "id": "maoyin@maoyin_2",
   "links": [
     {
+      "id": "maoyin",
       "category": "ship",
-      "id": "maoyin"
+      "name_i18n": {
+        "zh-CN": "猫音"
+      },
+      "thumbnail_uri": "shipicon/maoyin.png"
     }
   ],
   "name_i18n": {

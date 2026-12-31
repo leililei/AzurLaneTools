@@ -5,12 +5,20 @@
   "id": "zhangwu",
   "links": [
     {
+      "id": "zhangwu@zhangwu",
       "category": "skin",
-      "id": "zhangwu@zhangwu"
+      "name_i18n": {
+        "zh-CN": "彰武 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhangwu.png"
     },
     {
+      "id": "zhangwu@zhangwu_2",
       "category": "skin",
-      "id": "zhangwu@zhangwu_2"
+      "name_i18n": {
+        "zh-CN": "彰武 · 一枝春欲放"
+      },
+      "thumbnail_uri": "shipicon/zhangwu_2.png"
     }
   ],
   "name_i18n": {

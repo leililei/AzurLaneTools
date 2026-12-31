@@ -5,32 +5,60 @@
   "id": "xinnong",
   "links": [
     {
+      "id": "xinnong@xinnong",
       "category": "skin",
-      "id": "xinnong@xinnong"
+      "name_i18n": {
+        "zh-CN": "信浓 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xinnong.png"
     },
     {
+      "id": "xinnong@xinnong_2",
       "category": "skin",
-      "id": "xinnong@xinnong_2"
+      "name_i18n": {
+        "zh-CN": "信浓 · 胧月十夜"
+      },
+      "thumbnail_uri": "shipicon/xinnong_2.png"
     },
     {
+      "id": "xinnong@xinnong_3",
       "category": "skin",
-      "id": "xinnong@xinnong_3"
+      "name_i18n": {
+        "zh-CN": "信浓 · 轰鸣的银轮"
+      },
+      "thumbnail_uri": "shipicon/xinnong_3.png"
     },
     {
+      "id": "xinnong@xinnong_4",
       "category": "skin",
-      "id": "xinnong@xinnong_4"
+      "name_i18n": {
+        "zh-CN": "信浓 · 白沙幽梦"
+      },
+      "thumbnail_uri": "shipicon/xinnong_4.png"
     },
     {
+      "id": "xinnong@xinnong_5",
       "category": "skin",
-      "id": "xinnong@xinnong_5"
+      "name_i18n": {
+        "zh-CN": "信浓 · 幻梦奇术"
+      },
+      "thumbnail_uri": "shipicon/xinnong_5.png"
     },
     {
+      "id": "xinnong@xinnong_6",
       "category": "skin",
-      "id": "xinnong@xinnong_6"
+      "name_i18n": {
+        "zh-CN": "信浓 · 相融一梦"
+      },
+      "thumbnail_uri": "shipicon/xinnong_6.png"
     },
     {
+      "id": "xinnong@xinnong_h",
       "category": "skin",
-      "id": "xinnong@xinnong_h"
+      "name_i18n": {
+        "zh-CN": "信浓 · 花下梦醒之约"
+      },
+      "thumbnail_uri": "shipicon/xinnong_h.png"
     }
   ],
   "name_i18n": {

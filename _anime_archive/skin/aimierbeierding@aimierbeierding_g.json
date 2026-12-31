@@ -5,8 +5,12 @@
   "id": "aimierbeierding@aimierbeierding_g",
   "links": [
     {
+      "id": "aimierbeierding",
       "category": "ship",
-      "id": "aimierbeierding"
+      "name_i18n": {
+        "zh-CN": "埃米尔·贝尔汀"
+      },
+      "thumbnail_uri": "shipicon/aimierbeierding.png"
     }
   ],
   "name_i18n": {

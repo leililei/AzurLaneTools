@@ -5,12 +5,20 @@
   "id": "badan",
   "links": [
     {
+      "id": "badan@badan",
       "category": "skin",
-      "id": "badan@badan"
+      "name_i18n": {
+        "zh-CN": "巴丹 · 默认"
+      },
+      "thumbnail_uri": "shipicon/badan.png"
     },
     {
+      "id": "badan@badan_2",
       "category": "skin",
-      "id": "badan@badan_2"
+      "name_i18n": {
+        "zh-CN": "巴丹 · 软绵绵睡衣"
+      },
+      "thumbnail_uri": "shipicon/badan_2.png"
     }
   ],
   "name_i18n": {

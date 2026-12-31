@@ -5,20 +5,36 @@
   "id": "buqu",
   "links": [
     {
+      "id": "buqu@buqu",
       "category": "skin",
-      "id": "buqu@buqu"
+      "name_i18n": {
+        "zh-CN": "不屈 · 默认"
+      },
+      "thumbnail_uri": "shipicon/buqu.png"
     },
     {
+      "id": "buqu@buqu_2",
       "category": "skin",
-      "id": "buqu@buqu_2"
+      "name_i18n": {
+        "zh-CN": "不屈 · “小红帽”的烦恼"
+      },
+      "thumbnail_uri": "shipicon/buqu_2.png"
     },
     {
+      "id": "buqu@buqu_3",
       "category": "skin",
-      "id": "buqu@buqu_3"
+      "name_i18n": {
+        "zh-CN": "不屈 · 寒冬全力配送中！"
+      },
+      "thumbnail_uri": "shipicon/buqu_3.png"
     },
     {
+      "id": "buqu@buqu_4",
       "category": "skin",
-      "id": "buqu@buqu_4"
+      "name_i18n": {
+        "zh-CN": "不屈 · 全力以赴的伪装监听！"
+      },
+      "thumbnail_uri": "shipicon/buqu_4.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "qiershazhi@qiershazhi",
   "links": [
     {
+      "id": "qiershazhi",
       "category": "ship",
-      "id": "qiershazhi"
+      "name_i18n": {
+        "zh-CN": "奇尔沙治"
+      },
+      "thumbnail_uri": "shipicon/qiershazhi.png"
     }
   ],
   "name_i18n": {

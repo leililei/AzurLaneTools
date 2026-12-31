@@ -5,8 +5,12 @@
   "id": "xuebugui@xuebugui_2",
   "links": [
     {
+      "id": "xuebugui",
       "category": "ship",
-      "id": "xuebugui"
+      "name_i18n": {
+        "zh-CN": "雪不归"
+      },
+      "thumbnail_uri": "shipicon/xuebugui.png"
     }
   ],
   "name_i18n": {

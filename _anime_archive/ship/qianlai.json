@@ -5,16 +5,28 @@
   "id": "qianlai",
   "links": [
     {
+      "id": "qianlai@qianlai",
       "category": "skin",
-      "id": "qianlai@qianlai"
+      "name_i18n": {
+        "zh-CN": "飞鸟川千濑 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qianlai.png"
     },
     {
+      "id": "qianlai@qianlai_2",
       "category": "skin",
-      "id": "qianlai@qianlai_2"
+      "name_i18n": {
+        "zh-CN": "飞鸟川千濑 · 与你同游的天空"
+      },
+      "thumbnail_uri": "shipicon/qianlai_2.png"
     },
     {
+      "id": "qianlai@qianlai_3",
       "category": "skin",
-      "id": "qianlai@qianlai_3"
+      "name_i18n": {
+        "zh-CN": "飞鸟川千濑 · 洗衣房时光"
+      },
+      "thumbnail_uri": "shipicon/qianlai_3.png"
     }
   ],
   "name_i18n": {

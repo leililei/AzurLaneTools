@@ -5,8 +5,12 @@
   "id": "yade@yade_3",
   "links": [
     {
+      "id": "yade",
       "category": "ship",
-      "id": "yade"
+      "name_i18n": {
+        "zh-CN": "亚德"
+      },
+      "thumbnail_uri": "shipicon/yade.png"
     }
   ],
   "name_i18n": {

@@ -5,20 +5,36 @@
   "id": "xiyatu",
   "links": [
     {
+      "id": "xiyatu@xiyatu",
       "category": "skin",
-      "id": "xiyatu@xiyatu"
+      "name_i18n": {
+        "zh-CN": "西雅图 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiyatu.png"
     },
     {
+      "id": "xiyatu@xiyatu_2",
       "category": "skin",
-      "id": "xiyatu@xiyatu_2"
+      "name_i18n": {
+        "zh-CN": "西雅图 · 绚烂的盛宴"
+      },
+      "thumbnail_uri": "shipicon/xiyatu_2.png"
     },
     {
+      "id": "xiyatu@xiyatu_3",
       "category": "skin",
-      "id": "xiyatu@xiyatu_3"
+      "name_i18n": {
+        "zh-CN": "西雅图 · 圣诞派对准备中！"
+      },
+      "thumbnail_uri": "shipicon/xiyatu_3.png"
     },
     {
+      "id": "xiyatu@xiyatu_4",
       "category": "skin",
-      "id": "xiyatu@xiyatu_4"
+      "name_i18n": {
+        "zh-CN": "西雅图 · Sunfish Spell！"
+      },
+      "thumbnail_uri": "shipicon/xiyatu_4.png"
     }
   ],
   "name_i18n": {

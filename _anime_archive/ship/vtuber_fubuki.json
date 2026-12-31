@@ -5,12 +5,20 @@
   "id": "vtuber_fubuki",
   "links": [
     {
+      "id": "vtuber_fubuki@vtuber_fubuki",
       "category": "skin",
-      "id": "vtuber_fubuki@vtuber_fubuki"
+      "name_i18n": {
+        "zh-CN": "白上吹雪 · 默认"
+      },
+      "thumbnail_uri": "shipicon/vtuber_fubuki.png"
     },
     {
+      "id": "vtuber_fubuki@vtuber_fubuki_2",
       "category": "skin",
-      "id": "vtuber_fubuki@vtuber_fubuki_2"
+      "name_i18n": {
+        "zh-CN": "白上吹雪 · 沙滩之狐"
+      },
+      "thumbnail_uri": "shipicon/vtuber_fubuki_2.png"
     }
   ],
   "name_i18n": {

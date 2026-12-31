@@ -5,8 +5,12 @@
   "id": "nvjiang@nvjiang_g",
   "links": [
     {
+      "id": "nvjiang",
       "category": "ship",
-      "id": "nvjiang"
+      "name_i18n": {
+        "zh-CN": "女将"
+      },
+      "thumbnail_uri": "shipicon/nvjiang.png"
     }
   ],
   "name_i18n": {

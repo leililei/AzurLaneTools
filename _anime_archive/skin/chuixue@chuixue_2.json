@@ -5,8 +5,12 @@
   "id": "chuixue@chuixue_2",
   "links": [
     {
+      "id": "chuixue",
       "category": "ship",
-      "id": "chuixue"
+      "name_i18n": {
+        "zh-CN": "吹雪"
+      },
+      "thumbnail_uri": "shipicon/chuixue.png"
     }
   ],
   "name_i18n": {

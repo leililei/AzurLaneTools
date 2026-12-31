@@ -5,12 +5,20 @@
   "id": "sisinai",
   "links": [
     {
+      "id": "sisinai@sisinai",
       "category": "skin",
-      "id": "sisinai@sisinai"
+      "name_i18n": {
+        "zh-CN": "四糸乃 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sisinai.png"
     },
     {
+      "id": "sisinai@sisinai_2",
       "category": "skin",
-      "id": "sisinai@sisinai_2"
+      "name_i18n": {
+        "zh-CN": "四糸乃 · 秘密基地"
+      },
+      "thumbnail_uri": "shipicon/sisinai_2.png"
     }
   ],
   "name_i18n": {

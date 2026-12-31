@@ -5,8 +5,12 @@
   "id": "chuannei@chuannei_g",
   "links": [
     {
+      "id": "chuannei",
       "category": "ship",
-      "id": "chuannei"
+      "name_i18n": {
+        "zh-CN": "川内"
+      },
+      "thumbnail_uri": "shipicon/chuannei.png"
     }
   ],
   "name_i18n": {

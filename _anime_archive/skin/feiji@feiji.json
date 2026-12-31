@@ -5,8 +5,12 @@
   "id": "feiji@feiji",
   "links": [
     {
+      "id": "feiji",
       "category": "ship",
-      "id": "feiji"
+      "name_i18n": {
+        "zh-CN": "斐济"
+      },
+      "thumbnail_uri": "shipicon/feiji.png"
     }
   ],
   "name_i18n": {

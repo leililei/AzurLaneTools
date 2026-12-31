@@ -5,8 +5,12 @@
   "id": "halisen@halisen",
   "links": [
     {
+      "id": "halisen",
       "category": "ship",
-      "id": "halisen"
+      "name_i18n": {
+        "zh-CN": "哈里森"
+      },
+      "thumbnail_uri": "shipicon/halisen.png"
     }
   ],
   "name_i18n": {

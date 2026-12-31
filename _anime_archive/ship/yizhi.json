@@ -5,12 +5,20 @@
   "id": "yizhi",
   "links": [
     {
+      "id": "yizhi@yizhi",
       "category": "skin",
-      "id": "yizhi@yizhi"
+      "name_i18n": {
+        "zh-CN": "水濑伊织 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yizhi.png"
     },
     {
+      "id": "yizhi@yizhi_2",
       "category": "skin",
-      "id": "yizhi@yizhi_2"
+      "name_i18n": {
+        "zh-CN": "水濑伊织 · 黄昏的小秘密"
+      },
+      "thumbnail_uri": "shipicon/yizhi_2.png"
     }
   ],
   "name_i18n": {

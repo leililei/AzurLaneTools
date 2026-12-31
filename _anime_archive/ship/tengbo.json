@@ -5,12 +5,20 @@
   "id": "tengbo",
   "links": [
     {
+      "id": "tengbo@tengbo",
       "category": "skin",
-      "id": "tengbo@tengbo"
+      "name_i18n": {
+        "zh-CN": "藤波 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tengbo.png"
     },
     {
+      "id": "tengbo@tengbo_2",
       "category": "skin",
-      "id": "tengbo@tengbo_2"
+      "name_i18n": {
+        "zh-CN": "藤波 · 藤波的秘密穿搭"
+      },
+      "thumbnail_uri": "shipicon/tengbo_2.png"
     }
   ],
   "name_i18n": {

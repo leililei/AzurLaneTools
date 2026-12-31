@@ -5,8 +5,12 @@
   "id": "kelong_alter@kelong_alter",
   "links": [
     {
+      "id": "kelong_alter",
       "category": "ship",
-      "id": "kelong_alter"
+      "name_i18n": {
+        "zh-CN": "科隆·META"
+      },
+      "thumbnail_uri": "shipicon/kelong_alter.png"
     }
   ],
   "name_i18n": {

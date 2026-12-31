@@ -5,16 +5,28 @@
   "id": "asituoliya",
   "links": [
     {
+      "id": "asituoliya@asituoliya",
       "category": "skin",
-      "id": "asituoliya@asituoliya"
+      "name_i18n": {
+        "zh-CN": "阿斯托利亚 · 默认"
+      },
+      "thumbnail_uri": "shipicon/asituoliya.png"
     },
     {
+      "id": "asituoliya@asituoliya_3",
       "category": "skin",
-      "id": "asituoliya@asituoliya_2"
+      "name_i18n": {
+        "zh-CN": "阿斯托利亚 · 清纯系辣妹？"
+      },
+      "thumbnail_uri": "shipicon/asituoliya_3.png"
     },
     {
+      "id": "asituoliya@asituoliya_2",
       "category": "skin",
-      "id": "asituoliya@asituoliya_3"
+      "name_i18n": {
+        "zh-CN": "阿斯托利亚 · 黑兔嘉年华"
+      },
+      "thumbnail_uri": "shipicon/asituoliya_2.png"
     }
   ],
   "name_i18n": {

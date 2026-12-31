@@ -5,8 +5,12 @@
   "id": "weikesibao@weikesibao",
   "links": [
     {
+      "id": "weikesibao",
       "category": "ship",
-      "id": "weikesibao"
+      "name_i18n": {
+        "zh-CN": "维克斯堡"
+      },
+      "thumbnail_uri": "shipicon/weikesibao.png"
     }
   ],
   "name_i18n": {

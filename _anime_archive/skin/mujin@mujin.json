@@ -5,8 +5,12 @@
   "id": "mujin@mujin",
   "links": [
     {
+      "id": "mujin",
       "category": "ship",
-      "id": "mujin"
+      "name_i18n": {
+        "zh-CN": "木津"
+      },
+      "thumbnail_uri": "shipicon/mujin.png"
     }
   ],
   "name_i18n": {

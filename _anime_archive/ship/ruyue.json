@@ -5,16 +5,28 @@
   "id": "ruyue",
   "links": [
     {
+      "id": "ruyue@ruyue",
       "category": "skin",
-      "id": "ruyue@ruyue"
+      "name_i18n": {
+        "zh-CN": "如月 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ruyue.png"
     },
     {
+      "id": "ruyue@ruyue_2",
       "category": "skin",
-      "id": "ruyue@ruyue_2"
+      "name_i18n": {
+        "zh-CN": "如月 · 新年祈愿"
+      },
+      "thumbnail_uri": "shipicon/ruyue_2.png"
     },
     {
+      "id": "ruyue@ruyue_g",
       "category": "skin",
-      "id": "ruyue@ruyue_g"
+      "name_i18n": {
+        "zh-CN": "如月 · 如月.改"
+      },
+      "thumbnail_uri": "shipicon/ruyue_g.png"
     }
   ],
   "name_i18n": {

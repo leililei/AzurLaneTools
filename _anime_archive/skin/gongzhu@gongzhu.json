@@ -5,8 +5,12 @@
   "id": "gongzhu@gongzhu",
   "links": [
     {
+      "id": "gongzhu",
       "category": "ship",
-      "id": "gongzhu"
+      "name_i18n": {
+        "zh-CN": "公主"
+      },
+      "thumbnail_uri": "shipicon/gongzhu.png"
     }
   ],
   "name_i18n": {

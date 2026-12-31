@@ -5,8 +5,12 @@
   "id": "pizibao@pizibao",
   "links": [
     {
+      "id": "pizibao",
       "category": "ship",
-      "id": "pizibao"
+      "name_i18n": {
+        "zh-CN": "匹兹堡"
+      },
+      "thumbnail_uri": "shipicon/pizibao.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "wenyue@wenyue_2",
   "links": [
     {
+      "id": "wenyue",
       "category": "ship",
-      "id": "wenyue"
+      "name_i18n": {
+        "zh-CN": "文月"
+      },
+      "thumbnail_uri": "shipicon/wenyue.png"
     }
   ],
   "name_i18n": {

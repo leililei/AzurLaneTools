@@ -5,16 +5,28 @@
   "id": "heianjie",
   "links": [
     {
+      "id": "heianjie@heianjie",
       "category": "skin",
-      "id": "heianjie@heianjie"
+      "name_i18n": {
+        "zh-CN": "黑暗界 · 默认"
+      },
+      "thumbnail_uri": "shipicon/heianjie.png"
     },
     {
+      "id": "heianjie@heianjie_2",
       "category": "skin",
-      "id": "heianjie@heianjie_2"
+      "name_i18n": {
+        "zh-CN": "黑暗界 · 虚幻的幸福"
+      },
+      "thumbnail_uri": "shipicon/heianjie_2.png"
     },
     {
+      "id": "heianjie@heianjie_3",
       "category": "skin",
-      "id": "heianjie@heianjie_3"
+      "name_i18n": {
+        "zh-CN": "黑暗界 · 变装魔法"
+      },
+      "thumbnail_uri": "shipicon/heianjie_3.png"
     }
   ],
   "name_i18n": {

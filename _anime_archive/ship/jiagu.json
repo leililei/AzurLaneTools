@@ -5,12 +5,20 @@
   "id": "jiagu",
   "links": [
     {
+      "id": "jiagu@jiagu",
       "category": "skin",
-      "id": "jiagu@jiagu"
+      "name_i18n": {
+        "zh-CN": "加古 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jiagu.png"
     },
     {
+      "id": "jiagu@jiagu_g",
       "category": "skin",
-      "id": "jiagu@jiagu_g"
+      "name_i18n": {
+        "zh-CN": "加古 · 加古.改"
+      },
+      "thumbnail_uri": "shipicon/jiagu_g.png"
     }
   ],
   "name_i18n": {

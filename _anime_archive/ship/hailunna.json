@@ -5,32 +5,60 @@
   "id": "hailunna",
   "links": [
     {
+      "id": "hailunna@hailunna",
       "category": "skin",
-      "id": "hailunna@hailunna"
+      "name_i18n": {
+        "zh-CN": "海伦娜 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hailunna.png"
     },
     {
+      "id": "hailunna@hailunna_2",
       "category": "skin",
-      "id": "hailunna@hailunna_2"
+      "name_i18n": {
+        "zh-CN": "海伦娜 · 正月与青鸟"
+      },
+      "thumbnail_uri": "shipicon/hailunna_2.png"
     },
     {
+      "id": "hailunna@hailunna_3",
       "category": "skin",
-      "id": "hailunna@hailunna_3"
+      "name_i18n": {
+        "zh-CN": "海伦娜 · 与君共舞"
+      },
+      "thumbnail_uri": "shipicon/hailunna_3.png"
     },
     {
+      "id": "hailunna@hailunna_4",
       "category": "skin",
-      "id": "hailunna@hailunna_4"
+      "name_i18n": {
+        "zh-CN": "海伦娜 · 耀眼的波纹"
+      },
+      "thumbnail_uri": "shipicon/hailunna_4.png"
     },
     {
+      "id": "hailunna@hailunna_5",
       "category": "skin",
-      "id": "hailunna@hailunna_5"
+      "name_i18n": {
+        "zh-CN": "海伦娜 · 桧木温香，暖意一刻"
+      },
+      "thumbnail_uri": "shipicon/hailunna_5.png"
     },
     {
+      "id": "hailunna@hailunna_h",
       "category": "skin",
-      "id": "hailunna@hailunna_g"
+      "name_i18n": {
+        "zh-CN": "海伦娜 · 纯白的奇迹"
+      },
+      "thumbnail_uri": "shipicon/hailunna_h.png"
     },
     {
+      "id": "hailunna@hailunna_g",
       "category": "skin",
-      "id": "hailunna@hailunna_h"
+      "name_i18n": {
+        "zh-CN": "海伦娜 · 海伦娜.改"
+      },
+      "thumbnail_uri": "shipicon/hailunna_g.png"
     }
   ],
   "name_i18n": {

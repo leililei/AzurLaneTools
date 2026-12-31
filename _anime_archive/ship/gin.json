@@ -5,16 +5,28 @@
   "id": "gin",
   "links": [
     {
+      "id": "gin@gin",
       "category": "skin",
-      "id": "gin@gin"
+      "name_i18n": {
+        "zh-CN": "泛用型布里 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gin.png"
     },
     {
+      "id": "gin@gin_2",
       "category": "skin",
-      "id": "gin@gin_2"
+      "name_i18n": {
+        "zh-CN": "泛用型布里 · 泛用型强化武装(工作用)"
+      },
+      "thumbnail_uri": "shipicon/gin_2.png"
     },
     {
+      "id": "gin@gin_3",
       "category": "skin",
-      "id": "gin@gin_3"
+      "name_i18n": {
+        "zh-CN": "泛用型布里 · 变身！魔法少女★buli！"
+      },
+      "thumbnail_uri": "shipicon/gin_3.png"
     }
   ],
   "name_i18n": {

@@ -5,24 +5,44 @@
   "id": "qiabayefu",
   "links": [
     {
+      "id": "qiabayefu@qiabayefu",
       "category": "skin",
-      "id": "qiabayefu@qiabayefu"
+      "name_i18n": {
+        "zh-CN": "恰巴耶夫 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qiabayefu.png"
     },
     {
+      "id": "qiabayefu@qiabayefu_2",
       "category": "skin",
-      "id": "qiabayefu@qiabayefu_2"
+      "name_i18n": {
+        "zh-CN": "恰巴耶夫 · 拘束的白骑兵"
+      },
+      "thumbnail_uri": "shipicon/qiabayefu_2.png"
     },
     {
+      "id": "qiabayefu@qiabayefu_3",
       "category": "skin",
-      "id": "qiabayefu@qiabayefu_3"
+      "name_i18n": {
+        "zh-CN": "恰巴耶夫 · 白骑兵的假日"
+      },
+      "thumbnail_uri": "shipicon/qiabayefu_3.png"
     },
     {
+      "id": "qiabayefu@qiabayefu_4",
       "category": "skin",
-      "id": "qiabayefu@qiabayefu_4"
+      "name_i18n": {
+        "zh-CN": "恰巴耶夫 · 夏夜青蓝"
+      },
+      "thumbnail_uri": "shipicon/qiabayefu_4.png"
     },
     {
+      "id": "qiabayefu@qiabayefu_5",
       "category": "skin",
-      "id": "qiabayefu@qiabayefu_5"
+      "name_i18n": {
+        "zh-CN": "恰巴耶夫 · 白骑兵的旋律"
+      },
+      "thumbnail_uri": "shipicon/qiabayefu_5.png"
     }
   ],
   "name_i18n": {

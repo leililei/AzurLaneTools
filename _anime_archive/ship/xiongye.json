@@ -5,20 +5,36 @@
   "id": "xiongye",
   "links": [
     {
+      "id": "xiongye@xiongye",
       "category": "skin",
-      "id": "xiongye@xiongye"
+      "name_i18n": {
+        "zh-CN": "熊野 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiongye.png"
     },
     {
+      "id": "xiongye@xiongye_2",
       "category": "skin",
-      "id": "xiongye@xiongye_2"
+      "name_i18n": {
+        "zh-CN": "熊野 · Fancy Wave"
+      },
+      "thumbnail_uri": "shipicon/xiongye_2.png"
     },
     {
+      "id": "xiongye@xiongye_3",
       "category": "skin",
-      "id": "xiongye@xiongye_3"
+      "name_i18n": {
+        "zh-CN": "熊野 · 激斗☆抽鬼牌派对"
+      },
+      "thumbnail_uri": "shipicon/xiongye_3.png"
     },
     {
+      "id": "xiongye@xiongye_4",
       "category": "skin",
-      "id": "xiongye@xiongye_4"
+      "name_i18n": {
+        "zh-CN": "熊野 · 一千零一夜之愿"
+      },
+      "thumbnail_uri": "shipicon/xiongye_4.png"
     }
   ],
   "name_i18n": {

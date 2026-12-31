@@ -5,8 +5,12 @@
   "id": "linglai@linglai",
   "links": [
     {
+      "id": "linglai",
       "category": "ship",
-      "id": "linglai"
+      "name_i18n": {
+        "zh-CN": "绫濑"
+      },
+      "thumbnail_uri": "shipicon/linglai.png"
     }
   ],
   "name_i18n": {

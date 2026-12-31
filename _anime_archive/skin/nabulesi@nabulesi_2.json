@@ -5,8 +5,12 @@
   "id": "nabulesi@nabulesi_2",
   "links": [
     {
+      "id": "nabulesi",
       "category": "ship",
-      "id": "nabulesi"
+      "name_i18n": {
+        "zh-CN": "那不勒斯"
+      },
+      "thumbnail_uri": "shipicon/nabulesi.png"
     }
   ],
   "name_i18n": {

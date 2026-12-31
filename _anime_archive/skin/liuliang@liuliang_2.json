@@ -5,8 +5,12 @@
   "id": "liuliang@liuliang_2",
   "links": [
     {
+      "id": "liuliang",
       "category": "ship",
-      "id": "liuliang"
+      "name_i18n": {
+        "zh-CN": "琉·璃昂"
+      },
+      "thumbnail_uri": "shipicon/liuliang.png"
     }
   ],
   "name_i18n": {

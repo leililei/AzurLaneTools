@@ -5,12 +5,20 @@
   "id": "ajilisi",
   "links": [
     {
+      "id": "ajilisi@ajilisi",
       "category": "skin",
-      "id": "ajilisi@ajilisi"
+      "name_i18n": {
+        "zh-CN": "阿基里斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ajilisi.png"
     },
     {
+      "id": "ajilisi@ajilisi_g",
       "category": "skin",
-      "id": "ajilisi@ajilisi_g"
+      "name_i18n": {
+        "zh-CN": "阿基里斯 · 阿基里斯.改"
+      },
+      "thumbnail_uri": "shipicon/ajilisi_g.png"
     }
   ],
   "name_i18n": {

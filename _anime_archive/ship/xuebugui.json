@@ -5,12 +5,20 @@
   "id": "xuebugui",
   "links": [
     {
+      "id": "xuebugui@xuebugui",
       "category": "skin",
-      "id": "xuebugui@xuebugui"
+      "name_i18n": {
+        "zh-CN": "雪不归 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xuebugui.png"
     },
     {
+      "id": "xuebugui@xuebugui_2",
       "category": "skin",
-      "id": "xuebugui@xuebugui_2"
+      "name_i18n": {
+        "zh-CN": "雪不归 · 落日魔女"
+      },
+      "thumbnail_uri": "shipicon/xuebugui_2.png"
     }
   ],
   "name_i18n": {

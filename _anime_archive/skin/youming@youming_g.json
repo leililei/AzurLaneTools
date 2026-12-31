@@ -5,8 +5,12 @@
   "id": "youming@youming_g",
   "links": [
     {
+      "id": "youming",
       "category": "ship",
-      "id": "youming"
+      "name_i18n": {
+        "zh-CN": "有明"
+      },
+      "thumbnail_uri": "shipicon/youming.png"
     }
   ],
   "name_i18n": {

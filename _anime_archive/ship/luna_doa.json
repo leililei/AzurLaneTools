@@ -5,12 +5,20 @@
   "id": "luna_doa",
   "links": [
     {
+      "id": "luna_doa@luna_doa",
       "category": "skin",
-      "id": "luna_doa@luna_doa"
+      "name_i18n": {
+        "zh-CN": "露娜 · 默认"
+      },
+      "thumbnail_uri": "shipicon/luna_doa.png"
     },
     {
+      "id": "luna_doa@luna_2_doa",
       "category": "skin",
-      "id": "luna_doa@luna_2_doa"
+      "name_i18n": {
+        "zh-CN": "露娜 · 沙滩上的女神"
+      },
+      "thumbnail_uri": "shipicon/luna_2_doa.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "zaoshen@zaoshen",
   "links": [
     {
+      "id": "zaoshen",
       "category": "ship",
-      "id": "zaoshen"
+      "name_i18n": {
+        "zh-CN": "女灶神"
+      },
+      "thumbnail_uri": "shipicon/zaoshen.png"
     }
   ],
   "name_i18n": {

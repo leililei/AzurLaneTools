@@ -5,8 +5,12 @@
   "id": "leiniya@leiniya_2",
   "links": [
     {
+      "id": "leiniya",
       "category": "ship",
-      "id": "leiniya"
+      "name_i18n": {
+        "zh-CN": "蕾妮雅"
+      },
+      "thumbnail_uri": "shipicon/leiniya.png"
     }
   ],
   "name_i18n": {

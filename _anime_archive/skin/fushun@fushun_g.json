@@ -5,8 +5,12 @@
   "id": "fushun@fushun_g",
   "links": [
     {
+      "id": "fushun",
       "category": "ship",
-      "id": "fushun"
+      "name_i18n": {
+        "zh-CN": "抚顺"
+      },
+      "thumbnail_uri": "shipicon/fushun.png"
     }
   ],
   "name_i18n": {

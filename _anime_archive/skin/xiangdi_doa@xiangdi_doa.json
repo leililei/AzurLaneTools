@@ -5,8 +5,12 @@
   "id": "xiangdi_doa@xiangdi_doa",
   "links": [
     {
+      "id": "xiangdi_doa",
       "category": "ship",
-      "id": "xiangdi_doa"
+      "name_i18n": {
+        "zh-CN": "香迪"
+      },
+      "thumbnail_uri": "shipicon/xiangdi_doa.png"
     }
   ],
   "name_i18n": {

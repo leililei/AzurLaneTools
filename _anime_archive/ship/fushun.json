@@ -5,16 +5,28 @@
   "id": "fushun",
   "links": [
     {
+      "id": "fushun@fushun",
       "category": "skin",
-      "id": "fushun@fushun"
+      "name_i18n": {
+        "zh-CN": "抚顺 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fushun.png"
     },
     {
+      "id": "fushun@fushun_2",
       "category": "skin",
-      "id": "fushun@fushun_2"
+      "name_i18n": {
+        "zh-CN": "抚顺 · “钓”包游戏"
+      },
+      "thumbnail_uri": "shipicon/fushun_2.png"
     },
     {
+      "id": "fushun@fushun_g",
       "category": "skin",
-      "id": "fushun@fushun_g"
+      "name_i18n": {
+        "zh-CN": "抚顺 · 抚顺.改"
+      },
+      "thumbnail_uri": "shipicon/fushun_g.png"
     }
   ],
   "name_i18n": {

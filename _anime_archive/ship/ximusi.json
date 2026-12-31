@@ -5,12 +5,20 @@
   "id": "ximusi",
   "links": [
     {
+      "id": "ximusi@ximusi",
       "category": "skin",
-      "id": "ximusi@ximusi"
+      "name_i18n": {
+        "zh-CN": "西姆斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ximusi.png"
     },
     {
+      "id": "ximusi@ximusi_g",
       "category": "skin",
-      "id": "ximusi@ximusi_g"
+      "name_i18n": {
+        "zh-CN": "西姆斯 · 西姆斯.改"
+      },
+      "thumbnail_uri": "shipicon/ximusi_g.png"
     }
   ],
   "name_i18n": {

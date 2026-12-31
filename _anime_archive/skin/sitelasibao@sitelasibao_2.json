@@ -5,8 +5,12 @@
   "id": "sitelasibao@sitelasibao_2",
   "links": [
     {
+      "id": "sitelasibao",
       "category": "ship",
-      "id": "sitelasibao"
+      "name_i18n": {
+        "zh-CN": "斯特拉斯堡"
+      },
+      "thumbnail_uri": "shipicon/sitelasibao.png"
     }
   ],
   "name_i18n": {

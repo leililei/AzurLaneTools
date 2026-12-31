@@ -5,8 +5,12 @@
   "id": "aluomangshi@aluomangshi",
   "links": [
     {
+      "id": "aluomangshi",
       "category": "ship",
-      "id": "aluomangshi"
+      "name_i18n": {
+        "zh-CN": "阿罗芒什"
+      },
+      "thumbnail_uri": "shipicon/aluomangshi.png"
     }
   ],
   "name_i18n": {

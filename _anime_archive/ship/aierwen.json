@@ -5,12 +5,20 @@
   "id": "aierwen",
   "links": [
     {
+      "id": "aierwen@aierwen",
       "category": "skin",
-      "id": "aierwen@aierwen"
+      "name_i18n": {
+        "zh-CN": "艾尔温 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aierwen.png"
     },
     {
+      "id": "aierwen@aierwen_2",
       "category": "skin",
-      "id": "aierwen@aierwen_2"
+      "name_i18n": {
+        "zh-CN": "艾尔温 · 星期天的水族馆"
+      },
+      "thumbnail_uri": "shipicon/aierwen_2.png"
     }
   ],
   "name_i18n": {

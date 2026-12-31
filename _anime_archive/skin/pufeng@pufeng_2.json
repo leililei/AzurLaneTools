@@ -5,8 +5,12 @@
   "id": "pufeng@pufeng_2",
   "links": [
     {
+      "id": "pufeng",
       "category": "ship",
-      "id": "pufeng"
+      "name_i18n": {
+        "zh-CN": "浦风"
+      },
+      "thumbnail_uri": "shipicon/pufeng.png"
     }
   ],
   "name_i18n": {

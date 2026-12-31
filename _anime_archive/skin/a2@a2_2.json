@@ -5,8 +5,12 @@
   "id": "a2@a2_2",
   "links": [
     {
+      "id": "a2",
       "category": "ship",
-      "id": "a2"
+      "name_i18n": {
+        "zh-CN": "A2"
+      },
+      "thumbnail_uri": "shipicon/a2.png"
     }
   ],
   "name_i18n": {

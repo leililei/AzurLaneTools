@@ -5,20 +5,36 @@
   "id": "luyijiushi",
   "links": [
     {
+      "id": "luyijiushi@luyijiushi",
       "category": "skin",
-      "id": "luyijiushi@luyijiushi"
+      "name_i18n": {
+        "zh-CN": "路易九世 · 默认"
+      },
+      "thumbnail_uri": "shipicon/luyijiushi.png"
     },
     {
+      "id": "luyijiushi@luyijiushi_2",
       "category": "skin",
-      "id": "luyijiushi@luyijiushi_2"
+      "name_i18n": {
+        "zh-CN": "路易九世 · 华服的圣骑士"
+      },
+      "thumbnail_uri": "shipicon/luyijiushi_2.png"
     },
     {
+      "id": "luyijiushi@luyijiushi_3",
       "category": "skin",
-      "id": "luyijiushi@luyijiushi_3"
+      "name_i18n": {
+        "zh-CN": "路易九世 · 瑰丽的执勤人"
+      },
+      "thumbnail_uri": "shipicon/luyijiushi_3.png"
     },
     {
+      "id": "luyijiushi@luyijiushi_4",
       "category": "skin",
-      "id": "luyijiushi@luyijiushi_4"
+      "name_i18n": {
+        "zh-CN": "路易九世 · 微醺的静谧时光"
+      },
+      "thumbnail_uri": "shipicon/luyijiushi_4.png"
     }
   ],
   "name_i18n": {

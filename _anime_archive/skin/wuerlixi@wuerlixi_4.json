@@ -5,8 +5,12 @@
   "id": "wuerlixi@wuerlixi_4",
   "links": [
     {
+      "id": "wuerlixi",
       "category": "ship",
-      "id": "wuerlixi"
+      "name_i18n": {
+        "zh-CN": "乌尔里希·冯·胡滕"
+      },
+      "thumbnail_uri": "shipicon/wuerlixi.png"
     }
   ],
   "name_i18n": {

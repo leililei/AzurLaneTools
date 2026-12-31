@@ -5,8 +5,12 @@
   "id": "liekexingdun@liekexingdun",
   "links": [
     {
+      "id": "liekexingdun",
       "category": "ship",
-      "id": "liekexingdun"
+      "name_i18n": {
+        "zh-CN": "列克星敦"
+      },
+      "thumbnail_uri": "shipicon/liekexingdun.png"
     }
   ],
   "name_i18n": {

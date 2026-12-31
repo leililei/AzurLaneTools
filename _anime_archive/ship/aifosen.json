@@ -5,16 +5,28 @@
   "id": "aifosen",
   "links": [
     {
+      "id": "aifosen@aifosen",
       "category": "skin",
-      "id": "aifosen@aifosen"
+      "name_i18n": {
+        "zh-CN": "埃佛森 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aifosen.png"
     },
     {
+      "id": "aifosen@aifosen_2",
       "category": "skin",
-      "id": "aifosen@aifosen_2"
+      "name_i18n": {
+        "zh-CN": "埃佛森 · 落于窗台的暖阳"
+      },
+      "thumbnail_uri": "shipicon/aifosen_2.png"
     },
     {
+      "id": "aifosen@aifosen_3",
       "category": "skin",
-      "id": "aifosen@aifosen_3"
+      "name_i18n": {
+        "zh-CN": "埃佛森 · 红树林的守护精灵"
+      },
+      "thumbnail_uri": "shipicon/aifosen_3.png"
     }
   ],
   "name_i18n": {

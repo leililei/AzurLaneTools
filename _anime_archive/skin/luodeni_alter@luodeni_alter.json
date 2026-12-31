@@ -5,8 +5,12 @@
   "id": "luodeni_alter@luodeni_alter",
   "links": [
     {
+      "id": "luodeni_alter",
       "category": "ship",
-      "id": "luodeni_alter"
+      "name_i18n": {
+        "zh-CN": "罗德尼·META"
+      },
+      "thumbnail_uri": "shipicon/luodeni_alter.png"
     }
   ],
   "name_i18n": {

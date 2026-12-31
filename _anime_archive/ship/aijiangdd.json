@@ -5,12 +5,20 @@
   "id": "aijiangdd",
   "links": [
     {
+      "id": "aijiangdd@aijiangdd",
       "category": "skin",
-      "id": "aijiangdd@aijiangdd"
+      "name_i18n": {
+        "zh-CN": "绊爱 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aijiangdd.png"
     },
     {
+      "id": "aijiangdd@aijiangdd_2",
       "category": "skin",
-      "id": "aijiangdd@aijiangdd_2"
+      "name_i18n": {
+        "zh-CN": "绊爱 · Sakura Festival"
+      },
+      "thumbnail_uri": "shipicon/aijiangdd_2.png"
     }
   ],
   "name_i18n": {

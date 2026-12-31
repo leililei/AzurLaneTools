@@ -5,12 +5,20 @@
   "id": "songdiao",
   "links": [
     {
+      "id": "songdiao@songdiao",
       "category": "skin",
-      "id": "songdiao@songdiao"
+      "name_i18n": {
+        "zh-CN": "松鲷 · 默认"
+      },
+      "thumbnail_uri": "shipicon/songdiao.png"
     },
     {
+      "id": "songdiao@songdiao_2",
       "category": "skin",
-      "id": "songdiao@songdiao_2"
+      "name_i18n": {
+        "zh-CN": "松鲷 · 小店长的忙碌Time"
+      },
+      "thumbnail_uri": "shipicon/songdiao_2.png"
     }
   ],
   "name_i18n": {

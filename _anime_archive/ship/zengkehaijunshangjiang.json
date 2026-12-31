@@ -5,12 +5,20 @@
   "id": "zengkehaijunshangjiang",
   "links": [
     {
+      "id": "zengkehaijunshangjiang@zengkehaijunshangjiang",
       "category": "skin",
-      "id": "zengkehaijunshangjiang@zengkehaijunshangjiang"
+      "name_i18n": {
+        "zh-CN": "曾克海军上将 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zengkehaijunshangjiang.png"
     },
     {
+      "id": "zengkehaijunshangjiang@zengkehaijunshangjiang_2",
       "category": "skin",
-      "id": "zengkehaijunshangjiang@zengkehaijunshangjiang_2"
+      "name_i18n": {
+        "zh-CN": "曾克海军上将 · 心动审讯练习中"
+      },
+      "thumbnail_uri": "shipicon/zengkehaijunshangjiang_2.png"
     }
   ],
   "name_i18n": {

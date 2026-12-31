@@ -5,8 +5,12 @@
   "id": "yibei_alter@yibei_alter",
   "links": [
     {
+      "id": "yibei_alter",
       "category": "ship",
-      "id": "yibei_alter"
+      "name_i18n": {
+        "zh-CN": "易北·META"
+      },
+      "thumbnail_uri": "shipicon/yibei_alter.png"
     }
   ],
   "name_i18n": {

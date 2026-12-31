@@ -5,16 +5,28 @@
   "id": "xufulun",
   "links": [
     {
+      "id": "xufulun@xufulun",
       "category": "skin",
-      "id": "xufulun@xufulun"
+      "name_i18n": {
+        "zh-CN": "絮弗伦 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xufulun.png"
     },
     {
+      "id": "xufulun@xufulun_2",
       "category": "skin",
-      "id": "xufulun@xufulun_2"
+      "name_i18n": {
+        "zh-CN": "絮弗伦 · 心跳加速Accident"
+      },
+      "thumbnail_uri": "shipicon/xufulun_2.png"
     },
     {
+      "id": "xufulun@xufulun_3",
       "category": "skin",
-      "id": "xufulun@xufulun_3"
+      "name_i18n": {
+        "zh-CN": "絮弗伦 · 华美无双"
+      },
+      "thumbnail_uri": "shipicon/xufulun_3.png"
     }
   ],
   "name_i18n": {

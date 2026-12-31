@@ -5,8 +5,12 @@
   "id": "maoyue@maoyue",
   "links": [
     {
+      "id": "maoyue",
       "category": "ship",
-      "id": "maoyue"
+      "name_i18n": {
+        "zh-CN": "卯月"
+      },
+      "thumbnail_uri": "shipicon/maoyue.png"
     }
   ],
   "name_i18n": {

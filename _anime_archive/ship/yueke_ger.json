@@ -5,20 +5,36 @@
   "id": "yueke_ger",
   "links": [
     {
+      "id": "yueke_ger@yueke_ger",
       "category": "skin",
-      "id": "yueke_ger@yueke_ger"
+      "name_i18n": {
+        "zh-CN": "约克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yueke_ger.png"
     },
     {
+      "id": "yueke_ger@yueke_ger_2",
       "category": "skin",
-      "id": "yueke_ger@yueke_ger_2"
+      "name_i18n": {
+        "zh-CN": "约克 · 朱月的破坏者"
+      },
+      "thumbnail_uri": "shipicon/yueke_ger_2.png"
     },
     {
+      "id": "yueke_ger@yueke_ger_3",
       "category": "skin",
-      "id": "yueke_ger@yueke_ger_3"
+      "name_i18n": {
+        "zh-CN": "约克 · 相伴于泳池之夜"
+      },
+      "thumbnail_uri": "shipicon/yueke_ger_3.png"
     },
     {
+      "id": "yueke_ger@yueke_ger_4",
       "category": "skin",
-      "id": "yueke_ger@yueke_ger_4"
+      "name_i18n": {
+        "zh-CN": "约克 · 幻夜绮舞"
+      },
+      "thumbnail_uri": "shipicon/yueke_ger_4.png"
     }
   ],
   "name_i18n": {

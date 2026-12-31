@@ -5,8 +5,12 @@
   "id": "qishibaoluo@qishibaoluo_2",
   "links": [
     {
+      "id": "qishibaoluo",
       "category": "ship",
-      "id": "qishibaoluo"
+      "name_i18n": {
+        "zh-CN": "骑士保罗"
+      },
+      "thumbnail_uri": "shipicon/qishibaoluo.png"
     }
   ],
   "name_i18n": {

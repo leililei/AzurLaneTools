@@ -5,8 +5,12 @@
   "id": "kelalunsi@kelalunsi",
   "links": [
     {
+      "id": "kelalunsi",
       "category": "ship",
-      "id": "kelalunsi"
+      "name_i18n": {
+        "zh-CN": "克拉伦斯·K·布朗森"
+      },
+      "thumbnail_uri": "shipicon/kelalunsi.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "awuwei@awuwei_g",
   "links": [
     {
+      "id": "awuwei",
       "category": "ship",
-      "id": "awuwei"
+      "name_i18n": {
+        "zh-CN": "阿武隈"
+      },
+      "thumbnail_uri": "shipicon/awuwei.png"
     }
   ],
   "name_i18n": {

@@ -5,20 +5,36 @@
   "id": "wokelan",
   "links": [
     {
+      "id": "wokelan@wokelan",
       "category": "skin",
-      "id": "wokelan@wokelan"
+      "name_i18n": {
+        "zh-CN": "沃克兰 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wokelan.png"
     },
     {
+      "id": "wokelan@wokelan_2",
       "category": "skin",
-      "id": "wokelan@wokelan_2"
+      "name_i18n": {
+        "zh-CN": "沃克兰 · 天然纯真夏日骑士"
+      },
+      "thumbnail_uri": "shipicon/wokelan_2.png"
     },
     {
+      "id": "wokelan@wokelan_3",
       "category": "skin",
-      "id": "wokelan@wokelan_3"
+      "name_i18n": {
+        "zh-CN": "沃克兰 · 全自动交响乐？"
+      },
+      "thumbnail_uri": "shipicon/wokelan_3.png"
     },
     {
+      "id": "wokelan@wokelan_4",
       "category": "skin",
-      "id": "wokelan@wokelan_4"
+      "name_i18n": {
+        "zh-CN": "沃克兰 · 异世界的“不速之客”"
+      },
+      "thumbnail_uri": "shipicon/wokelan_4.png"
     }
   ],
   "name_i18n": {

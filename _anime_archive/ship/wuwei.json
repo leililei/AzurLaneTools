@@ -5,12 +5,20 @@
   "id": "wuwei",
   "links": [
     {
+      "id": "wuwei@wuwei",
       "category": "skin",
-      "id": "wuwei@wuwei"
+      "name_i18n": {
+        "zh-CN": "无畏 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wuwei.png"
     },
     {
+      "id": "wuwei@wuwei_2",
       "category": "skin",
-      "id": "wuwei@wuwei_2"
+      "name_i18n": {
+        "zh-CN": "无畏 · 无畏的一投"
+      },
+      "thumbnail_uri": "shipicon/wuwei_2.png"
     }
   ],
   "name_i18n": {

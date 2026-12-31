@@ -5,8 +5,12 @@
   "id": "lupuleixite@lupuleixite_3",
   "links": [
     {
+      "id": "lupuleixite",
       "category": "ship",
-      "id": "lupuleixite"
+      "name_i18n": {
+        "zh-CN": "鲁普雷希特亲王"
+      },
+      "thumbnail_uri": "shipicon/lupuleixite.png"
     }
   ],
   "name_i18n": {

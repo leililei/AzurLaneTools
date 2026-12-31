@@ -5,16 +5,28 @@
   "id": "haixiao_doa",
   "links": [
     {
+      "id": "haixiao_doa@haixiao_doa",
       "category": "skin",
-      "id": "haixiao_doa@haixiao_doa"
+      "name_i18n": {
+        "zh-CN": "海咲 · 默认"
+      },
+      "thumbnail_uri": "shipicon/haixiao_doa.png"
     },
     {
+      "id": "haixiao_doa@haixiao_2_doa",
       "category": "skin",
-      "id": "haixiao_doa@haixiao_2_doa"
+      "name_i18n": {
+        "zh-CN": "海咲 · 金色的特别摄影"
+      },
+      "thumbnail_uri": "shipicon/haixiao_2_doa.png"
     },
     {
+      "id": "haixiao_doa@haixiao_3_doa",
       "category": "skin",
-      "id": "haixiao_doa@haixiao_3_doa"
+      "name_i18n": {
+        "zh-CN": "海咲 · 夜空盛放之花"
+      },
+      "thumbnail_uri": "shipicon/haixiao_3_doa.png"
     }
   ],
   "name_i18n": {

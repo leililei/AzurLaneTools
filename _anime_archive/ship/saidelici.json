@@ -5,24 +5,44 @@
   "id": "saidelici",
   "links": [
     {
+      "id": "saidelici@saidelici",
       "category": "skin",
-      "id": "saidelici@saidelici"
+      "name_i18n": {
+        "zh-CN": "塞德利茨 · 默认"
+      },
+      "thumbnail_uri": "shipicon/saidelici.png"
     },
     {
+      "id": "saidelici@saidelici_4",
       "category": "skin",
-      "id": "saidelici@saidelici_4"
+      "name_i18n": {
+        "zh-CN": "塞德利茨 · 黯灭之系谱"
+      },
+      "thumbnail_uri": "shipicon/saidelici_4.png"
     },
     {
+      "id": "saidelici@saidelici_6",
       "category": "skin",
-      "id": "saidelici@saidelici_6"
+      "name_i18n": {
+        "zh-CN": "塞德利茨 · 绽放的苍之华"
+      },
+      "thumbnail_uri": "shipicon/saidelici_6.png"
     },
     {
+      "id": "saidelici@saidelici_7",
       "category": "skin",
-      "id": "saidelici@saidelici_7"
+      "name_i18n": {
+        "zh-CN": "塞德利茨 · 街头的清冽瞬间"
+      },
+      "thumbnail_uri": "shipicon/saidelici_7.png"
     },
     {
+      "id": "saidelici@saidelici_8",
       "category": "skin",
-      "id": "saidelici@saidelici_8"
+      "name_i18n": {
+        "zh-CN": "塞德利茨 · 双面危局"
+      },
+      "thumbnail_uri": "shipicon/saidelici_8.png"
     }
   ],
   "name_i18n": {

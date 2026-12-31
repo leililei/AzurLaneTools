@@ -5,8 +5,12 @@
   "id": "ruoyue@ruoyue",
   "links": [
     {
+      "id": "ruoyue",
       "category": "ship",
-      "id": "ruoyue"
+      "name_i18n": {
+        "zh-CN": "若月"
+      },
+      "thumbnail_uri": "shipicon/ruoyue.png"
     }
   ],
   "name_i18n": {

@@ -5,24 +5,44 @@
   "id": "linuo",
   "links": [
     {
+      "id": "linuo@linuo",
       "category": "skin",
-      "id": "linuo@linuo"
+      "name_i18n": {
+        "zh-CN": "里诺 · 默认"
+      },
+      "thumbnail_uri": "shipicon/linuo.png"
     },
     {
+      "id": "linuo@linuo_2",
       "category": "skin",
-      "id": "linuo@linuo_2"
+      "name_i18n": {
+        "zh-CN": "里诺 · 波涛的啦啦队长！"
+      },
+      "thumbnail_uri": "shipicon/linuo_2.png"
     },
     {
+      "id": "linuo@linuo_4",
       "category": "skin",
-      "id": "linuo@linuo_3"
+      "name_i18n": {
+        "zh-CN": "里诺 · 夏日番外篇"
+      },
+      "thumbnail_uri": "shipicon/linuo_4.png"
     },
     {
+      "id": "linuo@linuo_3",
       "category": "skin",
-      "id": "linuo@linuo_4"
+      "name_i18n": {
+        "zh-CN": "里诺 · bunny·reno！"
+      },
+      "thumbnail_uri": "shipicon/linuo_3.png"
     },
     {
+      "id": "linuo@linuo_5",
       "category": "skin",
-      "id": "linuo@linuo_5"
+      "name_i18n": {
+        "zh-CN": "里诺 · 闪耀东煌之春"
+      },
+      "thumbnail_uri": "shipicon/linuo_5.png"
     }
   ],
   "name_i18n": {

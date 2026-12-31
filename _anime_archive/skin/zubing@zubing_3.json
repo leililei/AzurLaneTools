@@ -5,8 +5,12 @@
   "id": "zubing@zubing_3",
   "links": [
     {
+      "id": "zubing",
       "category": "ship",
-      "id": "zubing"
+      "name_i18n": {
+        "zh-CN": "足柄"
+      },
+      "thumbnail_uri": "shipicon/zubing.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "dipulaikesi",
   "links": [
     {
+      "id": "dipulaikesi@dipulaikesi",
       "category": "skin",
-      "id": "dipulaikesi@dipulaikesi"
+      "name_i18n": {
+        "zh-CN": "迪普莱克斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dipulaikesi.png"
     },
     {
+      "id": "dipulaikesi@dipulaikesi_2",
       "category": "skin",
-      "id": "dipulaikesi@dipulaikesi_2"
+      "name_i18n": {
+        "zh-CN": "迪普莱克斯 · Final Check"
+      },
+      "thumbnail_uri": "shipicon/dipulaikesi_2.png"
     }
   ],
   "name_i18n": {

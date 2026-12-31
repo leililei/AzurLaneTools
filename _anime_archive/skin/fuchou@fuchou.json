@@ -5,8 +5,12 @@
   "id": "fuchou@fuchou",
   "links": [
     {
+      "id": "fuchou",
       "category": "ship",
-      "id": "fuchou"
+      "name_i18n": {
+        "zh-CN": "复仇"
+      },
+      "thumbnail_uri": "shipicon/fuchou.png"
     }
   ],
   "name_i18n": {

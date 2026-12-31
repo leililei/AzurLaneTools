@@ -5,36 +5,68 @@
   "id": "huangjiafangzhou",
   "links": [
     {
+      "id": "huangjiafangzhou@huangjiafangzhou",
       "category": "skin",
-      "id": "huangjiafangzhou@huangjiafangzhou"
+      "name_i18n": {
+        "zh-CN": "皇家方舟 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huangjiafangzhou.png"
     },
     {
+      "id": "huangjiafangzhou@huangjiafangzhou_2",
       "category": "skin",
-      "id": "huangjiafangzhou@huangjiafangzhou_2"
+      "name_i18n": {
+        "zh-CN": "皇家方舟 · 沙滩守望者"
+      },
+      "thumbnail_uri": "shipicon/huangjiafangzhou_2.png"
     },
     {
+      "id": "huangjiafangzhou@huangjiafangzhou_3",
       "category": "skin",
-      "id": "huangjiafangzhou@huangjiafangzhou_3"
+      "name_i18n": {
+        "zh-CN": "皇家方舟 · 晚会的守护者"
+      },
+      "thumbnail_uri": "shipicon/huangjiafangzhou_3.png"
     },
     {
+      "id": "huangjiafangzhou@huangjiafangzhou_4",
       "category": "skin",
-      "id": "huangjiafangzhou@huangjiafangzhou_4"
+      "name_i18n": {
+        "zh-CN": "皇家方舟 · 新年的守护者"
+      },
+      "thumbnail_uri": "shipicon/huangjiafangzhou_4.png"
     },
     {
+      "id": "huangjiafangzhou@huangjiafangzhou_5",
       "category": "skin",
-      "id": "huangjiafangzhou@huangjiafangzhou_5"
+      "name_i18n": {
+        "zh-CN": "皇家方舟 · 咖啡馆的观察约会？"
+      },
+      "thumbnail_uri": "shipicon/huangjiafangzhou_5.png"
     },
     {
+      "id": "huangjiafangzhou@huangjiafangzhou_6",
       "category": "skin",
-      "id": "huangjiafangzhou@huangjiafangzhou_6"
+      "name_i18n": {
+        "zh-CN": "皇家方舟 · 乐园的秩序官"
+      },
+      "thumbnail_uri": "shipicon/huangjiafangzhou_6.png"
     },
     {
+      "id": "huangjiafangzhou@huangjiafangzhou_h",
       "category": "skin",
-      "id": "huangjiafangzhou@huangjiafangzhou_g"
+      "name_i18n": {
+        "zh-CN": "皇家方舟 · 纯白的守护者"
+      },
+      "thumbnail_uri": "shipicon/huangjiafangzhou_h.png"
     },
     {
+      "id": "huangjiafangzhou@huangjiafangzhou_g",
       "category": "skin",
-      "id": "huangjiafangzhou@huangjiafangzhou_h"
+      "name_i18n": {
+        "zh-CN": "皇家方舟 · 皇家方舟.改"
+      },
+      "thumbnail_uri": "shipicon/huangjiafangzhou_g.png"
     }
   ],
   "name_i18n": {

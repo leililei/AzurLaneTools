@@ -5,12 +5,20 @@
   "id": "mali",
   "links": [
     {
+      "id": "mali@mali",
       "category": "skin",
-      "id": "mali@mali"
+      "name_i18n": {
+        "zh-CN": "玛丽·西莱斯特号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mali.png"
     },
     {
+      "id": "mali@mali_2",
       "category": "skin",
-      "id": "mali@mali_2"
+      "name_i18n": {
+        "zh-CN": "玛丽·西莱斯特号 · 幽夜冥神"
+      },
+      "thumbnail_uri": "shipicon/mali_2.png"
     }
   ],
   "name_i18n": {

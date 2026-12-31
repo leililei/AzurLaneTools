@@ -5,12 +5,20 @@
   "id": "qinli",
   "links": [
     {
+      "id": "qinli@qinli",
       "category": "skin",
-      "id": "qinli@qinli"
+      "name_i18n": {
+        "zh-CN": "五河琴里 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qinli.png"
     },
     {
+      "id": "qinli@qinli_2",
       "category": "skin",
-      "id": "qinli@qinli_2"
+      "name_i18n": {
+        "zh-CN": "五河琴里 · 水边的女神"
+      },
+      "thumbnail_uri": "shipicon/qinli_2.png"
     }
   ],
   "name_i18n": {

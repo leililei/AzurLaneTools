@@ -5,16 +5,28 @@
   "id": "fulici",
   "links": [
     {
+      "id": "fulici@fulici",
       "category": "skin",
-      "id": "fulici@fulici"
+      "name_i18n": {
+        "zh-CN": "弗里茨·鲁梅 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fulici.png"
     },
     {
+      "id": "fulici@fulici_2",
       "category": "skin",
-      "id": "fulici@fulici_2"
+      "name_i18n": {
+        "zh-CN": "弗里茨·鲁梅 · Schwarzes Kaninchen"
+      },
+      "thumbnail_uri": "shipicon/fulici_2.png"
     },
     {
+      "id": "fulici@fulici_3",
       "category": "skin",
-      "id": "fulici@fulici_3"
+      "name_i18n": {
+        "zh-CN": "弗里茨·鲁梅 · 暮色邀约"
+      },
+      "thumbnail_uri": "shipicon/fulici_3.png"
     }
   ],
   "name_i18n": {

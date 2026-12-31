@@ -5,8 +5,12 @@
   "id": "yili@yili",
   "links": [
     {
+      "id": "yili",
       "category": "ship",
-      "id": "yili"
+      "name_i18n": {
+        "zh-CN": "衣笠"
+      },
+      "thumbnail_uri": "shipicon/yili.png"
     }
   ],
   "name_i18n": {

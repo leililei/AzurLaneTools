@@ -5,12 +5,20 @@
   "id": "i14",
   "links": [
     {
+      "id": "i14@i14",
       "category": "skin",
-      "id": "i14@i14"
+      "name_i18n": {
+        "zh-CN": "伊14 · 默认"
+      },
+      "thumbnail_uri": "shipicon/i14.png"
     },
     {
+      "id": "i14@i14_2",
       "category": "skin",
-      "id": "i14@i14_2"
+      "name_i18n": {
+        "zh-CN": "伊14 · 千面皆虚无"
+      },
+      "thumbnail_uri": "shipicon/i14_2.png"
     }
   ],
   "name_i18n": {

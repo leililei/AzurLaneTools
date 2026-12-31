@@ -5,8 +5,12 @@
   "id": "molici@molici",
   "links": [
     {
+      "id": "molici",
       "category": "ship",
-      "id": "molici"
+      "name_i18n": {
+        "zh-CN": "莫里茨亲王"
+      },
+      "thumbnail_uri": "shipicon/molici.png"
     }
   ],
   "name_i18n": {

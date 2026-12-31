@@ -5,8 +5,12 @@
   "id": "wudi@wudi",
   "links": [
     {
+      "id": "wudi",
       "category": "ship",
-      "id": "wudi"
+      "name_i18n": {
+        "zh-CN": "无敌"
+      },
+      "thumbnail_uri": "shipicon/wudi.png"
     }
   ],
   "name_i18n": {

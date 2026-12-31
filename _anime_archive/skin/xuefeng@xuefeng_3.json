@@ -5,8 +5,12 @@
   "id": "xuefeng@xuefeng_3",
   "links": [
     {
+      "id": "xuefeng",
       "category": "ship",
-      "id": "xuefeng"
+      "name_i18n": {
+        "zh-CN": "雪风"
+      },
+      "thumbnail_uri": "shipicon/xuefeng.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "patelixia@patelixia_2",
   "links": [
     {
+      "id": "patelixia",
       "category": "ship",
-      "id": "patelixia"
+      "name_i18n": {
+        "zh-CN": "帕特莉夏·阿贝尔海姆"
+      },
+      "thumbnail_uri": "shipicon/patelixia.png"
     }
   ],
   "name_i18n": {

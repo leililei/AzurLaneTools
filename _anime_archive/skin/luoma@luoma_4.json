@@ -5,8 +5,12 @@
   "id": "luoma@luoma_4",
   "links": [
     {
+      "id": "luoma",
       "category": "ship",
-      "id": "luoma"
+      "name_i18n": {
+        "zh-CN": "罗马"
+      },
+      "thumbnail_uri": "shipicon/luoma.png"
     }
   ],
   "name_i18n": {

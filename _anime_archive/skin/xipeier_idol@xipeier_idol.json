@@ -5,8 +5,12 @@
   "id": "xipeier_idol@xipeier_idol",
   "links": [
     {
+      "id": "xipeier_idol",
       "category": "ship",
-      "id": "xipeier_idol"
+      "name_i18n": {
+        "zh-CN": "希佩尔海军上将(μ兵装)"
+      },
+      "thumbnail_uri": "shipicon/xipeier_idol.png"
     }
   ],
   "name_i18n": {

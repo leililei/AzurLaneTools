@@ -5,8 +5,12 @@
   "id": "huayue@huayue_4",
   "links": [
     {
+      "id": "huayue",
       "category": "ship",
-      "id": "huayue"
+      "name_i18n": {
+        "zh-CN": "花月"
+      },
+      "thumbnail_uri": "shipicon/huayue.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "yuekegongjue@yuekegongjue_5",
   "links": [
     {
+      "id": "yuekegongjue",
       "category": "ship",
-      "id": "yuekegongjue"
+      "name_i18n": {
+        "zh-CN": "约克公爵"
+      },
+      "thumbnail_uri": "shipicon/yuekegongjue.png"
     }
   ],
   "name_i18n": {

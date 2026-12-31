@@ -5,12 +5,20 @@
   "id": "kelaite",
   "links": [
     {
+      "id": "kelaite@kelaite",
       "category": "skin",
-      "id": "kelaite@kelaite"
+      "name_i18n": {
+        "zh-CN": "柯莱特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kelaite.png"
     },
     {
+      "id": "kelaite@kelaite_2",
       "category": "skin",
-      "id": "kelaite@kelaite_2"
+      "name_i18n": {
+        "zh-CN": "柯莱特 · 飞高高的“自动”洗车法"
+      },
+      "thumbnail_uri": "shipicon/kelaite_2.png"
     }
   ],
   "name_i18n": {

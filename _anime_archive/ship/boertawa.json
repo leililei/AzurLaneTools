@@ -5,12 +5,20 @@
   "id": "boertawa",
   "links": [
     {
+      "id": "boertawa@boertawa",
       "category": "skin",
-      "id": "boertawa@boertawa"
+      "name_i18n": {
+        "zh-CN": "波尔塔瓦 · 默认"
+      },
+      "thumbnail_uri": "shipicon/boertawa.png"
     },
     {
+      "id": "boertawa@boertawa_2",
       "category": "skin",
-      "id": "boertawa@boertawa_2"
+      "name_i18n": {
+        "zh-CN": "波尔塔瓦 · 决断的优雅女王"
+      },
+      "thumbnail_uri": "shipicon/boertawa_2.png"
     }
   ],
   "name_i18n": {

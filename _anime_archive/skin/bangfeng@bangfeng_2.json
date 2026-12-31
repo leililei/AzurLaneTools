@@ -5,8 +5,12 @@
   "id": "bangfeng@bangfeng_2",
   "links": [
     {
+      "id": "bangfeng",
       "category": "ship",
-      "id": "bangfeng"
+      "name_i18n": {
+        "zh-CN": "滨风"
+      },
+      "thumbnail_uri": "shipicon/bangfeng.png"
     }
   ],
   "name_i18n": {

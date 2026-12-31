@@ -5,8 +5,12 @@
   "id": "lila@lila",
   "links": [
     {
+      "id": "lila",
       "category": "ship",
-      "id": "lila"
+      "name_i18n": {
+        "zh-CN": "莉拉·德西亚斯"
+      },
+      "thumbnail_uri": "shipicon/lila.png"
     }
   ],
   "name_i18n": {

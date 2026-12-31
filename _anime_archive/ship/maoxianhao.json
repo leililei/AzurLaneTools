@@ -5,12 +5,20 @@
   "id": "maoxianhao",
   "links": [
     {
+      "id": "maoxianhao@maoxianhao",
       "category": "skin",
-      "id": "maoxianhao@maoxianhao"
+      "name_i18n": {
+        "zh-CN": "冒险号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/maoxianhao.png"
     },
     {
+      "id": "maoxianhao@maoxianhao_2",
       "category": "skin",
-      "id": "maoxianhao@maoxianhao_2"
+      "name_i18n": {
+        "zh-CN": "冒险号 · 多疑领主的晚宴"
+      },
+      "thumbnail_uri": "shipicon/maoxianhao_2.png"
     }
   ],
   "name_i18n": {

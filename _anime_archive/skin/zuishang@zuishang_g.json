@@ -5,8 +5,12 @@
   "id": "zuishang@zuishang_g",
   "links": [
     {
+      "id": "zuishang",
       "category": "ship",
-      "id": "zuishang"
+      "name_i18n": {
+        "zh-CN": "最上"
+      },
+      "thumbnail_uri": "shipicon/zuishang.png"
     }
   ],
   "name_i18n": {

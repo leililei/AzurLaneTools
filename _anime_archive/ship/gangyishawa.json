@@ -5,16 +5,28 @@
   "id": "gangyishawa",
   "links": [
     {
+      "id": "gangyishawa@gangyishawa",
       "category": "skin",
-      "id": "gangyishawa@gangyishawa"
+      "name_i18n": {
+        "zh-CN": "冈依沙瓦号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gangyishawa.png"
     },
     {
+      "id": "gangyishawa@gangyishawa_2",
       "category": "skin",
-      "id": "gangyishawa@gangyishawa_2"
+      "name_i18n": {
+        "zh-CN": "冈依沙瓦号 · 被封印的美人鱼"
+      },
+      "thumbnail_uri": "shipicon/gangyishawa_2.png"
     },
     {
+      "id": "gangyishawa@gangyishawa_3",
       "category": "skin",
-      "id": "gangyishawa@gangyishawa_3"
+      "name_i18n": {
+        "zh-CN": "冈依沙瓦号 · 真我的显影"
+      },
+      "thumbnail_uri": "shipicon/gangyishawa_3.png"
     }
   ],
   "name_i18n": {

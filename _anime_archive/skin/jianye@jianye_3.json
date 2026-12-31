@@ -5,8 +5,12 @@
   "id": "jianye@jianye_3",
   "links": [
     {
+      "id": "jianye",
       "category": "ship",
-      "id": "jianye"
+      "name_i18n": {
+        "zh-CN": "樫野"
+      },
+      "thumbnail_uri": "shipicon/jianye.png"
     }
   ],
   "name_i18n": {

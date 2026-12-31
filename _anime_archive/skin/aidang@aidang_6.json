@@ -5,8 +5,12 @@
   "id": "aidang@aidang_6",
   "links": [
     {
+      "id": "aidang",
       "category": "ship",
-      "id": "aidang"
+      "name_i18n": {
+        "zh-CN": "爱宕"
+      },
+      "thumbnail_uri": "shipicon/aidang.png"
     }
   ],
   "name_i18n": {

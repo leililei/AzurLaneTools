@@ -5,8 +5,12 @@
   "id": "sunying",
   "links": [
     {
+      "id": "sunying@sunying",
       "category": "skin",
-      "id": "sunying@sunying"
+      "name_i18n": {
+        "zh-CN": "隼鹰 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sunying.png"
     }
   ],
   "name_i18n": {

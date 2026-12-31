@@ -5,12 +5,20 @@
   "id": "huangjiazhanmusi",
   "links": [
     {
+      "id": "huangjiazhanmusi@huangjiazhanmusi",
       "category": "skin",
-      "id": "huangjiazhanmusi@huangjiazhanmusi"
+      "name_i18n": {
+        "zh-CN": "皇家詹姆斯号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huangjiazhanmusi.png"
     },
     {
+      "id": "huangjiazhanmusi@huangjiazhanmusi_2",
       "category": "skin",
-      "id": "huangjiazhanmusi@huangjiazhanmusi_2"
+      "name_i18n": {
+        "zh-CN": "皇家詹姆斯号 · 初生禁忌的啜吸"
+      },
+      "thumbnail_uri": "shipicon/huangjiazhanmusi_2.png"
     }
   ],
   "name_i18n": {

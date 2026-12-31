@@ -5,8 +5,12 @@
   "id": "suweiailuoxiya@suweiailuoxiya_2",
   "links": [
     {
+      "id": "suweiailuoxiya",
       "category": "ship",
-      "id": "suweiailuoxiya"
+      "name_i18n": {
+        "zh-CN": "苏维埃罗西亚"
+      },
+      "thumbnail_uri": "shipicon/suweiailuoxiya.png"
     }
   ],
   "name_i18n": {

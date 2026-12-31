@@ -5,12 +5,20 @@
   "id": "naimeizi",
   "links": [
     {
+      "id": "naimeizi@naimeizi",
       "category": "skin",
-      "id": "naimeizi@naimeizi"
+      "name_i18n": {
+        "zh-CN": "奈美子 · 默认"
+      },
+      "thumbnail_uri": "shipicon/naimeizi.png"
     },
     {
+      "id": "naimeizi@naimeizi_2",
       "category": "skin",
-      "id": "naimeizi@naimeizi_2"
+      "name_i18n": {
+        "zh-CN": "奈美子 · 街头的相遇"
+      },
+      "thumbnail_uri": "shipicon/naimeizi_2.png"
     }
   ],
   "name_i18n": {

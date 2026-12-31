@@ -5,8 +5,12 @@
   "id": "danfo@danfo",
   "links": [
     {
+      "id": "danfo",
       "category": "ship",
-      "id": "danfo"
+      "name_i18n": {
+        "zh-CN": "丹佛"
+      },
+      "thumbnail_uri": "shipicon/danfo.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "hdn201",
   "links": [
     {
+      "id": "hdn201@hdn201",
       "category": "skin",
-      "id": "hdn201@hdn201"
+      "name_i18n": {
+        "zh-CN": "诺瓦露 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hdn201.png"
     }
   ],
   "name_i18n": {

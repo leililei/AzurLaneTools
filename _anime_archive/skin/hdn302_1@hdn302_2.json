@@ -5,8 +5,12 @@
   "id": "hdn302_1@hdn302_2",
   "links": [
     {
+      "id": "hdn302_1",
       "category": "ship",
-      "id": "hdn302_1"
+      "name_i18n": {
+        "zh-CN": "群白之心"
+      },
+      "thumbnail_uri": "shipicon/hdn302_1.png"
     }
   ],
   "name_i18n": {

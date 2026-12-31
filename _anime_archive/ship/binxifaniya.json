@@ -5,12 +5,20 @@
   "id": "binxifaniya",
   "links": [
     {
+      "id": "binxifaniya@binxifaniya",
       "category": "skin",
-      "id": "binxifaniya@binxifaniya"
+      "name_i18n": {
+        "zh-CN": "宾夕法尼亚 · 默认"
+      },
+      "thumbnail_uri": "shipicon/binxifaniya.png"
     },
     {
+      "id": "binxifaniya@binxifaniya_2",
       "category": "skin",
-      "id": "binxifaniya@binxifaniya_2"
+      "name_i18n": {
+        "zh-CN": "宾夕法尼亚 · 石州飞将"
+      },
+      "thumbnail_uri": "shipicon/binxifaniya_2.png"
     }
   ],
   "name_i18n": {

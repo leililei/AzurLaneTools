@@ -5,12 +5,20 @@
   "id": "telinida",
   "links": [
     {
+      "id": "telinida@telinida",
       "category": "skin",
-      "id": "telinida@telinida"
+      "name_i18n": {
+        "zh-CN": "特立尼达 · 默认"
+      },
+      "thumbnail_uri": "shipicon/telinida.png"
     },
     {
+      "id": "telinida@telinida_2",
       "category": "skin",
-      "id": "telinida@telinida_2"
+      "name_i18n": {
+        "zh-CN": "特立尼达 · 更衣室里的捕猎者"
+      },
+      "thumbnail_uri": "shipicon/telinida_2.png"
     }
   ],
   "name_i18n": {

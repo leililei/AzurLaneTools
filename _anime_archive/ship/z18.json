@@ -5,8 +5,12 @@
   "id": "z18",
   "links": [
     {
+      "id": "z18@z18",
       "category": "skin",
-      "id": "z18@z18"
+      "name_i18n": {
+        "zh-CN": "Z18 · 默认"
+      },
+      "thumbnail_uri": "shipicon/z18.png"
     }
   ],
   "name_i18n": {

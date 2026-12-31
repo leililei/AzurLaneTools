@@ -5,8 +5,12 @@
   "id": "xiaoyue@xiaoyue",
   "links": [
     {
+      "id": "xiaoyue",
       "category": "ship",
-      "id": "xiaoyue"
+      "name_i18n": {
+        "zh-CN": "宵月"
+      },
+      "thumbnail_uri": "shipicon/xiaoyue.png"
     }
   ],
   "name_i18n": {

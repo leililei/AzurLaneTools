@@ -5,8 +5,12 @@
   "id": "lei@lei_3",
   "links": [
     {
+      "id": "lei",
       "category": "ship",
-      "id": "lei"
+      "name_i18n": {
+        "zh-CN": "雷"
+      },
+      "thumbnail_uri": "shipicon/lei.png"
     }
   ],
   "name_i18n": {

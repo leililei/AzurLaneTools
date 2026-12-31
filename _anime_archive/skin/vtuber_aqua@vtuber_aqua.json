@@ -5,8 +5,12 @@
   "id": "vtuber_aqua@vtuber_aqua",
   "links": [
     {
+      "id": "vtuber_aqua",
       "category": "ship",
-      "id": "vtuber_aqua"
+      "name_i18n": {
+        "zh-CN": "湊阿库娅"
+      },
+      "thumbnail_uri": "shipicon/vtuber_aqua.png"
     }
   ],
   "name_i18n": {

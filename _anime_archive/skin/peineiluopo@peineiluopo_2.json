@@ -5,8 +5,12 @@
   "id": "peineiluopo@peineiluopo_2",
   "links": [
     {
+      "id": "peineiluopo",
       "category": "ship",
-      "id": "peineiluopo"
+      "name_i18n": {
+        "zh-CN": "佩内洛珀"
+      },
+      "thumbnail_uri": "shipicon/peineiluopo.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "moli@moli_g",
   "links": [
     {
+      "id": "moli",
       "category": "ship",
-      "id": "moli"
+      "name_i18n": {
+        "zh-CN": "莫里"
+      },
+      "thumbnail_uri": "shipicon/moli.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "dulianglai",
   "links": [
     {
+      "id": "dulianglai@dulianglai",
       "category": "skin",
-      "id": "dulianglai@dulianglai"
+      "name_i18n": {
+        "zh-CN": "渡良濑 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dulianglai.png"
     },
     {
+      "id": "dulianglai@dulianglai_2",
       "category": "skin",
-      "id": "dulianglai@dulianglai_2"
+      "name_i18n": {
+        "zh-CN": "渡良濑 · 不会消失的换装魔法"
+      },
+      "thumbnail_uri": "shipicon/dulianglai_2.png"
     }
   ],
   "name_i18n": {

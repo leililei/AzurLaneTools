@@ -5,20 +5,36 @@
   "id": "hao",
   "links": [
     {
+      "id": "hao@hao",
       "category": "skin",
-      "id": "hao@hao"
+      "name_i18n": {
+        "zh-CN": "豪 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hao.png"
     },
     {
+      "id": "hao@hao_2",
       "category": "skin",
-      "id": "hao@hao_2"
+      "name_i18n": {
+        "zh-CN": "豪 · Noble Rouge"
+      },
+      "thumbnail_uri": "shipicon/hao_2.png"
     },
     {
+      "id": "hao@hao_4",
       "category": "skin",
-      "id": "hao@hao_4"
+      "name_i18n": {
+        "zh-CN": "豪 · Cookie·Maid·Princess"
+      },
+      "thumbnail_uri": "shipicon/hao_4.png"
     },
     {
+      "id": "hao@hao_5",
       "category": "skin",
-      "id": "hao@hao_5"
+      "name_i18n": {
+        "zh-CN": "豪 · 奢华之夜宴"
+      },
+      "thumbnail_uri": "shipicon/hao_5.png"
     }
   ],
   "name_i18n": {

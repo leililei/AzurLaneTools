@@ -5,8 +5,12 @@
   "id": "dulianglai@dulianglai",
   "links": [
     {
+      "id": "dulianglai",
       "category": "ship",
-      "id": "dulianglai"
+      "name_i18n": {
+        "zh-CN": "渡良濑"
+      },
+      "thumbnail_uri": "shipicon/dulianglai.png"
     }
   ],
   "name_i18n": {

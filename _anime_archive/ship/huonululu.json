@@ -5,24 +5,44 @@
   "id": "huonululu",
   "links": [
     {
+      "id": "huonululu@huonululu",
       "category": "skin",
-      "id": "huonululu@huonululu"
+      "name_i18n": {
+        "zh-CN": "火奴鲁鲁 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huonululu.png"
     },
     {
+      "id": "huonululu@huonululu_2",
       "category": "skin",
-      "id": "huonululu@huonululu_2"
+      "name_i18n": {
+        "zh-CN": "火奴鲁鲁 · 阳伞下的同桌"
+      },
+      "thumbnail_uri": "shipicon/huonululu_2.png"
     },
     {
+      "id": "huonululu@huonululu_3",
       "category": "skin",
-      "id": "huonululu@huonululu_3"
+      "name_i18n": {
+        "zh-CN": "火奴鲁鲁 · 盛夏的「灾难」"
+      },
+      "thumbnail_uri": "shipicon/huonululu_3.png"
     },
     {
+      "id": "huonululu@huonululu_4",
       "category": "skin",
-      "id": "huonululu@huonululu_4"
+      "name_i18n": {
+        "zh-CN": "火奴鲁鲁 · 大胆(?)的麋鹿小姐"
+      },
+      "thumbnail_uri": "shipicon/huonululu_4.png"
     },
     {
+      "id": "huonululu@huonululu_5",
       "category": "skin",
-      "id": "huonululu@huonululu_5"
+      "name_i18n": {
+        "zh-CN": "火奴鲁鲁 · 两人的夏日祭"
+      },
+      "thumbnail_uri": "shipicon/huonululu_5.png"
     }
   ],
   "name_i18n": {

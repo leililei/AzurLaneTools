@@ -5,8 +5,12 @@
   "id": "gelunbiya@gelunbiya_3",
   "links": [
     {
+      "id": "gelunbiya",
       "category": "ship",
-      "id": "gelunbiya"
+      "name_i18n": {
+        "zh-CN": "哥伦比亚"
+      },
+      "thumbnail_uri": "shipicon/gelunbiya.png"
     }
   ],
   "name_i18n": {

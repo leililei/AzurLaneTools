@@ -5,12 +5,20 @@
   "id": "dewenjun",
   "links": [
     {
+      "id": "dewenjun@dewenjun",
       "category": "skin",
-      "id": "dewenjun@dewenjun"
+      "name_i18n": {
+        "zh-CN": "德文郡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dewenjun.png"
     },
     {
+      "id": "dewenjun@dewenjun_2",
       "category": "skin",
-      "id": "dewenjun@dewenjun_2"
+      "name_i18n": {
+        "zh-CN": "德文郡 · 红月下的恶魔"
+      },
+      "thumbnail_uri": "shipicon/dewenjun_2.png"
     }
   ],
   "name_i18n": {

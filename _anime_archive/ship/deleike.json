@@ -5,12 +5,20 @@
   "id": "deleike",
   "links": [
     {
+      "id": "deleike@deleike",
       "category": "skin",
-      "id": "deleike@deleike"
+      "name_i18n": {
+        "zh-CN": "德雷克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/deleike.png"
     },
     {
+      "id": "deleike@deleike_2",
       "category": "skin",
-      "id": "deleike@deleike_2"
+      "name_i18n": {
+        "zh-CN": "德雷克 · 黄金鹿的闲暇时光"
+      },
+      "thumbnail_uri": "shipicon/deleike_2.png"
     }
   ],
   "name_i18n": {

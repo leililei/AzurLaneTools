@@ -5,8 +5,12 @@
   "id": "mojiaduoer@mojiaduoer_3",
   "links": [
     {
+      "id": "mojiaduoer",
       "category": "ship",
-      "id": "mojiaduoer"
+      "name_i18n": {
+        "zh-CN": "莫加多尔"
+      },
+      "thumbnail_uri": "shipicon/mojiaduoer.png"
     }
   ],
   "name_i18n": {

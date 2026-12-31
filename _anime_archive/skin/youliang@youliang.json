@@ -5,8 +5,12 @@
   "id": "youliang@youliang",
   "links": [
     {
+      "id": "youliang",
       "category": "ship",
-      "id": "youliang"
+      "name_i18n": {
+        "zh-CN": "由良"
+      },
+      "thumbnail_uri": "shipicon/youliang.png"
     }
   ],
   "name_i18n": {

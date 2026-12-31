@@ -5,8 +5,12 @@
   "id": "yanhucheng@yanhucheng",
   "links": [
     {
+      "id": "yanhucheng",
       "category": "ship",
-      "id": "yanhucheng"
+      "name_i18n": {
+        "zh-CN": "盐湖城"
+      },
+      "thumbnail_uri": "shipicon/yanhucheng.png"
     }
   ],
   "name_i18n": {

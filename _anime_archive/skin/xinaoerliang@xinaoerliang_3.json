@@ -5,8 +5,12 @@
   "id": "xinaoerliang@xinaoerliang_3",
   "links": [
     {
+      "id": "xinaoerliang",
       "category": "ship",
-      "id": "xinaoerliang"
+      "name_i18n": {
+        "zh-CN": "新奥尔良"
+      },
+      "thumbnail_uri": "shipicon/xinaoerliang.png"
     }
   ],
   "name_i18n": {

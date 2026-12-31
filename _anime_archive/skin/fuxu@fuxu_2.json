@@ -5,8 +5,12 @@
   "id": "fuxu@fuxu_2",
   "links": [
     {
+      "id": "fuxu",
       "category": "ship",
-      "id": "fuxu"
+      "name_i18n": {
+        "zh-CN": "福煦"
+      },
+      "thumbnail_uri": "shipicon/fuxu.png"
     }
   ],
   "name_i18n": {

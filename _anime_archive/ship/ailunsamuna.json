@@ -5,16 +5,28 @@
   "id": "ailunsamuna",
   "links": [
     {
+      "id": "ailunsamuna@ailunsamuna",
       "category": "skin",
-      "id": "ailunsamuna@ailunsamuna"
+      "name_i18n": {
+        "zh-CN": "艾伦·萨姆纳 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ailunsamuna.png"
     },
     {
+      "id": "ailunsamuna@ailunsamuna_2",
       "category": "skin",
-      "id": "ailunsamuna@ailunsamuna_2"
+      "name_i18n": {
+        "zh-CN": "艾伦·萨姆纳 · Charming Rabbit"
+      },
+      "thumbnail_uri": "shipicon/ailunsamuna_2.png"
     },
     {
+      "id": "ailunsamuna@ailunsamuna_3",
       "category": "skin",
-      "id": "ailunsamuna@ailunsamuna_3"
+      "name_i18n": {
+        "zh-CN": "艾伦·萨姆纳 · 双面侠盗"
+      },
+      "thumbnail_uri": "shipicon/ailunsamuna_3.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "tulingen@tulingen_2",
   "links": [
     {
+      "id": "tulingen",
       "category": "ship",
-      "id": "tulingen"
+      "name_i18n": {
+        "zh-CN": "图林根"
+      },
+      "thumbnail_uri": "shipicon/tulingen.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "salana@salana_2",
   "links": [
     {
+      "id": "salana",
       "category": "ship",
-      "id": "salana"
+      "name_i18n": {
+        "zh-CN": "萨拉娜"
+      },
+      "thumbnail_uri": "shipicon/salana.png"
     }
   ],
   "name_i18n": {

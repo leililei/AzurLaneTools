@@ -5,20 +5,36 @@
   "id": "xiafei",
   "links": [
     {
+      "id": "xiafei@xiafei",
       "category": "skin",
-      "id": "xiafei@xiafei"
+      "name_i18n": {
+        "zh-CN": "霞飞 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiafei.png"
     },
     {
+      "id": "xiafei@xiafei_2",
       "category": "skin",
-      "id": "xiafei@xiafei_2"
+      "name_i18n": {
+        "zh-CN": "霞飞 · 笼中的白雪公主"
+      },
+      "thumbnail_uri": "shipicon/xiafei_2.png"
     },
     {
+      "id": "xiafei@xiafei_3",
       "category": "skin",
-      "id": "xiafei@xiafei_3"
+      "name_i18n": {
+        "zh-CN": "霞飞 · 至高乐园"
+      },
+      "thumbnail_uri": "shipicon/xiafei_3.png"
     },
     {
+      "id": "xiafei@xiafei_4",
       "category": "skin",
-      "id": "xiafei@xiafei_4"
+      "name_i18n": {
+        "zh-CN": "霞飞 · 祝福的起步冲刺"
+      },
+      "thumbnail_uri": "shipicon/xiafei_4.png"
     }
   ],
   "name_i18n": {

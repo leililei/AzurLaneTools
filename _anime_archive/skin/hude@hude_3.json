@@ -5,8 +5,12 @@
   "id": "hude@hude_3",
   "links": [
     {
+      "id": "hude",
       "category": "ship",
-      "id": "hude"
+      "name_i18n": {
+        "zh-CN": "胡德"
+      },
+      "thumbnail_uri": "shipicon/hude.png"
     }
   ],
   "name_i18n": {

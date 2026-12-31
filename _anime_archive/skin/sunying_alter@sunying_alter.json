@@ -5,8 +5,12 @@
   "id": "sunying_alter@sunying_alter",
   "links": [
     {
+      "id": "sunying_alter",
       "category": "ship",
-      "id": "sunying_alter"
+      "name_i18n": {
+        "zh-CN": "隼鹰·META"
+      },
+      "thumbnail_uri": "shipicon/sunying_alter.png"
     }
   ],
   "name_i18n": {

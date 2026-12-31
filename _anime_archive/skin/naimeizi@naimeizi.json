@@ -5,8 +5,12 @@
   "id": "naimeizi@naimeizi",
   "links": [
     {
+      "id": "naimeizi",
       "category": "ship",
-      "id": "naimeizi"
+      "name_i18n": {
+        "zh-CN": "奈美子"
+      },
+      "thumbnail_uri": "shipicon/naimeizi.png"
     }
   ],
   "name_i18n": {

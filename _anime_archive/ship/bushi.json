@@ -5,12 +5,20 @@
   "id": "bushi",
   "links": [
     {
+      "id": "bushi@bushi",
       "category": "skin",
-      "id": "bushi@bushi"
+      "name_i18n": {
+        "zh-CN": "布什 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bushi.png"
     },
     {
+      "id": "bushi@bushi_2",
       "category": "skin",
-      "id": "bushi@bushi_2"
+      "name_i18n": {
+        "zh-CN": "布什 · 小小画家"
+      },
+      "thumbnail_uri": "shipicon/bushi_2.png"
     }
   ],
   "name_i18n": {

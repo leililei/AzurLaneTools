@@ -5,8 +5,12 @@
   "id": "jiasikenie@jiasikenie",
   "links": [
     {
+      "id": "jiasikenie",
       "category": "ship",
-      "id": "jiasikenie"
+      "name_i18n": {
+        "zh-CN": "加斯科涅"
+      },
+      "thumbnail_uri": "shipicon/jiasikenie.png"
     }
   ],
   "name_i18n": {

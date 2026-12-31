@@ -5,8 +5,12 @@
   "id": "xiefeierde_idol",
   "links": [
     {
+      "id": "xiefeierde_idol@xiefeierde_idol",
       "category": "skin",
-      "id": "xiefeierde_idol@xiefeierde_idol"
+      "name_i18n": {
+        "zh-CN": "谢菲尔德(μ兵装) · 默认"
+      },
+      "thumbnail_uri": "shipicon/xiefeierde_idol.png"
     }
   ],
   "name_i18n": {

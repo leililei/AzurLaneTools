@@ -5,8 +5,12 @@
   "id": "lieren_alter",
   "links": [
     {
+      "id": "lieren_alter@lieren_alter",
       "category": "skin",
-      "id": "lieren_alter@lieren_alter"
+      "name_i18n": {
+        "zh-CN": "猎人·META · 默认"
+      },
+      "thumbnail_uri": "shipicon/lieren_alter.png"
     }
   ],
   "name_i18n": {

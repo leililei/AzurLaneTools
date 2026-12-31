@@ -5,8 +5,12 @@
   "id": "dewenjun@dewenjun",
   "links": [
     {
+      "id": "dewenjun",
       "category": "ship",
-      "id": "dewenjun"
+      "name_i18n": {
+        "zh-CN": "德文郡"
+      },
+      "thumbnail_uri": "shipicon/dewenjun.png"
     }
   ],
   "name_i18n": {

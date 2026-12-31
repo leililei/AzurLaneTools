@@ -5,8 +5,12 @@
   "id": "hdn202_1@hdn202_2",
   "links": [
     {
+      "id": "hdn202_1",
       "category": "ship",
-      "id": "hdn202_1"
+      "name_i18n": {
+        "zh-CN": "圣黑之心"
+      },
+      "thumbnail_uri": "shipicon/hdn202_1.png"
     }
   ],
   "name_i18n": {

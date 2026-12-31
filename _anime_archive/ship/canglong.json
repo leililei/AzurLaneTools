@@ -5,20 +5,36 @@
   "id": "canglong",
   "links": [
     {
+      "id": "canglong@canglong",
       "category": "skin",
-      "id": "canglong@canglong"
+      "name_i18n": {
+        "zh-CN": "苍龙 · 默认"
+      },
+      "thumbnail_uri": "shipicon/canglong.png"
     },
     {
+      "id": "canglong@canglong_2",
       "category": "skin",
-      "id": "canglong@canglong_2"
+      "name_i18n": {
+        "zh-CN": "苍龙 · 松间鹤"
+      },
+      "thumbnail_uri": "shipicon/canglong_2.png"
     },
     {
+      "id": "canglong@canglong_3",
       "category": "skin",
-      "id": "canglong@canglong_3"
+      "name_i18n": {
+        "zh-CN": "苍龙 · 走廊上的风纪委员"
+      },
+      "thumbnail_uri": "shipicon/canglong_3.png"
     },
     {
+      "id": "canglong@canglong_g",
       "category": "skin",
-      "id": "canglong@canglong_g"
+      "name_i18n": {
+        "zh-CN": "苍龙 · 苍龙.改"
+      },
+      "thumbnail_uri": "shipicon/canglong_g.png"
     }
   ],
   "name_i18n": {

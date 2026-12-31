@@ -5,8 +5,12 @@
   "id": "jifeng@jifeng",
   "links": [
     {
+      "id": "jifeng",
       "category": "ship",
-      "id": "jifeng"
+      "name_i18n": {
+        "zh-CN": "矶风"
+      },
+      "thumbnail_uri": "shipicon/jifeng.png"
     }
   ],
   "name_i18n": {

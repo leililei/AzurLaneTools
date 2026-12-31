@@ -5,20 +5,36 @@
   "id": "aierbin",
   "links": [
     {
+      "id": "aierbin@aierbin",
       "category": "skin",
-      "id": "aierbin@aierbin"
+      "name_i18n": {
+        "zh-CN": "埃尔宾 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aierbin.png"
     },
     {
+      "id": "aierbin@aierbin_2",
       "category": "skin",
-      "id": "aierbin@aierbin_2"
+      "name_i18n": {
+        "zh-CN": "埃尔宾 · 幻梦的普洛塞庇娜"
+      },
+      "thumbnail_uri": "shipicon/aierbin_2.png"
     },
     {
+      "id": "aierbin@aierbin_3",
       "category": "skin",
-      "id": "aierbin@aierbin_3"
+      "name_i18n": {
+        "zh-CN": "埃尔宾 · 不眠之夜的愿望"
+      },
+      "thumbnail_uri": "shipicon/aierbin_3.png"
     },
     {
+      "id": "aierbin@aierbin_4",
       "category": "skin",
-      "id": "aierbin@aierbin_4"
+      "name_i18n": {
+        "zh-CN": "埃尔宾 · 春灯佳人"
+      },
+      "thumbnail_uri": "shipicon/aierbin_4.png"
     }
   ],
   "name_i18n": {

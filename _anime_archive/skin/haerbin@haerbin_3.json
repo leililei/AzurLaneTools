@@ -5,8 +5,12 @@
   "id": "haerbin@haerbin_3",
   "links": [
     {
+      "id": "haerbin",
       "category": "ship",
-      "id": "haerbin"
+      "name_i18n": {
+        "zh-CN": "哈尔滨"
+      },
+      "thumbnail_uri": "shipicon/haerbin.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "aosiben",
   "links": [
     {
+      "id": "aosiben@aosiben",
       "category": "skin",
-      "id": "aosiben@aosiben"
+      "name_i18n": {
+        "zh-CN": "查尔斯·奥斯本 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aosiben.png"
     },
     {
+      "id": "aosiben@aosiben_g",
       "category": "skin",
-      "id": "aosiben@aosiben_g"
+      "name_i18n": {
+        "zh-CN": "查尔斯·奥斯本 · 查尔斯·奥斯本.改"
+      },
+      "thumbnail_uri": "shipicon/aosiben_g.png"
     }
   ],
   "name_i18n": {

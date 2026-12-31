@@ -5,8 +5,12 @@
   "id": "pasadina@pasadina_2",
   "links": [
     {
+      "id": "pasadina",
       "category": "ship",
-      "id": "pasadina"
+      "name_i18n": {
+        "zh-CN": "帕萨迪纳"
+      },
+      "thumbnail_uri": "shipicon/pasadina.png"
     }
   ],
   "name_i18n": {

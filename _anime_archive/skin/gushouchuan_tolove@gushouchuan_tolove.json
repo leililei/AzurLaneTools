@@ -5,8 +5,12 @@
   "id": "gushouchuan_tolove@gushouchuan_tolove",
   "links": [
     {
+      "id": "gushouchuan_tolove",
       "category": "ship",
-      "id": "gushouchuan_tolove"
+      "name_i18n": {
+        "zh-CN": "古手川唯"
+      },
+      "thumbnail_uri": "shipicon/gushouchuan_tolove.png"
     }
   ],
   "name_i18n": {

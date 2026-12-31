@@ -5,28 +5,52 @@
   "id": "zhenhai",
   "links": [
     {
+      "id": "zhenhai@zhenhai",
       "category": "skin",
-      "id": "zhenhai@zhenhai"
+      "name_i18n": {
+        "zh-CN": "镇海 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhenhai.png"
     },
     {
+      "id": "zhenhai@zhenhai_2",
       "category": "skin",
-      "id": "zhenhai@zhenhai_2"
+      "name_i18n": {
+        "zh-CN": "镇海 · 奇奢华苑"
+      },
+      "thumbnail_uri": "shipicon/zhenhai_2.png"
     },
     {
+      "id": "zhenhai@zhenhai_3",
       "category": "skin",
-      "id": "zhenhai@zhenhai_3"
+      "name_i18n": {
+        "zh-CN": "镇海 · 潋滟水色"
+      },
+      "thumbnail_uri": "shipicon/zhenhai_3.png"
     },
     {
+      "id": "zhenhai@zhenhai_4",
       "category": "skin",
-      "id": "zhenhai@zhenhai_4"
+      "name_i18n": {
+        "zh-CN": "镇海 · 翠园佳绣"
+      },
+      "thumbnail_uri": "shipicon/zhenhai_4.png"
     },
     {
+      "id": "zhenhai@zhenhai_h",
       "category": "skin",
-      "id": "zhenhai@zhenhai_g"
+      "name_i18n": {
+        "zh-CN": "镇海 · 锦帐良宵"
+      },
+      "thumbnail_uri": "shipicon/zhenhai_h.png"
     },
     {
+      "id": "zhenhai@zhenhai_g",
       "category": "skin",
-      "id": "zhenhai@zhenhai_h"
+      "name_i18n": {
+        "zh-CN": "镇海 · 镇海.改"
+      },
+      "thumbnail_uri": "shipicon/zhenhai_g.png"
     }
   ],
   "name_i18n": {

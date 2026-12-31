@@ -5,8 +5,12 @@
   "id": "yanusi@yanusi_4",
   "links": [
     {
+      "id": "yanusi",
       "category": "ship",
-      "id": "yanusi"
+      "name_i18n": {
+        "zh-CN": "雅努斯"
+      },
+      "thumbnail_uri": "shipicon/yanusi.png"
     }
   ],
   "name_i18n": {

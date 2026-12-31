@@ -5,16 +5,28 @@
   "id": "dafenqi",
   "links": [
     {
+      "id": "dafenqi@dafenqi",
       "category": "skin",
-      "id": "dafenqi@dafenqi"
+      "name_i18n": {
+        "zh-CN": "莱昂纳多·达·芬奇 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dafenqi.png"
     },
     {
+      "id": "dafenqi@dafenqi_2",
       "category": "skin",
-      "id": "dafenqi@dafenqi_2"
+      "name_i18n": {
+        "zh-CN": "莱昂纳多·达·芬奇 · 湖畔的小天鹅"
+      },
+      "thumbnail_uri": "shipicon/dafenqi_2.png"
     },
     {
+      "id": "dafenqi@dafenqi_3",
       "category": "skin",
-      "id": "dafenqi@dafenqi_3"
+      "name_i18n": {
+        "zh-CN": "莱昂纳多·达·芬奇 · 摇摆兔女郎"
+      },
+      "thumbnail_uri": "shipicon/dafenqi_3.png"
     }
   ],
   "name_i18n": {

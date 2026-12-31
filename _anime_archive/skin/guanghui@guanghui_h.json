@@ -5,8 +5,12 @@
   "id": "guanghui@guanghui_h",
   "links": [
     {
+      "id": "guanghui",
       "category": "ship",
-      "id": "guanghui"
+      "name_i18n": {
+        "zh-CN": "光辉"
+      },
+      "thumbnail_uri": "shipicon/guanghui.png"
     }
   ],
   "name_i18n": {

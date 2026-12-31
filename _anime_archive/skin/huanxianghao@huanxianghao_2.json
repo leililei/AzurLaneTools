@@ -5,8 +5,12 @@
   "id": "huanxianghao@huanxianghao_2",
   "links": [
     {
+      "id": "huanxianghao",
       "category": "ship",
-      "id": "huanxianghao"
+      "name_i18n": {
+        "zh-CN": "幻想号"
+      },
+      "thumbnail_uri": "shipicon/huanxianghao.png"
     }
   ],
   "name_i18n": {

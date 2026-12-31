@@ -5,16 +5,28 @@
   "id": "yingxianzuo",
   "links": [
     {
+      "id": "yingxianzuo@yingxianzuo",
       "category": "skin",
-      "id": "yingxianzuo@yingxianzuo"
+      "name_i18n": {
+        "zh-CN": "英仙座 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yingxianzuo.png"
     },
     {
+      "id": "yingxianzuo@yingxianzuo_2",
       "category": "skin",
-      "id": "yingxianzuo@yingxianzuo_2"
+      "name_i18n": {
+        "zh-CN": "英仙座 · 生疏的执勤时间"
+      },
+      "thumbnail_uri": "shipicon/yingxianzuo_2.png"
     },
     {
+      "id": "yingxianzuo@yingxianzuo_3",
       "category": "skin",
-      "id": "yingxianzuo@yingxianzuo_3"
+      "name_i18n": {
+        "zh-CN": "英仙座 · 慵懒的春光"
+      },
+      "thumbnail_uri": "shipicon/yingxianzuo_3.png"
     }
   ],
   "name_i18n": {

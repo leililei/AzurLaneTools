@@ -5,12 +5,20 @@
   "id": "maliyahuanghou",
   "links": [
     {
+      "id": "maliyahuanghou@maliyahuanghou",
       "category": "skin",
-      "id": "maliyahuanghou@maliyahuanghou"
+      "name_i18n": {
+        "zh-CN": "玛丽亚皇后 · 默认"
+      },
+      "thumbnail_uri": "shipicon/maliyahuanghou.png"
     },
     {
+      "id": "maliyahuanghou@maliyahuanghou_2",
       "category": "skin",
-      "id": "maliyahuanghou@maliyahuanghou_2"
+      "name_i18n": {
+        "zh-CN": "玛丽亚皇后 · 摇曳风情"
+      },
+      "thumbnail_uri": "shipicon/maliyahuanghou_2.png"
     }
   ],
   "name_i18n": {

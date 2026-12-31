@@ -5,8 +5,12 @@
   "id": "changyue@changyue",
   "links": [
     {
+      "id": "changyue",
       "category": "ship",
-      "id": "changyue"
+      "name_i18n": {
+        "zh-CN": "长月"
+      },
+      "thumbnail_uri": "shipicon/changyue.png"
     }
   ],
   "name_i18n": {

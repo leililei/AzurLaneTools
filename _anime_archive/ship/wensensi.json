@@ -5,16 +5,28 @@
   "id": "wensensi",
   "links": [
     {
+      "id": "wensensi@wensensi",
       "category": "skin",
-      "id": "wensensi@wensensi"
+      "name_i18n": {
+        "zh-CN": "文森斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wensensi.png"
     },
     {
+      "id": "wensensi@wensensi_3",
       "category": "skin",
-      "id": "wensensi@wensensi_2"
+      "name_i18n": {
+        "zh-CN": "文森斯 · 喵喵的美梦"
+      },
+      "thumbnail_uri": "shipicon/wensensi_3.png"
     },
     {
+      "id": "wensensi@wensensi_2",
       "category": "skin",
-      "id": "wensensi@wensensi_3"
+      "name_i18n": {
+        "zh-CN": "文森斯 · 悠哉进行曲"
+      },
+      "thumbnail_uri": "shipicon/wensensi_2.png"
     }
   ],
   "name_i18n": {

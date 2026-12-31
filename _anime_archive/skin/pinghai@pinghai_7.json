@@ -5,8 +5,12 @@
   "id": "pinghai@pinghai_7",
   "links": [
     {
+      "id": "pinghai",
       "category": "ship",
-      "id": "pinghai"
+      "name_i18n": {
+        "zh-CN": "平海"
+      },
+      "thumbnail_uri": "shipicon/pinghai.png"
     }
   ],
   "name_i18n": {

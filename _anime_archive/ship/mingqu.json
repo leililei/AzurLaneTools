@@ -5,16 +5,28 @@
   "id": "mingqu",
   "links": [
     {
+      "id": "mingqu@mingqu",
       "category": "skin",
-      "id": "mingqu@mingqu"
+      "name_i18n": {
+        "zh-CN": "名取 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mingqu.png"
     },
     {
+      "id": "mingqu@mingqu_2",
       "category": "skin",
-      "id": "mingqu@mingqu_2"
+      "name_i18n": {
+        "zh-CN": "名取 · 沙滩乐园"
+      },
+      "thumbnail_uri": "shipicon/mingqu_2.png"
     },
     {
+      "id": "mingqu@mingqu_3",
       "category": "skin",
-      "id": "mingqu@mingqu_3"
+      "name_i18n": {
+        "zh-CN": "名取 · 喧闹之夜"
+      },
+      "thumbnail_uri": "shipicon/mingqu_3.png"
     }
   ],
   "name_i18n": {

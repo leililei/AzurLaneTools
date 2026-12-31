@@ -5,12 +5,20 @@
   "id": "fulankelin",
   "links": [
     {
+      "id": "fulankelin@fulankelin",
       "category": "skin",
-      "id": "fulankelin@fulankelin"
+      "name_i18n": {
+        "zh-CN": "富兰克林 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fulankelin.png"
     },
     {
+      "id": "fulankelin@fulankelin_2",
       "category": "skin",
-      "id": "fulankelin@fulankelin_2"
+      "name_i18n": {
+        "zh-CN": "富兰克林 · “护士”小姐的留院日志"
+      },
+      "thumbnail_uri": "shipicon/fulankelin_2.png"
     }
   ],
   "name_i18n": {

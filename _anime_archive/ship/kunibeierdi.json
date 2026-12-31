@@ -5,12 +5,20 @@
   "id": "kunibeierdi",
   "links": [
     {
+      "id": "kunibeierdi@kunibeierdi",
       "category": "skin",
-      "id": "kunibeierdi@kunibeierdi"
+      "name_i18n": {
+        "zh-CN": "维托里奥·库尼贝尔蒂 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kunibeierdi.png"
     },
     {
+      "id": "kunibeierdi@kunibeierdi_2",
       "category": "skin",
-      "id": "kunibeierdi@kunibeierdi_2"
+      "name_i18n": {
+        "zh-CN": "维托里奥·库尼贝尔蒂 · 猫的习性研究"
+      },
+      "thumbnail_uri": "shipicon/kunibeierdi_2.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "ankeleiqi@ankeleiqi",
   "links": [
     {
+      "id": "ankeleiqi",
       "category": "ship",
-      "id": "ankeleiqi"
+      "name_i18n": {
+        "zh-CN": "安克雷奇"
+      },
+      "thumbnail_uri": "shipicon/ankeleiqi.png"
     }
   ],
   "name_i18n": {

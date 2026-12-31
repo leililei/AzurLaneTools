@@ -5,16 +5,28 @@
   "id": "xianggelila",
   "links": [
     {
+      "id": "xianggelila@xianggelila",
       "category": "skin",
-      "id": "xianggelila@xianggelila"
+      "name_i18n": {
+        "zh-CN": "香格里拉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xianggelila.png"
     },
     {
+      "id": "xianggelila@xianggelila_2",
       "category": "skin",
-      "id": "xianggelila@xianggelila_2"
+      "name_i18n": {
+        "zh-CN": "香格里拉 · 乐园的收藏家"
+      },
+      "thumbnail_uri": "shipicon/xianggelila_2.png"
     },
     {
+      "id": "xianggelila@xianggelila_3",
       "category": "skin",
-      "id": "xianggelila@xianggelila_3"
+      "name_i18n": {
+        "zh-CN": "香格里拉 · 失落世界的探险者"
+      },
+      "thumbnail_uri": "shipicon/xianggelila_3.png"
     }
   ],
   "name_i18n": {

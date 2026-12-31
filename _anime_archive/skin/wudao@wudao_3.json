@@ -5,8 +5,12 @@
   "id": "wudao@wudao_3",
   "links": [
     {
+      "id": "wudao",
       "category": "ship",
-      "id": "wudao"
+      "name_i18n": {
+        "zh-CN": "雾岛"
+      },
+      "thumbnail_uri": "shipicon/wudao.png"
     }
   ],
   "name_i18n": {

@@ -5,20 +5,36 @@
   "id": "guinu",
   "links": [
     {
+      "id": "guinu@guinu",
       "category": "skin",
-      "id": "guinu@guinu"
+      "name_i18n": {
+        "zh-CN": "鬼怒 · 默认"
+      },
+      "thumbnail_uri": "shipicon/guinu.png"
     },
     {
+      "id": "guinu@guinu_2",
       "category": "skin",
-      "id": "guinu@guinu_2"
+      "name_i18n": {
+        "zh-CN": "鬼怒 · 新年的剑鬼"
+      },
+      "thumbnail_uri": "shipicon/guinu_2.png"
     },
     {
+      "id": "guinu@guinu_3",
       "category": "skin",
-      "id": "guinu@guinu_3"
+      "name_i18n": {
+        "zh-CN": "鬼怒 · Token＆Ghost"
+      },
+      "thumbnail_uri": "shipicon/guinu_3.png"
     },
     {
+      "id": "guinu@guinu_g",
       "category": "skin",
-      "id": "guinu@guinu_g"
+      "name_i18n": {
+        "zh-CN": "鬼怒 · 鬼怒.改"
+      },
+      "thumbnail_uri": "shipicon/guinu_g.png"
     }
   ],
   "name_i18n": {

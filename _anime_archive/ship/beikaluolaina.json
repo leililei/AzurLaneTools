@@ -5,16 +5,28 @@
   "id": "beikaluolaina",
   "links": [
     {
+      "id": "beikaluolaina@beikaluolaina",
       "category": "skin",
-      "id": "beikaluolaina@beikaluolaina"
+      "name_i18n": {
+        "zh-CN": "北卡罗来纳 · 默认"
+      },
+      "thumbnail_uri": "shipicon/beikaluolaina.png"
     },
     {
+      "id": "beikaluolaina@beikaluolaina_2",
       "category": "skin",
-      "id": "beikaluolaina@beikaluolaina_2"
+      "name_i18n": {
+        "zh-CN": "北卡罗来纳 · 秘密的换装练习？"
+      },
+      "thumbnail_uri": "shipicon/beikaluolaina_2.png"
     },
     {
+      "id": "beikaluolaina@beikaluolaina_3",
       "category": "skin",
-      "id": "beikaluolaina@beikaluolaina_3"
+      "name_i18n": {
+        "zh-CN": "北卡罗来纳 · 与阳光一同闪耀"
+      },
+      "thumbnail_uri": "shipicon/beikaluolaina_3.png"
     }
   ],
   "name_i18n": {

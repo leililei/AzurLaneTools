@@ -5,8 +5,12 @@
   "id": "nengdai@nengdai_9",
   "links": [
     {
+      "id": "nengdai",
       "category": "ship",
-      "id": "nengdai"
+      "name_i18n": {
+        "zh-CN": "能代"
+      },
+      "thumbnail_uri": "shipicon/nengdai.png"
     }
   ],
   "name_i18n": {

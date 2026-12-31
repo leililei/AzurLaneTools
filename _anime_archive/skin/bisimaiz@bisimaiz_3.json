@@ -5,8 +5,12 @@
   "id": "bisimaiz@bisimaiz_3",
   "links": [
     {
+      "id": "bisimaiz",
       "category": "ship",
-      "id": "bisimaiz"
+      "name_i18n": {
+        "zh-CN": "俾斯麦Zwei"
+      },
+      "thumbnail_uri": "shipicon/bisimaiz.png"
     }
   ],
   "name_i18n": {

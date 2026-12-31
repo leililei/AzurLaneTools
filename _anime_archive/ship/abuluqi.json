@@ -5,12 +5,20 @@
   "id": "abuluqi",
   "links": [
     {
+      "id": "abuluqi@abuluqi",
       "category": "skin",
-      "id": "abuluqi@abuluqi"
+      "name_i18n": {
+        "zh-CN": "阿布鲁齐公爵 · 默认"
+      },
+      "thumbnail_uri": "shipicon/abuluqi.png"
     },
     {
+      "id": "abuluqi@abuluqi_2",
       "category": "skin",
-      "id": "abuluqi@abuluqi_2"
+      "name_i18n": {
+        "zh-CN": "阿布鲁齐公爵 · 漆黑的人鱼公主"
+      },
+      "thumbnail_uri": "shipicon/abuluqi_2.png"
     }
   ],
   "name_i18n": {

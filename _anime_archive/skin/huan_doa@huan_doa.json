@@ -5,8 +5,12 @@
   "id": "huan_doa@huan_doa",
   "links": [
     {
+      "id": "huan_doa",
       "category": "ship",
-      "id": "huan_doa"
+      "name_i18n": {
+        "zh-CN": "环"
+      },
+      "thumbnail_uri": "shipicon/huan_doa.png"
     }
   ],
   "name_i18n": {

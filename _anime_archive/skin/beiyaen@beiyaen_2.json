@@ -5,8 +5,12 @@
   "id": "beiyaen@beiyaen_2",
   "links": [
     {
+      "id": "beiyaen",
       "category": "ship",
-      "id": "beiyaen"
+      "name_i18n": {
+        "zh-CN": "贝亚恩"
+      },
+      "thumbnail_uri": "shipicon/beiyaen.png"
     }
   ],
   "name_i18n": {

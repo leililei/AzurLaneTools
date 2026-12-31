@@ -5,8 +5,12 @@
   "id": "aila@aila_2",
   "links": [
     {
+      "id": "aila",
       "category": "ship",
-      "id": "aila"
+      "name_i18n": {
+        "zh-CN": "艾菈·冯·杜勒"
+      },
+      "thumbnail_uri": "shipicon/aila.png"
     }
   ],
   "name_i18n": {

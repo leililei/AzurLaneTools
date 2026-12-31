@@ -5,8 +5,12 @@
   "id": "beierfasite_younv",
   "links": [
     {
+      "id": "beierfasite_younv@beierfasite_younv",
       "category": "skin",
-      "id": "beierfasite_younv@beierfasite_younv"
+      "name_i18n": {
+        "zh-CN": "小贝法 · 默认"
+      },
+      "thumbnail_uri": "shipicon/beierfasite_younv.png"
     }
   ],
   "name_i18n": {

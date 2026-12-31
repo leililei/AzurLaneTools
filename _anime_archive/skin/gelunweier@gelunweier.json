@@ -5,8 +5,12 @@
   "id": "gelunweier@gelunweier",
   "links": [
     {
+      "id": "gelunweier",
       "category": "ship",
-      "id": "gelunweier"
+      "name_i18n": {
+        "zh-CN": "格伦维尔"
+      },
+      "thumbnail_uri": "shipicon/gelunweier.png"
     }
   ],
   "name_i18n": {

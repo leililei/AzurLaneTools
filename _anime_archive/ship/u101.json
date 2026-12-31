@@ -5,12 +5,20 @@
   "id": "u101",
   "links": [
     {
+      "id": "u101@u101",
       "category": "skin",
-      "id": "u101@u101"
+      "name_i18n": {
+        "zh-CN": "U-101 · 默认"
+      },
+      "thumbnail_uri": "shipicon/u101.png"
     },
     {
+      "id": "u101@u101_2",
       "category": "skin",
-      "id": "u101@u101_2"
+      "name_i18n": {
+        "zh-CN": "U-101 · 学园的Posaunist"
+      },
+      "thumbnail_uri": "shipicon/u101_2.png"
     }
   ],
   "name_i18n": {

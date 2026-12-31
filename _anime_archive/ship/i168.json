@@ -5,12 +5,20 @@
   "id": "i168",
   "links": [
     {
+      "id": "i168@i168",
       "category": "skin",
-      "id": "i168@i168"
+      "name_i18n": {
+        "zh-CN": "伊168 · 默认"
+      },
+      "thumbnail_uri": "shipicon/i168.png"
     },
     {
+      "id": "i168@i168_2",
       "category": "skin",
-      "id": "i168@i168_2"
+      "name_i18n": {
+        "zh-CN": "伊168 · 祭典之日！"
+      },
+      "thumbnail_uri": "shipicon/i168_2.png"
     }
   ],
   "name_i18n": {

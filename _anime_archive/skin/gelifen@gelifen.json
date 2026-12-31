@@ -5,8 +5,12 @@
   "id": "gelifen@gelifen",
   "links": [
     {
+      "id": "gelifen",
       "category": "ship",
-      "id": "gelifen"
+      "name_i18n": {
+        "zh-CN": "格里芬"
+      },
+      "thumbnail_uri": "shipicon/gelifen.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "u552",
   "links": [
     {
+      "id": "u552@u552",
       "category": "skin",
-      "id": "u552@u552"
+      "name_i18n": {
+        "zh-CN": "U-552 · 默认"
+      },
+      "thumbnail_uri": "shipicon/u552.png"
     },
     {
+      "id": "u552@u552_2",
       "category": "skin",
-      "id": "u552@u552_2"
+      "name_i18n": {
+        "zh-CN": "U-552 · 导游？特工？特别观光服务！"
+      },
+      "thumbnail_uri": "shipicon/u552_2.png"
     }
   ],
   "name_i18n": {

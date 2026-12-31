@@ -5,8 +5,12 @@
   "id": "wuzang@wuzang_2",
   "links": [
     {
+      "id": "wuzang",
       "category": "ship",
-      "id": "wuzang"
+      "name_i18n": {
+        "zh-CN": "武藏"
+      },
+      "thumbnail_uri": "shipicon/wuzang.png"
     }
   ],
   "name_i18n": {

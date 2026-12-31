@@ -5,8 +5,12 @@
   "id": "aijiangbb@aijiangbb",
   "links": [
     {
+      "id": "aijiangbb",
       "category": "ship",
-      "id": "aijiangbb"
+      "name_i18n": {
+        "zh-CN": "绊爱·SuperGamer"
+      },
+      "thumbnail_uri": "shipicon/aijiangbb.png"
     }
   ],
   "name_i18n": {

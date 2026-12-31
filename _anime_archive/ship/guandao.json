@@ -5,16 +5,28 @@
   "id": "guandao",
   "links": [
     {
+      "id": "guandao@guandao",
       "category": "skin",
-      "id": "guandao@guandao"
+      "name_i18n": {
+        "zh-CN": "关岛 · 默认"
+      },
+      "thumbnail_uri": "shipicon/guandao.png"
     },
     {
+      "id": "guandao@guandao_2",
       "category": "skin",
-      "id": "guandao@guandao_2"
+      "name_i18n": {
+        "zh-CN": "关岛 · 魅力舞台"
+      },
+      "thumbnail_uri": "shipicon/guandao_2.png"
     },
     {
+      "id": "guandao@guandao_3",
       "category": "skin",
-      "id": "guandao@guandao_3"
+      "name_i18n": {
+        "zh-CN": "关岛 · 女忍者的危险综艺秀"
+      },
+      "thumbnail_uri": "shipicon/guandao_3.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "linggu",
   "links": [
     {
+      "id": "linggu@linggu",
       "category": "skin",
-      "id": "linggu@linggu"
+      "name_i18n": {
+        "zh-CN": "铃谷 · 默认"
+      },
+      "thumbnail_uri": "shipicon/linggu.png"
     },
     {
+      "id": "linggu@linggu_3",
       "category": "skin",
-      "id": "linggu@linggu_3"
+      "name_i18n": {
+        "zh-CN": "铃谷 · Midnight Care"
+      },
+      "thumbnail_uri": "shipicon/linggu_3.png"
     }
   ],
   "name_i18n": {

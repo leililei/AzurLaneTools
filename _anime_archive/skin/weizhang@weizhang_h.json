@@ -5,8 +5,12 @@
   "id": "weizhang@weizhang_h",
   "links": [
     {
+      "id": "weizhang",
       "category": "ship",
-      "id": "weizhang"
+      "name_i18n": {
+        "zh-CN": "尾张"
+      },
+      "thumbnail_uri": "shipicon/weizhang.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "jiasikenie_idol@jiasikenie_idol",
   "links": [
     {
+      "id": "jiasikenie_idol",
       "category": "ship",
-      "id": "jiasikenie_idol"
+      "name_i18n": {
+        "zh-CN": "加斯科涅(μ兵装)"
+      },
+      "thumbnail_uri": "shipicon/jiasikenie_idol.png"
     }
   ],
   "name_i18n": {

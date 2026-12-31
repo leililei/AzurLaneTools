@@ -5,16 +5,28 @@
   "id": "lafeiii",
   "links": [
     {
+      "id": "lafeiii@lafeiii",
       "category": "skin",
-      "id": "lafeiii@lafeiii"
+      "name_i18n": {
+        "zh-CN": "拉菲II · 默认"
+      },
+      "thumbnail_uri": "shipicon/lafeiii.png"
     },
     {
+      "id": "lafeiii@lafeiii_3",
       "category": "skin",
-      "id": "lafeiii@lafeiii_3"
+      "name_i18n": {
+        "zh-CN": "拉菲II · 睡意满满忙碌DAY"
+      },
+      "thumbnail_uri": "shipicon/lafeiii_3.png"
     },
     {
+      "id": "lafeiii@lafeiii_4",
       "category": "skin",
-      "id": "lafeiii@lafeiii_4"
+      "name_i18n": {
+        "zh-CN": "拉菲II · 兔兔城主的巡游间隙"
+      },
+      "thumbnail_uri": "shipicon/lafeiii_4.png"
     }
   ],
   "name_i18n": {

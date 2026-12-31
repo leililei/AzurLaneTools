@@ -5,8 +5,12 @@
   "id": "fumilulu@fumilulu_2",
   "links": [
     {
+      "id": "fumilulu",
       "category": "ship",
-      "id": "fumilulu"
+      "name_i18n": {
+        "zh-CN": "芙米露露"
+      },
+      "thumbnail_uri": "shipicon/fumilulu.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "safuke",
   "links": [
     {
+      "id": "safuke@safuke",
       "category": "skin",
-      "id": "safuke@safuke"
+      "name_i18n": {
+        "zh-CN": "萨福克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/safuke.png"
     },
     {
+      "id": "safuke@safuke_g",
       "category": "skin",
-      "id": "safuke@safuke_g"
+      "name_i18n": {
+        "zh-CN": "萨福克 · 萨福克.改"
+      },
+      "thumbnail_uri": "shipicon/safuke_g.png"
     }
   ],
   "name_i18n": {

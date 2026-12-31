@@ -5,8 +5,12 @@
   "id": "zhaochao@zhaochao_2",
   "links": [
     {
+      "id": "zhaochao",
       "category": "ship",
-      "id": "zhaochao"
+      "name_i18n": {
+        "zh-CN": "朝潮"
+      },
+      "thumbnail_uri": "shipicon/zhaochao.png"
     }
   ],
   "name_i18n": {

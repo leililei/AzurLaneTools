@@ -5,12 +5,20 @@
   "id": "jinjiang",
   "links": [
     {
+      "id": "jinjiang@jinjiang",
       "category": "skin",
-      "id": "jinjiang@jinjiang"
+      "name_i18n": {
+        "zh-CN": "近江 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jinjiang.png"
     },
     {
+      "id": "jinjiang@jinjiang_2",
       "category": "skin",
-      "id": "jinjiang@jinjiang_2"
+      "name_i18n": {
+        "zh-CN": "近江 · 逃脱失败……？"
+      },
+      "thumbnail_uri": "shipicon/jinjiang_2.png"
     }
   ],
   "name_i18n": {

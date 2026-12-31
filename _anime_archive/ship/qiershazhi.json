@@ -5,20 +5,36 @@
   "id": "qiershazhi",
   "links": [
     {
+      "id": "qiershazhi@qiershazhi",
       "category": "skin",
-      "id": "qiershazhi@qiershazhi"
+      "name_i18n": {
+        "zh-CN": "奇尔沙治 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qiershazhi.png"
     },
     {
+      "id": "qiershazhi@qiershazhi_2",
       "category": "skin",
-      "id": "qiershazhi@qiershazhi_2"
+      "name_i18n": {
+        "zh-CN": "奇尔沙治 · Allnight Charge"
+      },
+      "thumbnail_uri": "shipicon/qiershazhi_2.png"
     },
     {
+      "id": "qiershazhi@qiershazhi_3",
       "category": "skin",
-      "id": "qiershazhi@qiershazhi_3"
+      "name_i18n": {
+        "zh-CN": "奇尔沙治 · Springtime Data"
+      },
+      "thumbnail_uri": "shipicon/qiershazhi_3.png"
     },
     {
+      "id": "qiershazhi@qiershazhi_h",
       "category": "skin",
-      "id": "qiershazhi@qiershazhi_h"
+      "name_i18n": {
+        "zh-CN": "奇尔沙治 · Vow mode（誓言模式）"
+      },
+      "thumbnail_uri": "shipicon/qiershazhi_h.png"
     }
   ],
   "name_i18n": {

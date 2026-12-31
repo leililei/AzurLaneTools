@@ -5,8 +5,12 @@
   "id": "wensensi@wensensi",
   "links": [
     {
+      "id": "wensensi",
       "category": "ship",
-      "id": "wensensi"
+      "name_i18n": {
+        "zh-CN": "文森斯"
+      },
+      "thumbnail_uri": "shipicon/wensensi.png"
     }
   ],
   "name_i18n": {

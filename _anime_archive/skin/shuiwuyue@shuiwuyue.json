@@ -5,8 +5,12 @@
   "id": "shuiwuyue@shuiwuyue",
   "links": [
     {
+      "id": "shuiwuyue",
       "category": "ship",
-      "id": "shuiwuyue"
+      "name_i18n": {
+        "zh-CN": "水无月"
+      },
+      "thumbnail_uri": "shipicon/shuiwuyue.png"
     }
   ],
   "name_i18n": {

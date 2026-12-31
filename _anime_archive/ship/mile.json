@@ -5,16 +5,28 @@
   "id": "mile",
   "links": [
     {
+      "id": "mile@mile",
       "category": "skin",
-      "id": "mile@mile"
+      "name_i18n": {
+        "zh-CN": "米勒 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mile.png"
     },
     {
+      "id": "mile@mile_2",
       "category": "skin",
-      "id": "mile@mile_2"
+      "name_i18n": {
+        "zh-CN": "米勒 · 叛逆试验体M01"
+      },
+      "thumbnail_uri": "shipicon/mile_2.png"
     },
     {
+      "id": "mile@mile_3",
       "category": "skin",
-      "id": "mile@mile_3"
+      "name_i18n": {
+        "zh-CN": "米勒 · 幽幽桥上，坏坏来袭！"
+      },
+      "thumbnail_uri": "shipicon/mile_3.png"
     }
   ],
   "name_i18n": {

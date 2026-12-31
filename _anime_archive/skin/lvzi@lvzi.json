@@ -5,8 +5,12 @@
   "id": "lvzi@lvzi",
   "links": [
     {
+      "id": "lvzi",
       "category": "ship",
-      "id": "lvzi"
+      "name_i18n": {
+        "zh-CN": "秋月律子"
+      },
+      "thumbnail_uri": "shipicon/lvzi.png"
     }
   ],
   "name_i18n": {

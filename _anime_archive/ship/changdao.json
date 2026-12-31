@@ -5,28 +5,52 @@
   "id": "changdao",
   "links": [
     {
+      "id": "changdao@changdao",
       "category": "skin",
-      "id": "changdao@changdao"
+      "name_i18n": {
+        "zh-CN": "长岛 · 默认"
+      },
+      "thumbnail_uri": "shipicon/changdao.png"
     },
     {
+      "id": "changdao@changdao_2",
       "category": "skin",
-      "id": "changdao@changdao_2"
+      "name_i18n": {
+        "zh-CN": "长岛 · 干物三连！"
+      },
+      "thumbnail_uri": "shipicon/changdao_2.png"
     },
     {
+      "id": "changdao@changdao_3",
       "category": "skin",
-      "id": "changdao@changdao_3"
+      "name_i18n": {
+        "zh-CN": "长岛 · L.I.@万圣限时直播中"
+      },
+      "thumbnail_uri": "shipicon/changdao_3.png"
     },
     {
+      "id": "changdao@changdao_4",
       "category": "skin",
-      "id": "changdao@changdao_4"
+      "name_i18n": {
+        "zh-CN": "长岛 · 可靠的接待员？"
+      },
+      "thumbnail_uri": "shipicon/changdao_4.png"
     },
     {
+      "id": "changdao@changdao_5",
       "category": "skin",
-      "id": "changdao@changdao_5"
+      "name_i18n": {
+        "zh-CN": "长岛 · 红包，多多益善！"
+      },
+      "thumbnail_uri": "shipicon/changdao_5.png"
     },
     {
+      "id": "changdao@changdao_g",
       "category": "skin",
-      "id": "changdao@changdao_g"
+      "name_i18n": {
+        "zh-CN": "长岛 · 长岛.改"
+      },
+      "thumbnail_uri": "shipicon/changdao_g.png"
     }
   ],
   "name_i18n": {

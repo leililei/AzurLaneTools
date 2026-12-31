@@ -5,20 +5,36 @@
   "id": "birui",
   "links": [
     {
+      "id": "birui@birui",
       "category": "skin",
-      "id": "birui@birui"
+      "name_i18n": {
+        "zh-CN": "比叡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/birui.png"
     },
     {
+      "id": "birui@birui_2",
       "category": "skin",
-      "id": "birui@birui_2"
+      "name_i18n": {
+        "zh-CN": "比叡 · 月下巡游"
+      },
+      "thumbnail_uri": "shipicon/birui_2.png"
     },
     {
+      "id": "birui@birui_4",
       "category": "skin",
-      "id": "birui@birui_4"
+      "name_i18n": {
+        "zh-CN": "比叡 · 红梅垂香"
+      },
+      "thumbnail_uri": "shipicon/birui_4.png"
     },
     {
+      "id": "birui@birui_5",
       "category": "skin",
-      "id": "birui@birui_5"
+      "name_i18n": {
+        "zh-CN": "比叡 · 海滩瑰景"
+      },
+      "thumbnail_uri": "shipicon/birui_5.png"
     }
   ],
   "name_i18n": {

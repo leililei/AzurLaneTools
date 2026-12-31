@@ -5,8 +5,12 @@
   "id": "xiongmeng@xiongmeng",
   "links": [
     {
+      "id": "xiongmeng",
       "category": "ship",
-      "id": "xiongmeng"
+      "name_i18n": {
+        "zh-CN": "凶猛"
+      },
+      "thumbnail_uri": "shipicon/xiongmeng.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "kebu@kebu_2",
   "links": [
     {
+      "id": "kebu",
       "category": "ship",
-      "id": "kebu"
+      "name_i18n": {
+        "zh-CN": "可怖"
+      },
+      "thumbnail_uri": "shipicon/kebu.png"
     }
   ],
   "name_i18n": {

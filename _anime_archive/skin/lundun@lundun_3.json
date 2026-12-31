@@ -5,8 +5,12 @@
   "id": "lundun@lundun_3",
   "links": [
     {
+      "id": "lundun",
       "category": "ship",
-      "id": "lundun"
+      "name_i18n": {
+        "zh-CN": "伦敦"
+      },
+      "thumbnail_uri": "shipicon/lundun.png"
     }
   ],
   "name_i18n": {

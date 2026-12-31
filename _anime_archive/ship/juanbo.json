@@ -5,12 +5,20 @@
   "id": "juanbo",
   "links": [
     {
+      "id": "juanbo@juanbo",
       "category": "skin",
-      "id": "juanbo@juanbo"
+      "name_i18n": {
+        "zh-CN": "卷波 · 默认"
+      },
+      "thumbnail_uri": "shipicon/juanbo.png"
     },
     {
+      "id": "juanbo@juanbo_2",
       "category": "skin",
-      "id": "juanbo@juanbo_2"
+      "name_i18n": {
+        "zh-CN": "卷波 · 元气RUN TIME！"
+      },
+      "thumbnail_uri": "shipicon/juanbo_2.png"
     }
   ],
   "name_i18n": {

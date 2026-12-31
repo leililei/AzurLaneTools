@@ -5,16 +5,28 @@
   "id": "suweiaibeilaluosi",
   "links": [
     {
+      "id": "suweiaibeilaluosi@suweiaibeilaluosi",
       "category": "skin",
-      "id": "suweiaibeilaluosi@suweiaibeilaluosi"
+      "name_i18n": {
+        "zh-CN": "苏维埃贝拉罗斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/suweiaibeilaluosi.png"
     },
     {
+      "id": "suweiaibeilaluosi@suweiaibeilaluosi_2",
       "category": "skin",
-      "id": "suweiaibeilaluosi@suweiaibeilaluosi_2"
+      "name_i18n": {
+        "zh-CN": "苏维埃贝拉罗斯 · 消磨时间的方式"
+      },
+      "thumbnail_uri": "shipicon/suweiaibeilaluosi_2.png"
     },
     {
+      "id": "suweiaibeilaluosi@suweiaibeilaluosi_3",
       "category": "skin",
-      "id": "suweiaibeilaluosi@suweiaibeilaluosi_3"
+      "name_i18n": {
+        "zh-CN": "苏维埃贝拉罗斯 · 涟漪与白纱"
+      },
+      "thumbnail_uri": "shipicon/suweiaibeilaluosi_3.png"
     }
   ],
   "name_i18n": {

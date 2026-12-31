@@ -5,8 +5,12 @@
   "id": "mengbiliai@mengbiliai_4",
   "links": [
     {
+      "id": "mengbiliai",
       "category": "ship",
-      "id": "mengbiliai"
+      "name_i18n": {
+        "zh-CN": "蒙彼利埃"
+      },
+      "thumbnail_uri": "shipicon/mengbiliai.png"
     }
   ],
   "name_i18n": {

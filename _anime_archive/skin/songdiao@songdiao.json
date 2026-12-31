@@ -5,8 +5,12 @@
   "id": "songdiao@songdiao",
   "links": [
     {
+      "id": "songdiao",
       "category": "ship",
-      "id": "songdiao"
+      "name_i18n": {
+        "zh-CN": "松鲷"
+      },
+      "thumbnail_uri": "shipicon/songdiao.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "aotuo",
   "links": [
     {
+      "id": "aotuo@aotuo",
       "category": "skin",
-      "id": "aotuo@aotuo"
+      "name_i18n": {
+        "zh-CN": "奥托·冯·阿尔文斯莱本 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aotuo.png"
     },
     {
+      "id": "aotuo@aotuo_2",
       "category": "skin",
-      "id": "aotuo@aotuo_2"
+      "name_i18n": {
+        "zh-CN": "奥托·冯·阿尔文斯莱本 · 猎物与陷阱？"
+      },
+      "thumbnail_uri": "shipicon/aotuo_2.png"
     },
     {
+      "id": "aotuo@aotuo_3",
       "category": "skin",
-      "id": "aotuo@aotuo_3"
+      "name_i18n": {
+        "zh-CN": "奥托·冯·阿尔文斯莱本 · 笨女仆大危机？！"
+      },
+      "thumbnail_uri": "shipicon/aotuo_3.png"
     }
   ],
   "name_i18n": {

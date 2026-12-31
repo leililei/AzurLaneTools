@@ -5,8 +5,12 @@
   "id": "mingniabolisi@mingniabolisi_2",
   "links": [
     {
+      "id": "mingniabolisi",
       "category": "ship",
-      "id": "mingniabolisi"
+      "name_i18n": {
+        "zh-CN": "明尼阿波利斯"
+      },
+      "thumbnail_uri": "shipicon/mingniabolisi.png"
     }
   ],
   "name_i18n": {

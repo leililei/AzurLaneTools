@@ -5,8 +5,12 @@
   "id": "zhangwu@zhangwu_2",
   "links": [
     {
+      "id": "zhangwu",
       "category": "ship",
-      "id": "zhangwu"
+      "name_i18n": {
+        "zh-CN": "彰武"
+      },
+      "thumbnail_uri": "shipicon/zhangwu.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "liwupu@liwupu",
   "links": [
     {
+      "id": "liwupu",
       "category": "ship",
-      "id": "liwupu"
+      "name_i18n": {
+        "zh-CN": "利物浦"
+      },
+      "thumbnail_uri": "shipicon/liwupu.png"
     }
   ],
   "name_i18n": {

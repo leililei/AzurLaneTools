@@ -5,8 +5,12 @@
   "id": "nina@nina",
   "links": [
     {
+      "id": "nina",
       "category": "ship",
-      "id": "nina"
+      "name_i18n": {
+        "zh-CN": "妮娜·弗里德"
+      },
+      "thumbnail_uri": "shipicon/nina.png"
     }
   ],
   "name_i18n": {

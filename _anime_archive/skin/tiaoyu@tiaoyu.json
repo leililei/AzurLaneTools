@@ -5,8 +5,12 @@
   "id": "tiaoyu@tiaoyu",
   "links": [
     {
+      "id": "tiaoyu",
       "category": "ship",
-      "id": "tiaoyu"
+      "name_i18n": {
+        "zh-CN": "鲦鱼"
+      },
+      "thumbnail_uri": "shipicon/tiaoyu.png"
     }
   ],
   "name_i18n": {

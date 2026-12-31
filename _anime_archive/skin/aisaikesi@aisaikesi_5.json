@@ -5,8 +5,12 @@
   "id": "aisaikesi@aisaikesi_5",
   "links": [
     {
+      "id": "aisaikesi",
       "category": "ship",
-      "id": "aisaikesi"
+      "name_i18n": {
+        "zh-CN": "埃塞克斯"
+      },
+      "thumbnail_uri": "shipicon/aisaikesi.png"
     }
   ],
   "name_i18n": {

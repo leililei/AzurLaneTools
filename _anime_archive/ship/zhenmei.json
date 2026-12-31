@@ -5,12 +5,20 @@
   "id": "zhenmei",
   "links": [
     {
+      "id": "zhenmei@zhenmei",
       "category": "skin",
-      "id": "zhenmei@zhenmei"
+      "name_i18n": {
+        "zh-CN": "双海真美 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhenmei.png"
     },
     {
+      "id": "zhenmei@zhenmei_2",
       "category": "skin",
-      "id": "zhenmei@zhenmei_2"
+      "name_i18n": {
+        "zh-CN": "双海真美 · 性感嘉年华！"
+      },
+      "thumbnail_uri": "shipicon/zhenmei_2.png"
     }
   ],
   "name_i18n": {

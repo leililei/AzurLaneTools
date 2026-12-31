@@ -5,12 +5,20 @@
   "id": "simoli",
   "links": [
     {
+      "id": "simoli@simoli",
       "category": "skin",
-      "id": "simoli@simoli"
+      "name_i18n": {
+        "zh-CN": "斯莫利 · 默认"
+      },
+      "thumbnail_uri": "shipicon/simoli.png"
     },
     {
+      "id": "simoli@simoli_3",
       "category": "skin",
-      "id": "simoli@simoli_3"
+      "name_i18n": {
+        "zh-CN": "斯莫利 · 魔女快递"
+      },
+      "thumbnail_uri": "shipicon/simoli_3.png"
     }
   ],
   "name_i18n": {

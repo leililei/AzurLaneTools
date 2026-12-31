@@ -5,8 +5,12 @@
   "id": "magedebao@magedebao_3",
   "links": [
     {
+      "id": "magedebao",
       "category": "ship",
-      "id": "magedebao"
+      "name_i18n": {
+        "zh-CN": "马格德堡"
+      },
+      "thumbnail_uri": "shipicon/magedebao.png"
     }
   ],
   "name_i18n": {

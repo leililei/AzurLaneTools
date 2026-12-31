@@ -5,8 +5,12 @@
   "id": "qingbo@qingbo",
   "links": [
     {
+      "id": "qingbo",
       "category": "ship",
-      "id": "qingbo"
+      "name_i18n": {
+        "zh-CN": "清波"
+      },
+      "thumbnail_uri": "shipicon/qingbo.png"
     }
   ],
   "name_i18n": {

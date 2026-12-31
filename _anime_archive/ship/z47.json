@@ -5,16 +5,28 @@
   "id": "z47",
   "links": [
     {
+      "id": "z47@z47",
       "category": "skin",
-      "id": "z47@z47"
+      "name_i18n": {
+        "zh-CN": "Z47 · 默认"
+      },
+      "thumbnail_uri": "shipicon/z47.png"
     },
     {
+      "id": "z47@z47_2",
       "category": "skin",
-      "id": "z47@z47_2"
+      "name_i18n": {
+        "zh-CN": "Z47 · 跷跷板上的嬉戏时间"
+      },
+      "thumbnail_uri": "shipicon/z47_2.png"
     },
     {
+      "id": "z47@z47_3",
       "category": "skin",
-      "id": "z47@z47_3"
+      "name_i18n": {
+        "zh-CN": "Z47 · 击球手★全垒打"
+      },
+      "thumbnail_uri": "shipicon/z47_3.png"
     }
   ],
   "name_i18n": {

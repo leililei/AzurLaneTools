@@ -5,8 +5,12 @@
   "id": "hongseshanmai@hongseshanmai_2",
   "links": [
     {
+      "id": "hongseshanmai",
       "category": "ship",
-      "id": "hongseshanmai"
+      "name_i18n": {
+        "zh-CN": "红色山脉"
+      },
+      "thumbnail_uri": "shipicon/hongseshanmai.png"
     }
   ],
   "name_i18n": {

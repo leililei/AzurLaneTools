@@ -5,8 +5,12 @@
   "id": "juanbo@juanbo_2",
   "links": [
     {
+      "id": "juanbo",
       "category": "ship",
-      "id": "juanbo"
+      "name_i18n": {
+        "zh-CN": "卷波"
+      },
+      "thumbnail_uri": "shipicon/juanbo.png"
     }
   ],
   "name_i18n": {

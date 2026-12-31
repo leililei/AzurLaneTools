@@ -5,12 +5,20 @@
   "id": "leiniya",
   "links": [
     {
+      "id": "leiniya@leiniya",
       "category": "skin",
-      "id": "leiniya@leiniya"
+      "name_i18n": {
+        "zh-CN": "蕾妮雅 · 默认"
+      },
+      "thumbnail_uri": "shipicon/leiniya.png"
     },
     {
+      "id": "leiniya@leiniya_2",
       "category": "skin",
-      "id": "leiniya@leiniya_2"
+      "name_i18n": {
+        "zh-CN": "蕾妮雅 · 夏日假期"
+      },
+      "thumbnail_uri": "shipicon/leiniya_2.png"
     }
   ],
   "name_i18n": {

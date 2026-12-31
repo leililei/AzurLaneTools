@@ -5,16 +5,28 @@
   "id": "z1",
   "links": [
     {
+      "id": "z1@z1",
       "category": "skin",
-      "id": "z1@z1"
+      "name_i18n": {
+        "zh-CN": "Z1 · 默认"
+      },
+      "thumbnail_uri": "shipicon/z1.png"
     },
     {
+      "id": "z1@z1_2",
       "category": "skin",
-      "id": "z1@z1_2"
+      "name_i18n": {
+        "zh-CN": "Z1 · “叛逆”的优等生"
+      },
+      "thumbnail_uri": "shipicon/z1_2.png"
     },
     {
+      "id": "z1@z1_g",
       "category": "skin",
-      "id": "z1@z1_g"
+      "name_i18n": {
+        "zh-CN": "Z1 · Z1.改"
+      },
+      "thumbnail_uri": "shipicon/z1_g.png"
     }
   ],
   "name_i18n": {

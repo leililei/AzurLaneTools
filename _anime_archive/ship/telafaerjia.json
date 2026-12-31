@@ -5,12 +5,20 @@
   "id": "telafaerjia",
   "links": [
     {
+      "id": "telafaerjia@telafaerjia",
       "category": "skin",
-      "id": "telafaerjia@telafaerjia"
+      "name_i18n": {
+        "zh-CN": "特拉法尔加 · 默认"
+      },
+      "thumbnail_uri": "shipicon/telafaerjia.png"
     },
     {
+      "id": "telafaerjia@telafaerjia_2",
       "category": "skin",
-      "id": "telafaerjia@telafaerjia_2"
+      "name_i18n": {
+        "zh-CN": "特拉法尔加 · 海风与夜语"
+      },
+      "thumbnail_uri": "shipicon/telafaerjia_2.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "bunao",
   "links": [
     {
+      "id": "bunao@bunao",
       "category": "skin",
-      "id": "bunao@bunao"
+      "name_i18n": {
+        "zh-CN": "不挠 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bunao.png"
     },
     {
+      "id": "bunao@bunao_2",
       "category": "skin",
-      "id": "bunao@bunao_2"
+      "name_i18n": {
+        "zh-CN": "不挠 · 没干劲的女仆小姐"
+      },
+      "thumbnail_uri": "shipicon/bunao_2.png"
     },
     {
+      "id": "bunao@bunao_3",
       "category": "skin",
-      "id": "bunao@bunao_3"
+      "name_i18n": {
+        "zh-CN": "不挠 · 慵懒的领航员小姐"
+      },
+      "thumbnail_uri": "shipicon/bunao_3.png"
     }
   ],
   "name_i18n": {

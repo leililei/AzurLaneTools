@@ -5,8 +5,12 @@
   "id": "lishiman",
   "links": [
     {
+      "id": "lishiman@lishiman",
       "category": "skin",
-      "id": "lishiman@lishiman"
+      "name_i18n": {
+        "zh-CN": "里士满 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lishiman.png"
     }
   ],
   "name_i18n": {

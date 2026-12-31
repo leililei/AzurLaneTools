@@ -5,8 +5,12 @@
   "id": "huben@huben_2",
   "links": [
     {
+      "id": "huben",
       "category": "ship",
-      "id": "huben"
+      "name_i18n": {
+        "zh-CN": "虎贲"
+      },
+      "thumbnail_uri": "shipicon/huben.png"
     }
   ],
   "name_i18n": {

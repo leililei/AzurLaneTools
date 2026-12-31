@@ -5,12 +5,20 @@
   "id": "hesitiya",
   "links": [
     {
+      "id": "hesitiya@hesitiya",
       "category": "skin",
-      "id": "hesitiya@hesitiya"
+      "name_i18n": {
+        "zh-CN": "赫斯缇雅 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hesitiya.png"
     },
     {
+      "id": "hesitiya@hesitiya_2",
       "category": "skin",
-      "id": "hesitiya@hesitiya_2"
+      "name_i18n": {
+        "zh-CN": "赫斯缇雅 · God Vacation！"
+      },
+      "thumbnail_uri": "shipicon/hesitiya_2.png"
     }
   ],
   "name_i18n": {

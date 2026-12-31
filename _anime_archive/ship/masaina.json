@@ -5,12 +5,20 @@
   "id": "masaina",
   "links": [
     {
+      "id": "masaina@masaina",
       "category": "skin",
-      "id": "masaina@masaina"
+      "name_i18n": {
+        "zh-CN": "马塞纳 · 默认"
+      },
+      "thumbnail_uri": "shipicon/masaina.png"
     },
     {
+      "id": "masaina@masaina_2",
       "category": "skin",
-      "id": "masaina@masaina_2"
+      "name_i18n": {
+        "zh-CN": "马塞纳 · 醉甜之泉"
+      },
+      "thumbnail_uri": "shipicon/masaina_2.png"
     }
   ],
   "name_i18n": {

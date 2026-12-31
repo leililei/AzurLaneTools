@@ -5,8 +5,12 @@
   "id": "nengdai_idol@nengdai_idol",
   "links": [
     {
+      "id": "nengdai_idol",
       "category": "ship",
-      "id": "nengdai_idol"
+      "name_i18n": {
+        "zh-CN": "能代(μ兵装)"
+      },
+      "thumbnail_uri": "shipicon/nengdai_idol.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "meikelunbao@meikelunbao",
   "links": [
     {
+      "id": "meikelunbao",
       "category": "ship",
-      "id": "meikelunbao"
+      "name_i18n": {
+        "zh-CN": "梅克伦堡"
+      },
+      "thumbnail_uri": "shipicon/meikelunbao.png"
     }
   ],
   "name_i18n": {

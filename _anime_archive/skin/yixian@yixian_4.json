@@ -5,8 +5,12 @@
   "id": "yixian@yixian_4",
   "links": [
     {
+      "id": "yixian",
       "category": "ship",
-      "id": "yixian"
+      "name_i18n": {
+        "zh-CN": "逸仙"
+      },
+      "thumbnail_uri": "shipicon/yixian.png"
     }
   ],
   "name_i18n": {

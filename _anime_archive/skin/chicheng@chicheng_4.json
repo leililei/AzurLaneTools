@@ -5,8 +5,12 @@
   "id": "chicheng@chicheng_4",
   "links": [
     {
+      "id": "chicheng",
       "category": "ship",
-      "id": "chicheng"
+      "name_i18n": {
+        "zh-CN": "赤城"
+      },
+      "thumbnail_uri": "shipicon/chicheng.png"
     }
   ],
   "name_i18n": {

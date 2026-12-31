@@ -5,8 +5,12 @@
   "id": "pulinsidun_alter",
   "links": [
     {
+      "id": "pulinsidun_alter@pulinsidun_alter",
       "category": "skin",
-      "id": "pulinsidun_alter@pulinsidun_alter"
+      "name_i18n": {
+        "zh-CN": "普林斯顿·META · 默认"
+      },
+      "thumbnail_uri": "shipicon/pulinsidun_alter.png"
     }
   ],
   "name_i18n": {

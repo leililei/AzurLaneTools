@@ -5,8 +5,12 @@
   "id": "xiaolietuquan@xiaolietuquan",
   "links": [
     {
+      "id": "xiaolietuquan",
       "category": "ship",
-      "id": "xiaolietuquan"
+      "name_i18n": {
+        "zh-CN": "小猎兔犬"
+      },
+      "thumbnail_uri": "shipicon/xiaolietuquan.png"
     }
   ],
   "name_i18n": {

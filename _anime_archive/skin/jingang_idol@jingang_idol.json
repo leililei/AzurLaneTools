@@ -5,8 +5,12 @@
   "id": "jingang_idol@jingang_idol",
   "links": [
     {
+      "id": "jingang_idol",
       "category": "ship",
-      "id": "jingang_idol"
+      "name_i18n": {
+        "zh-CN": "金刚(μ兵装)"
+      },
+      "thumbnail_uri": "shipicon/jingang_idol.png"
     }
   ],
   "name_i18n": {

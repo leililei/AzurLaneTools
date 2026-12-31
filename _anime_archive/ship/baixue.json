@@ -5,12 +5,20 @@
   "id": "baixue",
   "links": [
     {
+      "id": "baixue@baixue",
       "category": "skin",
-      "id": "baixue@baixue"
+      "name_i18n": {
+        "zh-CN": "白雪 · 默认"
+      },
+      "thumbnail_uri": "shipicon/baixue.png"
     },
     {
+      "id": "baixue@baixue_2",
       "category": "skin",
-      "id": "baixue@baixue_2"
+      "name_i18n": {
+        "zh-CN": "白雪 · 白兔饲养员"
+      },
+      "thumbnail_uri": "shipicon/baixue_2.png"
     }
   ],
   "name_i18n": {

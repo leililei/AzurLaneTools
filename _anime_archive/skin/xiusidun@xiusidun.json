@@ -5,8 +5,12 @@
   "id": "xiusidun@xiusidun",
   "links": [
     {
+      "id": "xiusidun",
       "category": "ship",
-      "id": "xiusidun"
+      "name_i18n": {
+        "zh-CN": "休斯敦"
+      },
+      "thumbnail_uri": "shipicon/xiusidun.png"
     }
   ],
   "name_i18n": {

@@ -5,12 +5,20 @@
   "id": "zi_shanluan",
   "links": [
     {
+      "id": "zi_shanluan@zi_shanluan",
       "category": "skin",
-      "id": "zi_shanluan@zi_shanluan"
+      "name_i18n": {
+        "zh-CN": "紫 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zi_shanluan.png"
     },
     {
+      "id": "zi_shanluan@zi_2_shanluan",
       "category": "skin",
-      "id": "zi_shanluan@zi_2_shanluan"
+      "name_i18n": {
+        "zh-CN": "紫 · 被困公主的忧郁"
+      },
+      "thumbnail_uri": "shipicon/zi_2_shanluan.png"
     }
   ],
   "name_i18n": {

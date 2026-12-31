@@ -5,12 +5,20 @@
   "id": "shenghaxintuo",
   "links": [
     {
+      "id": "shenghaxintuo@shenghaxintuo",
       "category": "skin",
-      "id": "shenghaxintuo@shenghaxintuo"
+      "name_i18n": {
+        "zh-CN": "圣哈辛托 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shenghaxintuo.png"
     },
     {
+      "id": "shenghaxintuo@shenghaxintuo_2",
       "category": "skin",
-      "id": "shenghaxintuo@shenghaxintuo_2"
+      "name_i18n": {
+        "zh-CN": "圣哈辛托 · 今日特别推荐"
+      },
+      "thumbnail_uri": "shipicon/shenghaxintuo_2.png"
     }
   ],
   "name_i18n": {

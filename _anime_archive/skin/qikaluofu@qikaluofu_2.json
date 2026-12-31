@@ -5,8 +5,12 @@
   "id": "qikaluofu@qikaluofu_2",
   "links": [
     {
+      "id": "qikaluofu",
       "category": "ship",
-      "id": "qikaluofu"
+      "name_i18n": {
+        "zh-CN": "契卡洛夫"
+      },
+      "thumbnail_uri": "shipicon/qikaluofu.png"
     }
   ],
   "name_i18n": {

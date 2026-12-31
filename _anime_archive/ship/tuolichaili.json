@@ -5,12 +5,20 @@
   "id": "tuolichaili",
   "links": [
     {
+      "id": "tuolichaili@tuolichaili",
       "category": "skin",
-      "id": "tuolichaili@tuolichaili"
+      "name_i18n": {
+        "zh-CN": "托里拆利 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tuolichaili.png"
     },
     {
+      "id": "tuolichaili@tuolichaili_2",
       "category": "skin",
-      "id": "tuolichaili@tuolichaili_2"
+      "name_i18n": {
+        "zh-CN": "托里拆利 · 阴暗的沙滩一角"
+      },
+      "thumbnail_uri": "shipicon/tuolichaili_2.png"
     }
   ],
   "name_i18n": {

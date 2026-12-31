@@ -5,8 +5,12 @@
   "id": "sitanli@sitanli",
   "links": [
     {
+      "id": "sitanli",
       "category": "ship",
-      "id": "sitanli"
+      "name_i18n": {
+        "zh-CN": "斯坦利"
+      },
+      "thumbnail_uri": "shipicon/sitanli.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "pulimaosi@pulimaosi_2",
   "links": [
     {
+      "id": "pulimaosi",
       "category": "ship",
-      "id": "pulimaosi"
+      "name_i18n": {
+        "zh-CN": "普利茅斯"
+      },
+      "thumbnail_uri": "shipicon/pulimaosi.png"
     }
   ],
   "name_i18n": {

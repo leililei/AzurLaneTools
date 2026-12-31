@@ -5,8 +5,12 @@
   "id": "huangjiazhanmusi@huangjiazhanmusi_2",
   "links": [
     {
+      "id": "huangjiazhanmusi",
       "category": "ship",
-      "id": "huangjiazhanmusi"
+      "name_i18n": {
+        "zh-CN": "皇家詹姆斯号"
+      },
+      "thumbnail_uri": "shipicon/huangjiazhanmusi.png"
     }
   ],
   "name_i18n": {

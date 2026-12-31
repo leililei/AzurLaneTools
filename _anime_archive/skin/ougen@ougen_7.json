@@ -5,8 +5,12 @@
   "id": "ougen@ougen_7",
   "links": [
     {
+      "id": "ougen",
       "category": "ship",
-      "id": "ougen"
+      "name_i18n": {
+        "zh-CN": "欧根亲王"
+      },
+      "thumbnail_uri": "shipicon/ougen.png"
     }
   ],
   "name_i18n": {

@@ -5,20 +5,36 @@
   "id": "kalvbudisi",
   "links": [
     {
+      "id": "kalvbudisi@kalvbudisi",
       "category": "skin",
-      "id": "kalvbudisi@kalvbudisi"
+      "name_i18n": {
+        "zh-CN": "卡律布狄斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kalvbudisi.png"
     },
     {
+      "id": "kalvbudisi@kalvbudisi_2",
       "category": "skin",
-      "id": "kalvbudisi@kalvbudisi_2"
+      "name_i18n": {
+        "zh-CN": "卡律布狄斯 · 治愈的红闺"
+      },
+      "thumbnail_uri": "shipicon/kalvbudisi_2.png"
     },
     {
+      "id": "kalvbudisi@kalvbudisi_3",
       "category": "skin",
-      "id": "kalvbudisi@kalvbudisi_3"
+      "name_i18n": {
+        "zh-CN": "卡律布狄斯 · 霞辉之华裳"
+      },
+      "thumbnail_uri": "shipicon/kalvbudisi_3.png"
     },
     {
+      "id": "kalvbudisi@kalvbudisi_4",
       "category": "skin",
-      "id": "kalvbudisi@kalvbudisi_4"
+      "name_i18n": {
+        "zh-CN": "卡律布狄斯 · 清凉的水花"
+      },
+      "thumbnail_uri": "shipicon/kalvbudisi_4.png"
     }
   ],
   "name_i18n": {

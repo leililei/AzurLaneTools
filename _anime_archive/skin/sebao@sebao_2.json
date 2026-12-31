@@ -5,8 +5,12 @@
   "id": "sebao@sebao_2",
   "links": [
     {
+      "id": "sebao",
       "category": "ship",
-      "id": "sebao"
+      "name_i18n": {
+        "zh-CN": "瑟堡"
+      },
+      "thumbnail_uri": "shipicon/sebao.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "gin@gin",
   "links": [
     {
+      "id": "gin",
       "category": "ship",
-      "id": "gin"
+      "name_i18n": {
+        "zh-CN": "泛用型布里"
+      },
+      "thumbnail_uri": "shipicon/gin.png"
     }
   ],
   "name_i18n": {

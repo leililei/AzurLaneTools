@@ -5,12 +5,20 @@
   "id": "z13",
   "links": [
     {
+      "id": "z13@z13",
       "category": "skin",
-      "id": "z13@z13"
+      "name_i18n": {
+        "zh-CN": "Z13 · 默认"
+      },
+      "thumbnail_uri": "shipicon/z13.png"
     },
     {
+      "id": "z13@z13_2",
       "category": "skin",
-      "id": "z13@z13_2"
+      "name_i18n": {
+        "zh-CN": "Z13 · 战略性约会进行时"
+      },
+      "thumbnail_uri": "shipicon/z13_2.png"
     }
   ],
   "name_i18n": {

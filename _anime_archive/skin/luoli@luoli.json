@@ -5,8 +5,12 @@
   "id": "luoli@luoli",
   "links": [
     {
+      "id": "luoli",
       "category": "ship",
-      "id": "luoli"
+      "name_i18n": {
+        "zh-CN": "罗利"
+      },
+      "thumbnail_uri": "shipicon/luoli.png"
     }
   ],
   "name_i18n": {

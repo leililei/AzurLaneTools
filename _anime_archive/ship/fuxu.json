@@ -5,16 +5,28 @@
   "id": "fuxu",
   "links": [
     {
+      "id": "fuxu@fuxu",
       "category": "skin",
-      "id": "fuxu@fuxu"
+      "name_i18n": {
+        "zh-CN": "福煦 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fuxu.png"
     },
     {
+      "id": "fuxu@fuxu_2",
       "category": "skin",
-      "id": "fuxu@fuxu_2"
+      "name_i18n": {
+        "zh-CN": "福煦 · 虹彩的rendez-vous"
+      },
+      "thumbnail_uri": "shipicon/fuxu_2.png"
     },
     {
+      "id": "fuxu@fuxu_3",
       "category": "skin",
-      "id": "fuxu@fuxu_3"
+      "name_i18n": {
+        "zh-CN": "福煦 · 耀眼的女管家"
+      },
+      "thumbnail_uri": "shipicon/fuxu_3.png"
     }
   ],
   "name_i18n": {

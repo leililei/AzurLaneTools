@@ -5,8 +5,12 @@
   "id": "yuanchou@yuanchou",
   "links": [
     {
+      "id": "yuanchou",
       "category": "ship",
-      "id": "yuanchou"
+      "name_i18n": {
+        "zh-CN": "怨仇"
+      },
+      "thumbnail_uri": "shipicon/yuanchou.png"
     }
   ],
   "name_i18n": {

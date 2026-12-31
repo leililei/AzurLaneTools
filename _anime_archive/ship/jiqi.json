@@ -5,16 +5,28 @@
   "id": "jiqi",
   "links": [
     {
+      "id": "jiqi@jiqi",
       "category": "skin",
-      "id": "jiqi@jiqi"
+      "name_i18n": {
+        "zh-CN": "棘鳍 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jiqi.png"
     },
     {
+      "id": "jiqi@jiqi_2",
       "category": "skin",
-      "id": "jiqi@jiqi_2"
+      "name_i18n": {
+        "zh-CN": "棘鳍 · 便利店大作战！"
+      },
+      "thumbnail_uri": "shipicon/jiqi_2.png"
     },
     {
+      "id": "jiqi@jiqi_3",
       "category": "skin",
-      "id": "jiqi@jiqi_3"
+      "name_i18n": {
+        "zh-CN": "棘鳍 · 五彩斑斓的宴会"
+      },
+      "thumbnail_uri": "shipicon/jiqi_3.png"
     }
   ],
   "name_i18n": {

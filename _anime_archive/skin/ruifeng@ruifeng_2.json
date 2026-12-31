@@ -5,8 +5,12 @@
   "id": "ruifeng@ruifeng_2",
   "links": [
     {
+      "id": "ruifeng",
       "category": "ship",
-      "id": "ruifeng"
+      "name_i18n": {
+        "zh-CN": "瑞凤"
+      },
+      "thumbnail_uri": "shipicon/ruifeng.png"
     }
   ],
   "name_i18n": {

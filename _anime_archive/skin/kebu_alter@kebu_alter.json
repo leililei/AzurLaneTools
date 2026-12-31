@@ -5,8 +5,12 @@
   "id": "kebu_alter@kebu_alter",
   "links": [
     {
+      "id": "kebu_alter",
       "category": "ship",
-      "id": "kebu_alter"
+      "name_i18n": {
+        "zh-CN": "可怖·META"
+      },
+      "thumbnail_uri": "shipicon/kebu_alter.png"
     }
   ],
   "name_i18n": {

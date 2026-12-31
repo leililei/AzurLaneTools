@@ -5,8 +5,12 @@
   "id": "gelasige@gelasige",
   "links": [
     {
+      "id": "gelasige",
       "category": "ship",
-      "id": "gelasige"
+      "name_i18n": {
+        "zh-CN": "格拉斯哥"
+      },
+      "thumbnail_uri": "shipicon/gelasige.png"
     }
   ],
   "name_i18n": {

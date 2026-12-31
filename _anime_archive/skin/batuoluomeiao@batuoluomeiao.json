@@ -5,8 +5,12 @@
   "id": "batuoluomeiao@batuoluomeiao",
   "links": [
     {
+      "id": "batuoluomeiao",
       "category": "ship",
-      "id": "batuoluomeiao"
+      "name_i18n": {
+        "zh-CN": "巴托洛梅奥·科莱奥尼"
+      },
+      "thumbnail_uri": "shipicon/batuoluomeiao.png"
     }
   ],
   "name_i18n": {

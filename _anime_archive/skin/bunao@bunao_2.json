@@ -5,8 +5,12 @@
   "id": "bunao@bunao_2",
   "links": [
     {
+      "id": "bunao",
       "category": "ship",
-      "id": "bunao"
+      "name_i18n": {
+        "zh-CN": "不挠"
+      },
+      "thumbnail_uri": "shipicon/bunao.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "ruoyue",
   "links": [
     {
+      "id": "ruoyue@ruoyue",
       "category": "skin",
-      "id": "ruoyue@ruoyue"
+      "name_i18n": {
+        "zh-CN": "若月 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ruoyue.png"
     },
     {
+      "id": "ruoyue@ruoyue_2",
       "category": "skin",
-      "id": "ruoyue@ruoyue_2"
+      "name_i18n": {
+        "zh-CN": "若月 · 冒失的青鸟"
+      },
+      "thumbnail_uri": "shipicon/ruoyue_2.png"
     },
     {
+      "id": "ruoyue@ruoyue_3",
       "category": "skin",
-      "id": "ruoyue@ruoyue_3"
+      "name_i18n": {
+        "zh-CN": "若月 · 青鸟报春"
+      },
+      "thumbnail_uri": "shipicon/ruoyue_3.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "tashigan_idol@tashigan_idol",
   "links": [
     {
+      "id": "tashigan_idol",
       "category": "ship",
-      "id": "tashigan_idol"
+      "name_i18n": {
+        "zh-CN": "塔什干(μ兵装)"
+      },
+      "thumbnail_uri": "shipicon/tashigan_idol.png"
     }
   ],
   "name_i18n": {

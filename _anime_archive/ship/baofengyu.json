@@ -5,12 +5,20 @@
   "id": "baofengyu",
   "links": [
     {
+      "id": "baofengyu@baofengyu",
       "category": "skin",
-      "id": "baofengyu@baofengyu"
+      "name_i18n": {
+        "zh-CN": "暴风雨 · 默认"
+      },
+      "thumbnail_uri": "shipicon/baofengyu.png"
     },
     {
+      "id": "baofengyu@baofengyu_2",
       "category": "skin",
-      "id": "baofengyu@baofengyu_2"
+      "name_i18n": {
+        "zh-CN": "暴风雨 · 兔女郎的秘密空间"
+      },
+      "thumbnail_uri": "shipicon/baofengyu_2.png"
     }
   ],
   "name_i18n": {

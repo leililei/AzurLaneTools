@@ -5,8 +5,12 @@
   "id": "dahuangfeng@dahuangfeng_4",
   "links": [
     {
+      "id": "dahuangfeng",
       "category": "ship",
-      "id": "dahuangfeng"
+      "name_i18n": {
+        "zh-CN": "大黄蜂"
+      },
+      "thumbnail_uri": "shipicon/dahuangfeng.png"
     }
   ],
   "name_i18n": {

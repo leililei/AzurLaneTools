@@ -5,28 +5,52 @@
   "id": "changbo",
   "links": [
     {
+      "id": "changbo@changbo",
       "category": "skin",
-      "id": "changbo@changbo"
+      "name_i18n": {
+        "zh-CN": "长波 · 默认"
+      },
+      "thumbnail_uri": "shipicon/changbo.png"
     },
     {
+      "id": "changbo@changbo_2",
       "category": "skin",
-      "id": "changbo@changbo_2"
+      "name_i18n": {
+        "zh-CN": "长波 · 幸福的「长波」"
+      },
+      "thumbnail_uri": "shipicon/changbo_2.png"
     },
     {
+      "id": "changbo@changbo_3",
       "category": "skin",
-      "id": "changbo@changbo_3"
+      "name_i18n": {
+        "zh-CN": "长波 · 安心的“长波”"
+      },
+      "thumbnail_uri": "shipicon/changbo_3.png"
     },
     {
+      "id": "changbo@changbo_4",
       "category": "skin",
-      "id": "changbo@changbo_4"
+      "name_i18n": {
+        "zh-CN": "长波 · 长夜相伴"
+      },
+      "thumbnail_uri": "shipicon/changbo_4.png"
     },
     {
+      "id": "changbo@changbo_5",
       "category": "skin",
-      "id": "changbo@changbo_5"
+      "name_i18n": {
+        "zh-CN": "长波 · 温软甜乡"
+      },
+      "thumbnail_uri": "shipicon/changbo_5.png"
     },
     {
+      "id": "changbo@changbo_h",
       "category": "skin",
-      "id": "changbo@changbo_h"
+      "name_i18n": {
+        "zh-CN": "长波 · 永恒相守"
+      },
+      "thumbnail_uri": "shipicon/changbo_h.png"
     }
   ],
   "name_i18n": {

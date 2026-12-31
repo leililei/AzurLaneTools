@@ -5,32 +5,60 @@
   "id": "yanusi",
   "links": [
     {
+      "id": "yanusi@yanusi",
       "category": "skin",
-      "id": "yanusi@yanusi"
+      "name_i18n": {
+        "zh-CN": "雅努斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yanusi.png"
     },
     {
+      "id": "yanusi@yanusi_3",
       "category": "skin",
-      "id": "yanusi@yanusi_3"
+      "name_i18n": {
+        "zh-CN": "雅努斯 · 万圣喵喵惊悚夜"
+      },
+      "thumbnail_uri": "shipicon/yanusi_3.png"
     },
     {
+      "id": "yanusi@yanusi_4",
       "category": "skin",
-      "id": "yanusi@yanusi_4"
+      "name_i18n": {
+        "zh-CN": "雅努斯 · 踌躇的换衣时间"
+      },
+      "thumbnail_uri": "shipicon/yanusi_4.png"
     },
     {
+      "id": "yanusi@yanusi_5",
       "category": "skin",
-      "id": "yanusi@yanusi_5"
+      "name_i18n": {
+        "zh-CN": "雅努斯 · 夜中的明灯"
+      },
+      "thumbnail_uri": "shipicon/yanusi_5.png"
     },
     {
+      "id": "yanusi@yanusi_6",
       "category": "skin",
-      "id": "yanusi@yanusi_6"
+      "name_i18n": {
+        "zh-CN": "雅努斯 · 台球桌上的猫与“兔”"
+      },
+      "thumbnail_uri": "shipicon/yanusi_6.png"
     },
     {
+      "id": "yanusi@yanusi_7",
       "category": "skin",
-      "id": "yanusi@yanusi_7"
+      "name_i18n": {
+        "zh-CN": "雅努斯 · 云端的水光"
+      },
+      "thumbnail_uri": "shipicon/yanusi_7.png"
     },
     {
+      "id": "yanusi@yanusi_h",
       "category": "skin",
-      "id": "yanusi@yanusi_h"
+      "name_i18n": {
+        "zh-CN": "雅努斯 · 曙色誓言"
+      },
+      "thumbnail_uri": "shipicon/yanusi_h.png"
     }
   ],
   "name_i18n": {

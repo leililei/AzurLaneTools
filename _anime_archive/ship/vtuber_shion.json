@@ -5,12 +5,20 @@
   "id": "vtuber_shion",
   "links": [
     {
+      "id": "vtuber_shion@vtuber_shion",
       "category": "skin",
-      "id": "vtuber_shion@vtuber_shion"
+      "name_i18n": {
+        "zh-CN": "紫咲诗音 · 默认"
+      },
+      "thumbnail_uri": "shipicon/vtuber_shion.png"
     },
     {
+      "id": "vtuber_shion@vtuber_shion_2",
       "category": "skin",
-      "id": "vtuber_shion@vtuber_shion_2"
+      "name_i18n": {
+        "zh-CN": "紫咲诗音 · 虚拟魔法使"
+      },
+      "thumbnail_uri": "shipicon/vtuber_shion_2.png"
     }
   ],
   "name_i18n": {

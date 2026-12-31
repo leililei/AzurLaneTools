@@ -5,8 +5,12 @@
   "id": "gubixuefu@gubixuefu",
   "links": [
     {
+      "id": "gubixuefu",
       "category": "ship",
-      "id": "gubixuefu"
+      "name_i18n": {
+        "zh-CN": "古比雪夫"
+      },
+      "thumbnail_uri": "shipicon/gubixuefu.png"
     }
   ],
   "name_i18n": {

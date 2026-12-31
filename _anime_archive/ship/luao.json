@@ -5,16 +5,28 @@
   "id": "luao",
   "links": [
     {
+      "id": "luao@luao",
       "category": "skin",
-      "id": "luao@luao"
+      "name_i18n": {
+        "zh-CN": "陆奥 · 默认"
+      },
+      "thumbnail_uri": "shipicon/luao.png"
     },
     {
+      "id": "luao@luao_2",
       "category": "skin",
-      "id": "luao@luao_2"
+      "name_i18n": {
+        "zh-CN": "陆奥 · 战国风云少女"
+      },
+      "thumbnail_uri": "shipicon/luao_2.png"
     },
     {
+      "id": "luao@luao_3",
       "category": "skin",
-      "id": "luao@luao_3"
+      "name_i18n": {
+        "zh-CN": "陆奥 · 错误女仆范本？"
+      },
+      "thumbnail_uri": "shipicon/luao_3.png"
     }
   ],
   "name_i18n": {

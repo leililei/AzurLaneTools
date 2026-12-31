@@ -5,12 +5,20 @@
   "id": "lansaiyu",
   "links": [
     {
+      "id": "lansaiyu@lansaiyu",
       "category": "skin",
-      "id": "lansaiyu@lansaiyu"
+      "name_i18n": {
+        "zh-CN": "蓝鳃鱼 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lansaiyu.png"
     },
     {
+      "id": "lansaiyu@lansaiyu_2",
       "category": "skin",
-      "id": "lansaiyu@lansaiyu_2"
+      "name_i18n": {
+        "zh-CN": "蓝鳃鱼 · 见习王牌守备！"
+      },
+      "thumbnail_uri": "shipicon/lansaiyu_2.png"
     }
   ],
   "name_i18n": {

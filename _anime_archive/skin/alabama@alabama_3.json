@@ -5,8 +5,12 @@
   "id": "alabama@alabama_3",
   "links": [
     {
+      "id": "alabama",
       "category": "ship",
-      "id": "alabama"
+      "name_i18n": {
+        "zh-CN": "阿拉巴马"
+      },
+      "thumbnail_uri": "shipicon/alabama.png"
     }
   ],
   "name_i18n": {

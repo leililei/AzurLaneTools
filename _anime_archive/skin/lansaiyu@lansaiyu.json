@@ -5,8 +5,12 @@
   "id": "lansaiyu@lansaiyu",
   "links": [
     {
+      "id": "lansaiyu",
       "category": "ship",
-      "id": "lansaiyu"
+      "name_i18n": {
+        "zh-CN": "蓝鳃鱼"
+      },
+      "thumbnail_uri": "shipicon/lansaiyu.png"
     }
   ],
   "name_i18n": {

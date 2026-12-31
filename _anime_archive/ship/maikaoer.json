@@ -5,8 +5,12 @@
   "id": "maikaoer",
   "links": [
     {
+      "id": "maikaoer@maikaoer",
       "category": "skin",
-      "id": "maikaoer@maikaoer"
+      "name_i18n": {
+        "zh-CN": "麦考尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/maikaoer.png"
     }
   ],
   "name_i18n": {

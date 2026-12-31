@@ -5,16 +5,28 @@
   "id": "dunkeerke",
   "links": [
     {
+      "id": "dunkeerke@dunkeerke",
       "category": "skin",
-      "id": "dunkeerke@dunkeerke"
+      "name_i18n": {
+        "zh-CN": "敦刻尔克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dunkeerke.png"
     },
     {
+      "id": "dunkeerke@dunkeerke_2",
       "category": "skin",
-      "id": "dunkeerke@dunkeerke_2"
+      "name_i18n": {
+        "zh-CN": "敦刻尔克 · “甜蜜”夏日"
+      },
+      "thumbnail_uri": "shipicon/dunkeerke_2.png"
     },
     {
+      "id": "dunkeerke@dunkeerke_3",
       "category": "skin",
-      "id": "dunkeerke@dunkeerke_3"
+      "name_i18n": {
+        "zh-CN": "敦刻尔克 · 午后三时的Venus"
+      },
+      "thumbnail_uri": "shipicon/dunkeerke_3.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "qiubite@qiubite",
   "links": [
     {
+      "id": "qiubite",
       "category": "ship",
-      "id": "qiubite"
+      "name_i18n": {
+        "zh-CN": "丘比特"
+      },
+      "thumbnail_uri": "shipicon/qiubite.png"
     }
   ],
   "name_i18n": {

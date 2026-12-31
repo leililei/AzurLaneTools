@@ -5,8 +5,12 @@
   "id": "heitaizi@heitaizi_2",
   "links": [
     {
+      "id": "heitaizi",
       "category": "ship",
-      "id": "heitaizi"
+      "name_i18n": {
+        "zh-CN": "黑太子"
+      },
+      "thumbnail_uri": "shipicon/heitaizi.png"
     }
   ],
   "name_i18n": {

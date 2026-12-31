@@ -5,24 +5,44 @@
   "id": "yuekegongjue",
   "links": [
     {
+      "id": "yuekegongjue@yuekegongjue",
       "category": "skin",
-      "id": "yuekegongjue@yuekegongjue"
+      "name_i18n": {
+        "zh-CN": "约克公爵 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yuekegongjue.png"
     },
     {
+      "id": "yuekegongjue@yuekegongjue_3",
       "category": "skin",
-      "id": "yuekegongjue@yuekegongjue_2"
+      "name_i18n": {
+        "zh-CN": "约克公爵 · 永夜的卡罗拉"
+      },
+      "thumbnail_uri": "shipicon/yuekegongjue_3.png"
     },
     {
+      "id": "yuekegongjue@yuekegongjue_2",
       "category": "skin",
-      "id": "yuekegongjue@yuekegongjue_3"
+      "name_i18n": {
+        "zh-CN": "约克公爵 · 盛誉的光荣方程"
+      },
+      "thumbnail_uri": "shipicon/yuekegongjue_2.png"
     },
     {
+      "id": "yuekegongjue@yuekegongjue_4",
       "category": "skin",
-      "id": "yuekegongjue@yuekegongjue_4"
+      "name_i18n": {
+        "zh-CN": "约克公爵 · 渊智的指路人"
+      },
+      "thumbnail_uri": "shipicon/yuekegongjue_4.png"
     },
     {
+      "id": "yuekegongjue@yuekegongjue_5",
       "category": "skin",
-      "id": "yuekegongjue@yuekegongjue_5"
+      "name_i18n": {
+        "zh-CN": "约克公爵 · 魅惑的夜之猎手"
+      },
+      "thumbnail_uri": "shipicon/yuekegongjue_5.png"
     }
   ],
   "name_i18n": {

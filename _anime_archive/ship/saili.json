@@ -5,12 +5,20 @@
   "id": "saili",
   "links": [
     {
+      "id": "saili@saili",
       "category": "skin",
-      "id": "saili@saili"
+      "name_i18n": {
+        "zh-CN": "赛莉·古劳斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/saili.png"
     },
     {
+      "id": "saili@saili_2",
       "category": "skin",
-      "id": "saili@saili_2"
+      "name_i18n": {
+        "zh-CN": "赛莉·古劳斯 · 星月夜的妖精"
+      },
+      "thumbnail_uri": "shipicon/saili_2.png"
     }
   ],
   "name_i18n": {

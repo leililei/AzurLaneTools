@@ -5,8 +5,12 @@
   "id": "zhenmei@zhenmei_2",
   "links": [
     {
+      "id": "zhenmei",
       "category": "ship",
-      "id": "zhenmei"
+      "name_i18n": {
+        "zh-CN": "双海真美"
+      },
+      "thumbnail_uri": "shipicon/zhenmei.png"
     }
   ],
   "name_i18n": {

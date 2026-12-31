@@ -5,16 +5,28 @@
   "id": "jiasikenie",
   "links": [
     {
+      "id": "jiasikenie@jiasikenie",
       "category": "skin",
-      "id": "jiasikenie@jiasikenie"
+      "name_i18n": {
+        "zh-CN": "加斯科涅 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jiasikenie.png"
     },
     {
+      "id": "jiasikenie@jiasikenie_2",
       "category": "skin",
-      "id": "jiasikenie@jiasikenie_2"
+      "name_i18n": {
+        "zh-CN": "加斯科涅 · 夏季环境应对外装"
+      },
+      "thumbnail_uri": "shipicon/jiasikenie_2.png"
     },
     {
+      "id": "jiasikenie@jiasikenie_3",
       "category": "skin",
-      "id": "jiasikenie@jiasikenie_3"
+      "name_i18n": {
+        "zh-CN": "加斯科涅 · 旅情机巧"
+      },
+      "thumbnail_uri": "shipicon/jiasikenie_3.png"
     }
   ],
   "name_i18n": {

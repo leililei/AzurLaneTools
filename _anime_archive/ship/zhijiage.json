@@ -5,8 +5,12 @@
   "id": "zhijiage",
   "links": [
     {
+      "id": "zhijiage@zhijiage",
       "category": "skin",
-      "id": "zhijiage@zhijiage"
+      "name_i18n": {
+        "zh-CN": "芝加哥 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhijiage.png"
     }
   ],
   "name_i18n": {

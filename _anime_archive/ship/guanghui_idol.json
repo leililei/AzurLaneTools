@@ -5,8 +5,12 @@
   "id": "guanghui_idol",
   "links": [
     {
+      "id": "guanghui_idol@guanghui_idol",
       "category": "skin",
-      "id": "guanghui_idol@guanghui_idol"
+      "name_i18n": {
+        "zh-CN": "光辉(μ兵装) · 默认"
+      },
+      "thumbnail_uri": "shipicon/guanghui_idol.png"
     }
   ],
   "name_i18n": {

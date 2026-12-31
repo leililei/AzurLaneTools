@@ -5,8 +5,12 @@
   "id": "zhusaipei@zhusaipei",
   "links": [
     {
+      "id": "zhusaipei",
       "category": "ship",
-      "id": "zhusaipei"
+      "name_i18n": {
+        "zh-CN": "朱塞佩·加里波第"
+      },
+      "thumbnail_uri": "shipicon/zhusaipei.png"
     }
   ],
   "name_i18n": {

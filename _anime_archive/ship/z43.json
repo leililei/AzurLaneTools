@@ -5,12 +5,20 @@
   "id": "z43",
   "links": [
     {
+      "id": "z43@z43",
       "category": "skin",
-      "id": "z43@z43"
+      "name_i18n": {
+        "zh-CN": "Z43 · 默认"
+      },
+      "thumbnail_uri": "shipicon/z43.png"
     },
     {
+      "id": "z43@z43_2",
       "category": "skin",
-      "id": "z43@z43_2"
+      "name_i18n": {
+        "zh-CN": "Z43 · 两个人的秘密基地"
+      },
+      "thumbnail_uri": "shipicon/z43_2.png"
     }
   ],
   "name_i18n": {

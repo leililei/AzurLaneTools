@@ -5,8 +5,12 @@
   "id": "siwangzhuzai@siwangzhuzai",
   "links": [
     {
+      "id": "siwangzhuzai",
       "category": "ship",
-      "id": "siwangzhuzai"
+      "name_i18n": {
+        "zh-CN": "死亡主宰"
+      },
+      "thumbnail_uri": "shipicon/siwangzhuzai.png"
     }
   ],
   "name_i18n": {

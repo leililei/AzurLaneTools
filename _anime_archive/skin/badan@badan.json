@@ -5,8 +5,12 @@
   "id": "badan@badan",
   "links": [
     {
+      "id": "badan",
       "category": "ship",
-      "id": "badan"
+      "name_i18n": {
+        "zh-CN": "巴丹"
+      },
+      "thumbnail_uri": "shipicon/badan.png"
     }
   ],
   "name_i18n": {

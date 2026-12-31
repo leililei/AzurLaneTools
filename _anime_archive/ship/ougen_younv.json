@@ -5,8 +5,12 @@
   "id": "ougen_younv",
   "links": [
     {
+      "id": "ougen_younv@ougen_younv",
       "category": "skin",
-      "id": "ougen_younv@ougen_younv"
+      "name_i18n": {
+        "zh-CN": "小欧根 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ougen_younv.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "ruoye",
   "links": [
     {
+      "id": "ruoye@ruoye",
       "category": "skin",
-      "id": "ruoye@ruoye"
+      "name_i18n": {
+        "zh-CN": "若叶 · 默认"
+      },
+      "thumbnail_uri": "shipicon/ruoye.png"
     },
     {
+      "id": "ruoye@ruoye_2",
       "category": "skin",
-      "id": "ruoye@ruoye_2"
+      "name_i18n": {
+        "zh-CN": "若叶 · 限时圣诞Wakaba"
+      },
+      "thumbnail_uri": "shipicon/ruoye_2.png"
     },
     {
+      "id": "ruoye@ruoye_3",
       "category": "skin",
-      "id": "ruoye@ruoye_3"
+      "name_i18n": {
+        "zh-CN": "若叶 · 暖阳与午睡时光"
+      },
+      "thumbnail_uri": "shipicon/ruoye_3.png"
     }
   ],
   "name_i18n": {

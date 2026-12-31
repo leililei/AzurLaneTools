@@ -5,8 +5,12 @@
   "id": "weiyan@weiyan_5",
   "links": [
     {
+      "id": "weiyan",
       "category": "ship",
-      "id": "weiyan"
+      "name_i18n": {
+        "zh-CN": "威严"
+      },
+      "thumbnail_uri": "shipicon/weiyan.png"
     }
   ],
   "name_i18n": {

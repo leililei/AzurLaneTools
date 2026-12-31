@@ -5,8 +5,12 @@
   "id": "shenxue@shenxue_4",
   "links": [
     {
+      "id": "shenxue",
       "category": "ship",
-      "id": "shenxue"
+      "name_i18n": {
+        "zh-CN": "深雪"
+      },
+      "thumbnail_uri": "shipicon/shenxue.png"
     }
   ],
   "name_i18n": {

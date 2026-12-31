@@ -5,8 +5,12 @@
   "id": "kelifulan_idol@kelifulan_idol",
   "links": [
     {
+      "id": "kelifulan_idol",
       "category": "ship",
-      "id": "kelifulan_idol"
+      "name_i18n": {
+        "zh-CN": "克利夫兰(μ兵装)"
+      },
+      "thumbnail_uri": "shipicon/kelifulan_idol.png"
     }
   ],
   "name_i18n": {

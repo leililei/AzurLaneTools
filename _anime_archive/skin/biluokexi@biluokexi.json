@@ -5,8 +5,12 @@
   "id": "biluokexi@biluokexi",
   "links": [
     {
+      "id": "biluokexi",
       "category": "ship",
-      "id": "biluokexi"
+      "name_i18n": {
+        "zh-CN": "比洛克西"
+      },
+      "thumbnail_uri": "shipicon/biluokexi.png"
     }
   ],
   "name_i18n": {

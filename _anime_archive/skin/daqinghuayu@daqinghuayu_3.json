@@ -5,8 +5,12 @@
   "id": "daqinghuayu@daqinghuayu_3",
   "links": [
     {
+      "id": "daqinghuayu",
       "category": "ship",
-      "id": "daqinghuayu"
+      "name_i18n": {
+        "zh-CN": "大青花鱼"
+      },
+      "thumbnail_uri": "shipicon/daqinghuayu.png"
     }
   ],
   "name_i18n": {

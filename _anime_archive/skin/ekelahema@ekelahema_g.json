@@ -5,8 +5,12 @@
   "id": "ekelahema@ekelahema_g",
   "links": [
     {
+      "id": "ekelahema",
       "category": "ship",
-      "id": "ekelahema"
+      "name_i18n": {
+        "zh-CN": "俄克拉荷马"
+      },
+      "thumbnail_uri": "shipicon/ekelahema.png"
     }
   ],
   "name_i18n": {

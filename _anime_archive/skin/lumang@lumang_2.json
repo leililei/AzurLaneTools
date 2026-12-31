@@ -5,8 +5,12 @@
   "id": "lumang@lumang_2",
   "links": [
     {
+      "id": "lumang",
       "category": "ship",
-      "id": "lumang"
+      "name_i18n": {
+        "zh-CN": "鲁莽"
+      },
+      "thumbnail_uri": "shipicon/lumang.png"
     }
   ],
   "name_i18n": {

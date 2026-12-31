@@ -5,8 +5,12 @@
   "id": "wululu@wululu_2",
   "links": [
     {
+      "id": "wululu",
       "category": "ship",
-      "id": "wululu"
+      "name_i18n": {
+        "zh-CN": "乌璐露"
+      },
+      "thumbnail_uri": "shipicon/wululu.png"
     }
   ],
   "name_i18n": {

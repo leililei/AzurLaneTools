@@ -5,24 +5,44 @@
   "id": "aimudeng",
   "links": [
     {
+      "id": "aimudeng@aimudeng",
       "category": "skin",
-      "id": "aimudeng@aimudeng"
+      "name_i18n": {
+        "zh-CN": "埃姆登 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aimudeng.png"
     },
     {
+      "id": "aimudeng@aimudeng_2",
       "category": "skin",
-      "id": "aimudeng@aimudeng_2"
+      "name_i18n": {
+        "zh-CN": "埃姆登 · 黑白的夜之主"
+      },
+      "thumbnail_uri": "shipicon/aimudeng_2.png"
     },
     {
+      "id": "aimudeng@aimudeng_3",
       "category": "skin",
-      "id": "aimudeng@aimudeng_3"
+      "name_i18n": {
+        "zh-CN": "埃姆登 · 探求的水月之涧"
+      },
+      "thumbnail_uri": "shipicon/aimudeng_3.png"
     },
     {
+      "id": "aimudeng@aimudeng_4",
       "category": "skin",
-      "id": "aimudeng@aimudeng_4"
+      "name_i18n": {
+        "zh-CN": "埃姆登 · 引路的双轨极星"
+      },
+      "thumbnail_uri": "shipicon/aimudeng_4.png"
     },
     {
+      "id": "aimudeng@aimudeng_5",
       "category": "skin",
-      "id": "aimudeng@aimudeng_5"
+      "name_i18n": {
+        "zh-CN": "埃姆登 · 水畔的夕暮私语"
+      },
+      "thumbnail_uri": "shipicon/aimudeng_5.png"
     }
   ],
   "name_i18n": {

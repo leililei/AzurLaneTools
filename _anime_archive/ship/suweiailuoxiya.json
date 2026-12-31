@@ -5,12 +5,20 @@
   "id": "suweiailuoxiya",
   "links": [
     {
+      "id": "suweiailuoxiya@suweiailuoxiya",
       "category": "skin",
-      "id": "suweiailuoxiya@suweiailuoxiya"
+      "name_i18n": {
+        "zh-CN": "苏维埃罗西亚 · 默认"
+      },
+      "thumbnail_uri": "shipicon/suweiailuoxiya.png"
     },
     {
+      "id": "suweiailuoxiya@suweiailuoxiya_2",
       "category": "skin",
-      "id": "suweiailuoxiya@suweiailuoxiya_2"
+      "name_i18n": {
+        "zh-CN": "苏维埃罗西亚 · 怠惰的监视者"
+      },
+      "thumbnail_uri": "shipicon/suweiailuoxiya_2.png"
     }
   ],
   "name_i18n": {

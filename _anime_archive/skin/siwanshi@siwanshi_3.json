@@ -5,8 +5,12 @@
   "id": "siwanshi@siwanshi_3",
   "links": [
     {
+      "id": "siwanshi",
       "category": "ship",
-      "id": "siwanshi"
+      "name_i18n": {
+        "zh-CN": "四万十"
+      },
+      "thumbnail_uri": "shipicon/siwanshi.png"
     }
   ],
   "name_i18n": {

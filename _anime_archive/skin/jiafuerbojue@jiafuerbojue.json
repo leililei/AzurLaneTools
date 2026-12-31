@@ -5,8 +5,12 @@
   "id": "jiafuerbojue@jiafuerbojue",
   "links": [
     {
+      "id": "jiafuerbojue",
       "category": "ship",
-      "id": "jiafuerbojue"
+      "name_i18n": {
+        "zh-CN": "加富尔伯爵"
+      },
+      "thumbnail_uri": "shipicon/jiafuerbojue.png"
     }
   ],
   "name_i18n": {

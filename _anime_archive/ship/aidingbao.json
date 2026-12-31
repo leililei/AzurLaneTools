@@ -5,16 +5,28 @@
   "id": "aidingbao",
   "links": [
     {
+      "id": "aidingbao@aidingbao",
       "category": "skin",
-      "id": "aidingbao@aidingbao"
+      "name_i18n": {
+        "zh-CN": "爱丁堡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aidingbao.png"
     },
     {
+      "id": "aidingbao@aidingbao_2",
       "category": "skin",
-      "id": "aidingbao@aidingbao_2"
+      "name_i18n": {
+        "zh-CN": "爱丁堡 · 图书室的妖精"
+      },
+      "thumbnail_uri": "shipicon/aidingbao_2.png"
     },
     {
+      "id": "aidingbao@aidingbao_3",
       "category": "skin",
-      "id": "aidingbao@aidingbao_3"
+      "name_i18n": {
+        "zh-CN": "爱丁堡 · Candy Maid"
+      },
+      "thumbnail_uri": "shipicon/aidingbao_3.png"
     }
   ],
   "name_i18n": {

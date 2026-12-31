@@ -5,8 +5,12 @@
   "id": "jialadiya",
   "links": [
     {
+      "id": "jialadiya@jialadiya",
       "category": "skin",
-      "id": "jialadiya@jialadiya"
+      "name_i18n": {
+        "zh-CN": "加拉蒂亚 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jialadiya.png"
     }
   ],
   "name_i18n": {

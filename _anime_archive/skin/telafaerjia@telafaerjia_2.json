@@ -5,8 +5,12 @@
   "id": "telafaerjia@telafaerjia_2",
   "links": [
     {
+      "id": "telafaerjia",
       "category": "ship",
-      "id": "telafaerjia"
+      "name_i18n": {
+        "zh-CN": "特拉法尔加"
+      },
+      "thumbnail_uri": "shipicon/telafaerjia.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "linuo@linuo_4",
   "links": [
     {
+      "id": "linuo",
       "category": "ship",
-      "id": "linuo"
+      "name_i18n": {
+        "zh-CN": "里诺"
+      },
+      "thumbnail_uri": "shipicon/linuo.png"
     }
   ],
   "name_i18n": {

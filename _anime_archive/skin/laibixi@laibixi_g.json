@@ -5,8 +5,12 @@
   "id": "laibixi@laibixi_g",
   "links": [
     {
+      "id": "laibixi",
       "category": "ship",
-      "id": "laibixi"
+      "name_i18n": {
+        "zh-CN": "莱比锡"
+      },
+      "thumbnail_uri": "shipicon/laibixi.png"
     }
   ],
   "name_i18n": {

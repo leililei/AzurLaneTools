@@ -5,8 +5,12 @@
   "id": "wushiling@wushiling_5",
   "links": [
     {
+      "id": "wushiling",
       "category": "ship",
-      "id": "wushiling"
+      "name_i18n": {
+        "zh-CN": "五十铃"
+      },
+      "thumbnail_uri": "shipicon/wushiling.png"
     }
   ],
   "name_i18n": {

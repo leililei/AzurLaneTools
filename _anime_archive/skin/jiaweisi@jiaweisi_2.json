@@ -5,8 +5,12 @@
   "id": "jiaweisi@jiaweisi_2",
   "links": [
     {
+      "id": "jiaweisi",
       "category": "ship",
-      "id": "jiaweisi"
+      "name_i18n": {
+        "zh-CN": "贾维斯"
+      },
+      "thumbnail_uri": "shipicon/jiaweisi.png"
     }
   ],
   "name_i18n": {

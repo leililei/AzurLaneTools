@@ -5,8 +5,12 @@
   "id": "bailong@bailong_2",
   "links": [
     {
+      "id": "bailong",
       "category": "ship",
-      "id": "bailong"
+      "name_i18n": {
+        "zh-CN": "白龙"
+      },
+      "thumbnail_uri": "shipicon/bailong.png"
     }
   ],
   "name_i18n": {

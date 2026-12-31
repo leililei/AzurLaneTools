@@ -5,8 +5,12 @@
   "id": "yangyan@yangyan",
   "links": [
     {
+      "id": "yangyan",
       "category": "ship",
-      "id": "yangyan"
+      "name_i18n": {
+        "zh-CN": "阳炎"
+      },
+      "thumbnail_uri": "shipicon/yangyan.png"
     }
   ],
   "name_i18n": {

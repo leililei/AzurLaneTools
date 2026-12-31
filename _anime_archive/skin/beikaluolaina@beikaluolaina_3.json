@@ -5,8 +5,12 @@
   "id": "beikaluolaina@beikaluolaina_3",
   "links": [
     {
+      "id": "beikaluolaina",
       "category": "ship",
-      "id": "beikaluolaina"
+      "name_i18n": {
+        "zh-CN": "北卡罗来纳"
+      },
+      "thumbnail_uri": "shipicon/beikaluolaina.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "qiye_younv",
   "links": [
     {
+      "id": "qiye_younv@qiye_younv",
       "category": "skin",
-      "id": "qiye_younv@qiye_younv"
+      "name_i18n": {
+        "zh-CN": "小企业 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qiye_younv.png"
     }
   ],
   "name_i18n": {

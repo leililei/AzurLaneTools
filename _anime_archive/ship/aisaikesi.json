@@ -5,44 +5,84 @@
   "id": "aisaikesi",
   "links": [
     {
+      "id": "aisaikesi@aisaikesi",
       "category": "skin",
-      "id": "aisaikesi@aisaikesi"
+      "name_i18n": {
+        "zh-CN": "埃塞克斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aisaikesi.png"
     },
     {
+      "id": "aisaikesi@aisaikesi_3",
       "category": "skin",
-      "id": "aisaikesi@aisaikesi_10"
+      "name_i18n": {
+        "zh-CN": "埃塞克斯 · 66号公路之旅"
+      },
+      "thumbnail_uri": "shipicon/aisaikesi_3.png"
     },
     {
+      "id": "aisaikesi@aisaikesi_4",
       "category": "skin",
-      "id": "aisaikesi@aisaikesi_3"
+      "name_i18n": {
+        "zh-CN": "埃塞克斯 · Craft Fairytail"
+      },
+      "thumbnail_uri": "shipicon/aisaikesi_4.png"
     },
     {
+      "id": "aisaikesi@aisaikesi_5",
       "category": "skin",
-      "id": "aisaikesi@aisaikesi_4"
+      "name_i18n": {
+        "zh-CN": "埃塞克斯 · 笔墨乾坤"
+      },
+      "thumbnail_uri": "shipicon/aisaikesi_5.png"
     },
     {
+      "id": "aisaikesi@aisaikesi_6",
       "category": "skin",
-      "id": "aisaikesi@aisaikesi_5"
+      "name_i18n": {
+        "zh-CN": "埃塞克斯 · 名侦探·埃塞克斯"
+      },
+      "thumbnail_uri": "shipicon/aisaikesi_6.png"
     },
     {
+      "id": "aisaikesi@aisaikesi_7",
       "category": "skin",
-      "id": "aisaikesi@aisaikesi_6"
+      "name_i18n": {
+        "zh-CN": "埃塞克斯 · 碧海之梦"
+      },
+      "thumbnail_uri": "shipicon/aisaikesi_7.png"
     },
     {
+      "id": "aisaikesi@aisaikesi_8",
       "category": "skin",
-      "id": "aisaikesi@aisaikesi_7"
+      "name_i18n": {
+        "zh-CN": "埃塞克斯 · 赛道88之风"
+      },
+      "thumbnail_uri": "shipicon/aisaikesi_8.png"
     },
     {
+      "id": "aisaikesi@aisaikesi_9",
       "category": "skin",
-      "id": "aisaikesi@aisaikesi_8"
+      "name_i18n": {
+        "zh-CN": "埃塞克斯 · 水漾在疾驰之前"
+      },
+      "thumbnail_uri": "shipicon/aisaikesi_9.png"
     },
     {
+      "id": "aisaikesi@aisaikesi_g",
       "category": "skin",
-      "id": "aisaikesi@aisaikesi_9"
+      "name_i18n": {
+        "zh-CN": "埃塞克斯 · 埃塞克斯.改"
+      },
+      "thumbnail_uri": "shipicon/aisaikesi_g.png"
     },
     {
+      "id": "aisaikesi@aisaikesi_10",
       "category": "skin",
-      "id": "aisaikesi@aisaikesi_g"
+      "name_i18n": {
+        "zh-CN": "埃塞克斯 · 泳池里的默契训练"
+      },
+      "thumbnail_uri": "shipicon/aisaikesi_10.png"
     }
   ],
   "name_i18n": {

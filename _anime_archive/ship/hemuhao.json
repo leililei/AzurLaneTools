@@ -5,12 +5,20 @@
   "id": "hemuhao",
   "links": [
     {
+      "id": "hemuhao@hemuhao",
       "category": "skin",
-      "id": "hemuhao@hemuhao"
+      "name_i18n": {
+        "zh-CN": "和睦号 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hemuhao.png"
     },
     {
+      "id": "hemuhao@hemuhao_2",
       "category": "skin",
-      "id": "hemuhao@hemuhao_2"
+      "name_i18n": {
+        "zh-CN": "和睦号 · 友好的弗兰肯"
+      },
+      "thumbnail_uri": "shipicon/hemuhao_2.png"
     }
   ],
   "name_i18n": {

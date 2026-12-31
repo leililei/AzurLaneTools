@@ -5,8 +5,12 @@
   "id": "edu@edu_3",
   "links": [
     {
+      "id": "edu",
       "category": "ship",
-      "id": "edu"
+      "name_i18n": {
+        "zh-CN": "恶毒"
+      },
+      "thumbnail_uri": "shipicon/edu.png"
     }
   ],
   "name_i18n": {

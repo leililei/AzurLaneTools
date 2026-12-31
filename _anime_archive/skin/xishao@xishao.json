@@ -5,8 +5,12 @@
   "id": "xishao@xishao",
   "links": [
     {
+      "id": "xishao",
       "category": "ship",
-      "id": "xishao"
+      "name_i18n": {
+        "zh-CN": "夕烧"
+      },
+      "thumbnail_uri": "shipicon/xishao.png"
     }
   ],
   "name_i18n": {

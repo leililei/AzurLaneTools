@@ -5,8 +5,12 @@
   "id": "shitelasai@shitelasai_3",
   "links": [
     {
+      "id": "shitelasai",
       "category": "ship",
-      "id": "shitelasai"
+      "name_i18n": {
+        "zh-CN": "彼得·史特拉塞"
+      },
+      "thumbnail_uri": "shipicon/shitelasai.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "yefen",
   "links": [
     {
+      "id": "yefen@yefen",
       "category": "skin",
-      "id": "yefen@yefen"
+      "name_i18n": {
+        "zh-CN": "野分 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yefen.png"
     }
   ],
   "name_i18n": {

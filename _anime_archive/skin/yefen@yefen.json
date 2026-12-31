@@ -5,8 +5,12 @@
   "id": "yefen@yefen",
   "links": [
     {
+      "id": "yefen",
       "category": "ship",
-      "id": "yefen"
+      "name_i18n": {
+        "zh-CN": "野分"
+      },
+      "thumbnail_uri": "shipicon/yefen.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "dafeng_idol@dafeng_idol",
   "links": [
     {
+      "id": "dafeng_idol",
       "category": "ship",
-      "id": "dafeng_idol"
+      "name_i18n": {
+        "zh-CN": "大凤(μ兵装)"
+      },
+      "thumbnail_uri": "shipicon/dafeng_idol.png"
     }
   ],
   "name_i18n": {

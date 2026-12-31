@@ -5,8 +5,12 @@
   "id": "bawu@bawu_2",
   "links": [
     {
+      "id": "bawu",
       "category": "ship",
-      "id": "bawu"
+      "name_i18n": {
+        "zh-CN": "八舞耶俱矢·八舞夕弦"
+      },
+      "thumbnail_uri": "shipicon/bawu.png"
     }
   ],
   "name_i18n": {

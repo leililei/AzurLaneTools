@@ -5,8 +5,12 @@
   "id": "liande@liande",
   "links": [
     {
+      "id": "liande",
       "category": "ship",
-      "id": "liande"
+      "name_i18n": {
+        "zh-CN": "利安得"
+      },
+      "thumbnail_uri": "shipicon/liande.png"
     }
   ],
   "name_i18n": {

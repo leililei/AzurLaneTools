@@ -5,16 +5,28 @@
   "id": "qiandaitian",
   "links": [
     {
+      "id": "qiandaitian@qiandaitian",
       "category": "skin",
-      "id": "qiandaitian@qiandaitian"
+      "name_i18n": {
+        "zh-CN": "千代田 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qiandaitian.png"
     },
     {
+      "id": "qiandaitian@qiandaitian_2",
       "category": "skin",
-      "id": "qiandaitian@qiandaitian_2"
+      "name_i18n": {
+        "zh-CN": "千代田 · 碧波灿烂之日"
+      },
+      "thumbnail_uri": "shipicon/qiandaitian_2.png"
     },
     {
+      "id": "qiandaitian@qiandaitian_3",
       "category": "skin",
-      "id": "qiandaitian@qiandaitian_3"
+      "name_i18n": {
+        "zh-CN": "千代田 · 荷畔酒香"
+      },
+      "thumbnail_uri": "shipicon/qiandaitian_3.png"
     }
   ],
   "name_i18n": {

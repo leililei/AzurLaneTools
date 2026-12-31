@@ -5,12 +5,20 @@
   "id": "balaka",
   "links": [
     {
+      "id": "balaka@balaka",
       "category": "skin",
-      "id": "balaka@balaka"
+      "name_i18n": {
+        "zh-CN": "巴拉卡少校 · 默认"
+      },
+      "thumbnail_uri": "shipicon/balaka.png"
     },
     {
+      "id": "balaka@balaka_2",
       "category": "skin",
-      "id": "balaka@balaka_2"
+      "name_i18n": {
+        "zh-CN": "巴拉卡少校 · 死亡之神的戏谑"
+      },
+      "thumbnail_uri": "shipicon/balaka_2.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "baerdimo_idol",
   "links": [
     {
+      "id": "baerdimo_idol@baerdimo_idol",
       "category": "skin",
-      "id": "baerdimo_idol@baerdimo_idol"
+      "name_i18n": {
+        "zh-CN": "巴尔的摩(μ兵装) · 默认"
+      },
+      "thumbnail_uri": "shipicon/baerdimo_idol.png"
     }
   ],
   "name_i18n": {

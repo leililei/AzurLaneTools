@@ -5,8 +5,12 @@
   "id": "beier@beier_2",
   "links": [
     {
+      "id": "beier",
       "category": "ship",
-      "id": "beier"
+      "name_i18n": {
+        "zh-CN": "贝尔"
+      },
+      "thumbnail_uri": "shipicon/beier.png"
     }
   ],
   "name_i18n": {

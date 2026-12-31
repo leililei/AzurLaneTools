@@ -5,8 +5,12 @@
   "id": "talin@talin",
   "links": [
     {
+      "id": "talin",
       "category": "ship",
-      "id": "talin"
+      "name_i18n": {
+        "zh-CN": "塔林"
+      },
+      "thumbnail_uri": "shipicon/talin.png"
     }
   ],
   "name_i18n": {

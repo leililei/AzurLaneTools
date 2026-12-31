@@ -5,12 +5,20 @@
   "id": "zhixiao_doa",
   "links": [
     {
+      "id": "zhixiao_doa@zhixiao_doa",
       "category": "skin",
-      "id": "zhixiao_doa@zhixiao_doa"
+      "name_i18n": {
+        "zh-CN": "凪咲 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhixiao_doa.png"
     },
     {
+      "id": "zhixiao_doa@zhixiao_2_doa",
       "category": "skin",
-      "id": "zhixiao_doa@zhixiao_2_doa"
+      "name_i18n": {
+        "zh-CN": "凪咲 · 蓝天好心情"
+      },
+      "thumbnail_uri": "shipicon/zhixiao_2_doa.png"
     }
   ],
   "name_i18n": {

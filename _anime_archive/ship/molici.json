@@ -5,12 +5,20 @@
   "id": "molici",
   "links": [
     {
+      "id": "molici@molici",
       "category": "skin",
-      "id": "molici@molici"
+      "name_i18n": {
+        "zh-CN": "莫里茨亲王 · 默认"
+      },
+      "thumbnail_uri": "shipicon/molici.png"
     },
     {
+      "id": "molici@molici_2",
       "category": "skin",
-      "id": "molici@molici_2"
+      "name_i18n": {
+        "zh-CN": "莫里茨亲王 · 神灯小姐的愿望游戏"
+      },
+      "thumbnail_uri": "shipicon/molici_2.png"
     }
   ],
   "name_i18n": {

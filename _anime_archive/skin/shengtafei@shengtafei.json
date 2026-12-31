@@ -5,8 +5,12 @@
   "id": "shengtafei@shengtafei",
   "links": [
     {
+      "id": "shengtafei",
       "category": "ship",
-      "id": "shengtafei"
+      "name_i18n": {
+        "zh-CN": "圣塔菲"
+      },
+      "thumbnail_uri": "shipicon/shengtafei.png"
     }
   ],
   "name_i18n": {

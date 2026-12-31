@@ -5,20 +5,36 @@
   "id": "afuleer",
   "links": [
     {
+      "id": "afuleer@afuleer",
       "category": "skin",
-      "id": "afuleer@afuleer"
+      "name_i18n": {
+        "zh-CN": "阿芙乐尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/afuleer.png"
     },
     {
+      "id": "afuleer@afuleer_2",
       "category": "skin",
-      "id": "afuleer@afuleer_2"
+      "name_i18n": {
+        "zh-CN": "阿芙乐尔 · 囚塔中的曙光公主"
+      },
+      "thumbnail_uri": "shipicon/afuleer_2.png"
     },
     {
+      "id": "afuleer@afuleer_3",
       "category": "skin",
-      "id": "afuleer@afuleer_3"
+      "name_i18n": {
+        "zh-CN": "阿芙乐尔 · 略勉强的角色扮演?"
+      },
+      "thumbnail_uri": "shipicon/afuleer_3.png"
     },
     {
+      "id": "afuleer@afuleer_4",
       "category": "skin",
-      "id": "afuleer@afuleer_4"
+      "name_i18n": {
+        "zh-CN": "阿芙乐尔 · 微醺的海风"
+      },
+      "thumbnail_uri": "shipicon/afuleer_4.png"
     }
   ],
   "name_i18n": {

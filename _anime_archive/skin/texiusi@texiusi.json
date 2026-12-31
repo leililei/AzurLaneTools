@@ -5,8 +5,12 @@
   "id": "texiusi@texiusi",
   "links": [
     {
+      "id": "texiusi",
       "category": "ship",
-      "id": "texiusi"
+      "name_i18n": {
+        "zh-CN": "忒修斯"
+      },
+      "thumbnail_uri": "shipicon/texiusi.png"
     }
   ],
   "name_i18n": {

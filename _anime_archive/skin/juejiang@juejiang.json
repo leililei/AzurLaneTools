@@ -5,8 +5,12 @@
   "id": "juejiang@juejiang",
   "links": [
     {
+      "id": "juejiang",
       "category": "ship",
-      "id": "juejiang"
+      "name_i18n": {
+        "zh-CN": "倔强"
+      },
+      "thumbnail_uri": "shipicon/juejiang.png"
     }
   ],
   "name_i18n": {

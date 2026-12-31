@@ -5,16 +5,28 @@
   "id": "mayebuleize",
   "links": [
     {
+      "id": "mayebuleize@mayebuleize",
       "category": "skin",
-      "id": "mayebuleize@mayebuleize"
+      "name_i18n": {
+        "zh-CN": "马耶·布雷泽 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mayebuleize.png"
     },
     {
+      "id": "mayebuleize@mayebuleize_3",
       "category": "skin",
-      "id": "mayebuleize@mayebuleize_2"
+      "name_i18n": {
+        "zh-CN": "马耶·布雷泽 · 女骑士的最后倔强！"
+      },
+      "thumbnail_uri": "shipicon/mayebuleize_3.png"
     },
     {
+      "id": "mayebuleize@mayebuleize_2",
       "category": "skin",
-      "id": "mayebuleize@mayebuleize_3"
+      "name_i18n": {
+        "zh-CN": "马耶·布雷泽 · 糖分小憩"
+      },
+      "thumbnail_uri": "shipicon/mayebuleize_2.png"
     }
   ],
   "name_i18n": {

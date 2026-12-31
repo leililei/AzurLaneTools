@@ -5,12 +5,20 @@
   "id": "patelixia",
   "links": [
     {
+      "id": "patelixia@patelixia",
       "category": "skin",
-      "id": "patelixia@patelixia"
+      "name_i18n": {
+        "zh-CN": "帕特莉夏·阿贝尔海姆 · 默认"
+      },
+      "thumbnail_uri": "shipicon/patelixia.png"
     },
     {
+      "id": "patelixia@patelixia_2",
       "category": "skin",
-      "id": "patelixia@patelixia_2"
+      "name_i18n": {
+        "zh-CN": "帕特莉夏·阿贝尔海姆 · 虚实交映的放松时间"
+      },
+      "thumbnail_uri": "shipicon/patelixia_2.png"
     }
   ],
   "name_i18n": {

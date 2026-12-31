@@ -5,20 +5,36 @@
   "id": "shengnvzhende",
   "links": [
     {
+      "id": "shengnvzhende@shengnvzhende",
       "category": "skin",
-      "id": "shengnvzhende@shengnvzhende"
+      "name_i18n": {
+        "zh-CN": "圣女贞德 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shengnvzhende.png"
     },
     {
+      "id": "shengnvzhende@shengnvzhende_2",
       "category": "skin",
-      "id": "shengnvzhende@shengnvzhende_2"
+      "name_i18n": {
+        "zh-CN": "圣女贞德 · 海之圣女"
+      },
+      "thumbnail_uri": "shipicon/shengnvzhende_2.png"
     },
     {
+      "id": "shengnvzhende@shengnvzhende_3",
       "category": "skin",
-      "id": "shengnvzhende@shengnvzhende_3"
+      "name_i18n": {
+        "zh-CN": "圣女贞德 · 灯火佳期，江河共许"
+      },
+      "thumbnail_uri": "shipicon/shengnvzhende_3.png"
     },
     {
+      "id": "shengnvzhende@shengnvzhende_4",
       "category": "skin",
-      "id": "shengnvzhende@shengnvzhende_4"
+      "name_i18n": {
+        "zh-CN": "圣女贞德 · 演出“魔法”练习中"
+      },
+      "thumbnail_uri": "shipicon/shengnvzhende_4.png"
     }
   ],
   "name_i18n": {

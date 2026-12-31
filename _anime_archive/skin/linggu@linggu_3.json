@@ -5,8 +5,12 @@
   "id": "linggu@linggu_3",
   "links": [
     {
+      "id": "linggu",
       "category": "ship",
-      "id": "linggu"
+      "name_i18n": {
+        "zh-CN": "铃谷"
+      },
+      "thumbnail_uri": "shipicon/linggu.png"
     }
   ],
   "name_i18n": {

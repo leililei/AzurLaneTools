@@ -5,20 +5,36 @@
   "id": "tiancheng_cv",
   "links": [
     {
+      "id": "tiancheng_cv@tiancheng_cv",
       "category": "skin",
-      "id": "tiancheng_cv@tiancheng_cv"
+      "name_i18n": {
+        "zh-CN": "天城 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tiancheng_cv.png"
     },
     {
+      "id": "tiancheng_cv@tiancheng_cv_2",
       "category": "skin",
-      "id": "tiancheng_cv@tiancheng_cv_2"
+      "name_i18n": {
+        "zh-CN": "天城 · 落于王座之花"
+      },
+      "thumbnail_uri": "shipicon/tiancheng_cv_2.png"
     },
     {
+      "id": "tiancheng_cv@tiancheng_cv_3",
       "category": "skin",
-      "id": "tiancheng_cv@tiancheng_cv_3"
+      "name_i18n": {
+        "zh-CN": "天城 · 碧波绮尾"
+      },
+      "thumbnail_uri": "shipicon/tiancheng_cv_3.png"
     },
     {
+      "id": "tiancheng_cv@tiancheng_cv_h",
       "category": "skin",
-      "id": "tiancheng_cv@tiancheng_cv_h"
+      "name_i18n": {
+        "zh-CN": "天城 · 水月花烛"
+      },
+      "thumbnail_uri": "shipicon/tiancheng_cv_h.png"
     }
   ],
   "name_i18n": {

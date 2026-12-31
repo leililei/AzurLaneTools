@@ -5,12 +5,20 @@
   "id": "zhaozhi",
   "links": [
     {
+      "id": "zhaozhi@zhaozhi",
       "category": "skin",
-      "id": "zhaozhi@zhaozhi"
+      "name_i18n": {
+        "zh-CN": "朝凪 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhaozhi.png"
     },
     {
+      "id": "zhaozhi@zhaozhi_2",
       "category": "skin",
-      "id": "zhaozhi@zhaozhi_2"
+      "name_i18n": {
+        "zh-CN": "朝凪 · 午间的风平浪静"
+      },
+      "thumbnail_uri": "shipicon/zhaozhi_2.png"
     }
   ],
   "name_i18n": {

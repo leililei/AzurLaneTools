@@ -5,20 +5,36 @@
   "id": "shenxue",
   "links": [
     {
+      "id": "shenxue@shenxue",
       "category": "skin",
-      "id": "shenxue@shenxue"
+      "name_i18n": {
+        "zh-CN": "深雪 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shenxue.png"
     },
     {
+      "id": "shenxue@shenxue_2",
       "category": "skin",
-      "id": "shenxue@shenxue_2"
+      "name_i18n": {
+        "zh-CN": "深雪 · 采购约会时间"
+      },
+      "thumbnail_uri": "shipicon/shenxue_2.png"
     },
     {
+      "id": "shenxue@shenxue_3",
       "category": "skin",
-      "id": "shenxue@shenxue_3"
+      "name_i18n": {
+        "zh-CN": "深雪 · 晴空下的可丽饼"
+      },
+      "thumbnail_uri": "shipicon/shenxue_3.png"
     },
     {
+      "id": "shenxue@shenxue_4",
       "category": "skin",
-      "id": "shenxue@shenxue_4"
+      "name_i18n": {
+        "zh-CN": "深雪 · 甜蜜的意外序曲"
+      },
+      "thumbnail_uri": "shipicon/shenxue_4.png"
     }
   ],
   "name_i18n": {

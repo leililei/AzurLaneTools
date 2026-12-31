@@ -5,20 +5,36 @@
   "id": "u556",
   "links": [
     {
+      "id": "u556@u556",
       "category": "skin",
-      "id": "u556@u556"
+      "name_i18n": {
+        "zh-CN": "U-556 · 默认"
+      },
+      "thumbnail_uri": "shipicon/u556.png"
     },
     {
+      "id": "u556@u556_2",
       "category": "skin",
-      "id": "u556@u556_2"
+      "name_i18n": {
+        "zh-CN": "U-556 · 嬉闹之夜！"
+      },
+      "thumbnail_uri": "shipicon/u556_2.png"
     },
     {
+      "id": "u556@u556_3",
       "category": "skin",
-      "id": "u556@u556_3"
+      "name_i18n": {
+        "zh-CN": "U-556 · Cruiserush Knight"
+      },
+      "thumbnail_uri": "shipicon/u556_3.png"
     },
     {
+      "id": "u556@u556_4",
       "category": "skin",
-      "id": "u556@u556_4"
+      "name_i18n": {
+        "zh-CN": "U-556 · 小恶魔女仆的限定芭菲"
+      },
+      "thumbnail_uri": "shipicon/u556_4.png"
     }
   ],
   "name_i18n": {

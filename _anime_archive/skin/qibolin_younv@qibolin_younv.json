@@ -5,8 +5,12 @@
   "id": "qibolin_younv@qibolin_younv",
   "links": [
     {
+      "id": "qibolin_younv",
       "category": "ship",
-      "id": "qibolin_younv"
+      "name_i18n": {
+        "zh-CN": "小齐柏林"
+      },
+      "thumbnail_uri": "shipicon/qibolin_younv.png"
     }
   ],
   "name_i18n": {

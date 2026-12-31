@@ -5,8 +5,12 @@
   "id": "longfeng@longfeng",
   "links": [
     {
+      "id": "longfeng",
       "category": "ship",
-      "id": "longfeng"
+      "name_i18n": {
+        "zh-CN": "龙凤"
+      },
+      "thumbnail_uri": "shipicon/longfeng.png"
     }
   ],
   "name_i18n": {

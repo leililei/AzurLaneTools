@@ -5,12 +5,20 @@
   "id": "beiyade",
   "links": [
     {
+      "id": "beiyade@beiyade",
       "category": "skin",
-      "id": "beiyade@beiyade"
+      "name_i18n": {
+        "zh-CN": "贝亚德 · 默认"
+      },
+      "thumbnail_uri": "shipicon/beiyade.png"
     },
     {
+      "id": "beiyade@beiyade_2",
       "category": "skin",
-      "id": "beiyade@beiyade_2"
+      "name_i18n": {
+        "zh-CN": "贝亚德 · 骑士的修行之“兔”！"
+      },
+      "thumbnail_uri": "shipicon/beiyade_2.png"
     }
   ],
   "name_i18n": {

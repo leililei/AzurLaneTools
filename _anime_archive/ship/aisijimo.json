@@ -5,12 +5,20 @@
   "id": "aisijimo",
   "links": [
     {
+      "id": "aisijimo@aisijimo",
       "category": "skin",
-      "id": "aisijimo@aisijimo"
+      "name_i18n": {
+        "zh-CN": "爱斯基摩人 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aisijimo.png"
     },
     {
+      "id": "aisijimo@aisijimo_2",
       "category": "skin",
-      "id": "aisijimo@aisijimo_2"
+      "name_i18n": {
+        "zh-CN": "爱斯基摩人 · 海边的“问题儿童”"
+      },
+      "thumbnail_uri": "shipicon/aisijimo_2.png"
     }
   ],
   "name_i18n": {

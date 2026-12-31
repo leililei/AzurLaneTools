@@ -5,8 +5,12 @@
   "id": "gecheng@gecheng_2",
   "links": [
     {
+      "id": "gecheng",
       "category": "ship",
-      "id": "gecheng"
+      "name_i18n": {
+        "zh-CN": "葛城"
+      },
+      "thumbnail_uri": "shipicon/gecheng.png"
     }
   ],
   "name_i18n": {

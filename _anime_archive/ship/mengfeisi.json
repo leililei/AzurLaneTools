@@ -5,20 +5,36 @@
   "id": "mengfeisi",
   "links": [
     {
+      "id": "mengfeisi@mengfeisi",
       "category": "skin",
-      "id": "mengfeisi@mengfeisi"
+      "name_i18n": {
+        "zh-CN": "孟菲斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mengfeisi.png"
     },
     {
+      "id": "mengfeisi@mengfeisi_2",
       "category": "skin",
-      "id": "mengfeisi@mengfeisi_2"
+      "name_i18n": {
+        "zh-CN": "孟菲斯 · 海风之旅"
+      },
+      "thumbnail_uri": "shipicon/mengfeisi_2.png"
     },
     {
+      "id": "mengfeisi@mengfeisi_3",
       "category": "skin",
-      "id": "mengfeisi@mengfeisi_3"
+      "name_i18n": {
+        "zh-CN": "孟菲斯 · Mystical Night"
+      },
+      "thumbnail_uri": "shipicon/mengfeisi_3.png"
     },
     {
+      "id": "mengfeisi@mengfeisi_4",
       "category": "skin",
-      "id": "mengfeisi@mengfeisi_4"
+      "name_i18n": {
+        "zh-CN": "孟菲斯 · 课间的微风"
+      },
+      "thumbnail_uri": "shipicon/mengfeisi_4.png"
     }
   ],
   "name_i18n": {

@@ -5,20 +5,36 @@
   "id": "qiansui",
   "links": [
     {
+      "id": "qiansui@qiansui",
       "category": "skin",
-      "id": "qiansui@qiansui"
+      "name_i18n": {
+        "zh-CN": "千岁 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qiansui.png"
     },
     {
+      "id": "qiansui@qiansui_2",
       "category": "skin",
-      "id": "qiansui@qiansui_2"
+      "name_i18n": {
+        "zh-CN": "千岁 · 夏阳璀璨之日"
+      },
+      "thumbnail_uri": "shipicon/qiansui_2.png"
     },
     {
+      "id": "qiansui@qiansui_3",
       "category": "skin",
-      "id": "qiansui@qiansui_3"
+      "name_i18n": {
+        "zh-CN": "千岁 · 水墨丽色"
+      },
+      "thumbnail_uri": "shipicon/qiansui_3.png"
     },
     {
+      "id": "qiansui@qiansui_4",
       "category": "skin",
-      "id": "qiansui@qiansui_4"
+      "name_i18n": {
+        "zh-CN": "千岁 · 莲池茶香"
+      },
+      "thumbnail_uri": "shipicon/qiansui_4.png"
     }
   ],
   "name_i18n": {

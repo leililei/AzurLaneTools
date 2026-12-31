@@ -5,8 +5,12 @@
   "id": "xinzexi@xinzexi_h",
   "links": [
     {
+      "id": "xinzexi",
       "category": "ship",
-      "id": "xinzexi"
+      "name_i18n": {
+        "zh-CN": "新泽西"
+      },
+      "thumbnail_uri": "shipicon/xinzexi.png"
     }
   ],
   "name_i18n": {

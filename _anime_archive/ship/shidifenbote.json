@@ -5,12 +5,20 @@
   "id": "shidifenbote",
   "links": [
     {
+      "id": "shidifenbote@shidifenbote",
       "category": "skin",
-      "id": "shidifenbote@shidifenbote"
+      "name_i18n": {
+        "zh-CN": "史蒂芬·波特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/shidifenbote.png"
     },
     {
+      "id": "shidifenbote@shidifenbote_2",
       "category": "skin",
-      "id": "shidifenbote@shidifenbote_2"
+      "name_i18n": {
+        "zh-CN": "史蒂芬·波特 · 粉红干物兔"
+      },
+      "thumbnail_uri": "shipicon/shidifenbote_2.png"
     }
   ],
   "name_i18n": {

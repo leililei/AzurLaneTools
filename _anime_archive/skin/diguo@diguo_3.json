@@ -5,8 +5,12 @@
   "id": "diguo@diguo_3",
   "links": [
     {
+      "id": "diguo",
       "category": "ship",
-      "id": "diguo"
+      "name_i18n": {
+        "zh-CN": "帝国"
+      },
+      "thumbnail_uri": "shipicon/diguo.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "huayue",
   "links": [
     {
+      "id": "huayue@huayue",
       "category": "skin",
-      "id": "huayue@huayue"
+      "name_i18n": {
+        "zh-CN": "花月 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huayue.png"
     },
     {
+      "id": "huayue@huayue_3",
       "category": "skin",
-      "id": "huayue@huayue_3"
+      "name_i18n": {
+        "zh-CN": "花月 · 白昼月、盛夏之华"
+      },
+      "thumbnail_uri": "shipicon/huayue_3.png"
     },
     {
+      "id": "huayue@huayue_4",
       "category": "skin",
-      "id": "huayue@huayue_4"
+      "name_i18n": {
+        "zh-CN": "花月 · 春意·月华盎然"
+      },
+      "thumbnail_uri": "shipicon/huayue_4.png"
     }
   ],
   "name_i18n": {

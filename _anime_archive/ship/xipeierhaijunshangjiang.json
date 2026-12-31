@@ -5,16 +5,28 @@
   "id": "xipeierhaijunshangjiang",
   "links": [
     {
+      "id": "xipeierhaijunshangjiang@xipeierhaijunshangjiang",
       "category": "skin",
-      "id": "xipeierhaijunshangjiang@xipeierhaijunshangjiang"
+      "name_i18n": {
+        "zh-CN": "希佩尔海军上将 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xipeierhaijunshangjiang.png"
     },
     {
+      "id": "xipeierhaijunshangjiang@xipeierhaijunshangjiang_3",
       "category": "skin",
-      "id": "xipeierhaijunshangjiang@xipeierhaijunshangjiang_3"
+      "name_i18n": {
+        "zh-CN": "希佩尔海军上将 · 阳光下的温泉街"
+      },
+      "thumbnail_uri": "shipicon/xipeierhaijunshangjiang_3.png"
     },
     {
+      "id": "xipeierhaijunshangjiang@xipeierhaijunshangjiang_g",
       "category": "skin",
-      "id": "xipeierhaijunshangjiang@xipeierhaijunshangjiang_g"
+      "name_i18n": {
+        "zh-CN": "希佩尔海军上将 · 希佩尔海军上将·改"
+      },
+      "thumbnail_uri": "shipicon/xipeierhaijunshangjiang_g.png"
     }
   ],
   "name_i18n": {

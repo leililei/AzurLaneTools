@@ -5,16 +5,28 @@
   "id": "kalangshitade",
   "links": [
     {
+      "id": "kalangshitade@kalangshitade",
       "category": "skin",
-      "id": "kalangshitade@kalangshitade"
+      "name_i18n": {
+        "zh-CN": "喀琅施塔得 · 默认"
+      },
+      "thumbnail_uri": "shipicon/kalangshitade.png"
     },
     {
+      "id": "kalangshitade@kalangshitade_2",
       "category": "skin",
-      "id": "kalangshitade@kalangshitade_2"
+      "name_i18n": {
+        "zh-CN": "喀琅施塔得 · 突击行动开始！"
+      },
+      "thumbnail_uri": "shipicon/kalangshitade_2.png"
     },
     {
+      "id": "kalangshitade@kalangshitade_3",
       "category": "skin",
-      "id": "kalangshitade@kalangshitade_3"
+      "name_i18n": {
+        "zh-CN": "喀琅施塔得 · 动物特工"
+      },
+      "thumbnail_uri": "shipicon/kalangshitade_3.png"
     }
   ],
   "name_i18n": {

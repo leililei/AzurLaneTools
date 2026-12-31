@@ -5,12 +5,20 @@
   "id": "xingzuo",
   "links": [
     {
+      "id": "xingzuo@xingzuo",
       "category": "skin",
-      "id": "xingzuo@xingzuo"
+      "name_i18n": {
+        "zh-CN": "星座 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xingzuo.png"
     },
     {
+      "id": "xingzuo@xingzuo_2",
       "category": "skin",
-      "id": "xingzuo@xingzuo_2"
+      "name_i18n": {
+        "zh-CN": "星座 · 星选之夜"
+      },
+      "thumbnail_uri": "shipicon/xingzuo_2.png"
     }
   ],
   "name_i18n": {

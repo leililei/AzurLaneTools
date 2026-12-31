@@ -5,12 +5,20 @@
   "id": "fumilulu",
   "links": [
     {
+      "id": "fumilulu@fumilulu",
       "category": "skin",
-      "id": "fumilulu@fumilulu"
+      "name_i18n": {
+        "zh-CN": "芙米露露 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fumilulu.png"
     },
     {
+      "id": "fumilulu@fumilulu_2",
       "category": "skin",
-      "id": "fumilulu@fumilulu_2"
+      "name_i18n": {
+        "zh-CN": "芙米露露 · 芙米露露(传颂之物)"
+      },
+      "thumbnail_uri": "shipicon/fumilulu_2.png"
     }
   ],
   "name_i18n": {

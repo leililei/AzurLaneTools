@@ -5,8 +5,12 @@
   "id": "bushi@bushi",
   "links": [
     {
+      "id": "bushi",
       "category": "ship",
-      "id": "bushi"
+      "name_i18n": {
+        "zh-CN": "布什"
+      },
+      "thumbnail_uri": "shipicon/bushi.png"
     }
   ],
   "name_i18n": {

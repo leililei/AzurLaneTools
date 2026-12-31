@@ -5,8 +5,12 @@
   "id": "lafeier@lafeier",
   "links": [
     {
+      "id": "lafeier",
       "category": "ship",
-      "id": "lafeier"
+      "name_i18n": {
+        "zh-CN": "拉斐尔"
+      },
+      "thumbnail_uri": "shipicon/lafeier.png"
     }
   ],
   "name_i18n": {

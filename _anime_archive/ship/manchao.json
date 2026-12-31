@@ -5,12 +5,20 @@
   "id": "manchao",
   "links": [
     {
+      "id": "manchao@manchao",
       "category": "skin",
-      "id": "manchao@manchao"
+      "name_i18n": {
+        "zh-CN": "满潮 · 默认"
+      },
+      "thumbnail_uri": "shipicon/manchao.png"
     },
     {
+      "id": "manchao@manchao_2",
       "category": "skin",
-      "id": "manchao@manchao_2"
+      "name_i18n": {
+        "zh-CN": "满潮 · 缎带轻飘飘"
+      },
+      "thumbnail_uri": "shipicon/manchao_2.png"
     }
   ],
   "name_i18n": {

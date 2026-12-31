@@ -5,8 +5,12 @@
   "id": "binxifaniya@binxifaniya_2",
   "links": [
     {
+      "id": "binxifaniya",
       "category": "ship",
-      "id": "binxifaniya"
+      "name_i18n": {
+        "zh-CN": "宾夕法尼亚"
+      },
+      "thumbnail_uri": "shipicon/binxifaniya.png"
     }
   ],
   "name_i18n": {

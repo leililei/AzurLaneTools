@@ -5,32 +5,60 @@
   "id": "bulaimodun",
   "links": [
     {
+      "id": "bulaimodun@bulaimodun",
       "category": "skin",
-      "id": "bulaimodun@bulaimodun"
+      "name_i18n": {
+        "zh-CN": "布莱默顿 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bulaimodun.png"
     },
     {
+      "id": "bulaimodun@bulaimodun_3",
       "category": "skin",
-      "id": "bulaimodun@bulaimodun_2"
+      "name_i18n": {
+        "zh-CN": "布莱默顿 · 炙热的网球练习"
+      },
+      "thumbnail_uri": "shipicon/bulaimodun_3.png"
     },
     {
+      "id": "bulaimodun@bulaimodun_4",
       "category": "skin",
-      "id": "bulaimodun@bulaimodun_3"
+      "name_i18n": {
+        "zh-CN": "布莱默顿 · 功夫少女！"
+      },
+      "thumbnail_uri": "shipicon/bulaimodun_4.png"
     },
     {
+      "id": "bulaimodun@bulaimodun_2",
       "category": "skin",
-      "id": "bulaimodun@bulaimodun_4"
+      "name_i18n": {
+        "zh-CN": "布莱默顿 · Happy Dating！"
+      },
+      "thumbnail_uri": "shipicon/bulaimodun_2.png"
     },
     {
+      "id": "bulaimodun@bulaimodun_5",
       "category": "skin",
-      "id": "bulaimodun@bulaimodun_5"
+      "name_i18n": {
+        "zh-CN": "布莱默顿 · 悠然放松时光"
+      },
+      "thumbnail_uri": "shipicon/bulaimodun_5.png"
     },
     {
+      "id": "bulaimodun@bulaimodun_6",
       "category": "skin",
-      "id": "bulaimodun@bulaimodun_6"
+      "name_i18n": {
+        "zh-CN": "布莱默顿 · 特别的治愈时间"
+      },
+      "thumbnail_uri": "shipicon/bulaimodun_6.png"
     },
     {
+      "id": "bulaimodun@bulaimodun_h",
       "category": "skin",
-      "id": "bulaimodun@bulaimodun_h"
+      "name_i18n": {
+        "zh-CN": "布莱默顿 · 幸福的轨迹"
+      },
+      "thumbnail_uri": "shipicon/bulaimodun_h.png"
     }
   ],
   "name_i18n": {

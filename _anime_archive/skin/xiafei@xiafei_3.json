@@ -5,8 +5,12 @@
   "id": "xiafei@xiafei_3",
   "links": [
     {
+      "id": "xiafei",
       "category": "ship",
-      "id": "xiafei"
+      "name_i18n": {
+        "zh-CN": "霞飞"
+      },
+      "thumbnail_uri": "shipicon/xiafei.png"
     }
   ],
   "name_i18n": {

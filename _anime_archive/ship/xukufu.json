@@ -5,16 +5,28 @@
   "id": "xukufu",
   "links": [
     {
+      "id": "xukufu@xukufu",
       "category": "skin",
-      "id": "xukufu@xukufu"
+      "name_i18n": {
+        "zh-CN": "絮库夫 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xukufu.png"
     },
     {
+      "id": "xukufu@xukufu_2",
       "category": "skin",
-      "id": "xukufu@xukufu_2"
+      "name_i18n": {
+        "zh-CN": "絮库夫 · 购物时光！"
+      },
+      "thumbnail_uri": "shipicon/xukufu_2.png"
     },
     {
+      "id": "xukufu@xukufu_3",
       "category": "skin",
-      "id": "xukufu@xukufu_3"
+      "name_i18n": {
+        "zh-CN": "絮库夫 · Loisirs balnéaires"
+      },
+      "thumbnail_uri": "shipicon/xukufu_3.png"
     }
   ],
   "name_i18n": {

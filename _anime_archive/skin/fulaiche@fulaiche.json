@@ -5,8 +5,12 @@
   "id": "fulaiche@fulaiche",
   "links": [
     {
+      "id": "fulaiche",
       "category": "ship",
-      "id": "fulaiche"
+      "name_i18n": {
+        "zh-CN": "弗莱彻"
+      },
+      "thumbnail_uri": "shipicon/fulaiche.png"
     }
   ],
   "name_i18n": {

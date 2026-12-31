@@ -5,8 +5,12 @@
   "id": "dafeng_younv",
   "links": [
     {
+      "id": "dafeng_younv@dafeng_younv",
       "category": "skin",
-      "id": "dafeng_younv@dafeng_younv"
+      "name_i18n": {
+        "zh-CN": "小大凤 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dafeng_younv.png"
     }
   ],
   "name_i18n": {

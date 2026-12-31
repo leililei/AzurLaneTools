@@ -5,8 +5,12 @@
   "id": "kaiersheng@kaiersheng_3",
   "links": [
     {
+      "id": "kaiersheng",
       "category": "ship",
-      "id": "kaiersheng"
+      "name_i18n": {
+        "zh-CN": "凯尔圣"
+      },
+      "thumbnail_uri": "shipicon/kaiersheng.png"
     }
   ],
   "name_i18n": {

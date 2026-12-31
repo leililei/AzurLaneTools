@@ -5,20 +5,36 @@
   "id": "xia",
   "links": [
     {
+      "id": "xia@xia",
       "category": "skin",
-      "id": "xia@xia"
+      "name_i18n": {
+        "zh-CN": "霞 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xia.png"
     },
     {
+      "id": "xia@xia_2",
       "category": "skin",
-      "id": "xia@xia_2"
+      "name_i18n": {
+        "zh-CN": "霞 · 新年暖洋洋"
+      },
+      "thumbnail_uri": "shipicon/xia_2.png"
     },
     {
+      "id": "xia@xia_3",
       "category": "skin",
-      "id": "xia@xia_3"
+      "name_i18n": {
+        "zh-CN": "霞 · 开学晃悠悠"
+      },
+      "thumbnail_uri": "shipicon/xia_3.png"
     },
     {
+      "id": "xia@xia_g",
       "category": "skin",
-      "id": "xia@xia_g"
+      "name_i18n": {
+        "zh-CN": "霞 · 霞.改"
+      },
+      "thumbnail_uri": "shipicon/xia_g.png"
     }
   ],
   "name_i18n": {

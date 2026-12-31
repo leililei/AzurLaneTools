@@ -5,16 +5,28 @@
   "id": "zhunuo",
   "links": [
     {
+      "id": "zhunuo@zhunuo",
       "category": "skin",
-      "id": "zhunuo@zhunuo"
+      "name_i18n": {
+        "zh-CN": "朱诺 · 默认"
+      },
+      "thumbnail_uri": "shipicon/zhunuo.png"
     },
     {
+      "id": "zhunuo@zhunuo_2",
       "category": "skin",
-      "id": "zhunuo@zhunuo_2"
+      "name_i18n": {
+        "zh-CN": "朱诺 · 白鸟花园之约"
+      },
+      "thumbnail_uri": "shipicon/zhunuo_2.png"
     },
     {
+      "id": "zhunuo@zhunuo_g",
       "category": "skin",
-      "id": "zhunuo@zhunuo_g"
+      "name_i18n": {
+        "zh-CN": "朱诺 · 朱诺.改"
+      },
+      "thumbnail_uri": "shipicon/zhunuo_g.png"
     }
   ],
   "name_i18n": {

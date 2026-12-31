@@ -5,16 +5,28 @@
   "id": "alabama",
   "links": [
     {
+      "id": "alabama@alabama",
       "category": "skin",
-      "id": "alabama@alabama"
+      "name_i18n": {
+        "zh-CN": "阿拉巴马 · 默认"
+      },
+      "thumbnail_uri": "shipicon/alabama.png"
     },
     {
+      "id": "alabama@alabama_2",
       "category": "skin",
-      "id": "alabama@alabama_2"
+      "name_i18n": {
+        "zh-CN": "阿拉巴马 · 金锱银铢"
+      },
+      "thumbnail_uri": "shipicon/alabama_2.png"
     },
     {
+      "id": "alabama@alabama_3",
       "category": "skin",
-      "id": "alabama@alabama_3"
+      "name_i18n": {
+        "zh-CN": "阿拉巴马 · 予你的镜头"
+      },
+      "thumbnail_uri": "shipicon/alabama_3.png"
     }
   ],
   "name_i18n": {

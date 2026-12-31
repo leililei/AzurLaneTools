@@ -5,16 +5,28 @@
   "id": "aikesaite",
   "links": [
     {
+      "id": "aikesaite@aikesaite",
       "category": "skin",
-      "id": "aikesaite@aikesaite"
+      "name_i18n": {
+        "zh-CN": "埃克塞特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/aikesaite.png"
     },
     {
+      "id": "aikesaite@aikesaite_2",
       "category": "skin",
-      "id": "aikesaite@aikesaite_2"
+      "name_i18n": {
+        "zh-CN": "埃克塞特 · 荣耀与举杯同在"
+      },
+      "thumbnail_uri": "shipicon/aikesaite_2.png"
     },
     {
+      "id": "aikesaite@aikesaite_g",
       "category": "skin",
-      "id": "aikesaite@aikesaite_g"
+      "name_i18n": {
+        "zh-CN": "埃克塞特 · 埃克塞特.改"
+      },
+      "thumbnail_uri": "shipicon/aikesaite_g.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "rexin@rexin_g",
   "links": [
     {
+      "id": "rexin",
       "category": "ship",
-      "id": "rexin"
+      "name_i18n": {
+        "zh-CN": "热心"
+      },
+      "thumbnail_uri": "shipicon/rexin.png"
     }
   ],
   "name_i18n": {

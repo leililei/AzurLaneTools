@@ -5,8 +5,12 @@
   "id": "ximu@ximu_4",
   "links": [
     {
+      "id": "ximu",
       "category": "ship",
-      "id": "ximu"
+      "name_i18n": {
+        "zh-CN": "夕暮"
+      },
+      "thumbnail_uri": "shipicon/ximu.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "chushuang@chushuang_2",
   "links": [
     {
+      "id": "chushuang",
       "category": "ship",
-      "id": "chushuang"
+      "name_i18n": {
+        "zh-CN": "初霜"
+      },
+      "thumbnail_uri": "shipicon/chushuang.png"
     }
   ],
   "name_i18n": {

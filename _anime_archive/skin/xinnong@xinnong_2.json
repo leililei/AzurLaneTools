@@ -5,8 +5,12 @@
   "id": "xinnong@xinnong_2",
   "links": [
     {
+      "id": "xinnong",
       "category": "ship",
-      "id": "xinnong"
+      "name_i18n": {
+        "zh-CN": "信浓"
+      },
+      "thumbnail_uri": "shipicon/xinnong.png"
     }
   ],
   "name_i18n": {

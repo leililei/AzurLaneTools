@@ -5,8 +5,12 @@
   "id": "dafenqi@dafenqi_3",
   "links": [
     {
+      "id": "dafenqi",
       "category": "ship",
-      "id": "dafenqi"
+      "name_i18n": {
+        "zh-CN": "莱昂纳多·达·芬奇"
+      },
+      "thumbnail_uri": "shipicon/dafenqi.png"
     }
   ],
   "name_i18n": {

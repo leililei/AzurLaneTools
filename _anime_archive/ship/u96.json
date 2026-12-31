@@ -5,20 +5,36 @@
   "id": "u96",
   "links": [
     {
+      "id": "u96@u96",
       "category": "skin",
-      "id": "u96@u96"
+      "name_i18n": {
+        "zh-CN": "U-96 · 默认"
+      },
+      "thumbnail_uri": "shipicon/u96.png"
     },
     {
+      "id": "u96@u96_2",
       "category": "skin",
-      "id": "u96@u96_2"
+      "name_i18n": {
+        "zh-CN": "U-96 · 秘密的游戏时间"
+      },
+      "thumbnail_uri": "shipicon/u96_2.png"
     },
     {
+      "id": "u96@u96_3",
       "category": "skin",
-      "id": "u96@u96_3"
+      "name_i18n": {
+        "zh-CN": "U-96 · 流汗吧，举重少女！"
+      },
+      "thumbnail_uri": "shipicon/u96_3.png"
     },
     {
+      "id": "u96@u96_4",
       "category": "skin",
-      "id": "u96@u96_4"
+      "name_i18n": {
+        "zh-CN": "U-96 · wolfen dolly"
+      },
+      "thumbnail_uri": "shipicon/u96_4.png"
     }
   ],
   "name_i18n": {

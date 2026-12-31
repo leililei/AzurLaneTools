@@ -5,12 +5,20 @@
   "id": "feiyu",
   "links": [
     {
+      "id": "feiyu@feiyu",
       "category": "skin",
-      "id": "feiyu@feiyu"
+      "name_i18n": {
+        "zh-CN": "鲱鱼 · 默认"
+      },
+      "thumbnail_uri": "shipicon/feiyu.png"
     },
     {
+      "id": "feiyu@feiyu_2",
       "category": "skin",
-      "id": "feiyu@feiyu_2"
+      "name_i18n": {
+        "zh-CN": "鲱鱼 · 孤镇绝尘"
+      },
+      "thumbnail_uri": "shipicon/feiyu_2.png"
     }
   ],
   "name_i18n": {

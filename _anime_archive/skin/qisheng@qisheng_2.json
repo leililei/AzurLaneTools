@@ -5,8 +5,12 @@
   "id": "qisheng@qisheng_2",
   "links": [
     {
+      "id": "qisheng",
       "category": "ship",
-      "id": "qisheng"
+      "name_i18n": {
+        "zh-CN": "七省"
+      },
+      "thumbnail_uri": "shipicon/qisheng.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "wuju@wuju",
   "links": [
     {
+      "id": "wuju",
       "category": "ship",
-      "id": "wuju"
+      "name_i18n": {
+        "zh-CN": "无惧"
+      },
+      "thumbnail_uri": "shipicon/wuju.png"
     }
   ],
   "name_i18n": {

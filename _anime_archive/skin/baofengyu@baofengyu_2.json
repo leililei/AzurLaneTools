@@ -5,8 +5,12 @@
   "id": "baofengyu@baofengyu_2",
   "links": [
     {
+      "id": "baofengyu",
       "category": "ship",
-      "id": "baofengyu"
+      "name_i18n": {
+        "zh-CN": "暴风雨"
+      },
+      "thumbnail_uri": "shipicon/baofengyu.png"
     }
   ],
   "name_i18n": {

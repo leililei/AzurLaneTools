@@ -5,12 +5,20 @@
   "id": "z16",
   "links": [
     {
+      "id": "z16@z16",
       "category": "skin",
-      "id": "z16@z16"
+      "name_i18n": {
+        "zh-CN": "Z16 · 默认"
+      },
+      "thumbnail_uri": "shipicon/z16.png"
     },
     {
+      "id": "z16@z16_2",
       "category": "skin",
-      "id": "z16@z16_2"
+      "name_i18n": {
+        "zh-CN": "Z16 · 必胜全垒打！"
+      },
+      "thumbnail_uri": "shipicon/z16_2.png"
     }
   ],
   "name_i18n": {

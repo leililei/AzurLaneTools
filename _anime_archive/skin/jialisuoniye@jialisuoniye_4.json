@@ -5,8 +5,12 @@
   "id": "jialisuoniye@jialisuoniye_4",
   "links": [
     {
+      "id": "jialisuoniye",
       "category": "ship",
-      "id": "jialisuoniye"
+      "name_i18n": {
+        "zh-CN": "拉·加利索尼埃"
+      },
+      "thumbnail_uri": "shipicon/jialisuoniye.png"
     }
   ],
   "name_i18n": {

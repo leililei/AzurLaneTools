@@ -5,8 +5,12 @@
   "id": "huashengdun@huashengdun_2",
   "links": [
     {
+      "id": "huashengdun",
       "category": "ship",
-      "id": "huashengdun"
+      "name_i18n": {
+        "zh-CN": "华盛顿"
+      },
+      "thumbnail_uri": "shipicon/huashengdun.png"
     }
   ],
   "name_i18n": {

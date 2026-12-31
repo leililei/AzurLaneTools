@@ -5,8 +5,12 @@
   "id": "wugelini@wugelini",
   "links": [
     {
+      "id": "wugelini",
       "category": "ship",
-      "id": "wugelini"
+      "name_i18n": {
+        "zh-CN": "乌戈里诺·维瓦尔迪"
+      },
+      "thumbnail_uri": "shipicon/wugelini.png"
     }
   ],
   "name_i18n": {

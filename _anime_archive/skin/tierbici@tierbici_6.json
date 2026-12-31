@@ -5,8 +5,12 @@
   "id": "tierbici@tierbici_6",
   "links": [
     {
+      "id": "tierbici",
       "category": "ship",
-      "id": "tierbici"
+      "name_i18n": {
+        "zh-CN": "提尔比茨"
+      },
+      "thumbnail_uri": "shipicon/tierbici.png"
     }
   ],
   "name_i18n": {

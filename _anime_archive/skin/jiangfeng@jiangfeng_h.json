@@ -5,8 +5,12 @@
   "id": "jiangfeng@jiangfeng_h",
   "links": [
     {
+      "id": "jiangfeng",
       "category": "ship",
-      "id": "jiangfeng"
+      "name_i18n": {
+        "zh-CN": "江风"
+      },
+      "thumbnail_uri": "shipicon/jiangfeng.png"
     }
   ],
   "name_i18n": {

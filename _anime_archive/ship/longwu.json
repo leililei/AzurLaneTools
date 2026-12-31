@@ -5,16 +5,28 @@
   "id": "longwu",
   "links": [
     {
+      "id": "longwu@longwu",
       "category": "skin",
-      "id": "longwu@longwu"
+      "name_i18n": {
+        "zh-CN": "龙武 · 默认"
+      },
+      "thumbnail_uri": "shipicon/longwu.png"
     },
     {
+      "id": "longwu@longwu_2",
       "category": "skin",
-      "id": "longwu@longwu_2"
+      "name_i18n": {
+        "zh-CN": "龙武 · 腾龙新春宴"
+      },
+      "thumbnail_uri": "shipicon/longwu_2.png"
     },
     {
+      "id": "longwu@longwu_3",
       "category": "skin",
-      "id": "longwu@longwu_3"
+      "name_i18n": {
+        "zh-CN": "龙武 · 悠然碧海行"
+      },
+      "thumbnail_uri": "shipicon/longwu_3.png"
     }
   ],
   "name_i18n": {

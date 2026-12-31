@@ -5,16 +5,28 @@
   "id": "jiujinshan",
   "links": [
     {
+      "id": "jiujinshan@jiujinshan",
       "category": "skin",
-      "id": "jiujinshan@jiujinshan"
+      "name_i18n": {
+        "zh-CN": "旧金山 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jiujinshan.png"
     },
     {
+      "id": "jiujinshan@jiujinshan_3",
       "category": "skin",
-      "id": "jiujinshan@jiujinshan_3"
+      "name_i18n": {
+        "zh-CN": "旧金山 · Funny Bunny！"
+      },
+      "thumbnail_uri": "shipicon/jiujinshan_3.png"
     },
     {
+      "id": "jiujinshan@jiujinshan_4",
       "category": "skin",
-      "id": "jiujinshan@jiujinshan_4"
+      "name_i18n": {
+        "zh-CN": "旧金山 · It's showtime!"
+      },
+      "thumbnail_uri": "shipicon/jiujinshan_4.png"
     }
   ],
   "name_i18n": {

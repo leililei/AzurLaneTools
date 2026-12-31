@@ -5,12 +5,20 @@
   "id": "hongseshanmai",
   "links": [
     {
+      "id": "hongseshanmai@hongseshanmai",
       "category": "skin",
-      "id": "hongseshanmai@hongseshanmai"
+      "name_i18n": {
+        "zh-CN": "红色山脉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/hongseshanmai.png"
     },
     {
+      "id": "hongseshanmai@hongseshanmai_2",
       "category": "skin",
-      "id": "hongseshanmai@hongseshanmai_2"
+      "name_i18n": {
+        "zh-CN": "红色山脉 · 盲打练习：触觉麻将"
+      },
+      "thumbnail_uri": "shipicon/hongseshanmai_2.png"
     }
   ],
   "name_i18n": {

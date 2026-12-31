@@ -5,24 +5,44 @@
   "id": "haiyinlixi",
   "links": [
     {
+      "id": "haiyinlixi@haiyinlixi",
       "category": "skin",
-      "id": "haiyinlixi@haiyinlixi"
+      "name_i18n": {
+        "zh-CN": "海因里希亲王 · 默认"
+      },
+      "thumbnail_uri": "shipicon/haiyinlixi.png"
     },
     {
+      "id": "haiyinlixi@haiyinlixi_3",
       "category": "skin",
-      "id": "haiyinlixi@haiyinlixi_2"
+      "name_i18n": {
+        "zh-CN": "海因里希亲王 · 花火烂漫的春绘卷"
+      },
+      "thumbnail_uri": "shipicon/haiyinlixi_3.png"
     },
     {
+      "id": "haiyinlixi@haiyinlixi_2",
       "category": "skin",
-      "id": "haiyinlixi@haiyinlixi_3"
+      "name_i18n": {
+        "zh-CN": "海因里希亲王 · 泳池边的救生兔(?)"
+      },
+      "thumbnail_uri": "shipicon/haiyinlixi_2.png"
     },
     {
+      "id": "haiyinlixi@haiyinlixi_5",
       "category": "skin",
-      "id": "haiyinlixi@haiyinlixi_4"
+      "name_i18n": {
+        "zh-CN": "海因里希亲王 · 暗处的秘密老大？"
+      },
+      "thumbnail_uri": "shipicon/haiyinlixi_5.png"
     },
     {
+      "id": "haiyinlixi@haiyinlixi_4",
       "category": "skin",
-      "id": "haiyinlixi@haiyinlixi_5"
+      "name_i18n": {
+        "zh-CN": "海因里希亲王 · 专属舞台·Heinrich"
+      },
+      "thumbnail_uri": "shipicon/haiyinlixi_4.png"
     }
   ],
   "name_i18n": {

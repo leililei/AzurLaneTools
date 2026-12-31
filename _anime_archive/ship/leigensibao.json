@@ -5,16 +5,28 @@
   "id": "leigensibao",
   "links": [
     {
+      "id": "leigensibao@leigensibao",
       "category": "skin",
-      "id": "leigensibao@leigensibao"
+      "name_i18n": {
+        "zh-CN": "雷根斯堡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/leigensibao.png"
     },
     {
+      "id": "leigensibao@leigensibao_2",
       "category": "skin",
-      "id": "leigensibao@leigensibao_2"
+      "name_i18n": {
+        "zh-CN": "雷根斯堡 · 暗之龙，光之岸"
+      },
+      "thumbnail_uri": "shipicon/leigensibao_2.png"
     },
     {
+      "id": "leigensibao@leigensibao_3",
       "category": "skin",
-      "id": "leigensibao@leigensibao_3"
+      "name_i18n": {
+        "zh-CN": "雷根斯堡 · 仓库中的暗之龙"
+      },
+      "thumbnail_uri": "shipicon/leigensibao_3.png"
     }
   ],
   "name_i18n": {

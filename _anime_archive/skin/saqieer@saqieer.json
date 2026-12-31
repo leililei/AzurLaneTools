@@ -5,8 +5,12 @@
   "id": "saqieer@saqieer",
   "links": [
     {
+      "id": "saqieer",
       "category": "ship",
-      "id": "saqieer"
+      "name_i18n": {
+        "zh-CN": "撒切尔"
+      },
+      "thumbnail_uri": "shipicon/saqieer.png"
     }
   ],
   "name_i18n": {

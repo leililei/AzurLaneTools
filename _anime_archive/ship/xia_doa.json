@@ -5,12 +5,20 @@
   "id": "xia_doa",
   "links": [
     {
+      "id": "xia_doa@xia_doa",
       "category": "skin",
-      "id": "xia_doa@xia_doa"
+      "name_i18n": {
+        "zh-CN": "霞 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xia_doa.png"
     },
     {
+      "id": "xia_doa@xia_2_doa",
       "category": "skin",
-      "id": "xia_doa@xia_2_doa"
+      "name_i18n": {
+        "zh-CN": "霞 · 水边的霞光"
+      },
+      "thumbnail_uri": "shipicon/xia_2_doa.png"
     }
   ],
   "name_i18n": {

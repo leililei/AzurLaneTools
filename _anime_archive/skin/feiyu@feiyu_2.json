@@ -5,8 +5,12 @@
   "id": "feiyu@feiyu_2",
   "links": [
     {
+      "id": "feiyu",
       "category": "ship",
-      "id": "feiyu"
+      "name_i18n": {
+        "zh-CN": "鲱鱼"
+      },
+      "thumbnail_uri": "shipicon/feiyu.png"
     }
   ],
   "name_i18n": {

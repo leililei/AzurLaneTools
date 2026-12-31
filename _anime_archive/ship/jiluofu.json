@@ -5,20 +5,36 @@
   "id": "jiluofu",
   "links": [
     {
+      "id": "jiluofu@jiluofu",
       "category": "skin",
-      "id": "jiluofu@jiluofu"
+      "name_i18n": {
+        "zh-CN": "基洛夫 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jiluofu.png"
     },
     {
+      "id": "jiluofu@jiluofu_2",
       "category": "skin",
-      "id": "jiluofu@jiluofu_2"
+      "name_i18n": {
+        "zh-CN": "基洛夫 · 居家咖啡时间"
+      },
+      "thumbnail_uri": "shipicon/jiluofu_2.png"
     },
     {
+      "id": "jiluofu@jiluofu_3",
       "category": "skin",
-      "id": "jiluofu@jiluofu_3"
+      "name_i18n": {
+        "zh-CN": "基洛夫 · 疾速截击"
+      },
+      "thumbnail_uri": "shipicon/jiluofu_3.png"
     },
     {
+      "id": "jiluofu@jiluofu_4",
       "category": "skin",
-      "id": "jiluofu@jiluofu_4"
+      "name_i18n": {
+        "zh-CN": "基洛夫 · 巅峰之星"
+      },
+      "thumbnail_uri": "shipicon/jiluofu_4.png"
     }
   ],
   "name_i18n": {

@@ -5,24 +5,44 @@
   "id": "akasita",
   "links": [
     {
+      "id": "akasita@akasita",
       "category": "skin",
-      "id": "akasita@akasita"
+      "name_i18n": {
+        "zh-CN": "阿卡司塔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/akasita.png"
     },
     {
+      "id": "akasita@akasita_2",
       "category": "skin",
-      "id": "akasita@akasita_2"
+      "name_i18n": {
+        "zh-CN": "阿卡司塔 · 外出模式"
+      },
+      "thumbnail_uri": "shipicon/akasita_2.png"
     },
     {
+      "id": "akasita@akasita_3",
       "category": "skin",
-      "id": "akasita@akasita_3"
+      "name_i18n": {
+        "zh-CN": "阿卡司塔 · 元宵灯会"
+      },
+      "thumbnail_uri": "shipicon/akasita_3.png"
     },
     {
+      "id": "akasita@akasita_4",
       "category": "skin",
-      "id": "akasita@akasita_4"
+      "name_i18n": {
+        "zh-CN": "阿卡司塔 · 「白」与「黑」"
+      },
+      "thumbnail_uri": "shipicon/akasita_4.png"
     },
     {
+      "id": "akasita@akasita_g",
       "category": "skin",
-      "id": "akasita@akasita_g"
+      "name_i18n": {
+        "zh-CN": "阿卡司塔 · 阿卡司塔.改"
+      },
+      "thumbnail_uri": "shipicon/akasita_g.png"
     }
   ],
   "name_i18n": {

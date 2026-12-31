@@ -5,20 +5,36 @@
   "id": "jiuyun",
   "links": [
     {
+      "id": "jiuyun@jiuyun",
       "category": "skin",
-      "id": "jiuyun@jiuyun"
+      "name_i18n": {
+        "zh-CN": "酒匂 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jiuyun.png"
     },
     {
+      "id": "jiuyun@jiuyun_2",
       "category": "skin",
-      "id": "jiuyun@jiuyun_2"
+      "name_i18n": {
+        "zh-CN": "酒匂 · 团子的诱惑"
+      },
+      "thumbnail_uri": "shipicon/jiuyun_2.png"
     },
     {
+      "id": "jiuyun@jiuyun_3",
       "category": "skin",
-      "id": "jiuyun@jiuyun_3"
+      "name_i18n": {
+        "zh-CN": "酒匂 · 丛林的清凉小憩"
+      },
+      "thumbnail_uri": "shipicon/jiuyun_3.png"
     },
     {
+      "id": "jiuyun@jiuyun_4",
       "category": "skin",
-      "id": "jiuyun@jiuyun_4"
+      "name_i18n": {
+        "zh-CN": "酒匂 · 俏佳人组曲"
+      },
+      "thumbnail_uri": "shipicon/jiuyun_4.png"
     }
   ],
   "name_i18n": {

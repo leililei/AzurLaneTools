@@ -5,12 +5,20 @@
   "id": "bojiateli",
   "links": [
     {
+      "id": "bojiateli@bojiateli",
       "category": "skin",
-      "id": "bojiateli@bojiateli"
+      "name_i18n": {
+        "zh-CN": "博加特里 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bojiateli.png"
     },
     {
+      "id": "bojiateli@bojiateli_2",
       "category": "skin",
-      "id": "bojiateli@bojiateli_2"
+      "name_i18n": {
+        "zh-CN": "博加特里 · 情感数据维护中"
+      },
+      "thumbnail_uri": "shipicon/bojiateli_2.png"
     }
   ],
   "name_i18n": {

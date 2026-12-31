@@ -5,8 +5,12 @@
   "id": "lafei@lafei_g",
   "links": [
     {
+      "id": "lafei",
       "category": "ship",
-      "id": "lafei"
+      "name_i18n": {
+        "zh-CN": "拉菲"
+      },
+      "thumbnail_uri": "shipicon/lafei.png"
     }
   ],
   "name_i18n": {

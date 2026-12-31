@@ -5,8 +5,12 @@
   "id": "teluntuo@teluntuo_2",
   "links": [
     {
+      "id": "teluntuo",
       "category": "ship",
-      "id": "teluntuo"
+      "name_i18n": {
+        "zh-CN": "特伦托"
+      },
+      "thumbnail_uri": "shipicon/teluntuo.png"
     }
   ],
   "name_i18n": {

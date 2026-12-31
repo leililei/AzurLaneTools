@@ -5,12 +5,20 @@
   "id": "mengmeng_tolove",
   "links": [
     {
+      "id": "mengmeng_tolove@mengmeng_tolove",
       "category": "skin",
-      "id": "mengmeng_tolove@mengmeng_tolove"
+      "name_i18n": {
+        "zh-CN": "梦梦·贝莉雅·戴比路克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mengmeng_tolove.png"
     },
     {
+      "id": "mengmeng_tolove@mengmeng_2_tolove",
       "category": "skin",
-      "id": "mengmeng_tolove@mengmeng_2_tolove"
+      "name_i18n": {
+        "zh-CN": "梦梦·贝莉雅·戴比路克 · “梦”醒时分"
+      },
+      "thumbnail_uri": "shipicon/mengmeng_2_tolove.png"
     }
   ],
   "name_i18n": {

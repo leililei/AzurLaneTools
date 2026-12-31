@@ -5,8 +5,12 @@
   "id": "wuqi@wuqi_3",
   "links": [
     {
+      "id": "wuqi",
       "category": "ship",
-      "id": "wuqi"
+      "name_i18n": {
+        "zh-CN": "吾妻"
+      },
+      "thumbnail_uri": "shipicon/wuqi.png"
     }
   ],
   "name_i18n": {

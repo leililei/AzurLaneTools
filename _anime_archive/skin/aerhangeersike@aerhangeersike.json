@@ -5,8 +5,12 @@
   "id": "aerhangeersike@aerhangeersike",
   "links": [
     {
+      "id": "aerhangeersike",
       "category": "ship",
-      "id": "aerhangeersike"
+      "name_i18n": {
+        "zh-CN": "阿尔汉格尔斯克"
+      },
+      "thumbnail_uri": "shipicon/aerhangeersike.png"
     }
   ],
   "name_i18n": {

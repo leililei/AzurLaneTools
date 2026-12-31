@@ -5,16 +5,28 @@
   "id": "sheshuiyu",
   "links": [
     {
+      "id": "sheshuiyu@sheshuiyu",
       "category": "skin",
-      "id": "sheshuiyu@sheshuiyu"
+      "name_i18n": {
+        "zh-CN": "射水鱼 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sheshuiyu.png"
     },
     {
+      "id": "sheshuiyu@sheshuiyu_3",
       "category": "skin",
-      "id": "sheshuiyu@sheshuiyu_2"
+      "name_i18n": {
+        "zh-CN": "射水鱼 · 兔兔特调"
+      },
+      "thumbnail_uri": "shipicon/sheshuiyu_3.png"
     },
     {
+      "id": "sheshuiyu@sheshuiyu_2",
       "category": "skin",
-      "id": "sheshuiyu@sheshuiyu_3"
+      "name_i18n": {
+        "zh-CN": "射水鱼 · 不安分的邻座同学？"
+      },
+      "thumbnail_uri": "shipicon/sheshuiyu_2.png"
     }
   ],
   "name_i18n": {

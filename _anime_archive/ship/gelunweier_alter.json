@@ -5,8 +5,12 @@
   "id": "gelunweier_alter",
   "links": [
     {
+      "id": "gelunweier_alter@gelunweier_alter",
       "category": "skin",
-      "id": "gelunweier_alter@gelunweier_alter"
+      "name_i18n": {
+        "zh-CN": "格伦维尔·META · 默认"
+      },
+      "thumbnail_uri": "shipicon/gelunweier_alter.png"
     }
   ],
   "name_i18n": {

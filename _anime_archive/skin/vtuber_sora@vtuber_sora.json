@@ -5,8 +5,12 @@
   "id": "vtuber_sora@vtuber_sora",
   "links": [
     {
+      "id": "vtuber_sora",
       "category": "ship",
-      "id": "vtuber_sora"
+      "name_i18n": {
+        "zh-CN": "时乃空"
+      },
+      "thumbnail_uri": "shipicon/vtuber_sora.png"
     }
   ],
   "name_i18n": {

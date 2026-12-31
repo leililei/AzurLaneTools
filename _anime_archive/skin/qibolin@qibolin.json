@@ -5,8 +5,12 @@
   "id": "qibolin@qibolin",
   "links": [
     {
+      "id": "qibolin",
       "category": "ship",
-      "id": "qibolin"
+      "name_i18n": {
+        "zh-CN": "齐柏林伯爵"
+      },
+      "thumbnail_uri": "shipicon/qibolin.png"
     }
   ],
   "name_i18n": {

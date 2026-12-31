@@ -5,8 +5,12 @@
   "id": "beiyaen_alter@beiyaen_alter",
   "links": [
     {
+      "id": "beiyaen_alter",
       "category": "ship",
-      "id": "beiyaen_alter"
+      "name_i18n": {
+        "zh-CN": "贝亚恩·META"
+      },
+      "thumbnail_uri": "shipicon/beiyaen_alter.png"
     }
   ],
   "name_i18n": {

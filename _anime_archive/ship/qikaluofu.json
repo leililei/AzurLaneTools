@@ -5,12 +5,20 @@
   "id": "qikaluofu",
   "links": [
     {
+      "id": "qikaluofu@qikaluofu",
       "category": "skin",
-      "id": "qikaluofu@qikaluofu"
+      "name_i18n": {
+        "zh-CN": "契卡洛夫 · 默认"
+      },
+      "thumbnail_uri": "shipicon/qikaluofu.png"
     },
     {
+      "id": "qikaluofu@qikaluofu_2",
       "category": "skin",
-      "id": "qikaluofu@qikaluofu_2"
+      "name_i18n": {
+        "zh-CN": "契卡洛夫 · 黄昏的假日海滨"
+      },
+      "thumbnail_uri": "shipicon/qikaluofu_2.png"
     }
   ],
   "name_i18n": {

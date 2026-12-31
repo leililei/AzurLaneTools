@@ -5,20 +5,36 @@
   "id": "feiteliekaer",
   "links": [
     {
+      "id": "feiteliekaer@feiteliekaer",
       "category": "skin",
-      "id": "feiteliekaer@feiteliekaer"
+      "name_i18n": {
+        "zh-CN": "腓特烈·卡尔 · 默认"
+      },
+      "thumbnail_uri": "shipicon/feiteliekaer.png"
     },
     {
+      "id": "feiteliekaer@feiteliekaer_2",
       "category": "skin",
-      "id": "feiteliekaer@feiteliekaer_2"
+      "name_i18n": {
+        "zh-CN": "腓特烈·卡尔 · 沉溺于爱的游戏"
+      },
+      "thumbnail_uri": "shipicon/feiteliekaer_2.png"
     },
     {
+      "id": "feiteliekaer@feiteliekaer_3",
       "category": "skin",
-      "id": "feiteliekaer@feiteliekaer_3"
+      "name_i18n": {
+        "zh-CN": "腓特烈·卡尔 · 夏日防晒计划"
+      },
+      "thumbnail_uri": "shipicon/feiteliekaer_3.png"
     },
     {
+      "id": "feiteliekaer@feiteliekaer_4",
       "category": "skin",
-      "id": "feiteliekaer@feiteliekaer_4"
+      "name_i18n": {
+        "zh-CN": "腓特烈·卡尔 · 午夜频道"
+      },
+      "thumbnail_uri": "shipicon/feiteliekaer_4.png"
     }
   ],
   "name_i18n": {

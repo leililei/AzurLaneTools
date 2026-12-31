@@ -5,8 +5,12 @@
   "id": "jiqi@jiqi_2",
   "links": [
     {
+      "id": "jiqi",
       "category": "ship",
-      "id": "jiqi"
+      "name_i18n": {
+        "zh-CN": "棘鳍"
+      },
+      "thumbnail_uri": "shipicon/jiqi.png"
     }
   ],
   "name_i18n": {

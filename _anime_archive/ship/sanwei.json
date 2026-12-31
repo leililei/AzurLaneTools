@@ -5,12 +5,20 @@
   "id": "sanwei",
   "links": [
     {
+      "id": "sanwei@sanwei",
       "category": "skin",
-      "id": "sanwei@sanwei"
+      "name_i18n": {
+        "zh-CN": "三隈 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sanwei.png"
     },
     {
+      "id": "sanwei@sanwei_2",
       "category": "skin",
-      "id": "sanwei@sanwei_2"
+      "name_i18n": {
+        "zh-CN": "三隈 · 花辞·献舞"
+      },
+      "thumbnail_uri": "shipicon/sanwei_2.png"
     }
   ],
   "name_i18n": {

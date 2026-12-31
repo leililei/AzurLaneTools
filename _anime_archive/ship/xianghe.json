@@ -5,24 +5,44 @@
   "id": "xianghe",
   "links": [
     {
+      "id": "xianghe@xianghe",
       "category": "skin",
-      "id": "xianghe@xianghe"
+      "name_i18n": {
+        "zh-CN": "翔鹤 · 默认"
+      },
+      "thumbnail_uri": "shipicon/xianghe.png"
     },
     {
+      "id": "xianghe@xianghe_2",
       "category": "skin",
-      "id": "xianghe@xianghe_2"
+      "name_i18n": {
+        "zh-CN": "翔鹤 · 散花舞鹤"
+      },
+      "thumbnail_uri": "shipicon/xianghe_2.png"
     },
     {
+      "id": "xianghe@xianghe_3",
       "category": "skin",
-      "id": "xianghe@xianghe_3"
+      "name_i18n": {
+        "zh-CN": "翔鹤 · 疾速之鹤"
+      },
+      "thumbnail_uri": "shipicon/xianghe_3.png"
     },
     {
+      "id": "xianghe@xianghe_4",
       "category": "skin",
-      "id": "xianghe@xianghe_4"
+      "name_i18n": {
+        "zh-CN": "翔鹤 · 飞雪织缘"
+      },
+      "thumbnail_uri": "shipicon/xianghe_4.png"
     },
     {
+      "id": "xianghe@xianghe_h",
       "category": "skin",
-      "id": "xianghe@xianghe_h"
+      "name_i18n": {
+        "zh-CN": "翔鹤 · 鸣鹤衔禧"
+      },
+      "thumbnail_uri": "shipicon/xianghe_h.png"
     }
   ],
   "name_i18n": {

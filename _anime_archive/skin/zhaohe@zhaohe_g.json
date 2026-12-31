@@ -5,8 +5,12 @@
   "id": "zhaohe@zhaohe_g",
   "links": [
     {
+      "id": "zhaohe",
       "category": "ship",
-      "id": "zhaohe"
+      "name_i18n": {
+        "zh-CN": "肇和"
+      },
+      "thumbnail_uri": "shipicon/zhaohe.png"
     }
   ],
   "name_i18n": {

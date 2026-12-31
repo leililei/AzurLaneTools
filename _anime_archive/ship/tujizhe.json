@@ -5,12 +5,20 @@
   "id": "tujizhe",
   "links": [
     {
+      "id": "tujizhe@tujizhe",
       "category": "skin",
-      "id": "tujizhe@tujizhe"
+      "name_i18n": {
+        "zh-CN": "突击者 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tujizhe.png"
     },
     {
+      "id": "tujizhe@tujizhe_g",
       "category": "skin",
-      "id": "tujizhe@tujizhe_g"
+      "name_i18n": {
+        "zh-CN": "突击者 · 突击者.改"
+      },
+      "thumbnail_uri": "shipicon/tujizhe_g.png"
     }
   ],
   "name_i18n": {

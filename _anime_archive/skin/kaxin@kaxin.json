@@ -5,8 +5,12 @@
   "id": "kaxin@kaxin",
   "links": [
     {
+      "id": "kaxin",
       "category": "ship",
-      "id": "kaxin"
+      "name_i18n": {
+        "zh-CN": "卡辛"
+      },
+      "thumbnail_uri": "shipicon/kaxin.png"
     }
   ],
   "name_i18n": {

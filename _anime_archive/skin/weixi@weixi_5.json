@@ -5,8 +5,12 @@
   "id": "weixi@weixi_5",
   "links": [
     {
+      "id": "weixi",
       "category": "ship",
-      "id": "weixi"
+      "name_i18n": {
+        "zh-CN": "威悉"
+      },
+      "thumbnail_uri": "shipicon/weixi.png"
     }
   ],
   "name_i18n": {

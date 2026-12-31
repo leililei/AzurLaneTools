@@ -5,36 +5,68 @@
   "id": "dafeng",
   "links": [
     {
+      "id": "dafeng@dafeng",
       "category": "skin",
-      "id": "dafeng@dafeng"
+      "name_i18n": {
+        "zh-CN": "大凤 · 默认"
+      },
+      "thumbnail_uri": "shipicon/dafeng.png"
     },
     {
+      "id": "dafeng@dafeng_2",
       "category": "skin",
-      "id": "dafeng@dafeng_2"
+      "name_i18n": {
+        "zh-CN": "大凤 · 毒苹果"
+      },
+      "thumbnail_uri": "shipicon/dafeng_2.png"
     },
     {
+      "id": "dafeng@dafeng_4",
       "category": "skin",
-      "id": "dafeng@dafeng_3"
+      "name_i18n": {
+        "zh-CN": "大凤 · 凤鸣春晓"
+      },
+      "thumbnail_uri": "shipicon/dafeng_4.png"
     },
     {
+      "id": "dafeng@dafeng_5",
       "category": "skin",
-      "id": "dafeng@dafeng_4"
+      "name_i18n": {
+        "zh-CN": "大凤 · 恋慕伴侣"
+      },
+      "thumbnail_uri": "shipicon/dafeng_5.png"
     },
     {
+      "id": "dafeng@dafeng_3",
       "category": "skin",
-      "id": "dafeng@dafeng_5"
+      "name_i18n": {
+        "zh-CN": "大凤 · 放学后的甜蜜时光"
+      },
+      "thumbnail_uri": "shipicon/dafeng_3.png"
     },
     {
+      "id": "dafeng@dafeng_6",
       "category": "skin",
-      "id": "dafeng@dafeng_6"
+      "name_i18n": {
+        "zh-CN": "大凤 · 海滨的白日美梦"
+      },
+      "thumbnail_uri": "shipicon/dafeng_6.png"
     },
     {
+      "id": "dafeng@dafeng_7",
       "category": "skin",
-      "id": "dafeng@dafeng_7"
+      "name_i18n": {
+        "zh-CN": "大凤 · 绮愿良宵"
+      },
+      "thumbnail_uri": "shipicon/dafeng_7.png"
     },
     {
+      "id": "dafeng@dafeng_h",
       "category": "skin",
-      "id": "dafeng@dafeng_h"
+      "name_i18n": {
+        "zh-CN": "大凤 · 潮风的吸引"
+      },
+      "thumbnail_uri": "shipicon/dafeng_h.png"
     }
   ],
   "name_i18n": {

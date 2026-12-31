@@ -5,12 +5,20 @@
   "id": "beilaosenlin",
   "links": [
     {
+      "id": "beilaosenlin@beilaosenlin",
       "category": "skin",
-      "id": "beilaosenlin@beilaosenlin"
+      "name_i18n": {
+        "zh-CN": "贝劳森林 · 默认"
+      },
+      "thumbnail_uri": "shipicon/beilaosenlin.png"
     },
     {
+      "id": "beilaosenlin@beilaosenlin_2",
       "category": "skin",
-      "id": "beilaosenlin@beilaosenlin_2"
+      "name_i18n": {
+        "zh-CN": "贝劳森林 · 水色疗愈"
+      },
+      "thumbnail_uri": "shipicon/beilaosenlin_2.png"
     }
   ],
   "name_i18n": {

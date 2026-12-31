@@ -5,8 +5,12 @@
   "id": "mali@mali",
   "links": [
     {
+      "id": "mali",
       "category": "ship",
-      "id": "mali"
+      "name_i18n": {
+        "zh-CN": "玛丽·西莱斯特号"
+      },
+      "thumbnail_uri": "shipicon/mali.png"
     }
   ],
   "name_i18n": {

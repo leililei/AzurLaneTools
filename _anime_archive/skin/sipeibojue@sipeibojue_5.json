@@ -5,8 +5,12 @@
   "id": "sipeibojue@sipeibojue_5",
   "links": [
     {
+      "id": "sipeibojue",
       "category": "ship",
-      "id": "sipeibojue"
+      "name_i18n": {
+        "zh-CN": "斯佩伯爵海军上将"
+      },
+      "thumbnail_uri": "shipicon/sipeibojue.png"
     }
   ],
   "name_i18n": {

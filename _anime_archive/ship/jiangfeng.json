@@ -5,20 +5,36 @@
   "id": "jiangfeng",
   "links": [
     {
+      "id": "jiangfeng@jiangfeng",
       "category": "skin",
-      "id": "jiangfeng@jiangfeng"
+      "name_i18n": {
+        "zh-CN": "江风 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jiangfeng.png"
     },
     {
+      "id": "jiangfeng@jiangfeng_2",
       "category": "skin",
-      "id": "jiangfeng@jiangfeng_2"
+      "name_i18n": {
+        "zh-CN": "江风 · 间奏·黑白"
+      },
+      "thumbnail_uri": "shipicon/jiangfeng_2.png"
     },
     {
+      "id": "jiangfeng@jiangfeng_3",
       "category": "skin",
-      "id": "jiangfeng@jiangfeng_3"
+      "name_i18n": {
+        "zh-CN": "江风 · 忠心的守护灵狐"
+      },
+      "thumbnail_uri": "shipicon/jiangfeng_3.png"
     },
     {
+      "id": "jiangfeng@jiangfeng_h",
       "category": "skin",
-      "id": "jiangfeng@jiangfeng_h"
+      "name_i18n": {
+        "zh-CN": "江风 · 美梦构造论"
+      },
+      "thumbnail_uri": "shipicon/jiangfeng_h.png"
     }
   ],
   "name_i18n": {

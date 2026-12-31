@@ -5,8 +5,12 @@
   "id": "birui_younv@birui_younv",
   "links": [
     {
+      "id": "birui_younv",
       "category": "ship",
-      "id": "birui_younv"
+      "name_i18n": {
+        "zh-CN": "小比叡"
+      },
+      "thumbnail_uri": "shipicon/birui_younv.png"
     }
   ],
   "name_i18n": {

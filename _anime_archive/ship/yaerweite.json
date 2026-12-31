@@ -5,12 +5,20 @@
   "id": "yaerweite",
   "links": [
     {
+      "id": "yaerweite@yaerweite",
       "category": "skin",
-      "id": "yaerweite@yaerweite"
+      "name_i18n": {
+        "zh-CN": "亚尔薇特 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yaerweite.png"
     },
     {
+      "id": "yaerweite@yaerweite_2",
       "category": "skin",
-      "id": "yaerweite@yaerweite_2"
+      "name_i18n": {
+        "zh-CN": "亚尔薇特 · 灼热中的秘密"
+      },
+      "thumbnail_uri": "shipicon/yaerweite_2.png"
     }
   ],
   "name_i18n": {

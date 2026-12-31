@@ -5,20 +5,36 @@
   "id": "anshan",
   "links": [
     {
+      "id": "anshan@anshan",
       "category": "skin",
-      "id": "anshan@anshan"
+      "name_i18n": {
+        "zh-CN": "鞍山 · 默认"
+      },
+      "thumbnail_uri": "shipicon/anshan.png"
     },
     {
+      "id": "anshan@anshan_2",
       "category": "skin",
-      "id": "anshan@anshan_2"
+      "name_i18n": {
+        "zh-CN": "鞍山 · 和平的号角"
+      },
+      "thumbnail_uri": "shipicon/anshan_2.png"
     },
     {
+      "id": "anshan@anshan_3",
       "category": "skin",
-      "id": "anshan@anshan_3"
+      "name_i18n": {
+        "zh-CN": "鞍山 · 夕照伊人"
+      },
+      "thumbnail_uri": "shipicon/anshan_3.png"
     },
     {
+      "id": "anshan@anshan_g",
       "category": "skin",
-      "id": "anshan@anshan_g"
+      "name_i18n": {
+        "zh-CN": "鞍山 · 鞍山.改"
+      },
+      "thumbnail_uri": "shipicon/anshan_g.png"
     }
   ],
   "name_i18n": {

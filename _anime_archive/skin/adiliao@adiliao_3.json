@@ -5,8 +5,12 @@
   "id": "adiliao@adiliao_3",
   "links": [
     {
+      "id": "adiliao",
       "category": "ship",
-      "id": "adiliao"
+      "name_i18n": {
+        "zh-CN": "阿蒂利奥·雷戈洛"
+      },
+      "thumbnail_uri": "shipicon/adiliao.png"
     }
   ],
   "name_i18n": {

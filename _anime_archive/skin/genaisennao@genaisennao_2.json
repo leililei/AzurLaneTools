@@ -5,8 +5,12 @@
   "id": "genaisennao@genaisennao_2",
   "links": [
     {
+      "id": "genaisennao",
       "category": "ship",
-      "id": "genaisennao"
+      "name_i18n": {
+        "zh-CN": "格奈森瑙"
+      },
+      "thumbnail_uri": "shipicon/genaisennao.png"
     }
   ],
   "name_i18n": {

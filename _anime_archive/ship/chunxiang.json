@@ -5,12 +5,20 @@
   "id": "chunxiang",
   "links": [
     {
+      "id": "chunxiang@chunxiang",
       "category": "skin",
-      "id": "chunxiang@chunxiang"
+      "name_i18n": {
+        "zh-CN": "天海春香 · 默认"
+      },
+      "thumbnail_uri": "shipicon/chunxiang.png"
     },
     {
+      "id": "chunxiang@chunxiang_2",
       "category": "skin",
-      "id": "chunxiang@chunxiang_2"
+      "name_i18n": {
+        "zh-CN": "天海春香 · 喧嚣中的静谧"
+      },
+      "thumbnail_uri": "shipicon/chunxiang_2.png"
     }
   ],
   "name_i18n": {

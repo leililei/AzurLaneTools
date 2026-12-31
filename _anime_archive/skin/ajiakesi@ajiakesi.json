@@ -5,8 +5,12 @@
   "id": "ajiakesi@ajiakesi",
   "links": [
     {
+      "id": "ajiakesi",
       "category": "ship",
-      "id": "ajiakesi"
+      "name_i18n": {
+        "zh-CN": "阿贾克斯"
+      },
+      "thumbnail_uri": "shipicon/ajiakesi.png"
     }
   ],
   "name_i18n": {

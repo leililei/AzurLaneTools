@@ -5,12 +5,20 @@
   "id": "pizibao",
   "links": [
     {
+      "id": "pizibao@pizibao",
       "category": "skin",
-      "id": "pizibao@pizibao"
+      "name_i18n": {
+        "zh-CN": "匹兹堡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/pizibao.png"
     },
     {
+      "id": "pizibao@pizibao_2",
       "category": "skin",
-      "id": "pizibao@pizibao_2"
+      "name_i18n": {
+        "zh-CN": "匹兹堡 · 斟酒女郎的赌局"
+      },
+      "thumbnail_uri": "shipicon/pizibao_2.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "yalisangna@yalisangna",
   "links": [
     {
+      "id": "yalisangna",
       "category": "ship",
-      "id": "yalisangna"
+      "name_i18n": {
+        "zh-CN": "亚利桑那"
+      },
+      "thumbnail_uri": "shipicon/yalisangna.png"
     }
   ],
   "name_i18n": {

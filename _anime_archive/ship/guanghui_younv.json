@@ -5,8 +5,12 @@
   "id": "guanghui_younv",
   "links": [
     {
+      "id": "guanghui_younv@guanghui_younv",
       "category": "skin",
-      "id": "guanghui_younv@guanghui_younv"
+      "name_i18n": {
+        "zh-CN": "小光辉 · 默认"
+      },
+      "thumbnail_uri": "shipicon/guanghui_younv.png"
     }
   ],
   "name_i18n": {

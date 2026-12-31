@@ -5,8 +5,12 @@
   "id": "zi_shanluan@zi_2_shanluan",
   "links": [
     {
+      "id": "zi_shanluan",
       "category": "ship",
-      "id": "zi_shanluan"
+      "name_i18n": {
+        "zh-CN": "紫"
+      },
+      "thumbnail_uri": "shipicon/zi_shanluan.png"
     }
   ],
   "name_i18n": {

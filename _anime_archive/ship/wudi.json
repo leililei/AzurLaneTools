@@ -5,12 +5,20 @@
   "id": "wudi",
   "links": [
     {
+      "id": "wudi@wudi",
       "category": "skin",
-      "id": "wudi@wudi"
+      "name_i18n": {
+        "zh-CN": "无敌 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wudi.png"
     },
     {
+      "id": "wudi@wudi_2",
       "category": "skin",
-      "id": "wudi@wudi_2"
+      "name_i18n": {
+        "zh-CN": "无敌 · 护花使者？"
+      },
+      "thumbnail_uri": "shipicon/wudi_2.png"
     }
   ],
   "name_i18n": {

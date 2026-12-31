@@ -5,8 +5,12 @@
   "id": "bulunxierde@bulunxierde",
   "links": [
     {
+      "id": "bulunxierde",
       "category": "ship",
-      "id": "bulunxierde"
+      "name_i18n": {
+        "zh-CN": "布伦希尔德"
+      },
+      "thumbnail_uri": "shipicon/bulunxierde.png"
     }
   ],
   "name_i18n": {

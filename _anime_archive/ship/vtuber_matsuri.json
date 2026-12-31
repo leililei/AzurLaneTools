@@ -5,12 +5,20 @@
   "id": "vtuber_matsuri",
   "links": [
     {
+      "id": "vtuber_matsuri@vtuber_matsuri",
       "category": "skin",
-      "id": "vtuber_matsuri@vtuber_matsuri"
+      "name_i18n": {
+        "zh-CN": "夏色祭 · 默认"
+      },
+      "thumbnail_uri": "shipicon/vtuber_matsuri.png"
     },
     {
+      "id": "vtuber_matsuri@vtuber_matsuri_2",
       "category": "skin",
-      "id": "vtuber_matsuri@vtuber_matsuri_2"
+      "name_i18n": {
+        "zh-CN": "夏色祭 · 祭的居家日"
+      },
+      "thumbnail_uri": "shipicon/vtuber_matsuri_2.png"
     }
   ],
   "name_i18n": {

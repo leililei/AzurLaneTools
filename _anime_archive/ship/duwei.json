@@ -5,16 +5,28 @@
   "id": "duwei",
   "links": [
     {
+      "id": "duwei@duwei",
       "category": "skin",
-      "id": "duwei@duwei"
+      "name_i18n": {
+        "zh-CN": "杜威 · 默认"
+      },
+      "thumbnail_uri": "shipicon/duwei.png"
     },
     {
+      "id": "duwei@duwei_2",
       "category": "skin",
-      "id": "duwei@duwei_2"
+      "name_i18n": {
+        "zh-CN": "杜威 · 夏日憧憬"
+      },
+      "thumbnail_uri": "shipicon/duwei_2.png"
     },
     {
+      "id": "duwei@duwei_3",
       "category": "skin",
-      "id": "duwei@duwei_3"
+      "name_i18n": {
+        "zh-CN": "杜威 · 冬夜的感谢"
+      },
+      "thumbnail_uri": "shipicon/duwei_3.png"
     }
   ],
   "name_i18n": {

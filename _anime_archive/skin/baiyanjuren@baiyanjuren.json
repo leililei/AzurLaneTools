@@ -5,8 +5,12 @@
   "id": "baiyanjuren@baiyanjuren",
   "links": [
     {
+      "id": "baiyanjuren",
       "category": "ship",
-      "id": "baiyanjuren"
+      "name_i18n": {
+        "zh-CN": "百眼巨人"
+      },
+      "thumbnail_uri": "shipicon/baiyanjuren.png"
     }
   ],
   "name_i18n": {

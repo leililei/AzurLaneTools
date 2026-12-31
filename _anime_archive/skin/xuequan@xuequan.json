@@ -5,8 +5,12 @@
   "id": "xuequan@xuequan",
   "links": [
     {
+      "id": "xuequan",
       "category": "ship",
-      "id": "xuequan"
+      "name_i18n": {
+        "zh-CN": "雪泉"
+      },
+      "thumbnail_uri": "shipicon/xuequan.png"
     }
   ],
   "name_i18n": {

@@ -5,16 +5,28 @@
   "id": "makeboluo",
   "links": [
     {
+      "id": "makeboluo@makeboluo",
       "category": "skin",
-      "id": "makeboluo@makeboluo"
+      "name_i18n": {
+        "zh-CN": "马可波罗 · 默认"
+      },
+      "thumbnail_uri": "shipicon/makeboluo.png"
     },
     {
+      "id": "makeboluo@makeboluo_2",
       "category": "skin",
-      "id": "makeboluo@makeboluo_2"
+      "name_i18n": {
+        "zh-CN": "马可波罗 · Lovely Million"
+      },
+      "thumbnail_uri": "shipicon/makeboluo_2.png"
     },
     {
+      "id": "makeboluo@makeboluo_3",
       "category": "skin",
-      "id": "makeboluo@makeboluo_3"
+      "name_i18n": {
+        "zh-CN": "马可波罗 · 好戏开幕！惊奇Show"
+      },
+      "thumbnail_uri": "shipicon/makeboluo_3.png"
     }
   ],
   "name_i18n": {

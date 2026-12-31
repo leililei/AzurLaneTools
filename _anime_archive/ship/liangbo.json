@@ -5,12 +5,20 @@
   "id": "liangbo",
   "links": [
     {
+      "id": "liangbo@liangbo",
       "category": "skin",
-      "id": "liangbo@liangbo"
+      "name_i18n": {
+        "zh-CN": "凉波 · 默认"
+      },
+      "thumbnail_uri": "shipicon/liangbo.png"
     },
     {
+      "id": "liangbo@liangbo_2",
       "category": "skin",
-      "id": "liangbo@liangbo_2"
+      "name_i18n": {
+        "zh-CN": "凉波 · 舞会前的着装准备"
+      },
+      "thumbnail_uri": "shipicon/liangbo_2.png"
     }
   ],
   "name_i18n": {

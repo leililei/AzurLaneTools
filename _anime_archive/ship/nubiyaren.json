@@ -5,16 +5,28 @@
   "id": "nubiyaren",
   "links": [
     {
+      "id": "nubiyaren@nubiyaren",
       "category": "skin",
-      "id": "nubiyaren@nubiyaren"
+      "name_i18n": {
+        "zh-CN": "努比亚人 · 默认"
+      },
+      "thumbnail_uri": "shipicon/nubiyaren.png"
     },
     {
+      "id": "nubiyaren@nubiyaren_2",
       "category": "skin",
-      "id": "nubiyaren@nubiyaren_2"
+      "name_i18n": {
+        "zh-CN": "努比亚人 · 传统魔药调配"
+      },
+      "thumbnail_uri": "shipicon/nubiyaren_2.png"
     },
     {
+      "id": "nubiyaren@nubiyaren_3",
       "category": "skin",
-      "id": "nubiyaren@nubiyaren_3"
+      "name_i18n": {
+        "zh-CN": "努比亚人 · 现代笨女仆挑战？！"
+      },
+      "thumbnail_uri": "shipicon/nubiyaren_3.png"
     }
   ],
   "name_i18n": {

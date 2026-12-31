@@ -5,8 +5,12 @@
   "id": "sailimiye@sailimiye",
   "links": [
     {
+      "id": "sailimiye",
       "category": "ship",
-      "id": "sailimiye"
+      "name_i18n": {
+        "zh-CN": "塞利米耶号"
+      },
+      "thumbnail_uri": "shipicon/sailimiye.png"
     }
   ],
   "name_i18n": {

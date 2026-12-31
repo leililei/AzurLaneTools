@@ -5,8 +5,12 @@
   "id": "shanfeng@shanfeng_2",
   "links": [
     {
+      "id": "shanfeng",
       "category": "ship",
-      "id": "shanfeng"
+      "name_i18n": {
+        "zh-CN": "山风"
+      },
+      "thumbnail_uri": "shipicon/shanfeng.png"
     }
   ],
   "name_i18n": {

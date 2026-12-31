@@ -5,20 +5,36 @@
   "id": "siwanshi",
   "links": [
     {
+      "id": "siwanshi@siwanshi",
       "category": "skin",
-      "id": "siwanshi@siwanshi"
+      "name_i18n": {
+        "zh-CN": "四万十 · 默认"
+      },
+      "thumbnail_uri": "shipicon/siwanshi.png"
     },
     {
+      "id": "siwanshi@siwanshi_2",
       "category": "skin",
-      "id": "siwanshi@siwanshi_2"
+      "name_i18n": {
+        "zh-CN": "四万十 · 热乎乎的龙神大人？"
+      },
+      "thumbnail_uri": "shipicon/siwanshi_2.png"
     },
     {
+      "id": "siwanshi@siwanshi_3",
       "category": "skin",
-      "id": "siwanshi@siwanshi_3"
+      "name_i18n": {
+        "zh-CN": "四万十 · 优哉游哉的龙神大人"
+      },
+      "thumbnail_uri": "shipicon/siwanshi_3.png"
     },
     {
+      "id": "siwanshi@siwanshi_4",
       "category": "skin",
-      "id": "siwanshi@siwanshi_4"
+      "name_i18n": {
+        "zh-CN": "四万十 · 优哉游哉的龙神大人"
+      },
+      "thumbnail_uri": "shipicon/siwanshi_4.png"
     }
   ],
   "name_i18n": {

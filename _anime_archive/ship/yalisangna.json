@@ -5,12 +5,20 @@
   "id": "yalisangna",
   "links": [
     {
+      "id": "yalisangna@yalisangna",
       "category": "skin",
-      "id": "yalisangna@yalisangna"
+      "name_i18n": {
+        "zh-CN": "亚利桑那 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yalisangna.png"
     },
     {
+      "id": "yalisangna@yalisangna_2",
       "category": "skin",
-      "id": "yalisangna@yalisangna_2"
+      "name_i18n": {
+        "zh-CN": "亚利桑那 · 异域的舞姬"
+      },
+      "thumbnail_uri": "shipicon/yalisangna_2.png"
     }
   ],
   "name_i18n": {

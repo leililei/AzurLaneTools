@@ -5,8 +5,12 @@
   "id": "z16@z16_2",
   "links": [
     {
+      "id": "z16",
       "category": "ship",
-      "id": "z16"
+      "name_i18n": {
+        "zh-CN": "Z16"
+      },
+      "thumbnail_uri": "shipicon/z16.png"
     }
   ],
   "name_i18n": {

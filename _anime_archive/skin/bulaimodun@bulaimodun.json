@@ -5,8 +5,12 @@
   "id": "bulaimodun@bulaimodun",
   "links": [
     {
+      "id": "bulaimodun",
       "category": "ship",
-      "id": "bulaimodun"
+      "name_i18n": {
+        "zh-CN": "布莱默顿"
+      },
+      "thumbnail_uri": "shipicon/bulaimodun.png"
     }
   ],
   "name_i18n": {

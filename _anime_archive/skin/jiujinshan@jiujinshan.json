@@ -5,8 +5,12 @@
   "id": "jiujinshan@jiujinshan",
   "links": [
     {
+      "id": "jiujinshan",
       "category": "ship",
-      "id": "jiujinshan"
+      "name_i18n": {
+        "zh-CN": "旧金山"
+      },
+      "thumbnail_uri": "shipicon/jiujinshan.png"
     }
   ],
   "name_i18n": {

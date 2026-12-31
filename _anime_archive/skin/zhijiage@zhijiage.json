@@ -5,8 +5,12 @@
   "id": "zhijiage@zhijiage",
   "links": [
     {
+      "id": "zhijiage",
       "category": "ship",
-      "id": "zhijiage"
+      "name_i18n": {
+        "zh-CN": "芝加哥"
+      },
+      "thumbnail_uri": "shipicon/zhijiage.png"
     }
   ],
   "name_i18n": {

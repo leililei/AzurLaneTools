@@ -5,12 +5,20 @@
   "id": "huoli",
   "links": [
     {
+      "id": "huoli@huoli",
       "category": "skin",
-      "id": "huoli@huoli"
+      "name_i18n": {
+        "zh-CN": "火力 · 默认"
+      },
+      "thumbnail_uri": "shipicon/huoli.png"
     },
     {
+      "id": "huoli@huoli_2",
       "category": "skin",
-      "id": "huoli@huoli_2"
+      "name_i18n": {
+        "zh-CN": "火力 · 正义新星"
+      },
+      "thumbnail_uri": "shipicon/huoli_2.png"
     }
   ],
   "name_i18n": {

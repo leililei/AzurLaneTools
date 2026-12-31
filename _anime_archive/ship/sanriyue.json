@@ -5,12 +5,20 @@
   "id": "sanriyue",
   "links": [
     {
+      "id": "sanriyue@sanriyue",
       "category": "skin",
-      "id": "sanriyue@sanriyue"
+      "name_i18n": {
+        "zh-CN": "三日月 · 默认"
+      },
+      "thumbnail_uri": "shipicon/sanriyue.png"
     },
     {
+      "id": "sanriyue@sanriyue_2",
       "category": "skin",
-      "id": "sanriyue@sanriyue_2"
+      "name_i18n": {
+        "zh-CN": "三日月 · 僵尸小姐驾到！"
+      },
+      "thumbnail_uri": "shipicon/sanriyue_2.png"
     }
   ],
   "name_i18n": {

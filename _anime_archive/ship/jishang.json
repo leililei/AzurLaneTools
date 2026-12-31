@@ -5,16 +5,28 @@
   "id": "jishang",
   "links": [
     {
+      "id": "jishang@jishang",
       "category": "skin",
-      "id": "jishang@jishang"
+      "name_i18n": {
+        "zh-CN": "吉尚 · 默认"
+      },
+      "thumbnail_uri": "shipicon/jishang.png"
     },
     {
+      "id": "jishang@jishang_2",
       "category": "skin",
-      "id": "jishang@jishang_2"
+      "name_i18n": {
+        "zh-CN": "吉尚 · 冰上的魔女"
+      },
+      "thumbnail_uri": "shipicon/jishang_2.png"
     },
     {
+      "id": "jishang@jishang_3",
       "category": "skin",
-      "id": "jishang@jishang_3"
+      "name_i18n": {
+        "zh-CN": "吉尚 · Milk&Kiss"
+      },
+      "thumbnail_uri": "shipicon/jishang_3.png"
     }
   ],
   "name_i18n": {

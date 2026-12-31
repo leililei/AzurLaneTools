@@ -5,12 +5,20 @@
   "id": "mujin",
   "links": [
     {
+      "id": "mujin@mujin",
       "category": "skin",
-      "id": "mujin@mujin"
+      "name_i18n": {
+        "zh-CN": "木津 · 默认"
+      },
+      "thumbnail_uri": "shipicon/mujin.png"
     },
     {
+      "id": "mujin@mujin_2",
       "category": "skin",
-      "id": "mujin@mujin_2"
+      "name_i18n": {
+        "zh-CN": "木津 · “落网”之龙"
+      },
+      "thumbnail_uri": "shipicon/mujin_2.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "xia_doa@xia_doa",
   "links": [
     {
+      "id": "xia_doa",
       "category": "ship",
-      "id": "xia_doa"
+      "name_i18n": {
+        "zh-CN": "霞"
+      },
+      "thumbnail_uri": "shipicon/xia_doa.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "aimudeng@aimudeng_5",
   "links": [
     {
+      "id": "aimudeng",
       "category": "ship",
-      "id": "aimudeng"
+      "name_i18n": {
+        "zh-CN": "埃姆登"
+      },
+      "thumbnail_uri": "shipicon/aimudeng.png"
     }
   ],
   "name_i18n": {

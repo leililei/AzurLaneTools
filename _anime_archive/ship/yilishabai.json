@@ -5,32 +5,60 @@
   "id": "yilishabai",
   "links": [
     {
+      "id": "yilishabai@yilishabai",
       "category": "skin",
-      "id": "yilishabai@yilishabai"
+      "name_i18n": {
+        "zh-CN": "伊丽莎白女王 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yilishabai.png"
     },
     {
+      "id": "yilishabai@yilishabai_2",
       "category": "skin",
-      "id": "yilishabai@yilishabai_2"
+      "name_i18n": {
+        "zh-CN": "伊丽莎白女王 · 女王的舞踏会"
+      },
+      "thumbnail_uri": "shipicon/yilishabai_2.png"
     },
     {
+      "id": "yilishabai@yilishabai_3",
       "category": "skin",
-      "id": "yilishabai@yilishabai_3"
+      "name_i18n": {
+        "zh-CN": "伊丽莎白女王 · A Night At The Stage"
+      },
+      "thumbnail_uri": "shipicon/yilishabai_3.png"
     },
     {
+      "id": "yilishabai@yilishabai_4",
       "category": "skin",
-      "id": "yilishabai@yilishabai_4"
+      "name_i18n": {
+        "zh-CN": "伊丽莎白女王 · 女王的学园命令"
+      },
+      "thumbnail_uri": "shipicon/yilishabai_4.png"
     },
     {
+      "id": "yilishabai@yilishabai_5",
       "category": "skin",
-      "id": "yilishabai@yilishabai_5"
+      "name_i18n": {
+        "zh-CN": "伊丽莎白女王 · 皇家进宝"
+      },
+      "thumbnail_uri": "shipicon/yilishabai_5.png"
     },
     {
+      "id": "yilishabai@yilishabai_6",
       "category": "skin",
-      "id": "yilishabai@yilishabai_6"
+      "name_i18n": {
+        "zh-CN": "伊丽莎白女王 · Maid·My·Highness"
+      },
+      "thumbnail_uri": "shipicon/yilishabai_6.png"
     },
     {
+      "id": "yilishabai@yilishabai_7",
       "category": "skin",
-      "id": "yilishabai@yilishabai_7"
+      "name_i18n": {
+        "zh-CN": "伊丽莎白女王 · Seaside Orders"
+      },
+      "thumbnail_uri": "shipicon/yilishabai_7.png"
     }
   ],
   "name_i18n": {

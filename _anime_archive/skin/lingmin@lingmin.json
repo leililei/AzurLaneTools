@@ -5,8 +5,12 @@
   "id": "lingmin@lingmin",
   "links": [
     {
+      "id": "lingmin",
       "category": "ship",
-      "id": "lingmin"
+      "name_i18n": {
+        "zh-CN": "灵敏"
+      },
+      "thumbnail_uri": "shipicon/lingmin.png"
     }
   ],
   "name_i18n": {

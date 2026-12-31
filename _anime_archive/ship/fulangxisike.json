@@ -5,12 +5,20 @@
   "id": "fulangxisike",
   "links": [
     {
+      "id": "fulangxisike@fulangxisike",
       "category": "skin",
-      "id": "fulangxisike@fulangxisike"
+      "name_i18n": {
+        "zh-CN": "弗朗西斯科·卡拉乔洛 · 默认"
+      },
+      "thumbnail_uri": "shipicon/fulangxisike.png"
     },
     {
+      "id": "fulangxisike@fulangxisike_2",
       "category": "skin",
-      "id": "fulangxisike@fulangxisike_2"
+      "name_i18n": {
+        "zh-CN": "弗朗西斯科·卡拉乔洛 · 灯光下的自白"
+      },
+      "thumbnail_uri": "shipicon/fulangxisike_2.png"
     }
   ],
   "name_i18n": {

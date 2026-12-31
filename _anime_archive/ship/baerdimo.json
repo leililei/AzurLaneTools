@@ -5,32 +5,60 @@
   "id": "baerdimo",
   "links": [
     {
+      "id": "baerdimo@baerdimo",
       "category": "skin",
-      "id": "baerdimo@baerdimo"
+      "name_i18n": {
+        "zh-CN": "巴尔的摩 · 默认"
+      },
+      "thumbnail_uri": "shipicon/baerdimo.png"
     },
     {
+      "id": "baerdimo@baerdimo_2",
       "category": "skin",
-      "id": "baerdimo@baerdimo_2"
+      "name_i18n": {
+        "zh-CN": "巴尔的摩 · 放学后的ACE"
+      },
+      "thumbnail_uri": "shipicon/baerdimo_2.png"
     },
     {
+      "id": "baerdimo@baerdimo_4",
       "category": "skin",
-      "id": "baerdimo@baerdimo_3"
+      "name_i18n": {
+        "zh-CN": "巴尔的摩 · Black Ace"
+      },
+      "thumbnail_uri": "shipicon/baerdimo_4.png"
     },
     {
+      "id": "baerdimo@baerdimo_5",
       "category": "skin",
-      "id": "baerdimo@baerdimo_4"
+      "name_i18n": {
+        "zh-CN": "巴尔的摩 · 夜风Minuet"
+      },
+      "thumbnail_uri": "shipicon/baerdimo_5.png"
     },
     {
+      "id": "baerdimo@baerdimo_3",
       "category": "skin",
-      "id": "baerdimo@baerdimo_5"
+      "name_i18n": {
+        "zh-CN": "巴尔的摩 · ACE的旅行记"
+      },
+      "thumbnail_uri": "shipicon/baerdimo_3.png"
     },
     {
+      "id": "baerdimo@baerdimo_6",
       "category": "skin",
-      "id": "baerdimo@baerdimo_6"
+      "name_i18n": {
+        "zh-CN": "巴尔的摩 · 迅疾的蓝星"
+      },
+      "thumbnail_uri": "shipicon/baerdimo_6.png"
     },
     {
+      "id": "baerdimo@baerdimo_h",
       "category": "skin",
-      "id": "baerdimo@baerdimo_h"
+      "name_i18n": {
+        "zh-CN": "巴尔的摩 · 微风拂过之时"
+      },
+      "thumbnail_uri": "shipicon/baerdimo_h.png"
     }
   ],
   "name_i18n": {

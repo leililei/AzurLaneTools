@@ -5,8 +5,12 @@
   "id": "qianlai@qianlai_2",
   "links": [
     {
+      "id": "qianlai",
       "category": "ship",
-      "id": "qianlai"
+      "name_i18n": {
+        "zh-CN": "飞鸟川千濑"
+      },
+      "thumbnail_uri": "shipicon/qianlai.png"
     }
   ],
   "name_i18n": {

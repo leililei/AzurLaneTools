@@ -5,16 +5,28 @@
   "id": "z52",
   "links": [
     {
+      "id": "z52@z52",
       "category": "skin",
-      "id": "z52@z52"
+      "name_i18n": {
+        "zh-CN": "Z52 · 默认"
+      },
+      "thumbnail_uri": "shipicon/z52.png"
     },
     {
+      "id": "z52@z52_2",
       "category": "skin",
-      "id": "z52@z52_2"
+      "name_i18n": {
+        "zh-CN": "Z52 · 疾驰而来的兔小姐！"
+      },
+      "thumbnail_uri": "shipicon/z52_2.png"
     },
     {
+      "id": "z52@z52_3",
       "category": "skin",
-      "id": "z52@z52_3"
+      "name_i18n": {
+        "zh-CN": "Z52 · Sprintender Sommer！"
+      },
+      "thumbnail_uri": "shipicon/z52_3.png"
     }
   ],
   "name_i18n": {

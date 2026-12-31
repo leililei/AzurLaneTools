@@ -5,8 +5,12 @@
   "id": "33",
   "links": [
     {
+      "id": "33@33",
       "category": "skin",
-      "id": "33@33"
+      "name_i18n": {
+        "zh-CN": "33 · 默认"
+      },
+      "thumbnail_uri": "shipicon/33.png"
     }
   ],
   "name_i18n": {

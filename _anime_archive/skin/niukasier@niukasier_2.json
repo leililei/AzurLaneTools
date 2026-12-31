@@ -5,8 +5,12 @@
   "id": "niukasier@niukasier_2",
   "links": [
     {
+      "id": "niukasier",
       "category": "ship",
-      "id": "niukasier"
+      "name_i18n": {
+        "zh-CN": "纽卡斯尔"
+      },
+      "thumbnail_uri": "shipicon/niukasier.png"
     }
   ],
   "name_i18n": {

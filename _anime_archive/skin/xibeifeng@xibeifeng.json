@@ -5,8 +5,12 @@
   "id": "xibeifeng@xibeifeng",
   "links": [
     {
+      "id": "xibeifeng",
       "category": "ship",
-      "id": "xibeifeng"
+      "name_i18n": {
+        "zh-CN": "西北风"
+      },
+      "thumbnail_uri": "shipicon/xibeifeng.png"
     }
   ],
   "name_i18n": {

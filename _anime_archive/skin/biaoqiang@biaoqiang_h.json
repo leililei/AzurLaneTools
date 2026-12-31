@@ -5,8 +5,12 @@
   "id": "biaoqiang@biaoqiang_h",
   "links": [
     {
+      "id": "biaoqiang",
       "category": "ship",
-      "id": "biaoqiang"
+      "name_i18n": {
+        "zh-CN": "标枪"
+      },
+      "thumbnail_uri": "shipicon/biaoqiang.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "kuangsan@kuangsan_2",
   "links": [
     {
+      "id": "kuangsan",
       "category": "ship",
-      "id": "kuangsan"
+      "name_i18n": {
+        "zh-CN": "时崎狂三"
+      },
+      "thumbnail_uri": "shipicon/kuangsan.png"
     }
   ],
   "name_i18n": {

@@ -5,20 +5,36 @@
   "id": "banerwei",
   "links": [
     {
+      "id": "banerwei@banerwei",
       "category": "skin",
-      "id": "banerwei@banerwei"
+      "name_i18n": {
+        "zh-CN": "伴尔维 · 默认"
+      },
+      "thumbnail_uri": "shipicon/banerwei.png"
     },
     {
+      "id": "banerwei@banerwei_2",
       "category": "skin",
-      "id": "banerwei@banerwei_2"
+      "name_i18n": {
+        "zh-CN": "伴尔维 · 俩人的柔软体操"
+      },
+      "thumbnail_uri": "shipicon/banerwei_2.png"
     },
     {
+      "id": "banerwei@banerwei_3",
       "category": "skin",
-      "id": "banerwei@banerwei_3"
+      "name_i18n": {
+        "zh-CN": "伴尔维 · 清凉的甜蜜滋味"
+      },
+      "thumbnail_uri": "shipicon/banerwei_3.png"
     },
     {
+      "id": "banerwei@banerwei_4",
       "category": "skin",
-      "id": "banerwei@banerwei_4"
+      "name_i18n": {
+        "zh-CN": "伴尔维 · 风中的纯白絮语"
+      },
+      "thumbnail_uri": "shipicon/banerwei_4.png"
     }
   ],
   "name_i18n": {

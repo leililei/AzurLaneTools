@@ -5,8 +5,12 @@
   "id": "tikangdeluojia@tikangdeluojia_3",
   "links": [
     {
+      "id": "tikangdeluojia",
       "category": "ship",
-      "id": "tikangdeluojia"
+      "name_i18n": {
+        "zh-CN": "提康德罗加"
+      },
+      "thumbnail_uri": "shipicon/tikangdeluojia.png"
     }
   ],
   "name_i18n": {

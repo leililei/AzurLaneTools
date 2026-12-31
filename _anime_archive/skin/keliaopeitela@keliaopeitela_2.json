@@ -5,8 +5,12 @@
   "id": "keliaopeitela@keliaopeitela_2",
   "links": [
     {
+      "id": "keliaopeitela",
       "category": "ship",
-      "id": "keliaopeitela"
+      "name_i18n": {
+        "zh-CN": "克利奥佩特拉"
+      },
+      "thumbnail_uri": "shipicon/keliaopeitela.png"
     }
   ],
   "name_i18n": {

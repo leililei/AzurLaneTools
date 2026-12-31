@@ -5,12 +5,20 @@
   "id": "haerfude",
   "links": [
     {
+      "id": "haerfude@haerfude",
       "category": "skin",
-      "id": "haerfude@haerfude"
+      "name_i18n": {
+        "zh-CN": "哈尔福德 · 默认"
+      },
+      "thumbnail_uri": "shipicon/haerfude.png"
     },
     {
+      "id": "haerfude@haerfude_2",
       "category": "skin",
-      "id": "haerfude@haerfude_2"
+      "name_i18n": {
+        "zh-CN": "哈尔福德 · 血族亲王的限定陪伴日"
+      },
+      "thumbnail_uri": "shipicon/haerfude_2.png"
     }
   ],
   "name_i18n": {

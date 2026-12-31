@@ -5,8 +5,12 @@
   "id": "abuluqi@abuluqi_2",
   "links": [
     {
+      "id": "abuluqi",
       "category": "ship",
-      "id": "abuluqi"
+      "name_i18n": {
+        "zh-CN": "阿布鲁齐公爵"
+      },
+      "thumbnail_uri": "shipicon/abuluqi.png"
     }
   ],
   "name_i18n": {

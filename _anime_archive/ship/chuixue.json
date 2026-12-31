@@ -5,32 +5,60 @@
   "id": "chuixue",
   "links": [
     {
+      "id": "chuixue@chuixue",
       "category": "skin",
-      "id": "chuixue@chuixue"
+      "name_i18n": {
+        "zh-CN": "吹雪 · 默认"
+      },
+      "thumbnail_uri": "shipicon/chuixue.png"
     },
     {
+      "id": "chuixue@chuixue_2",
       "category": "skin",
-      "id": "chuixue@chuixue_2"
+      "name_i18n": {
+        "zh-CN": "吹雪 · 迟到前的一刻"
+      },
+      "thumbnail_uri": "shipicon/chuixue_2.png"
     },
     {
+      "id": "chuixue@chuixue_4",
       "category": "skin",
-      "id": "chuixue@chuixue_3"
+      "name_i18n": {
+        "zh-CN": "吹雪 · 小鸡看板娘"
+      },
+      "thumbnail_uri": "shipicon/chuixue_4.png"
     },
     {
+      "id": "chuixue@chuixue_3",
       "category": "skin",
-      "id": "chuixue@chuixue_4"
+      "name_i18n": {
+        "zh-CN": "吹雪 · Music Pixy"
+      },
+      "thumbnail_uri": "shipicon/chuixue_3.png"
     },
     {
+      "id": "chuixue@chuixue_5",
       "category": "skin",
-      "id": "chuixue@chuixue_5"
+      "name_i18n": {
+        "zh-CN": "吹雪 · 特型偶像Fubuki"
+      },
+      "thumbnail_uri": "shipicon/chuixue_5.png"
     },
     {
+      "id": "chuixue@chuixue_6",
       "category": "skin",
-      "id": "chuixue@chuixue_6"
+      "name_i18n": {
+        "zh-CN": "吹雪 · 实习服务生Fubuki"
+      },
+      "thumbnail_uri": "shipicon/chuixue_6.png"
     },
     {
+      "id": "chuixue@chuixue_7",
       "category": "skin",
-      "id": "chuixue@chuixue_7"
+      "name_i18n": {
+        "zh-CN": "吹雪 · 灯影下的困境"
+      },
+      "thumbnail_uri": "shipicon/chuixue_7.png"
     }
   ],
   "name_i18n": {

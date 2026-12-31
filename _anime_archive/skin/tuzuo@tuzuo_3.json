@@ -5,8 +5,12 @@
   "id": "tuzuo@tuzuo_3",
   "links": [
     {
+      "id": "tuzuo",
       "category": "ship",
-      "id": "tuzuo"
+      "name_i18n": {
+        "zh-CN": "土佐"
+      },
+      "thumbnail_uri": "shipicon/tuzuo.png"
     }
   ],
   "name_i18n": {

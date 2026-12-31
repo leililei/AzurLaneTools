@@ -5,8 +5,12 @@
   "id": "niulunbao_alter@niulunbao_alter",
   "links": [
     {
+      "id": "niulunbao_alter",
       "category": "ship",
-      "id": "niulunbao_alter"
+      "name_i18n": {
+        "zh-CN": "纽伦堡·META"
+      },
+      "thumbnail_uri": "shipicon/niulunbao_alter.png"
     }
   ],
   "name_i18n": {

@@ -5,24 +5,44 @@
   "id": "wudao",
   "links": [
     {
+      "id": "wudao@wudao",
       "category": "skin",
-      "id": "wudao@wudao"
+      "name_i18n": {
+        "zh-CN": "雾岛 · 默认"
+      },
+      "thumbnail_uri": "shipicon/wudao.png"
     },
     {
+      "id": "wudao@wudao_2",
       "category": "skin",
-      "id": "wudao@wudao_2"
+      "name_i18n": {
+        "zh-CN": "雾岛 · 放学后的退敌时间"
+      },
+      "thumbnail_uri": "shipicon/wudao_2.png"
     },
     {
+      "id": "wudao@wudao_3",
       "category": "skin",
-      "id": "wudao@wudao_3"
+      "name_i18n": {
+        "zh-CN": "雾岛 · 夏日的大胆尝试"
+      },
+      "thumbnail_uri": "shipicon/wudao_3.png"
     },
     {
+      "id": "wudao@wudao_4",
       "category": "skin",
-      "id": "wudao@wudao_4"
+      "name_i18n": {
+        "zh-CN": "雾岛 · 随性的闪耀之星"
+      },
+      "thumbnail_uri": "shipicon/wudao_4.png"
     },
     {
+      "id": "wudao@wudao_5",
       "category": "skin",
-      "id": "wudao@wudao_5"
+      "name_i18n": {
+        "zh-CN": "雾岛 · 雅致墨香"
+      },
+      "thumbnail_uri": "shipicon/wudao_5.png"
     }
   ],
   "name_i18n": {

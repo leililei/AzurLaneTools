@@ -5,8 +5,12 @@
   "id": "moye@moye",
   "links": [
     {
+      "id": "moye",
       "category": "ship",
-      "id": "moye"
+      "name_i18n": {
+        "zh-CN": "摩耶"
+      },
+      "thumbnail_uri": "shipicon/moye.png"
     }
   ],
   "name_i18n": {

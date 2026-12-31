@@ -5,20 +5,36 @@
   "id": "lundun",
   "links": [
     {
+      "id": "lundun@lundun",
       "category": "skin",
-      "id": "lundun@lundun"
+      "name_i18n": {
+        "zh-CN": "伦敦 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lundun.png"
     },
     {
+      "id": "lundun@lundun_3",
       "category": "skin",
-      "id": "lundun@lundun_3"
+      "name_i18n": {
+        "zh-CN": "伦敦 · 高效工作时间"
+      },
+      "thumbnail_uri": "shipicon/lundun_3.png"
     },
     {
+      "id": "lundun@lundun_h",
       "category": "skin",
-      "id": "lundun@lundun_g"
+      "name_i18n": {
+        "zh-CN": "伦敦 · 铂金之仪"
+      },
+      "thumbnail_uri": "shipicon/lundun_h.png"
     },
     {
+      "id": "lundun@lundun_g",
       "category": "skin",
-      "id": "lundun@lundun_h"
+      "name_i18n": {
+        "zh-CN": "伦敦 · 伦敦.改"
+      },
+      "thumbnail_uri": "shipicon/lundun_g.png"
     }
   ],
   "name_i18n": {

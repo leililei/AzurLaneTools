@@ -5,20 +5,36 @@
   "id": "i19",
   "links": [
     {
+      "id": "i19@i19",
       "category": "skin",
-      "id": "i19@i19"
+      "name_i18n": {
+        "zh-CN": "伊19 · 默认"
+      },
+      "thumbnail_uri": "shipicon/i19.png"
     },
     {
+      "id": "i19@i19_2",
       "category": "skin",
-      "id": "i19@i19_2"
+      "name_i18n": {
+        "zh-CN": "伊19 · 启程的微风"
+      },
+      "thumbnail_uri": "shipicon/i19_2.png"
     },
     {
+      "id": "i19@i19_3",
       "category": "skin",
-      "id": "i19@i19_3"
+      "name_i18n": {
+        "zh-CN": "伊19 · 枕头天堂"
+      },
+      "thumbnail_uri": "shipicon/i19_3.png"
     },
     {
+      "id": "i19@i19_4",
       "category": "skin",
-      "id": "i19@i19_4"
+      "name_i18n": {
+        "zh-CN": "伊19 · 粉红甜心兔"
+      },
+      "thumbnail_uri": "shipicon/i19_4.png"
     }
   ],
   "name_i18n": {

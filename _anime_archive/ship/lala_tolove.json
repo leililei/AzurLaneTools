@@ -5,12 +5,20 @@
   "id": "lala_tolove",
   "links": [
     {
+      "id": "lala_tolove@lala_tolove",
       "category": "skin",
-      "id": "lala_tolove@lala_tolove"
+      "name_i18n": {
+        "zh-CN": "菈菈·撒塔琳·戴比路克 · 默认"
+      },
+      "thumbnail_uri": "shipicon/lala_tolove.png"
     },
     {
+      "id": "lala_tolove@lala_2_tolove",
       "category": "skin",
-      "id": "lala_tolove@lala_2_tolove"
+      "name_i18n": {
+        "zh-CN": "菈菈·撒塔琳·戴比路克 · 被束缚的王女殿下"
+      },
+      "thumbnail_uri": "shipicon/lala_2_tolove.png"
     }
   ],
   "name_i18n": {

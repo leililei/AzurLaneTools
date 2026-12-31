@@ -5,8 +5,12 @@
   "id": "bolisi@bolisi_3",
   "links": [
     {
+      "id": "bolisi",
       "category": "ship",
-      "id": "bolisi"
+      "name_i18n": {
+        "zh-CN": "印第安纳波利斯"
+      },
+      "thumbnail_uri": "shipicon/bolisi.png"
     }
   ],
   "name_i18n": {

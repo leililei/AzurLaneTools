@@ -5,8 +5,12 @@
   "id": "gangyishawa@gangyishawa_3",
   "links": [
     {
+      "id": "gangyishawa",
       "category": "ship",
-      "id": "gangyishawa"
+      "name_i18n": {
+        "zh-CN": "冈依沙瓦号"
+      },
+      "thumbnail_uri": "shipicon/gangyishawa.png"
     }
   ],
   "name_i18n": {

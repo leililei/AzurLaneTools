@@ -5,16 +5,28 @@
   "id": "bolisi",
   "links": [
     {
+      "id": "bolisi@bolisi",
       "category": "skin",
-      "id": "bolisi@bolisi"
+      "name_i18n": {
+        "zh-CN": "印第安纳波利斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bolisi.png"
     },
     {
+      "id": "bolisi@bolisi_2",
       "category": "skin",
-      "id": "bolisi@bolisi_2"
+      "name_i18n": {
+        "zh-CN": "印第安纳波利斯 · 与姐姐一起的校园生活？"
+      },
+      "thumbnail_uri": "shipicon/bolisi_2.png"
     },
     {
+      "id": "bolisi@bolisi_3",
       "category": "skin",
-      "id": "bolisi@bolisi_3"
+      "name_i18n": {
+        "zh-CN": "印第安纳波利斯 · 环城之夜"
+      },
+      "thumbnail_uri": "shipicon/bolisi_3.png"
     }
   ],
   "name_i18n": {

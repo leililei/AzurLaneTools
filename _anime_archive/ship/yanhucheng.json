@@ -5,8 +5,12 @@
   "id": "yanhucheng",
   "links": [
     {
+      "id": "yanhucheng@yanhucheng",
       "category": "skin",
-      "id": "yanhucheng@yanhucheng"
+      "name_i18n": {
+        "zh-CN": "盐湖城 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yanhucheng.png"
     }
   ],
   "name_i18n": {

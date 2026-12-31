@@ -5,12 +5,20 @@
   "id": "masaiqu",
   "links": [
     {
+      "id": "masaiqu@masaiqu",
       "category": "skin",
-      "id": "masaiqu@masaiqu"
+      "name_i18n": {
+        "zh-CN": "马赛曲 · 默认"
+      },
+      "thumbnail_uri": "shipicon/masaiqu.png"
     },
     {
+      "id": "masaiqu@masaiqu_2",
       "category": "skin",
-      "id": "masaiqu@masaiqu_2"
+      "name_i18n": {
+        "zh-CN": "马赛曲 · 战斗天使的健身训练"
+      },
+      "thumbnail_uri": "shipicon/masaiqu_2.png"
     }
   ],
   "name_i18n": {

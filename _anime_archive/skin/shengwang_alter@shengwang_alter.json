@@ -5,8 +5,12 @@
   "id": "shengwang_alter@shengwang_alter",
   "links": [
     {
+      "id": "shengwang_alter",
       "category": "ship",
-      "id": "shengwang_alter"
+      "name_i18n": {
+        "zh-CN": "声望·META"
+      },
+      "thumbnail_uri": "shipicon/shengwang_alter.png"
     }
   ],
   "name_i18n": {

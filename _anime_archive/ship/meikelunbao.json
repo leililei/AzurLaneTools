@@ -5,12 +5,20 @@
   "id": "meikelunbao",
   "links": [
     {
+      "id": "meikelunbao@meikelunbao",
       "category": "skin",
-      "id": "meikelunbao@meikelunbao"
+      "name_i18n": {
+        "zh-CN": "梅克伦堡 · 默认"
+      },
+      "thumbnail_uri": "shipicon/meikelunbao.png"
     },
     {
+      "id": "meikelunbao@meikelunbao_2",
       "category": "skin",
-      "id": "meikelunbao@meikelunbao_2"
+      "name_i18n": {
+        "zh-CN": "梅克伦堡 · 作茧自缚"
+      },
+      "thumbnail_uri": "shipicon/meikelunbao_2.png"
     }
   ],
   "name_i18n": {

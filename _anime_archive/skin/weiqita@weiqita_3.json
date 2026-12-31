@@ -5,8 +5,12 @@
   "id": "weiqita@weiqita_3",
   "links": [
     {
+      "id": "weiqita",
       "category": "ship",
-      "id": "weiqita"
+      "name_i18n": {
+        "zh-CN": "威奇塔"
+      },
+      "thumbnail_uri": "shipicon/weiqita.png"
     }
   ],
   "name_i18n": {

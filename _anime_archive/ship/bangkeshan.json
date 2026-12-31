@@ -5,12 +5,20 @@
   "id": "bangkeshan",
   "links": [
     {
+      "id": "bangkeshan@bangkeshan",
       "category": "skin",
-      "id": "bangkeshan@bangkeshan"
+      "name_i18n": {
+        "zh-CN": "邦克山 · 默认"
+      },
+      "thumbnail_uri": "shipicon/bangkeshan.png"
     },
     {
+      "id": "bangkeshan@bangkeshan_2",
       "category": "skin",
-      "id": "bangkeshan@bangkeshan_2"
+      "name_i18n": {
+        "zh-CN": "邦克山 · 纵情假日"
+      },
+      "thumbnail_uri": "shipicon/bangkeshan_2.png"
     }
   ],
   "name_i18n": {

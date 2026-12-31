@@ -5,12 +5,20 @@
   "id": "yilisi_doa",
   "links": [
     {
+      "id": "yilisi_doa@yilisi_doa",
       "category": "skin",
-      "id": "yilisi_doa@yilisi_doa"
+      "name_i18n": {
+        "zh-CN": "伊莉丝 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yilisi_doa.png"
     },
     {
+      "id": "yilisi_doa@yilisi_2_doa",
       "category": "skin",
-      "id": "yilisi_doa@yilisi_2_doa"
+      "name_i18n": {
+        "zh-CN": "伊莉丝 · 某位女神的午后"
+      },
+      "thumbnail_uri": "shipicon/yilisi_2_doa.png"
     }
   ],
   "name_i18n": {

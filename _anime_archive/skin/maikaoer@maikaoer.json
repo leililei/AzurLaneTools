@@ -5,8 +5,12 @@
   "id": "maikaoer@maikaoer",
   "links": [
     {
+      "id": "maikaoer",
       "category": "ship",
-      "id": "maikaoer"
+      "name_i18n": {
+        "zh-CN": "麦考尔"
+      },
+      "thumbnail_uri": "shipicon/maikaoer.png"
     }
   ],
   "name_i18n": {

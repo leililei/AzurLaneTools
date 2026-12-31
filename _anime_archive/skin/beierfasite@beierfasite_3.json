@@ -5,8 +5,12 @@
   "id": "beierfasite@beierfasite_3",
   "links": [
     {
+      "id": "beierfasite",
       "category": "ship",
-      "id": "beierfasite"
+      "name_i18n": {
+        "zh-CN": "贝尔法斯特"
+      },
+      "thumbnail_uri": "shipicon/beierfasite.png"
     }
   ],
   "name_i18n": {

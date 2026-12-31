@@ -5,28 +5,52 @@
   "id": "tierbici",
   "links": [
     {
+      "id": "tierbici@tierbici",
       "category": "skin",
-      "id": "tierbici@tierbici"
+      "name_i18n": {
+        "zh-CN": "提尔比茨 · 默认"
+      },
+      "thumbnail_uri": "shipicon/tierbici.png"
     },
     {
+      "id": "tierbici@tierbici_2",
       "category": "skin",
-      "id": "tierbici@tierbici_2"
+      "name_i18n": {
+        "zh-CN": "提尔比茨 · 冰雪消融的夏日"
+      },
+      "thumbnail_uri": "shipicon/tierbici_2.png"
     },
     {
+      "id": "tierbici@tierbici_3",
       "category": "skin",
-      "id": "tierbici@tierbici_3"
+      "name_i18n": {
+        "zh-CN": "提尔比茨 · 铁血的冰风"
+      },
+      "thumbnail_uri": "shipicon/tierbici_3.png"
     },
     {
+      "id": "tierbici@tierbici_4",
       "category": "skin",
-      "id": "tierbici@tierbici_4"
+      "name_i18n": {
+        "zh-CN": "提尔比茨 · 松之节句、白之冰华"
+      },
+      "thumbnail_uri": "shipicon/tierbici_4.png"
     },
     {
+      "id": "tierbici@tierbici_5",
       "category": "skin",
-      "id": "tierbici@tierbici_5"
+      "name_i18n": {
+        "zh-CN": "提尔比茨 · 独秀的冰华"
+      },
+      "thumbnail_uri": "shipicon/tierbici_5.png"
     },
     {
+      "id": "tierbici@tierbici_6",
       "category": "skin",
-      "id": "tierbici@tierbici_6"
+      "name_i18n": {
+        "zh-CN": "提尔比茨 · 赛道上的等候"
+      },
+      "thumbnail_uri": "shipicon/tierbici_6.png"
     }
   ],
   "name_i18n": {

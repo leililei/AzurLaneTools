@@ -5,12 +5,20 @@
   "id": "gongzhu",
   "links": [
     {
+      "id": "gongzhu@gongzhu",
       "category": "skin",
-      "id": "gongzhu@gongzhu"
+      "name_i18n": {
+        "zh-CN": "公主 · 默认"
+      },
+      "thumbnail_uri": "shipicon/gongzhu.png"
     },
     {
+      "id": "gongzhu@gongzhu_2",
       "category": "skin",
-      "id": "gongzhu@gongzhu_2"
+      "name_i18n": {
+        "zh-CN": "公主 · 晚酌时间"
+      },
+      "thumbnail_uri": "shipicon/gongzhu_2.png"
     }
   ],
   "name_i18n": {

@@ -5,8 +5,12 @@
   "id": "hufeng@hufeng",
   "links": [
     {
+      "id": "hufeng",
       "category": "ship",
-      "id": "hufeng"
+      "name_i18n": {
+        "zh-CN": "胡蜂"
+      },
+      "thumbnail_uri": "shipicon/hufeng.png"
     }
   ],
   "name_i18n": {

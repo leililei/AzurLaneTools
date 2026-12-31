@@ -5,20 +5,36 @@
   "id": "yikaluosi",
   "links": [
     {
+      "id": "yikaluosi@yikaluosi",
       "category": "skin",
-      "id": "yikaluosi@yikaluosi"
+      "name_i18n": {
+        "zh-CN": "伊卡洛斯 · 默认"
+      },
+      "thumbnail_uri": "shipicon/yikaluosi.png"
     },
     {
+      "id": "yikaluosi@yikaluosi_3",
       "category": "skin",
-      "id": "yikaluosi@yikaluosi_2"
+      "name_i18n": {
+        "zh-CN": "伊卡洛斯 · 港区医院体验周?"
+      },
+      "thumbnail_uri": "shipicon/yikaluosi_3.png"
     },
     {
+      "id": "yikaluosi@yikaluosi_2",
       "category": "skin",
-      "id": "yikaluosi@yikaluosi_3"
+      "name_i18n": {
+        "zh-CN": "伊卡洛斯 · 海底探险摄影会"
+      },
+      "thumbnail_uri": "shipicon/yikaluosi_2.png"
     },
     {
+      "id": "yikaluosi@yikaluosi_4",
       "category": "skin",
-      "id": "yikaluosi@yikaluosi_4"
+      "name_i18n": {
+        "zh-CN": "伊卡洛斯 · 女仆与猫与下午茶"
+      },
+      "thumbnail_uri": "shipicon/yikaluosi_4.png"
     }
   ],
   "name_i18n": {
