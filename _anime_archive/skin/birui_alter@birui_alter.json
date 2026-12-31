@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "birui_alter@birui_alter",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "比叡·META · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/birui_alter.png",
-    "thumbnail_uri": "shipicon/birui_alter.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/birui_alter.png",
+      "thumbnail_uri": "shipicon/birui_alter.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/birui_alter/birui_alter.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/birui_alter/birui_alter.atlas",
+      "texture_uris": [
+        "spine/birui_alter/birui_alter.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "比叡·META",
     "舰种": "战巡",

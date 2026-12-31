@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "zhixiao_doa",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "凪咲"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhixiao_doa.png",
-    "thumbnail_uri": "shipicon/zhixiao_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhixiao_doa.png",
+      "thumbnail_uri": "shipicon/zhixiao_doa.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "精锐",

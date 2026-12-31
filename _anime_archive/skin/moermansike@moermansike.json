@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "moermansike@moermansike",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "摩尔曼斯克 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/moermansike.png",
-    "thumbnail_uri": "shipicon/moermansike.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/moermansike.png",
+      "thumbnail_uri": "shipicon/moermansike.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/moermansike/moermansike.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/moermansike/moermansike.atlas",
+      "texture_uris": [
+        "spine/moermansike/moermansike.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "摩尔曼斯克",
     "舰种": "轻巡",

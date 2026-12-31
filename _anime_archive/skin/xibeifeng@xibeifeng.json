@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xibeifeng@xibeifeng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "西北风 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xibeifeng.png",
-    "thumbnail_uri": "shipicon/xibeifeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xibeifeng.png",
+      "thumbnail_uri": "shipicon/xibeifeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xibeifeng/xibeifeng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xibeifeng/xibeifeng.atlas",
+      "texture_uris": [
+        "spine/xibeifeng/xibeifeng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "西北风",
     "舰种": "驱逐",

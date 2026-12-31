@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "weida@weida",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "维达号 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/weida.png",
-    "thumbnail_uri": "shipicon/weida.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/weida.png",
+      "thumbnail_uri": "shipicon/weida.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/weida/weida.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/weida/weida.atlas",
+      "texture_uris": [
+        "spine/weida/weida.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "维达号",
     "舰种": "风帆",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "afuleer@afuleer_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿芙乐尔 · 微醺的海风"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/afuleer_4.png",
-    "thumbnail_uri": "shipicon/afuleer_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/afuleer_4.png",
+      "thumbnail_uri": "shipicon/afuleer_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/afuleer_4/afuleer_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/afuleer_4/afuleer_4.atlas",
+      "texture_uris": [
+        "spine/afuleer_4/afuleer_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿芙乐尔",
     "舰种": "轻巡",

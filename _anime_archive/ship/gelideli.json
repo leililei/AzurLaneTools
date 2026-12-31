@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "gelideli",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "格里德利"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gelideli.png",
-    "thumbnail_uri": "shipicon/gelideli.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gelideli.png",
+      "thumbnail_uri": "shipicon/gelideli.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "稀有",

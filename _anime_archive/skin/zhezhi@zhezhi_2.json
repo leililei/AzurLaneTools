@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhezhi@zhezhi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "鸢一折纸 · 司掌魅惑的精灵"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhezhi_2.png",
-    "thumbnail_uri": "shipicon/zhezhi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhezhi_2.png",
+      "thumbnail_uri": "shipicon/zhezhi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhezhi_2/zhezhi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhezhi_2/zhezhi_2.atlas",
+      "texture_uris": [
+        "spine/zhezhi_2/zhezhi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "鸢一折纸",
     "舰种": "航母",

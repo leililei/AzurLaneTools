@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xipeierhaijunshangjiang@xipeierhaijunshangjiang_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "希佩尔海军上将 · 阳光下的温泉街"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xipeierhaijunshangjiang_3.png",
-    "thumbnail_uri": "shipicon/xipeierhaijunshangjiang_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xipeierhaijunshangjiang_3.png",
+      "thumbnail_uri": "shipicon/xipeierhaijunshangjiang_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xipeierhaijunshangjiang_3/xipeierhaijunshangjiang_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xipeierhaijunshangjiang_3/xipeierhaijunshangjiang_3.atlas",
+      "texture_uris": [
+        "spine/xipeierhaijunshangjiang_3/xipeierhaijunshangjiang_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "希佩尔海军上将",
     "舰种": "重巡",

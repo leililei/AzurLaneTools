@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jialadiya@jialadiya",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "加拉蒂亚 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jialadiya.png",
-    "thumbnail_uri": "shipicon/jialadiya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jialadiya.png",
+      "thumbnail_uri": "shipicon/jialadiya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jialadiya/jialadiya.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jialadiya/jialadiya.atlas",
+      "texture_uris": [
+        "spine/jialadiya/jialadiya.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "加拉蒂亚",
     "舰种": "轻巡",

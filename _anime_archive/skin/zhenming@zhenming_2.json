@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhenming@zhenming_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "榛名 · 授课前的自由时间"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhenming_2.png",
-    "thumbnail_uri": "shipicon/zhenming_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhenming_2.png",
+      "thumbnail_uri": "shipicon/zhenming_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhenming_2/zhenming_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhenming_2/zhenming_2.atlas",
+      "texture_uris": [
+        "spine/zhenming_2/zhenming_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "榛名",
     "舰种": "战巡",

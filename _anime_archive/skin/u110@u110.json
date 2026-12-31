@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "u110@u110",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "U-110 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u110.png",
-    "thumbnail_uri": "shipicon/u110.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u110.png",
+      "thumbnail_uri": "shipicon/u110.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/u110/u110.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/u110/u110.atlas",
+      "texture_uris": [
+        "spine/u110/U110.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "U-110",
     "舰种": "潜艇",

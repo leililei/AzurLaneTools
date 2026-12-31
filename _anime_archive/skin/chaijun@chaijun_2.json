@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "chaijun@chaijun_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "柴郡 · Dating Summer！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/chaijun_2.png",
-    "thumbnail_uri": "shipicon/chaijun_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/chaijun_2.png",
+      "thumbnail_uri": "shipicon/chaijun_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/chaijun_2/chaijun_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/chaijun_2/chaijun_2.atlas",
+      "texture_uris": [
+        "spine/chaijun_2/chaijun_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "柴郡",
     "舰种": "重巡",

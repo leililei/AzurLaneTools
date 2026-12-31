@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bominghan@bominghan_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伯明翰 · 乘风破浪之时"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bominghan_3.png",
-    "thumbnail_uri": "shipicon/bominghan_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bominghan_3.png",
+      "thumbnail_uri": "shipicon/bominghan_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bominghan_3/bominghan_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bominghan_3/bominghan_3.atlas",
+      "texture_uris": [
+        "spine/bominghan_3/bominghan_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伯明翰",
     "舰种": "轻巡",

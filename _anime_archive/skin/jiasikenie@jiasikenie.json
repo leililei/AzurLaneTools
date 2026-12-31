@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiasikenie@jiasikenie",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "加斯科涅 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiasikenie.png",
-    "thumbnail_uri": "shipicon/jiasikenie.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiasikenie.png",
+      "thumbnail_uri": "shipicon/jiasikenie.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiasikenie/jiasikenie.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiasikenie/jiasikenie.atlas",
+      "texture_uris": [
+        "spine/jiasikenie/jiasikenie.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "加斯科涅",
     "舰种": "战列",

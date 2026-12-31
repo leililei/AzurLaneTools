@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yingxiong@yingxiong",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "英雄 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yingxiong.png",
-    "thumbnail_uri": "shipicon/yingxiong.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yingxiong.png",
+      "thumbnail_uri": "shipicon/yingxiong.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yingxiong/yingxiong.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yingxiong/yingxiong.atlas",
+      "texture_uris": [
+        "spine/yingxiong/yingxiong.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "英雄",
     "舰种": "驱逐",

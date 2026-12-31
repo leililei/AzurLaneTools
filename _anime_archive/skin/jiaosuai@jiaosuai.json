@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiaosuai@jiaosuai",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "焦苏埃·卡尔杜齐 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiaosuai.png",
-    "thumbnail_uri": "shipicon/jiaosuai.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiaosuai.png",
+      "thumbnail_uri": "shipicon/jiaosuai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiaosuai/jiaosuai.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiaosuai/jiaosuai.atlas",
+      "texture_uris": [
+        "spine/jiaosuai/jiaosuai.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "焦苏埃·卡尔杜齐",
     "舰种": "驱逐",

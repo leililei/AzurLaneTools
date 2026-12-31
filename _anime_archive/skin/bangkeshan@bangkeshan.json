@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bangkeshan@bangkeshan",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "邦克山 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bangkeshan.png",
-    "thumbnail_uri": "shipicon/bangkeshan.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bangkeshan.png",
+      "thumbnail_uri": "shipicon/bangkeshan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bangkeshan/bangkeshan.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bangkeshan/bangkeshan.atlas",
+      "texture_uris": [
+        "spine/bangkeshan/bangkeshan.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "邦克山",
     "舰种": "航母",

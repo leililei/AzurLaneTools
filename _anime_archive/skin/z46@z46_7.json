@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "z46@z46_7",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "Z46 · 哈梅林的吟游诗人"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/z46_7.png",
-    "thumbnail_uri": "shipicon/z46_7.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/z46_7.png",
+      "thumbnail_uri": "shipicon/z46_7.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/z46_7/z46_7.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/z46_7/z46_7.atlas",
+      "texture_uris": [
+        "spine/z46_7/z46_7.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "Z46",
     "舰种": "驱逐",

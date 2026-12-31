@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "siwanshi@siwanshi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "四万十 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/siwanshi.png",
-    "thumbnail_uri": "shipicon/siwanshi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/siwanshi.png",
+      "thumbnail_uri": "shipicon/siwanshi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/siwanshi/siwanshi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/siwanshi/siwanshi.atlas",
+      "texture_uris": [
+        "spine/siwanshi/siwanshi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "四万十",
     "舰种": "轻巡",

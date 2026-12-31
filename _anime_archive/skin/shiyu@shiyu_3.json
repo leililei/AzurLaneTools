@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shiyu@shiyu_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "时雨 · 晚会幸运星！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shiyu_3.png",
-    "thumbnail_uri": "shipicon/shiyu_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shiyu_3.png",
+      "thumbnail_uri": "shipicon/shiyu_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shiyu_3/shiyu_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shiyu_3/shiyu_3.atlas",
+      "texture_uris": [
+        "spine/shiyu_3/shiyu_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "时雨",
     "舰种": "驱逐",

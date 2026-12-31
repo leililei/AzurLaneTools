@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dulianglai@dulianglai_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "渡良濑 · 不会消失的换装魔法"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dulianglai_2.png",
-    "thumbnail_uri": "shipicon/dulianglai_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dulianglai_2.png",
+      "thumbnail_uri": "shipicon/dulianglai_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dulianglai_2/dulianglai_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dulianglai_2/dulianglai_2.atlas",
+      "texture_uris": [
+        "spine/dulianglai_2/dulianglai_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "渡良濑",
     "舰种": "轻巡",

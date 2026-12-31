@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "balaka@balaka",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "巴拉卡少校 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/balaka.png",
-    "thumbnail_uri": "shipicon/balaka.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/balaka.png",
+      "thumbnail_uri": "shipicon/balaka.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/balaka/balaka.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/balaka/balaka.atlas",
+      "texture_uris": [
+        "spine/balaka/balaka.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "巴拉卡少校",
     "舰种": "潜艇",

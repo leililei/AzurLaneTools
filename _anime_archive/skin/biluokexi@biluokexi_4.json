@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "biluokexi@biluokexi_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "比洛克西 · 洛城女帝"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/biluokexi_4.png",
-    "thumbnail_uri": "shipicon/biluokexi_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/biluokexi_4.png",
+      "thumbnail_uri": "shipicon/biluokexi_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/biluokexi_4/biluokexi_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/biluokexi_4/biluokexi_4.atlas",
+      "texture_uris": [
+        "spine/biluokexi_4/biluokexi_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "比洛克西",
     "舰种": "轻巡",

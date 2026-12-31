@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yongqi@yongqi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "勇气 · 急送的心意"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yongqi_2.png",
-    "thumbnail_uri": "shipicon/yongqi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yongqi_2.png",
+      "thumbnail_uri": "shipicon/yongqi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yongqi_2/yongqi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yongqi_2/yongqi_2.atlas",
+      "texture_uris": [
+        "spine/yongqi_2/yongqi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "勇气",
     "舰种": "驱逐",

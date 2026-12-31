@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "heitaizi@heitaizi_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "黑太子 · Pop The Cork"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/heitaizi_4.png",
-    "thumbnail_uri": "shipicon/heitaizi_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/heitaizi_4.png",
+      "thumbnail_uri": "shipicon/heitaizi_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/heitaizi_4/heitaizi_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/heitaizi_4/heitaizi_4.atlas",
+      "texture_uris": [
+        "spine/heitaizi_4/heitaizi_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "黑太子",
     "舰种": "轻巡",

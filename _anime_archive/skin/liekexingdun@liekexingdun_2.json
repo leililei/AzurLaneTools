@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "liekexingdun@liekexingdun_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "列克星敦 · 春华佳人"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/liekexingdun_2.png",
-    "thumbnail_uri": "shipicon/liekexingdun_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/liekexingdun_2.png",
+      "thumbnail_uri": "shipicon/liekexingdun_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/liekexingdun_2/liekexingdun_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/liekexingdun_2/liekexingdun_2.atlas",
+      "texture_uris": [
+        "spine/liekexingdun_2/liekexingdun_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "列克星敦",
     "舰种": "航母",

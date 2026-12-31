@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huali@huali",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "华丽 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huali.png",
-    "thumbnail_uri": "shipicon/huali.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huali.png",
+      "thumbnail_uri": "shipicon/huali.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huali/huali.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huali/huali.atlas",
+      "texture_uris": [
+        "spine/huali/huali.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "华丽",
     "舰种": "轻巡",

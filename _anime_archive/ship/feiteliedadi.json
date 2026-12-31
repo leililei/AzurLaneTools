@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "feiteliedadi",
   "links": [
     {
@@ -56,11 +53,13 @@
   "name_i18n": {
     "zh-CN": "腓特烈大帝"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/feiteliedadi.png",
-    "thumbnail_uri": "shipicon/feiteliedadi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/feiteliedadi.png",
+      "thumbnail_uri": "shipicon/feiteliedadi.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "决战方案",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wuju@wuju",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "无惧 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wuju.png",
-    "thumbnail_uri": "shipicon/wuju.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wuju.png",
+      "thumbnail_uri": "shipicon/wuju.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wuju/wuju.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wuju/wuju.atlas",
+      "texture_uris": [
+        "spine/wuju/wuju.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "无惧",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lingbo@lingbo_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "绫波 · 鬼神之华裳"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lingbo_h.png",
-    "thumbnail_uri": "shipicon/lingbo_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lingbo_h.png",
+      "thumbnail_uri": "shipicon/lingbo_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lingbo_h/lingbo_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lingbo_h/lingbo_h.atlas",
+      "texture_uris": [
+        "spine/lingbo_h/lingbo_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "绫波",
     "舰种": "驱逐",

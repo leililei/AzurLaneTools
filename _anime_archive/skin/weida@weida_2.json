@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "weida@weida_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "维达号 · 慵懒的黑天使"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/weida_2.png",
-    "thumbnail_uri": "shipicon/weida_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/weida_2.png",
+      "thumbnail_uri": "shipicon/weida_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/weida_2/weida_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/weida_2/weida_2.atlas",
+      "texture_uris": [
+        "spine/weida_2/weida_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "维达号",
     "舰种": "风帆",

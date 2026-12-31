@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "taertu@taertu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "塔尔图 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/taertu.png",
-    "thumbnail_uri": "shipicon/taertu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/taertu.png",
+      "thumbnail_uri": "shipicon/taertu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/taertu/taertu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/taertu/taertu.atlas",
+      "texture_uris": [
+        "spine/taertu/taertu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "塔尔图",
     "舰种": "驱逐",

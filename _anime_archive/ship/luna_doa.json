@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "luna_doa",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "露娜"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/luna_doa.png",
-    "thumbnail_uri": "shipicon/luna_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/luna_doa.png",
+      "thumbnail_uri": "shipicon/luna_doa.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻航",
     "稀有度": "超稀有",

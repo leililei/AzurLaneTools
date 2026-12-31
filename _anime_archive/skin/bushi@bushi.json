@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bushi@bushi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "布什 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bushi.png",
-    "thumbnail_uri": "shipicon/bushi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bushi.png",
+      "thumbnail_uri": "shipicon/bushi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bushi/bushi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bushi/bushi.atlas",
+      "texture_uris": [
+        "spine/bushi/bushi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "布什",
     "舰种": "驱逐",

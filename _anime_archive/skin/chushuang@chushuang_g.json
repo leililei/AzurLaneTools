@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "chushuang@chushuang_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "初霜 · 初霜.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/chushuang_g.png",
-    "thumbnail_uri": "shipicon/chushuang_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/chushuang_g.png",
+      "thumbnail_uri": "shipicon/chushuang_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/chushuang_g/chushuang_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/chushuang_g/chushuang_g.atlas",
+      "texture_uris": [
+        "spine/chushuang_g/chushuang_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "初霜",
     "舰种": "驱逐",

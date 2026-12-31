@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "chicheng@chicheng_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "赤城 · 梅与雪"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/chicheng_3.png",
-    "thumbnail_uri": "shipicon/chicheng_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/chicheng_3.png",
+      "thumbnail_uri": "shipicon/chicheng_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/chicheng_3/chicheng_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/chicheng_3/chicheng_3.atlas",
+      "texture_uris": [
+        "spine/chicheng_3/chicheng_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "赤城",
     "舰种": "航母",

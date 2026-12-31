@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lituoliao@lituoliao_5",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "利托里奥 · 雨中的等候"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lituoliao_5.png",
-    "thumbnail_uri": "shipicon/lituoliao_5.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lituoliao_5.png",
+      "thumbnail_uri": "shipicon/lituoliao_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lituoliao_5/lituoliao_5.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lituoliao_5/lituoliao_5.atlas",
+      "texture_uris": [
+        "spine/lituoliao_5/lituoliao_5.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "利托里奥",
     "舰种": "战列",

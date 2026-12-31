@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xili@xili",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "夕立 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xili.png",
-    "thumbnail_uri": "shipicon/xili.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xili.png",
+      "thumbnail_uri": "shipicon/xili.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xili/xili.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xili/xili.atlas",
+      "texture_uris": [
+        "spine/xili/xili.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "夕立",
     "舰种": "驱逐",

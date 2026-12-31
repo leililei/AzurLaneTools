@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiuyun@jiuyun_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "酒匂 · 俏佳人组曲"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiuyun_4.png",
-    "thumbnail_uri": "shipicon/jiuyun_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiuyun_4.png",
+      "thumbnail_uri": "shipicon/jiuyun_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiuyun_4/jiuyun_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiuyun_4/jiuyun_4.atlas",
+      "texture_uris": [
+        "spine/jiuyun_4/jiuyun_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "酒匂",
     "舰种": "轻巡",

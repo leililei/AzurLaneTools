@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fuerban@fuerban",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "福尔班 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fuerban.png",
-    "thumbnail_uri": "shipicon/fuerban.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fuerban.png",
+      "thumbnail_uri": "shipicon/fuerban.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fuerban/fuerban.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fuerban/fuerban.atlas",
+      "texture_uris": [
+        "spine/fuerban/fuerban.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "福尔班",
     "舰种": "驱逐",

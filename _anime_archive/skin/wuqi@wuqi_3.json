@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wuqi@wuqi_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "吾妻 · 心向何方的指导课"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wuqi_3.png",
-    "thumbnail_uri": "shipicon/wuqi_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wuqi_3.png",
+      "thumbnail_uri": "shipicon/wuqi_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wuqi_3/wuqi_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wuqi_3/wuqi_3.atlas",
+      "texture_uris": [
+        "spine/wuqi_3/wuqi_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "吾妻",
     "舰种": "超巡",

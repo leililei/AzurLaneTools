@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "beianpudunii",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "北安普敦II"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beianpudunii.png",
-    "thumbnail_uri": "shipicon/beianpudunii.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beianpudunii.png",
+      "thumbnail_uri": "shipicon/beianpudunii.png"
+    }
+  ],
   "attributes": {
     "舰种": "重巡",
     "稀有度": "超稀有",

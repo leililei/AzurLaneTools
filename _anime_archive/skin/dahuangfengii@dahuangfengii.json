@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dahuangfengii@dahuangfengii",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "大黄蜂II · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dahuangfengii.png",
-    "thumbnail_uri": "shipicon/dahuangfengii.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dahuangfengii.png",
+      "thumbnail_uri": "shipicon/dahuangfengii.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dahuangfengii/dahuangfengii.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dahuangfengii/dahuangfengii.atlas",
+      "texture_uris": [
+        "spine/dahuangfengii/dahuangfengII.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "大黄蜂II",
     "舰种": "航母",

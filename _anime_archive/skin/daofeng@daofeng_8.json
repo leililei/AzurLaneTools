@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "daofeng@daofeng_8",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "岛风 · 恋天使的呼唤"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/daofeng_8.png",
-    "thumbnail_uri": "shipicon/daofeng_8.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/daofeng_8.png",
+      "thumbnail_uri": "shipicon/daofeng_8.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/daofeng_8/daofeng_8.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/daofeng_8/daofeng_8.atlas",
+      "texture_uris": [
+        "spine/daofeng_8/daofeng_8.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "岛风",
     "舰种": "驱逐",

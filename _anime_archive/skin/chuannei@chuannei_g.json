@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "chuannei@chuannei_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "川内 · 川内.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/chuannei_g.png",
-    "thumbnail_uri": "shipicon/chuannei_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/chuannei_g.png",
+      "thumbnail_uri": "shipicon/chuannei_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/chuannei_g/chuannei_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/chuannei_g/chuannei_g.atlas",
+      "texture_uris": [
+        "spine/chuannei_g/chuannei_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "川内",
     "舰种": "轻巡",

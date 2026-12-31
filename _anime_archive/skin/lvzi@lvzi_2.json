@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lvzi@lvzi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "秋月律子 · 盛夏时光·乒乓对决"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lvzi_2.png",
-    "thumbnail_uri": "shipicon/lvzi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lvzi_2.png",
+      "thumbnail_uri": "shipicon/lvzi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lvzi_2/lvzi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lvzi_2/lvzi_2.atlas",
+      "texture_uris": [
+        "spine/lvzi_2/lvzi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "秋月律子",
     "舰种": "运输",

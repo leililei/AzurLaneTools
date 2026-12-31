@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kuangsan@kuangsan_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "时崎狂三 · 双生蔷薇"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kuangsan_2.png",
-    "thumbnail_uri": "shipicon/kuangsan_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kuangsan_2.png",
+      "thumbnail_uri": "shipicon/kuangsan_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kuangsan_2/kuangsan_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kuangsan_2/kuangsan_2.atlas",
+      "texture_uris": [
+        "spine/kuangsan_2/kuangsan_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "时崎狂三",
     "舰种": "轻巡",

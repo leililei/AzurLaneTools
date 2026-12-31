@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shensu@shensu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "神速 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shensu.png",
-    "thumbnail_uri": "shipicon/shensu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shensu.png",
+      "thumbnail_uri": "shipicon/shensu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shensu/shensu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shensu/shensu.atlas",
+      "texture_uris": [
+        "spine/shensu/shensu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "神速",
     "舰种": "驱逐",

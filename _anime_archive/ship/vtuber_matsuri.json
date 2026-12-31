@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "vtuber_matsuri",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "夏色祭"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/vtuber_matsuri.png",
-    "thumbnail_uri": "shipicon/vtuber_matsuri.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/vtuber_matsuri.png",
+      "thumbnail_uri": "shipicon/vtuber_matsuri.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

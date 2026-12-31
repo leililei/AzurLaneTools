@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "banjiu@banjiu_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "斑鸠 · 片刻小憩"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/banjiu_2.png",
-    "thumbnail_uri": "shipicon/banjiu_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/banjiu_2.png",
+      "thumbnail_uri": "shipicon/banjiu_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/banjiu_2/banjiu_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/banjiu_2/banjiu_2.atlas",
+      "texture_uris": [
+        "spine/banjiu_2/banjiu_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "斑鸠",
     "舰种": "重巡",

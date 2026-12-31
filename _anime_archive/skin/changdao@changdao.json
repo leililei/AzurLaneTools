@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "changdao@changdao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "长岛 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/changdao.png",
-    "thumbnail_uri": "shipicon/changdao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/changdao.png",
+      "thumbnail_uri": "shipicon/changdao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/changdao/changdao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/changdao/changdao.atlas",
+      "texture_uris": [
+        "spine/changdao/changdao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "长岛",
     "舰种": "轻航",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mengya@mengya",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "南梦芽 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mengya.png",
-    "thumbnail_uri": "shipicon/mengya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mengya.png",
+      "thumbnail_uri": "shipicon/mengya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mengya/mengya.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mengya/mengya.atlas",
+      "texture_uris": [
+        "spine/mengya/mengya.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "南梦芽",
     "舰种": "重巡",

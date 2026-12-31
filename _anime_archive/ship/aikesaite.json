@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "aikesaite",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "埃克塞特"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aikesaite.png",
-    "thumbnail_uri": "shipicon/aikesaite.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aikesaite.png",
+      "thumbnail_uri": "shipicon/aikesaite.png"
+    }
+  ],
   "attributes": {
     "舰种": "重巡",
     "稀有度": "精锐",

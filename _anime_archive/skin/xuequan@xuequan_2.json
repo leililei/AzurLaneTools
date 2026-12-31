@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xuequan@xuequan_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "雪泉 · 午后时光"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xuequan_2.png",
-    "thumbnail_uri": "shipicon/xuequan_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xuequan_2.png",
+      "thumbnail_uri": "shipicon/xuequan_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xuequan_2/xuequan_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xuequan_2/xuequan_2.atlas",
+      "texture_uris": [
+        "spine/xuequan_2/xuequan_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "雪泉",
     "舰种": "航母",

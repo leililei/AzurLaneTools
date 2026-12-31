@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "liangyue@liangyue_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "凉月 · 凉月、伴你在海边！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/liangyue_2.png",
-    "thumbnail_uri": "shipicon/liangyue_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/liangyue_2.png",
+      "thumbnail_uri": "shipicon/liangyue_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/liangyue_2/liangyue_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/liangyue_2/liangyue_2.atlas",
+      "texture_uris": [
+        "spine/liangyue_2/liangyue_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "凉月",
     "舰种": "驱逐",

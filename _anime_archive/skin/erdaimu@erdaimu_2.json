@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "erdaimu@erdaimu_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "第二代 · 私人时间"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/erdaimu_2.png",
-    "thumbnail_uri": "shipicon/erdaimu_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/erdaimu_2.png",
+      "thumbnail_uri": "shipicon/erdaimu_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/erdaimu_2/erdaimu_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/erdaimu_2/erdaimu_2.atlas",
+      "texture_uris": [
+        "spine/erdaimu_2/erdaimu_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "第二代",
     "舰种": "航战",

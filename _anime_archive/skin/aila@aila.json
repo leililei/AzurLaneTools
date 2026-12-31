@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aila@aila",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "艾菈·冯·杜勒 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aila.png",
-    "thumbnail_uri": "shipicon/aila.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aila.png",
+      "thumbnail_uri": "shipicon/aila.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aila/aila.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aila/aila.atlas",
+      "texture_uris": [
+        "spine/aila/aila.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "艾菈·冯·杜勒",
     "舰种": "轻巡",

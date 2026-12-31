@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kelifulan@kelifulan_7",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "克利夫兰 · 金色的指挥家"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kelifulan_7.png",
-    "thumbnail_uri": "shipicon/kelifulan_7.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kelifulan_7.png",
+      "thumbnail_uri": "shipicon/kelifulan_7.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kelifulan_7/kelifulan_7.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kelifulan_7/kelifulan_7.atlas",
+      "texture_uris": [
+        "spine/kelifulan_7/kelifulan_7.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "克利夫兰",
     "舰种": "轻巡",

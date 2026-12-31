@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qibolin_younv@qibolin_younv",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "小齐柏林 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qibolin_younv.png",
-    "thumbnail_uri": "shipicon/qibolin_younv.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qibolin_younv.png",
+      "thumbnail_uri": "shipicon/qibolin_younv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qibolin_younv/qibolin_younv.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qibolin_younv/qibolin_younv.atlas",
+      "texture_uris": [
+        "spine/qibolin_younv/qibolin_younv.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "小齐柏林",
     "舰种": "航母",

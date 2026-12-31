@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kebu@kebu_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "可怖 · 阳光、大海、圣洁之青"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kebu_2.png",
-    "thumbnail_uri": "shipicon/kebu_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kebu_2.png",
+      "thumbnail_uri": "shipicon/kebu_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kebu_2/kebu_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kebu_2/kebu_2.atlas",
+      "texture_uris": [
+        "spine/kebu_2/kebu_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "可怖",
     "舰种": "驱逐",

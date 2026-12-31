@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yalisangna@yalisangna",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "亚利桑那 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yalisangna.png",
-    "thumbnail_uri": "shipicon/yalisangna.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yalisangna.png",
+      "thumbnail_uri": "shipicon/yalisangna.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yalisangna/yalisangna.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yalisangna/yalisangna.atlas",
+      "texture_uris": [
+        "spine/yalisangna/yalisangna.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "亚利桑那",
     "舰种": "战列",

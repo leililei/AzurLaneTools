@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qianlai@qianlai_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "飞鸟川千濑 · 洗衣房时光"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qianlai_3.png",
-    "thumbnail_uri": "shipicon/qianlai_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qianlai_3.png",
+      "thumbnail_uri": "shipicon/qianlai_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qianlai_3/qianlai_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qianlai_3/qianlai_3.atlas",
+      "texture_uris": [
+        "spine/qianlai_3/qianlai_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "飞鸟川千濑",
     "舰种": "航母",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "fanji",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "反击"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fanji.png",
-    "thumbnail_uri": "shipicon/fanji.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fanji.png",
+      "thumbnail_uri": "shipicon/fanji.png"
+    }
+  ],
   "attributes": {
     "舰种": "战巡",
     "稀有度": "稀有",

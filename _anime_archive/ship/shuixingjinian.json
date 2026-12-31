@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "shuixingjinian",
   "links": [
     {
@@ -64,11 +61,13 @@
   "name_i18n": {
     "zh-CN": "水星纪念"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shuixingjinian.png",
-    "thumbnail_uri": "shipicon/shuixingjinian.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shuixingjinian.png",
+      "thumbnail_uri": "shipicon/shuixingjinian.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "精锐",

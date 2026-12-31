@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "guangrong@guangrong_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "光荣 · 凉夜香雪"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/guangrong_3.png",
-    "thumbnail_uri": "shipicon/guangrong_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/guangrong_3.png",
+      "thumbnail_uri": "shipicon/guangrong_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/guangrong_3/guangrong_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/guangrong_3/guangrong_3.atlas",
+      "texture_uris": [
+        "spine/guangrong_3/guangrong_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "光荣",
     "舰种": "航母",

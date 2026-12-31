@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "anninvwang@anninvwang_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "安妮女王复仇号 · 隐秘之拥的呼唤"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/anninvwang_2.png",
-    "thumbnail_uri": "shipicon/anninvwang_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/anninvwang_2.png",
+      "thumbnail_uri": "shipicon/anninvwang_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/anninvwang_2/anninvwang_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/anninvwang_2/anninvwang_2.atlas",
+      "texture_uris": [
+        "spine/anninvwang_2/anninvwang_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "安妮女王复仇号",
     "舰种": "风帆",

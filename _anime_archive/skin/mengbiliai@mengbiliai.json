@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mengbiliai@mengbiliai",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "蒙彼利埃 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mengbiliai.png",
-    "thumbnail_uri": "shipicon/mengbiliai.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mengbiliai.png",
+      "thumbnail_uri": "shipicon/mengbiliai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mengbiliai/mengbiliai.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mengbiliai/mengbiliai.atlas",
+      "texture_uris": [
+        "spine/mengbiliai/mengbiliai.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "蒙彼利埃",
     "舰种": "轻巡",

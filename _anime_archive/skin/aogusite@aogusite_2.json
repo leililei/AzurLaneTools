@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aogusite@aogusite_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "奥古斯特·冯·帕塞瓦尔 · 女仆魔女"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aogusite_2.png",
-    "thumbnail_uri": "shipicon/aogusite_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aogusite_2.png",
+      "thumbnail_uri": "shipicon/aogusite_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aogusite_2/aogusite_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aogusite_2/aogusite_2.atlas",
+      "texture_uris": [
+        "spine/aogusite_2/aogusite_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "奥古斯特·冯·帕塞瓦尔",
     "舰种": "航母",

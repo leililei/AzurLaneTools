@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jianye@jianye_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "樫野 · 绊倒的迷糊女仆"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jianye_3.png",
-    "thumbnail_uri": "shipicon/jianye_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jianye_3.png",
+      "thumbnail_uri": "shipicon/jianye_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jianye_3/jianye_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jianye_3/jianye_3.atlas",
+      "texture_uris": [
+        "spine/jianye_3/jianye_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "樫野",
     "舰种": "运输",

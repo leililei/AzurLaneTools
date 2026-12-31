@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "afuleer@afuleer",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿芙乐尔 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/afuleer.png",
-    "thumbnail_uri": "shipicon/afuleer.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/afuleer.png",
+      "thumbnail_uri": "shipicon/afuleer.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/afuleer/afuleer.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/afuleer/afuleer.atlas",
+      "texture_uris": [
+        "spine/afuleer/afuleer.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿芙乐尔",
     "舰种": "轻巡",

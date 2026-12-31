@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "junhe@junhe",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "骏河 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/junhe.png",
-    "thumbnail_uri": "shipicon/junhe.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/junhe.png",
+      "thumbnail_uri": "shipicon/junhe.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/junhe/junhe.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/junhe/junhe.atlas",
+      "texture_uris": [
+        "spine/junhe/junhe.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "骏河",
     "舰种": "战列",

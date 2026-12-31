@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kaiersheng@kaiersheng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "凯尔圣 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kaiersheng.png",
-    "thumbnail_uri": "shipicon/kaiersheng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kaiersheng.png",
+      "thumbnail_uri": "shipicon/kaiersheng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kaiersheng/kaiersheng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kaiersheng/kaiersheng.atlas",
+      "texture_uris": [
+        "spine/kaiersheng/kaiersheng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "凯尔圣",
     "舰种": "驱逐",

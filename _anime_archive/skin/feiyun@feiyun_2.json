@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "feiyun@feiyun_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "飞云 · 飞云在天"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/feiyun_2.png",
-    "thumbnail_uri": "shipicon/feiyun_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/feiyun_2.png",
+      "thumbnail_uri": "shipicon/feiyun_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/feiyun_2/feiyun_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/feiyun_2/feiyun_2.atlas",
+      "texture_uris": [
+        "spine/feiyun_2/feiyun_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "飞云",
     "舰种": "驱逐",

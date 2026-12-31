@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiasikenie@jiasikenie_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "加斯科涅 · 夏季环境应对外装"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiasikenie_2.png",
-    "thumbnail_uri": "shipicon/jiasikenie_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiasikenie_2.png",
+      "thumbnail_uri": "shipicon/jiasikenie_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiasikenie_2/jiasikenie_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiasikenie_2/jiasikenie_2.atlas",
+      "texture_uris": [
+        "spine/jiasikenie_2/jiasikenie_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "加斯科涅",
     "舰种": "战列",

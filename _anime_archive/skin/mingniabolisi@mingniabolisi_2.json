@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mingniabolisi@mingniabolisi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "明尼阿波利斯 · 野性派学生"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mingniabolisi_2.png",
-    "thumbnail_uri": "shipicon/mingniabolisi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mingniabolisi_2.png",
+      "thumbnail_uri": "shipicon/mingniabolisi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mingniabolisi_2/mingniabolisi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mingniabolisi_2/mingniabolisi_2.atlas",
+      "texture_uris": [
+        "spine/mingniabolisi_2/mingniabolisi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "明尼阿波利斯",
     "舰种": "重巡",

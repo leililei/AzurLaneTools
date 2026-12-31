@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "beiyade@beiyade_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "贝亚德 · 骑士的修行之“兔”！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beiyade_2.png",
-    "thumbnail_uri": "shipicon/beiyade_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beiyade_2.png",
+      "thumbnail_uri": "shipicon/beiyade_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/beiyade_2/beiyade_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/beiyade_2/beiyade_2.atlas",
+      "texture_uris": [
+        "spine/beiyade_2/beiyade_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "贝亚德",
     "舰种": "轻巡",

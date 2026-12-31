@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "duli@duli_7",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "独立 · 海边的按摩时光"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/duli_7.png",
-    "thumbnail_uri": "shipicon/duli_7.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/duli_7.png",
+      "thumbnail_uri": "shipicon/duli_7.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/duli_7/duli_7.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/duli_7/duli_7.atlas",
+      "texture_uris": [
+        "spine/duli_7/duli_7.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "独立",
     "舰种": "轻航",

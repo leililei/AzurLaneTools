@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bangfeng@bangfeng_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "滨风 · 美味的关键是爱？！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bangfeng_4.png",
-    "thumbnail_uri": "shipicon/bangfeng_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bangfeng_4.png",
+      "thumbnail_uri": "shipicon/bangfeng_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bangfeng_4/bangfeng_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bangfeng_4/bangfeng_4.atlas",
+      "texture_uris": [
+        "spine/bangfeng_4/bangfeng_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "滨风",
     "舰种": "驱逐",

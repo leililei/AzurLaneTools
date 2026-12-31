@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mingshi@mingshi_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "明石 · 明石_在A1摊位喵！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mingshi_4.png",
-    "thumbnail_uri": "shipicon/mingshi_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mingshi_4.png",
+      "thumbnail_uri": "shipicon/mingshi_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mingshi_4/mingshi_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mingshi_4/mingshi_4.atlas",
+      "texture_uris": [
+        "spine/mingshi_4/mingshi_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "明石",
     "舰种": "维修",

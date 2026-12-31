@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "beilaosenlin@beilaosenlin",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "贝劳森林 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beilaosenlin.png",
-    "thumbnail_uri": "shipicon/beilaosenlin.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beilaosenlin.png",
+      "thumbnail_uri": "shipicon/beilaosenlin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/beilaosenlin/beilaosenlin.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/beilaosenlin/beilaosenlin.atlas",
+      "texture_uris": [
+        "spine/beilaosenlin/beilaosenlin.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "贝劳森林",
     "舰种": "轻航",

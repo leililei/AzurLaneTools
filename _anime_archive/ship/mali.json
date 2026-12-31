@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "mali",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "玛丽·西莱斯特号"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mali.png",
-    "thumbnail_uri": "shipicon/mali.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mali.png",
+      "thumbnail_uri": "shipicon/mali.png"
+    }
+  ],
   "attributes": {
     "舰种": "风帆",
     "稀有度": "超稀有",

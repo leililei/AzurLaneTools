@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xixuegui@xixuegui_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "吸血鬼 · 白衣小恶魔"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xixuegui_3.png",
-    "thumbnail_uri": "shipicon/xixuegui_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xixuegui_3.png",
+      "thumbnail_uri": "shipicon/xixuegui_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xixuegui_3/xixuegui_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xixuegui_3/xixuegui_3.atlas",
+      "texture_uris": [
+        "spine/xixuegui_3/xixuegui_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "吸血鬼",
     "舰种": "驱逐",

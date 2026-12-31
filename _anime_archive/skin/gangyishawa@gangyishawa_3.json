@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gangyishawa@gangyishawa_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "冈依沙瓦号 · 真我的显影"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gangyishawa_3.png",
-    "thumbnail_uri": "shipicon/gangyishawa_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gangyishawa_3.png",
+      "thumbnail_uri": "shipicon/gangyishawa_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gangyishawa_3/gangyishawa_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gangyishawa_3/gangyishawa_3.atlas",
+      "texture_uris": [
+        "spine/gangyishawa_3/gangyishawa_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "冈依沙瓦号",
     "舰种": "风帆",

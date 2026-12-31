@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "wuerlixi",
   "links": [
     {
@@ -48,11 +45,13 @@
   "name_i18n": {
     "zh-CN": "乌尔里希·冯·胡滕"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wuerlixi.png",
-    "thumbnail_uri": "shipicon/wuerlixi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wuerlixi.png",
+      "thumbnail_uri": "shipicon/wuerlixi.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "海上传奇",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huanchang@huanchang_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "寰昌 · 月下蹁跹"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huanchang_2.png",
-    "thumbnail_uri": "shipicon/huanchang_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huanchang_2.png",
+      "thumbnail_uri": "shipicon/huanchang_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huanchang_2/huanchang_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huanchang_2/huanchang_2.atlas",
+      "texture_uris": [
+        "spine/huanchang_2/huanchang_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "寰昌",
     "舰种": "战巡",

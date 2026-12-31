@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fuerban@fuerban_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "福尔班 · 誓约的神圣花束"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fuerban_h.png",
-    "thumbnail_uri": "shipicon/fuerban_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fuerban_h.png",
+      "thumbnail_uri": "shipicon/fuerban_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fuerban_h/fuerban_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fuerban_h/fuerban_h.atlas",
+      "texture_uris": [
+        "spine/fuerban_h/fuerban_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "福尔班",
     "舰种": "驱逐",

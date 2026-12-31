@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qisheng@qisheng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "七省 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qisheng.png",
-    "thumbnail_uri": "shipicon/qisheng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qisheng.png",
+      "thumbnail_uri": "shipicon/qisheng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qisheng/qisheng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qisheng/qisheng.atlas",
+      "texture_uris": [
+        "spine/qisheng/qisheng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "七省",
     "舰种": "轻巡",

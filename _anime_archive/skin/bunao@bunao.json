@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bunao@bunao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "不挠 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bunao.png",
-    "thumbnail_uri": "shipicon/bunao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bunao.png",
+      "thumbnail_uri": "shipicon/bunao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bunao/bunao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bunao/bunao.atlas",
+      "texture_uris": [
+        "spine/bunao/bunao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "不挠",
     "舰种": "航母",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jifu@jifu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "基辅 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jifu.png",
-    "thumbnail_uri": "shipicon/jifu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jifu.png",
+      "thumbnail_uri": "shipicon/jifu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jifu/jifu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jifu/jifu.atlas",
+      "texture_uris": [
+        "spine/jifu/jifu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "基辅",
     "舰种": "驱逐",

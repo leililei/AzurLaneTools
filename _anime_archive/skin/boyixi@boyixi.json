@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "boyixi@boyixi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "博伊西 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/boyixi.png",
-    "thumbnail_uri": "shipicon/boyixi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/boyixi.png",
+      "thumbnail_uri": "shipicon/boyixi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/boyixi/boyixi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/boyixi/boyixi.atlas",
+      "texture_uris": [
+        "spine/boyixi/boyixi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "博伊西",
     "舰种": "轻巡",

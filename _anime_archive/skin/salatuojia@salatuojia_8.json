@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "salatuojia@salatuojia_8",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "萨拉托加 · 悠哉野餐时光"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/salatuojia_8.png",
-    "thumbnail_uri": "shipicon/salatuojia_8.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/salatuojia_8.png",
+      "thumbnail_uri": "shipicon/salatuojia_8.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/salatuojia_8/salatuojia_8.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/salatuojia_8/salatuojia_8.atlas",
+      "texture_uris": [
+        "spine/salatuojia_8/salatuojia_8.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "萨拉托加",
     "舰种": "航母",

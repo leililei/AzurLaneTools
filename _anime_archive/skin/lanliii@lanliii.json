@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lanliii@lanliii",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "兰利II · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lanliii.png",
-    "thumbnail_uri": "shipicon/lanliii.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lanliii.png",
+      "thumbnail_uri": "shipicon/lanliii.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lanliii/lanliii.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lanliii/lanliii.atlas",
+      "texture_uris": [
+        "spine/lanliii/lanliII.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "兰利II",
     "舰种": "轻航",

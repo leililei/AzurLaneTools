@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "anshan@anshan",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "鞍山 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/anshan.png",
-    "thumbnail_uri": "shipicon/anshan.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/anshan.png",
+      "thumbnail_uri": "shipicon/anshan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/anshan/anshan.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/anshan/anshan.atlas",
+      "texture_uris": [
+        "spine/anshan/anshan.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "鞍山",
     "舰种": "驱逐",

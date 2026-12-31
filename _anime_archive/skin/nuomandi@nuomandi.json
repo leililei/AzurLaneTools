@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nuomandi@nuomandi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "诺曼底 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nuomandi.png",
-    "thumbnail_uri": "shipicon/nuomandi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nuomandi.png",
+      "thumbnail_uri": "shipicon/nuomandi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nuomandi/nuomandi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nuomandi/nuomandi.atlas",
+      "texture_uris": [
+        "spine/nuomandi/nuomandi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "诺曼底",
     "舰种": "战列",

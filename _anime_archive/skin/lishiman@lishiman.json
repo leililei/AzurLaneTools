@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lishiman@lishiman",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "里士满 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lishiman.png",
-    "thumbnail_uri": "shipicon/lishiman.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lishiman.png",
+      "thumbnail_uri": "shipicon/lishiman.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lishiman/lishiman.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lishiman/lishiman.atlas",
+      "texture_uris": [
+        "spine/lishiman/lishiman.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "里士满",
     "舰种": "轻巡",

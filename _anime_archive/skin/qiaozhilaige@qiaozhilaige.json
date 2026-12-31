@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiaozhilaige@qiaozhilaige",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "乔治·莱格 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiaozhilaige.png",
-    "thumbnail_uri": "shipicon/qiaozhilaige.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiaozhilaige.png",
+      "thumbnail_uri": "shipicon/qiaozhilaige.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiaozhilaige/qiaozhilaige.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiaozhilaige/qiaozhilaige.atlas",
+      "texture_uris": [
+        "spine/qiaozhilaige/qiaozhilaige.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "乔治·莱格",
     "舰种": "轻巡",

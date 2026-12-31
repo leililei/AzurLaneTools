@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "u557@u557",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "U-557 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u557.png",
-    "thumbnail_uri": "shipicon/u557.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u557.png",
+      "thumbnail_uri": "shipicon/u557.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/u557/u557.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/u557/u557.atlas",
+      "texture_uris": [
+        "spine/u557/U557.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "U-557",
     "舰种": "潜艇",

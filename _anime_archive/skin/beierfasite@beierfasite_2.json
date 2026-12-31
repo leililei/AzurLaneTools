@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "beierfasite@beierfasite_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "贝尔法斯特 · 彩云之玫瑰"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beierfasite_2.png",
-    "thumbnail_uri": "shipicon/beierfasite_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beierfasite_2.png",
+      "thumbnail_uri": "shipicon/beierfasite_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/beierfasite_2/beierfasite_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/beierfasite_2/beierfasite_2.atlas",
+      "texture_uris": [
+        "spine/beierfasite_2/beierfasite_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "贝尔法斯特",
     "舰种": "轻巡",

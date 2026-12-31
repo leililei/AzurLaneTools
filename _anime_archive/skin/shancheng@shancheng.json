@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shancheng@shancheng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "山城 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shancheng.png",
-    "thumbnail_uri": "shipicon/shancheng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shancheng.png",
+      "thumbnail_uri": "shipicon/shancheng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shancheng/shancheng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shancheng/shancheng.atlas",
+      "texture_uris": [
+        "spine/shancheng/shancheng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "山城",
     "舰种": "战列",

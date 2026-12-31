@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bangkeshan@bangkeshan_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "邦克山 · 纵情假日"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bangkeshan_2.png",
-    "thumbnail_uri": "shipicon/bangkeshan_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bangkeshan_2.png",
+      "thumbnail_uri": "shipicon/bangkeshan_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bangkeshan_2/bangkeshan_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bangkeshan_2/bangkeshan_2.atlas",
+      "texture_uris": [
+        "spine/bangkeshan_2/bangkeshan_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "邦克山",
     "舰种": "航母",

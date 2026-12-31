@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ninghai@ninghai_7",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "宁海 · 大宝的伙伴！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ninghai_7.png",
-    "thumbnail_uri": "shipicon/ninghai_7.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ninghai_7.png",
+      "thumbnail_uri": "shipicon/ninghai_7.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ninghai_7/ninghai_7.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ninghai_7/ninghai_7.atlas",
+      "texture_uris": [
+        "spine/ninghai_7/ninghai_7.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "宁海",
     "舰种": "轻巡",

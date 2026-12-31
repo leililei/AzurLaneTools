@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mengbiliai@mengbiliai_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "蒙彼利埃 · 魔境的公主？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mengbiliai_3.png",
-    "thumbnail_uri": "shipicon/mengbiliai_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mengbiliai_3.png",
+      "thumbnail_uri": "shipicon/mengbiliai_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mengbiliai_3/mengbiliai_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mengbiliai_3/mengbiliai_3.atlas",
+      "texture_uris": [
+        "spine/mengbiliai_3/mengbiliai_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "蒙彼利埃",
     "舰种": "轻巡",

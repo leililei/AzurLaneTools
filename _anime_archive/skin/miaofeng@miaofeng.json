@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "miaofeng@miaofeng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "妙风 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/miaofeng.png",
-    "thumbnail_uri": "shipicon/miaofeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/miaofeng.png",
+      "thumbnail_uri": "shipicon/miaofeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/miaofeng/miaofeng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/miaofeng/miaofeng.atlas",
+      "texture_uris": [
+        "spine/miaofeng/miaofeng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "妙风",
     "舰种": "驱逐",

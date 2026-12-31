@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kulasuo@kulasuo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "库拉索 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kulasuo.png",
-    "thumbnail_uri": "shipicon/kulasuo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kulasuo.png",
+      "thumbnail_uri": "shipicon/kulasuo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kulasuo/kulasuo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kulasuo/kulasuo.atlas",
+      "texture_uris": [
+        "spine/kulasuo/kulasuo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "库拉索",
     "舰种": "轻巡",

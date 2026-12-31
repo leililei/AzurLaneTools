@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "boertawa@boertawa",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "波尔塔瓦 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/boertawa.png",
-    "thumbnail_uri": "shipicon/boertawa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/boertawa.png",
+      "thumbnail_uri": "shipicon/boertawa.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/boertawa/boertawa.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/boertawa/boertawa.atlas",
+      "texture_uris": [
+        "spine/boertawa/boertawa.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "波尔塔瓦",
     "舰种": "战列",

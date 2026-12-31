@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "qiershazhi",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "奇尔沙治"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiershazhi.png",
-    "thumbnail_uri": "shipicon/qiershazhi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiershazhi.png",
+      "thumbnail_uri": "shipicon/qiershazhi.png"
+    }
+  ],
   "attributes": {
     "舰种": "航战",
     "稀有度": "决战方案",

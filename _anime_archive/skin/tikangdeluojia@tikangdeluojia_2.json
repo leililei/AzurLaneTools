@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tikangdeluojia@tikangdeluojia_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "提康德罗加 · 黑兔的舞台秀"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tikangdeluojia_2.png",
-    "thumbnail_uri": "shipicon/tikangdeluojia_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tikangdeluojia_2.png",
+      "thumbnail_uri": "shipicon/tikangdeluojia_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tikangdeluojia_2/tikangdeluojia_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tikangdeluojia_2/tikangdeluojia_2.atlas",
+      "texture_uris": [
+        "spine/tikangdeluojia_2/tikangdeluojia_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "提康德罗加",
     "舰种": "航母",

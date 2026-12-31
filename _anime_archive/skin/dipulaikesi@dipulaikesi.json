@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dipulaikesi@dipulaikesi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "迪普莱克斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dipulaikesi.png",
-    "thumbnail_uri": "shipicon/dipulaikesi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dipulaikesi.png",
+      "thumbnail_uri": "shipicon/dipulaikesi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dipulaikesi/dipulaikesi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dipulaikesi/dipulaikesi.atlas",
+      "texture_uris": [
+        "spine/dipulaikesi/dipulaikesi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "迪普莱克斯",
     "舰种": "重巡",

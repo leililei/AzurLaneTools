@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yefen@yefen",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "野分 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yefen.png",
-    "thumbnail_uri": "shipicon/yefen.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yefen.png",
+      "thumbnail_uri": "shipicon/yefen.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yefen/yefen.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yefen/yefen.atlas",
+      "texture_uris": [
+        "spine/yefen/yefen.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "野分",
     "舰种": "驱逐",

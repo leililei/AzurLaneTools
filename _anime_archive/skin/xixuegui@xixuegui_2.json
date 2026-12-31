@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xixuegui@xixuegui_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "吸血鬼 · 春之风"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xixuegui_2.png",
-    "thumbnail_uri": "shipicon/xixuegui_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xixuegui_2.png",
+      "thumbnail_uri": "shipicon/xixuegui_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xixuegui_2/xixuegui_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xixuegui_2/xixuegui_2.atlas",
+      "texture_uris": [
+        "spine/xixuegui_2/xixuegui_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "吸血鬼",
     "舰种": "驱逐",

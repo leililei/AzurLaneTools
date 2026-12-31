@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "keliaopeitela@keliaopeitela_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "克利奥佩特拉 · 星辰与玫瑰"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/keliaopeitela_2.png",
-    "thumbnail_uri": "shipicon/keliaopeitela_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/keliaopeitela_2.png",
+      "thumbnail_uri": "shipicon/keliaopeitela_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/keliaopeitela_2/keliaopeitela_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/keliaopeitela_2/keliaopeitela_2.atlas",
+      "texture_uris": [
+        "spine/keliaopeitela_2/keliaopeitela_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "克利奥佩特拉",
     "舰种": "轻巡",

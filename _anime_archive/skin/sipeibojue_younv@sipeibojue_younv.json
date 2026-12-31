@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "sipeibojue_younv@sipeibojue_younv",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "小斯佩 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sipeibojue_younv.png",
-    "thumbnail_uri": "shipicon/sipeibojue_younv.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sipeibojue_younv.png",
+      "thumbnail_uri": "shipicon/sipeibojue_younv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/sipeibojue_younv/sipeibojue_younv.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/sipeibojue_younv/sipeibojue_younv.atlas",
+      "texture_uris": [
+        "spine/sipeibojue_younv/sipeibojue_younv.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "小斯佩",
     "舰种": "重巡",

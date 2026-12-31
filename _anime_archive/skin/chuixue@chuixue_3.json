@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "chuixue@chuixue_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "吹雪 · Music Pixy"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/chuixue_3.png",
-    "thumbnail_uri": "shipicon/chuixue_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/chuixue_3.png",
+      "thumbnail_uri": "shipicon/chuixue_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/chuixue_3/chuixue_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/chuixue_3/chuixue_3.atlas",
+      "texture_uris": [
+        "spine/chuixue_3/chuixue_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "吹雪",
     "舰种": "驱逐",

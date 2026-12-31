@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ruihe@ruihe",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "瑞鹤 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ruihe.png",
-    "thumbnail_uri": "shipicon/ruihe.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ruihe.png",
+      "thumbnail_uri": "shipicon/ruihe.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ruihe/ruihe.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ruihe/ruihe.atlas",
+      "texture_uris": [
+        "spine/ruihe/ruihe.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "瑞鹤",
     "舰种": "航母",

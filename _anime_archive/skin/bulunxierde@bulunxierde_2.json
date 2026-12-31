@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bulunxierde@bulunxierde_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "布伦希尔德 · 挑战·趣味障碍赛！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bulunxierde_2.png",
-    "thumbnail_uri": "shipicon/bulunxierde_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bulunxierde_2.png",
+      "thumbnail_uri": "shipicon/bulunxierde_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bulunxierde_2/bulunxierde_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bulunxierde_2/bulunxierde_2.atlas",
+      "texture_uris": [
+        "spine/bulunxierde_2/bulunxierde_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "布伦希尔德",
     "舰种": "战巡",

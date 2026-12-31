@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "sipengsi@sipengsi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "斯彭斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sipengsi.png",
-    "thumbnail_uri": "shipicon/sipengsi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sipengsi.png",
+      "thumbnail_uri": "shipicon/sipengsi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/sipengsi/sipengsi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/sipengsi/sipengsi.atlas",
+      "texture_uris": [
+        "spine/sipengsi/sipengsi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "斯彭斯",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yuekegongjue@yuekegongjue",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "约克公爵 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yuekegongjue.png",
-    "thumbnail_uri": "shipicon/yuekegongjue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yuekegongjue.png",
+      "thumbnail_uri": "shipicon/yuekegongjue.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yuekegongjue/yuekegongjue.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yuekegongjue/yuekegongjue.atlas",
+      "texture_uris": [
+        "spine/yuekegongjue/yuekegongjue.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "约克公爵",
     "舰种": "战列",

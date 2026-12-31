@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "beianpudunii@beianpudunii",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "北安普敦II · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beianpudunii.png",
-    "thumbnail_uri": "shipicon/beianpudunii.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beianpudunii.png",
+      "thumbnail_uri": "shipicon/beianpudunii.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/beianpudunii/beianpudunii.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/beianpudunii/beianpudunii.atlas",
+      "texture_uris": [
+        "spine/beianpudunii/beianpudunII.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "北安普敦II",
     "舰种": "重巡",

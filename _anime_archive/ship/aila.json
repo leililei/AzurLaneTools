@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "aila",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "艾菈·冯·杜勒"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aila.png",
-    "thumbnail_uri": "shipicon/aila.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aila.png",
+      "thumbnail_uri": "shipicon/aila.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

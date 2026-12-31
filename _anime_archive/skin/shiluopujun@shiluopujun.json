@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shiluopujun@shiluopujun",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "什罗普郡 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shiluopujun.png",
-    "thumbnail_uri": "shipicon/shiluopujun.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shiluopujun.png",
+      "thumbnail_uri": "shipicon/shiluopujun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shiluopujun/shiluopujun.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shiluopujun/shiluopujun.atlas",
+      "texture_uris": [
+        "spine/shiluopujun/shiluopujun.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "什罗普郡",
     "舰种": "重巡",

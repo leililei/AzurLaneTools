@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nengdai_idol@nengdai_idol",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "能代(μ兵装) · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nengdai_idol.png",
-    "thumbnail_uri": "shipicon/nengdai_idol.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nengdai_idol.png",
+      "thumbnail_uri": "shipicon/nengdai_idol.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nengdai_idol/nengdai_idol.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nengdai_idol/nengdai_idol.atlas",
+      "texture_uris": [
+        "spine/nengdai_idol/nengdai_idol.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "能代(μ兵装)",
     "舰种": "轻巡",

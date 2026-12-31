@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huixing@huixing_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "彗星 · 彗星.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huixing_g.png",
-    "thumbnail_uri": "shipicon/huixing_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huixing_g.png",
+      "thumbnail_uri": "shipicon/huixing_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huixing_g/huixing_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huixing_g/huixing_g.atlas",
+      "texture_uris": [
+        "spine/huixing_g/huixing_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "彗星",
     "舰种": "驱逐",

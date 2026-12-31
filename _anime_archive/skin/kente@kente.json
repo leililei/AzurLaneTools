@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kente@kente",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "肯特 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kente.png",
-    "thumbnail_uri": "shipicon/kente.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kente.png",
+      "thumbnail_uri": "shipicon/kente.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kente/kente.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kente/kente.atlas",
+      "texture_uris": [
+        "spine/kente/kente.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "肯特",
     "舰种": "重巡",

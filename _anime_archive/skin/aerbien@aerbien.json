@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aerbien@aerbien",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿尔比恩 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aerbien.png",
-    "thumbnail_uri": "shipicon/aerbien.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aerbien.png",
+      "thumbnail_uri": "shipicon/aerbien.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aerbien/aerbien.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aerbien/aerbien.atlas",
+      "texture_uris": [
+        "spine/aerbien/aerbien.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿尔比恩",
     "舰种": "轻航",

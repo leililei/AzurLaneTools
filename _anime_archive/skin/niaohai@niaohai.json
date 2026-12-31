@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "niaohai@niaohai",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "鸟海 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/niaohai.png",
-    "thumbnail_uri": "shipicon/niaohai.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/niaohai.png",
+      "thumbnail_uri": "shipicon/niaohai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/niaohai/niaohai.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/niaohai/niaohai.atlas",
+      "texture_uris": [
+        "spine/niaohai/niaohai.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "鸟海",
     "舰种": "重巡",

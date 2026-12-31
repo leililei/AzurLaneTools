@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fulaiche@fulaiche",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "弗莱彻 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fulaiche.png",
-    "thumbnail_uri": "shipicon/fulaiche.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fulaiche.png",
+      "thumbnail_uri": "shipicon/fulaiche.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fulaiche/fulaiche.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fulaiche/fulaiche.atlas",
+      "texture_uris": [
+        "spine/fulaiche/fulaiche.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "弗莱彻",
     "舰种": "驱逐",

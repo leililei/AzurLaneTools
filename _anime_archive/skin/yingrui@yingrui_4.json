@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yingrui@yingrui_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "应瑞 · 碧波清夏"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yingrui_4.png",
-    "thumbnail_uri": "shipicon/yingrui_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yingrui_4.png",
+      "thumbnail_uri": "shipicon/yingrui_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yingrui_4/yingrui_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yingrui_4/yingrui_4.atlas",
+      "texture_uris": [
+        "spine/yingrui_4/yingrui_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "应瑞",
     "舰种": "轻巡",

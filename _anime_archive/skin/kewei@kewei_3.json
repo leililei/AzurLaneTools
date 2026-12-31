@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kewei@kewei_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "可畏 · 梳妆的“大小姐”"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kewei_3.png",
-    "thumbnail_uri": "shipicon/kewei_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kewei_3.png",
+      "thumbnail_uri": "shipicon/kewei_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kewei_3/kewei_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kewei_3/kewei_3.atlas",
+      "texture_uris": [
+        "spine/kewei_3/kewei_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "可畏",
     "舰种": "航母",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "hamanii@hamanii_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "哈曼II · 再一次(?)的夏日战争"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hamanii_2.png",
-    "thumbnail_uri": "shipicon/hamanii_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hamanii_2.png",
+      "thumbnail_uri": "shipicon/hamanii_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/hamanii_2/hamanii_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/hamanii_2/hamanii_2.atlas",
+      "texture_uris": [
+        "spine/hamanii_2/hamanII_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "哈曼II",
     "舰种": "驱逐",

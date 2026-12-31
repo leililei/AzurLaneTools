@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lanliii@lanliii_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "兰利II · 明媚休假进行时"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lanliii_2.png",
-    "thumbnail_uri": "shipicon/lanliii_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lanliii_2.png",
+      "thumbnail_uri": "shipicon/lanliii_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lanliii_2/lanliii_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lanliii_2/lanliii_2.atlas",
+      "texture_uris": [
+        "spine/lanliii_2/lanliII_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "兰利II",
     "舰种": "轻航",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mile@mile_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "米勒 · 幽幽桥上，坏坏来袭！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mile_3.png",
-    "thumbnail_uri": "shipicon/mile_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mile_3.png",
+      "thumbnail_uri": "shipicon/mile_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mile_3/mile_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mile_3/mile_3.atlas",
+      "texture_uris": [
+        "spine/mile_3/mile_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "米勒",
     "舰种": "驱逐",

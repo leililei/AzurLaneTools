@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiangfeng@xiangfeng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "祥凤 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiangfeng.png",
-    "thumbnail_uri": "shipicon/xiangfeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiangfeng.png",
+      "thumbnail_uri": "shipicon/xiangfeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiangfeng/xiangfeng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiangfeng/xiangfeng.atlas",
+      "texture_uris": [
+        "spine/xiangfeng/xiangfeng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "祥凤",
     "舰种": "轻航",

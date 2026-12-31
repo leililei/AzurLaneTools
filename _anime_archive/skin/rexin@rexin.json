@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "rexin@rexin",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "热心 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/rexin.png",
-    "thumbnail_uri": "shipicon/rexin.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/rexin.png",
+      "thumbnail_uri": "shipicon/rexin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/rexin/rexin.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/rexin/rexin.atlas",
+      "texture_uris": [
+        "spine/rexin/rexin.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "热心",
     "舰种": "驱逐",

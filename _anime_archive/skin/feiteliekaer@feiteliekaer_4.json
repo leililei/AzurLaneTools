@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "feiteliekaer@feiteliekaer_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "腓特烈·卡尔 · 午夜频道"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/feiteliekaer_4.png",
-    "thumbnail_uri": "shipicon/feiteliekaer_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/feiteliekaer_4.png",
+      "thumbnail_uri": "shipicon/feiteliekaer_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/feiteliekaer_4/feiteliekaer_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/feiteliekaer_4/feiteliekaer_4.atlas",
+      "texture_uris": [
+        "spine/feiteliekaer_4/feiteliekaer_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "腓特烈·卡尔",
     "舰种": "重巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huti@huti",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "狐提 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huti.png",
-    "thumbnail_uri": "shipicon/huti.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huti.png",
+      "thumbnail_uri": "shipicon/huti.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huti/huti.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huti/huti.atlas",
+      "texture_uris": [
+        "spine/huti/huti.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "狐提",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shaenhuosite@shaenhuosite",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "沙恩霍斯特 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shaenhuosite.png",
-    "thumbnail_uri": "shipicon/shaenhuosite.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shaenhuosite.png",
+      "thumbnail_uri": "shipicon/shaenhuosite.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shaenhuosite/shaenhuosite.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shaenhuosite/shaenhuosite.atlas",
+      "texture_uris": [
+        "spine/shaenhuosite/shaenhuosite.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "沙恩霍斯特",
     "舰种": "战巡",

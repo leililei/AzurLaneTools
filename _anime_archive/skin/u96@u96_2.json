@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "u96@u96_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "U-96 · 秘密的游戏时间"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u96_2.png",
-    "thumbnail_uri": "shipicon/u96_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u96_2.png",
+      "thumbnail_uri": "shipicon/u96_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/u96_2/u96_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/u96_2/u96_2.atlas",
+      "texture_uris": [
+        "spine/u96_2/u96_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "U-96",
     "舰种": "潜艇",

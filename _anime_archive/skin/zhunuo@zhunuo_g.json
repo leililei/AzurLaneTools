@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhunuo@zhunuo_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "朱诺 · 朱诺.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhunuo_g.png",
-    "thumbnail_uri": "shipicon/zhunuo_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhunuo_g.png",
+      "thumbnail_uri": "shipicon/zhunuo_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhunuo_g/zhunuo_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhunuo_g/zhunuo_g.atlas",
+      "texture_uris": [
+        "spine/zhunuo_g/zhunuo_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "朱诺",
     "舰种": "轻巡",

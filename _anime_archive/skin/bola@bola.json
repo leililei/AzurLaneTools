@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bola@bola",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "波拉 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bola.png",
-    "thumbnail_uri": "shipicon/bola.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bola.png",
+      "thumbnail_uri": "shipicon/bola.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bola/bola.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bola/bola.atlas",
+      "texture_uris": [
+        "spine/bola/bola.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "波拉",
     "舰种": "重巡",

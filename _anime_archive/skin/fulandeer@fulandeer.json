@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fulandeer@fulandeer",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "弗兰德尔 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fulandeer.png",
-    "thumbnail_uri": "shipicon/fulandeer.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fulandeer.png",
+      "thumbnail_uri": "shipicon/fulandeer.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fulandeer/fulandeer.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fulandeer/fulandeer.atlas",
+      "texture_uris": [
+        "spine/fulandeer/fulandeer.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "弗兰德尔",
     "舰种": "战列",

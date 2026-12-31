@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "feiteliedadi@feiteliedadi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "腓特烈大帝 · 雅乐的黯衣"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/feiteliedadi_2.png",
-    "thumbnail_uri": "shipicon/feiteliedadi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/feiteliedadi_2.png",
+      "thumbnail_uri": "shipicon/feiteliedadi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/feiteliedadi_2/feiteliedadi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/feiteliedadi_2/feiteliedadi_2.atlas",
+      "texture_uris": [
+        "spine/feiteliedadi_2/feiteliedadi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "腓特烈大帝",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aifosen@aifosen_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "埃佛森 · 落于窗台的暖阳"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aifosen_2.png",
-    "thumbnail_uri": "shipicon/aifosen_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aifosen_2.png",
+      "thumbnail_uri": "shipicon/aifosen_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aifosen_2/aifosen_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aifosen_2/aifosen_2.atlas",
+      "texture_uris": [
+        "spine/aifosen_2/aifosen_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "埃佛森",
     "舰种": "驱逐",

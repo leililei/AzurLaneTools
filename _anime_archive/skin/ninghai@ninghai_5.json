@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ninghai@ninghai_5",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "宁海 · 新年旅游！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ninghai_5.png",
-    "thumbnail_uri": "shipicon/ninghai_5.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ninghai_5.png",
+      "thumbnail_uri": "shipicon/ninghai_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ninghai_5/ninghai_5.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ninghai_5/ninghai_5.atlas",
+      "texture_uris": [
+        "spine/ninghai_5/ninghai_5.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "宁海",
     "舰种": "轻巡",

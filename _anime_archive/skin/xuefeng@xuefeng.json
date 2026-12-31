@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xuefeng@xuefeng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "雪风 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xuefeng.png",
-    "thumbnail_uri": "shipicon/xuefeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xuefeng.png",
+      "thumbnail_uri": "shipicon/xuefeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xuefeng/xuefeng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xuefeng/xuefeng.atlas",
+      "texture_uris": [
+        "spine/xuefeng/xuefeng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "雪风",
     "舰种": "驱逐",

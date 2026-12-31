@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shenxue@shenxue",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "深雪 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shenxue.png",
-    "thumbnail_uri": "shipicon/shenxue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shenxue.png",
+      "thumbnail_uri": "shipicon/shenxue.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shenxue/shenxue.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shenxue/shenxue.atlas",
+      "texture_uris": [
+        "spine/shenxue/shenxue.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "深雪",
     "舰种": "驱逐",

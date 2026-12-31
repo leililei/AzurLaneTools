@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "beiyade@beiyade",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "贝亚德 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beiyade.png",
-    "thumbnail_uri": "shipicon/beiyade.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beiyade.png",
+      "thumbnail_uri": "shipicon/beiyade.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/beiyade/beiyade.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/beiyade/beiyade.atlas",
+      "texture_uris": [
+        "spine/beiyade/beiyade.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "贝亚德",
     "舰种": "轻巡",

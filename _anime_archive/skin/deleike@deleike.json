@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "deleike@deleike",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "德雷克 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/deleike.png",
-    "thumbnail_uri": "shipicon/deleike.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/deleike.png",
+      "thumbnail_uri": "shipicon/deleike.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/deleike/deleike.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/deleike/deleike.atlas",
+      "texture_uris": [
+        "spine/deleike/deleike.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "德雷克",
     "舰种": "重巡",

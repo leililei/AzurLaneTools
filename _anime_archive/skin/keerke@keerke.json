@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "keerke@keerke",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "科尔克 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/keerke.png",
-    "thumbnail_uri": "shipicon/keerke.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/keerke.png",
+      "thumbnail_uri": "shipicon/keerke.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/keerke/keerke.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/keerke/keerke.atlas",
+      "texture_uris": [
+        "spine/keerke/keerke.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "科尔克",
     "舰种": "驱逐",

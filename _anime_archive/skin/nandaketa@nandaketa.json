@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nandaketa@nandaketa",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "南达科他 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nandaketa.png",
-    "thumbnail_uri": "shipicon/nandaketa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nandaketa.png",
+      "thumbnail_uri": "shipicon/nandaketa.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nandaketa/nandaketa.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nandaketa/nandaketa.atlas",
+      "texture_uris": [
+        "spine/nandaketa/nandaketa.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "南达科他",
     "舰种": "战列",

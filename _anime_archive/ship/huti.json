@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "huti",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "狐提"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huti.png",
-    "thumbnail_uri": "shipicon/huti.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huti.png",
+      "thumbnail_uri": "shipicon/huti.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "普通",

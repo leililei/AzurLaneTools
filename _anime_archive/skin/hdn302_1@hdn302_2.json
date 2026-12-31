@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "hdn302_1@hdn302_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "群白之心 · 女神的羞怯"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hdn302_2.png",
-    "thumbnail_uri": "shipicon/hdn302_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hdn302_2.png",
+      "thumbnail_uri": "shipicon/hdn302_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/hdn302_2/hdn302_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/hdn302_2/hdn302_2.atlas",
+      "texture_uris": [
+        "spine/hdn302_2/HDN302_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "群白之心",
     "舰种": "驱逐",

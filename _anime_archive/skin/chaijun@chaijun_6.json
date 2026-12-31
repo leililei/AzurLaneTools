@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "chaijun@chaijun_6",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "柴郡 · 柴郡猫的童话书迷宫"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/chaijun_6.png",
-    "thumbnail_uri": "shipicon/chaijun_6.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/chaijun_6.png",
+      "thumbnail_uri": "shipicon/chaijun_6.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/chaijun_6/chaijun_6.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/chaijun_6/chaijun_6.atlas",
+      "texture_uris": [
+        "spine/chaijun_6/chaijun_6.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "柴郡",
     "舰种": "重巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shengdiyage_younv@shengdiyage_younv",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "小圣地亚哥 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shengdiyage_younv.png",
-    "thumbnail_uri": "shipicon/shengdiyage_younv.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shengdiyage_younv.png",
+      "thumbnail_uri": "shipicon/shengdiyage_younv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shengdiyage_younv/shengdiyage_younv.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shengdiyage_younv/shengdiyage_younv.atlas",
+      "texture_uris": [
+        "spine/shengdiyage_younv/shengdiyage_younv.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "小圣地亚哥",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dujiaoshou@dujiaoshou_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "独角兽 · 憧憬的约会日"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dujiaoshou_4.png",
-    "thumbnail_uri": "shipicon/dujiaoshou_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dujiaoshou_4.png",
+      "thumbnail_uri": "shipicon/dujiaoshou_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dujiaoshou_4/dujiaoshou_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dujiaoshou_4/dujiaoshou_4.atlas",
+      "texture_uris": [
+        "spine/dujiaoshou_4/dujiaoshou_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "独角兽",
     "舰种": "轻航",

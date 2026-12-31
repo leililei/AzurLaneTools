@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nuomandi@nuomandi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "诺曼底 · 今夜，由谁征服？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nuomandi_2.png",
-    "thumbnail_uri": "shipicon/nuomandi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nuomandi_2.png",
+      "thumbnail_uri": "shipicon/nuomandi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nuomandi_2/nuomandi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nuomandi_2/nuomandi_2.atlas",
+      "texture_uris": [
+        "spine/nuomandi_2/nuomandi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "诺曼底",
     "舰种": "战列",

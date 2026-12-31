@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "baerdimo@baerdimo_6",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "巴尔的摩 · 迅疾的蓝星"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/baerdimo_6.png",
-    "thumbnail_uri": "shipicon/baerdimo_6.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/baerdimo_6.png",
+      "thumbnail_uri": "shipicon/baerdimo_6.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/baerdimo_6/baerdimo_6.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/baerdimo_6/baerdimo_6.atlas",
+      "texture_uris": [
+        "spine/baerdimo_6/baerdimo_6.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "巴尔的摩",
     "舰种": "重巡",

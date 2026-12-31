@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bailu@bailu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "白露 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bailu.png",
-    "thumbnail_uri": "shipicon/bailu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bailu.png",
+      "thumbnail_uri": "shipicon/bailu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bailu/bailu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bailu/bailu.atlas",
+      "texture_uris": [
+        "spine/bailu/bailu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "白露",
     "舰种": "驱逐",

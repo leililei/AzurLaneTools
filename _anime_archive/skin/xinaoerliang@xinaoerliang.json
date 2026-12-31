@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xinaoerliang@xinaoerliang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "新奥尔良 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xinaoerliang.png",
-    "thumbnail_uri": "shipicon/xinaoerliang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xinaoerliang.png",
+      "thumbnail_uri": "shipicon/xinaoerliang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xinaoerliang/xinaoerliang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xinaoerliang/xinaoerliang.atlas",
+      "texture_uris": [
+        "spine/xinaoerliang/xinaoerliang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "新奥尔良",
     "舰种": "重巡",

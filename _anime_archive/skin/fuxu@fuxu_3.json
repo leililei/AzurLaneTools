@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fuxu@fuxu_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "福煦 · 耀眼的女管家"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fuxu_3.png",
-    "thumbnail_uri": "shipicon/fuxu_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fuxu_3.png",
+      "thumbnail_uri": "shipicon/fuxu_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fuxu_3/fuxu_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fuxu_3/fuxu_3.atlas",
+      "texture_uris": [
+        "spine/fuxu_3/fuxu_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "福煦",
     "舰种": "重巡",

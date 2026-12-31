@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "vtuber_sora",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "时乃空"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/vtuber_sora.png",
-    "thumbnail_uri": "shipicon/vtuber_sora.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/vtuber_sora.png",
+      "thumbnail_uri": "shipicon/vtuber_sora.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "超稀有",

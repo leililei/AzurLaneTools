@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shengdiyage@shengdiyage_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "圣地亚哥 · 圣诞亚哥！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shengdiyage_2.png",
-    "thumbnail_uri": "shipicon/shengdiyage_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shengdiyage_2.png",
+      "thumbnail_uri": "shipicon/shengdiyage_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shengdiyage_2/shengdiyage_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shengdiyage_2/shengdiyage_2.atlas",
+      "texture_uris": [
+        "spine/shengdiyage_2/shengdiyage_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "圣地亚哥",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lupuleixite@lupuleixite_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "鲁普雷希特亲王 · 腾龙戏春？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lupuleixite_2.png",
-    "thumbnail_uri": "shipicon/lupuleixite_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lupuleixite_2.png",
+      "thumbnail_uri": "shipicon/lupuleixite_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lupuleixite_2/lupuleixite_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lupuleixite_2/lupuleixite_2.atlas",
+      "texture_uris": [
+        "spine/lupuleixite_2/lupuleixite_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "鲁普雷希特亲王",
     "舰种": "战巡",

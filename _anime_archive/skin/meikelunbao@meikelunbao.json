@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "meikelunbao@meikelunbao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "梅克伦堡 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/meikelunbao.png",
-    "thumbnail_uri": "shipicon/meikelunbao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/meikelunbao.png",
+      "thumbnail_uri": "shipicon/meikelunbao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/meikelunbao/meikelunbao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/meikelunbao/meikelunbao.atlas",
+      "texture_uris": [
+        "spine/meikelunbao/meikelunbao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "梅克伦堡",
     "舰种": "战列",

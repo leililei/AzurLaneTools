@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yili@yili",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "衣笠 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yili.png",
-    "thumbnail_uri": "shipicon/yili.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yili.png",
+      "thumbnail_uri": "shipicon/yili.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yili/yili.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yili/yili.atlas",
+      "texture_uris": [
+        "spine/yili/yili.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "衣笠",
     "舰种": "重巡",

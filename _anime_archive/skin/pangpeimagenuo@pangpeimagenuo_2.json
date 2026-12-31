@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "pangpeimagenuo@pangpeimagenuo_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "庞培·马格诺 · 八分音符的美梦"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/pangpeimagenuo_2.png",
-    "thumbnail_uri": "shipicon/pangpeimagenuo_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/pangpeimagenuo_2.png",
+      "thumbnail_uri": "shipicon/pangpeimagenuo_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/pangpeimagenuo_2/pangpeimagenuo_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/pangpeimagenuo_2/pangpeimagenuo_2.atlas",
+      "texture_uris": [
+        "spine/pangpeimagenuo_2/pangpeimagenuo_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "庞培·马格诺",
     "舰种": "驱逐",

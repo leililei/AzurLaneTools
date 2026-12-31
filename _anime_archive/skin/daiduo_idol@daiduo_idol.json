@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "daiduo_idol@daiduo_idol",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "黛朵(μ兵装) · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/daiduo_idol.png",
-    "thumbnail_uri": "shipicon/daiduo_idol.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/daiduo_idol.png",
+      "thumbnail_uri": "shipicon/daiduo_idol.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/daiduo_idol/daiduo_idol.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/daiduo_idol/daiduo_idol.atlas",
+      "texture_uris": [
+        "spine/daiduo_idol/daiduo_idol.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "黛朵(μ兵装)",
     "舰种": "轻巡",

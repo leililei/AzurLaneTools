@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "sikula@sikula",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "斯库拉 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sikula.png",
-    "thumbnail_uri": "shipicon/sikula.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sikula.png",
+      "thumbnail_uri": "shipicon/sikula.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/sikula/sikula.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/sikula/sikula.atlas",
+      "texture_uris": [
+        "spine/sikula/sikula.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "斯库拉",
     "舰种": "轻巡",

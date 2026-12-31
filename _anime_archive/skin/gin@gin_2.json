@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gin@gin_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "泛用型布里 · 泛用型强化武装(工作用)"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gin_2.png",
-    "thumbnail_uri": "shipicon/gin_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gin_2.png",
+      "thumbnail_uri": "shipicon/gin_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gin_2/gin_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gin_2/gin_2.atlas",
+      "texture_uris": [
+        "spine/gin_2/gin_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "泛用型布里",
     "舰种": "驱逐",

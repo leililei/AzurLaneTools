@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "biaoyu",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "杓鹬"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/biaoyu.png",
-    "thumbnail_uri": "shipicon/biaoyu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/biaoyu.png",
+      "thumbnail_uri": "shipicon/biaoyu.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "稀有",

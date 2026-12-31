@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "adiliao@adiliao_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿蒂利奥·雷戈洛 · 云端降落的天使"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/adiliao_3.png",
-    "thumbnail_uri": "shipicon/adiliao_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/adiliao_3.png",
+      "thumbnail_uri": "shipicon/adiliao_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/adiliao_3/adiliao_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/adiliao_3/adiliao_3.atlas",
+      "texture_uris": [
+        "spine/adiliao_3/adiliao_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿蒂利奥·雷戈洛",
     "舰种": "驱逐",

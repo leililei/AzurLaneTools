@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huobi@huobi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "霍比 · 小小学园偶像"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huobi_2.png",
-    "thumbnail_uri": "shipicon/huobi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huobi_2.png",
+      "thumbnail_uri": "shipicon/huobi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huobi_2/huobi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huobi_2/huobi_2.atlas",
+      "texture_uris": [
+        "spine/huobi_2/huobi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "霍比",
     "舰种": "驱逐",

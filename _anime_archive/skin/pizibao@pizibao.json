@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "pizibao@pizibao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "匹兹堡 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/pizibao.png",
-    "thumbnail_uri": "shipicon/pizibao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/pizibao.png",
+      "thumbnail_uri": "shipicon/pizibao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/pizibao/pizibao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/pizibao/pizibao.atlas",
+      "texture_uris": [
+        "spine/pizibao/pizibao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "匹兹堡",
     "舰种": "重巡",

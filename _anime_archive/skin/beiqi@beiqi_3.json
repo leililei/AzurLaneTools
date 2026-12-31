@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "beiqi@beiqi_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "贝奇 · 炫目的赛场之星"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beiqi_3.png",
-    "thumbnail_uri": "shipicon/beiqi_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beiqi_3.png",
+      "thumbnail_uri": "shipicon/beiqi_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/beiqi_3/beiqi_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/beiqi_3/beiqi_3.atlas",
+      "texture_uris": [
+        "spine/beiqi_3/beiqi_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "贝奇",
     "舰种": "驱逐",

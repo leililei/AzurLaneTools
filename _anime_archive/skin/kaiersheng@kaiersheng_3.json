@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kaiersheng@kaiersheng_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "凯尔圣 · 神圣的怜悯并非恶事？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kaiersheng_3.png",
-    "thumbnail_uri": "shipicon/kaiersheng_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kaiersheng_3.png",
+      "thumbnail_uri": "shipicon/kaiersheng_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kaiersheng_3/kaiersheng_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kaiersheng_3/kaiersheng_3.atlas",
+      "texture_uris": [
+        "spine/kaiersheng_3/kaiersheng_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "凯尔圣",
     "舰种": "驱逐",

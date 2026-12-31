@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "u96",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "U-96"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u96.png",
-    "thumbnail_uri": "shipicon/u96.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u96.png",
+      "thumbnail_uri": "shipicon/u96.png"
+    }
+  ],
   "attributes": {
     "舰种": "潜艇",
     "稀有度": "超稀有",

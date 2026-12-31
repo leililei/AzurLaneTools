@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dashan@dashan",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "大山 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dashan.png",
-    "thumbnail_uri": "shipicon/dashan.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dashan.png",
+      "thumbnail_uri": "shipicon/dashan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dashan/dashan.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dashan/dashan.atlas",
+      "texture_uris": [
+        "spine/dashan/dashan.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "大山",
     "舰种": "战列",

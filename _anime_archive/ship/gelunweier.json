@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "gelunweier",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "格伦维尔"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gelunweier.png",
-    "thumbnail_uri": "shipicon/gelunweier.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gelunweier.png",
+      "thumbnail_uri": "shipicon/gelunweier.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yamei@yamei_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "双海亚美 · 大太鼓、夏之华"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yamei_2.png",
-    "thumbnail_uri": "shipicon/yamei_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yamei_2.png",
+      "thumbnail_uri": "shipicon/yamei_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yamei_2/yamei_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yamei_2/yamei_2.atlas",
+      "texture_uris": [
+        "spine/yamei_2/yamei_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "双海亚美",
     "舰种": "潜艇",

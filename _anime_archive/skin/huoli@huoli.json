@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huoli@huoli",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "火力 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huoli.png",
-    "thumbnail_uri": "shipicon/huoli.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huoli.png",
+      "thumbnail_uri": "shipicon/huoli.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huoli/huoli.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huoli/huoli.atlas",
+      "texture_uris": [
+        "spine/huoli/huoli.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "火力",
     "舰种": "驱逐",

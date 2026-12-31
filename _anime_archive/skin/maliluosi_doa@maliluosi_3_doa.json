@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "maliluosi_doa@maliluosi_3_doa",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "玛莉萝丝 · 热气蒸腾的女神"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/maliluosi_3_doa.png",
-    "thumbnail_uri": "shipicon/maliluosi_3_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/maliluosi_3_doa.png",
+      "thumbnail_uri": "shipicon/maliluosi_3_doa.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/maliluosi_3_doa/maliluosi_3_doa.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/maliluosi_3_doa/maliluosi_3_doa.atlas",
+      "texture_uris": [
+        "spine/maliluosi_3_doa/maliluosi_3_DOA.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "玛莉萝丝",
     "舰种": "驱逐",

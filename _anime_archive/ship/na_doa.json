@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "na_doa",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "雫"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/na_doa.png",
-    "thumbnail_uri": "shipicon/na_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/na_doa.png",
+      "thumbnail_uri": "shipicon/na_doa.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "超稀有",

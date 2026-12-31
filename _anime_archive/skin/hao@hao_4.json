@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "hao@hao_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "豪 · Cookie·Maid·Princess"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hao_4.png",
-    "thumbnail_uri": "shipicon/hao_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hao_4.png",
+      "thumbnail_uri": "shipicon/hao_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/hao_4/hao_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/hao_4/hao_4.atlas",
+      "texture_uris": [
+        "spine/hao_4/hao_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "豪",
     "舰种": "战列",

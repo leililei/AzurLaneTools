@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "juejiang@juejiang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "倔强 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/juejiang.png",
-    "thumbnail_uri": "shipicon/juejiang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/juejiang.png",
+      "thumbnail_uri": "shipicon/juejiang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/juejiang/juejiang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/juejiang/juejiang.atlas",
+      "texture_uris": [
+        "spine/juejiang/juejiang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "倔强",
     "舰种": "驱逐",

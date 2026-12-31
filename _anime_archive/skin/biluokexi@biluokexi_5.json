@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "biluokexi@biluokexi_5",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "比洛克西 · 绚烂缤纷花火夜"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/biluokexi_5.png",
-    "thumbnail_uri": "shipicon/biluokexi_5.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/biluokexi_5.png",
+      "thumbnail_uri": "shipicon/biluokexi_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/biluokexi_5/biluokexi_5.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/biluokexi_5/biluokexi_5.atlas",
+      "texture_uris": [
+        "spine/biluokexi_5/biluokexi_5.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "比洛克西",
     "舰种": "轻巡",

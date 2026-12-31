@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jinboli_alter@jinboli_alter",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "金伯利·META · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jinboli_alter.png",
-    "thumbnail_uri": "shipicon/jinboli_alter.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jinboli_alter.png",
+      "thumbnail_uri": "shipicon/jinboli_alter.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jinboli_alter/jinboli_alter.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jinboli_alter/jinboli_alter.atlas",
+      "texture_uris": [
+        "spine/jinboli_alter/jinboli_alter.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "金伯利·META",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "leigensibao@leigensibao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "雷根斯堡 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/leigensibao.png",
-    "thumbnail_uri": "shipicon/leigensibao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/leigensibao.png",
+      "thumbnail_uri": "shipicon/leigensibao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/leigensibao/leigensibao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/leigensibao/leigensibao.atlas",
+      "texture_uris": [
+        "spine/leigensibao/leigensibao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "雷根斯堡",
     "舰种": "轻巡",

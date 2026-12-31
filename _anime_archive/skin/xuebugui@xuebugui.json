@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xuebugui@xuebugui",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "雪不归 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xuebugui.png",
-    "thumbnail_uri": "shipicon/xuebugui.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xuebugui.png",
+      "thumbnail_uri": "shipicon/xuebugui.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xuebugui/xuebugui.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xuebugui/xuebugui.atlas",
+      "texture_uris": [
+        "spine/xuebugui/xuebugui.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "雪不归",
     "舰种": "战列",

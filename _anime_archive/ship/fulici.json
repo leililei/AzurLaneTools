@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "fulici",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "弗里茨·鲁梅"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fulici.png",
-    "thumbnail_uri": "shipicon/fulici.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fulici.png",
+      "thumbnail_uri": "shipicon/fulici.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "海上传奇",

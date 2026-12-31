@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "sebao",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "瑟堡"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sebao.png",
-    "thumbnail_uri": "shipicon/sebao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sebao.png",
+      "thumbnail_uri": "shipicon/sebao.png"
+    }
+  ],
   "attributes": {
     "舰种": "超巡",
     "稀有度": "超稀有",

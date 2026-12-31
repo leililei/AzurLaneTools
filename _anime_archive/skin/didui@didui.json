@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "didui@didui",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "敌对 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/didui.png",
-    "thumbnail_uri": "shipicon/didui.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/didui.png",
+      "thumbnail_uri": "shipicon/didui.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/didui/didui.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/didui/didui.atlas",
+      "texture_uris": [
+        "spine/didui/didui.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "敌对",
     "舰种": "驱逐",

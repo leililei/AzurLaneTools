@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "antu",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "安土"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/antu.png",
-    "thumbnail_uri": "shipicon/antu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/antu.png",
+      "thumbnail_uri": "shipicon/antu.png"
+    }
+  ],
   "attributes": {
     "舰种": "战巡",
     "稀有度": "海上传奇",

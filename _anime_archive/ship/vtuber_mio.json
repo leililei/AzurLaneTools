@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "vtuber_mio",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "大神澪"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/vtuber_mio.png",
-    "thumbnail_uri": "shipicon/vtuber_mio.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/vtuber_mio.png",
+      "thumbnail_uri": "shipicon/vtuber_mio.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "精锐",

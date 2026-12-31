@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kewei@kewei_6",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "可畏 · 纪念印记"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kewei_6.png",
-    "thumbnail_uri": "shipicon/kewei_6.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kewei_6.png",
+      "thumbnail_uri": "shipicon/kewei_6.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kewei_6/kewei_6.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kewei_6/kewei_6.atlas",
+      "texture_uris": [
+        "spine/kewei_6/kewei_6.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "可畏",
     "舰种": "航母",

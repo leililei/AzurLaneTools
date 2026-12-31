@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "makeboluo@makeboluo_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "马可波罗 · 好戏开幕！惊奇Show"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/makeboluo_3.png",
-    "thumbnail_uri": "shipicon/makeboluo_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/makeboluo_3.png",
+      "thumbnail_uri": "shipicon/makeboluo_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/makeboluo_3/makeboluo_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/makeboluo_3/makeboluo_3.atlas",
+      "texture_uris": [
+        "spine/makeboluo_3/makeboluo_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "马可波罗",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "jialifuniya",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "加利福尼亚"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jialifuniya.png",
-    "thumbnail_uri": "shipicon/jialifuniya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jialifuniya.png",
+      "thumbnail_uri": "shipicon/jialifuniya.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "稀有",

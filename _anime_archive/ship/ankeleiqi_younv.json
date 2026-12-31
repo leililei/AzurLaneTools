@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "ankeleiqi_younv",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "小安克雷奇"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ankeleiqi_younv.png",
-    "thumbnail_uri": "shipicon/ankeleiqi_younv.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ankeleiqi_younv.png",
+      "thumbnail_uri": "shipicon/ankeleiqi_younv.png"
+    }
+  ],
   "attributes": {
     "舰种": "重巡",
     "稀有度": "精锐",

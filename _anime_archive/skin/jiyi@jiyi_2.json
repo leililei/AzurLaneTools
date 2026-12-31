@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiyi@jiyi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "纪伊 · 水边的诱惑"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiyi_2.png",
-    "thumbnail_uri": "shipicon/jiyi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiyi_2.png",
+      "thumbnail_uri": "shipicon/jiyi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiyi_2/jiyi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiyi_2/jiyi_2.atlas",
+      "texture_uris": [
+        "spine/jiyi_2/jiyi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "纪伊",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tuzuo@tuzuo_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "土佐 · 鸣子小夏"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tuzuo_2.png",
-    "thumbnail_uri": "shipicon/tuzuo_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tuzuo_2.png",
+      "thumbnail_uri": "shipicon/tuzuo_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tuzuo_2/tuzuo_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tuzuo_2/tuzuo_2.atlas",
+      "texture_uris": [
+        "spine/tuzuo_2/tuzuo_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "土佐",
     "舰种": "战列",

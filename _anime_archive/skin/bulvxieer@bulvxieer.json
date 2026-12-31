@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bulvxieer@bulvxieer",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "布吕歇尔 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bulvxieer.png",
-    "thumbnail_uri": "shipicon/bulvxieer.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bulvxieer.png",
+      "thumbnail_uri": "shipicon/bulvxieer.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bulvxieer/bulvxieer.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bulvxieer/bulvxieer.atlas",
+      "texture_uris": [
+        "spine/bulvxieer/bulvxieer.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "布吕歇尔",
     "舰种": "重巡",

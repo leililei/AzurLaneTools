@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shengnvzhende@shengnvzhende",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "圣女贞德 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shengnvzhende.png",
-    "thumbnail_uri": "shipicon/shengnvzhende.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shengnvzhende.png",
+      "thumbnail_uri": "shipicon/shengnvzhende.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shengnvzhende/shengnvzhende.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shengnvzhende/shengnvzhende.atlas",
+      "texture_uris": [
+        "spine/shengnvzhende/shengnvzhende.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "圣女贞德",
     "舰种": "轻巡",

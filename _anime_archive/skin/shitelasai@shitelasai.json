@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shitelasai@shitelasai",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "彼得·史特拉塞 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shitelasai.png",
-    "thumbnail_uri": "shipicon/shitelasai.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shitelasai.png",
+      "thumbnail_uri": "shipicon/shitelasai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shitelasai/shitelasai.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shitelasai/shitelasai.atlas",
+      "texture_uris": [
+        "spine/shitelasai/shitelasai.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "彼得·史特拉塞",
     "舰种": "航母",

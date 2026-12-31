@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "manchesite@manchesite_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "曼彻斯特 · 白衣“恶魔”的狂欢夜"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/manchesite_3.png",
-    "thumbnail_uri": "shipicon/manchesite_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/manchesite_3.png",
+      "thumbnail_uri": "shipicon/manchesite_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/manchesite_3/manchesite_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/manchesite_3/manchesite_3.atlas",
+      "texture_uris": [
+        "spine/manchesite_3/manchesite_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "曼彻斯特",
     "舰种": "轻巡",

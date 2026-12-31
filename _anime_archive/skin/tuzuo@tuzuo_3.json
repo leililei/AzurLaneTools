@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tuzuo@tuzuo_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "土佐 · 水色间的游曳"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tuzuo_3.png",
-    "thumbnail_uri": "shipicon/tuzuo_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tuzuo_3.png",
+      "thumbnail_uri": "shipicon/tuzuo_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tuzuo_3/tuzuo_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tuzuo_3/tuzuo_3.atlas",
+      "texture_uris": [
+        "spine/tuzuo_3/tuzuo_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "土佐",
     "舰种": "战列",

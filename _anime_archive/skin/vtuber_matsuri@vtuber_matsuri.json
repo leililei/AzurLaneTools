@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "vtuber_matsuri@vtuber_matsuri",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "夏色祭 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/vtuber_matsuri.png",
-    "thumbnail_uri": "shipicon/vtuber_matsuri.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/vtuber_matsuri.png",
+      "thumbnail_uri": "shipicon/vtuber_matsuri.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/vtuber_matsuri/vtuber_matsuri.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/vtuber_matsuri/vtuber_matsuri.atlas",
+      "texture_uris": [
+        "spine/vtuber_matsuri/Vtuber_matsuri.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "夏色祭",
     "舰种": "驱逐",

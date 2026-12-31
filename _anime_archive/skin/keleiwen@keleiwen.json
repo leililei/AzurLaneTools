@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "keleiwen@keleiwen",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "克雷文 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/keleiwen.png",
-    "thumbnail_uri": "shipicon/keleiwen.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/keleiwen.png",
+      "thumbnail_uri": "shipicon/keleiwen.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/keleiwen/keleiwen.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/keleiwen/keleiwen.atlas",
+      "texture_uris": [
+        "spine/keleiwen/keleiwen.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "克雷文",
     "舰种": "驱逐",

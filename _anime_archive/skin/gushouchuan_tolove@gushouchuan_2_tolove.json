@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gushouchuan_tolove@gushouchuan_2_tolove",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "古手川唯 · 风纪委员的休息日"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gushouchuan_2_tolove.png",
-    "thumbnail_uri": "shipicon/gushouchuan_2_tolove.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gushouchuan_2_tolove.png",
+      "thumbnail_uri": "shipicon/gushouchuan_2_tolove.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gushouchuan_2_tolove/gushouchuan_2_tolove.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gushouchuan_2_tolove/gushouchuan_2_tolove.atlas",
+      "texture_uris": [
+        "spine/gushouchuan_2_tolove/gushouchuan_2_tolove.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "古手川唯",
     "舰种": "航母",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "jialisuoniye_alter",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "拉·加利索尼埃·META"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jialisuoniye_alter.png",
-    "thumbnail_uri": "shipicon/jialisuoniye_alter.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jialisuoniye_alter.png",
+      "thumbnail_uri": "shipicon/jialisuoniye_alter.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "精锐",

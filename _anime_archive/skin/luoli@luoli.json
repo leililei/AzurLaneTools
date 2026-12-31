@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "luoli@luoli",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "罗利 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/luoli.png",
-    "thumbnail_uri": "shipicon/luoli.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/luoli.png",
+      "thumbnail_uri": "shipicon/luoli.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/luoli/luoli.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/luoli/luoli.atlas",
+      "texture_uris": [
+        "spine/luoli/luoli.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "罗利",
     "舰种": "轻巡",

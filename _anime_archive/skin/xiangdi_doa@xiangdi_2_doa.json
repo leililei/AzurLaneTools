@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiangdi_doa@xiangdi_2_doa",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "香迪 · 魅惑的特调饮品"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiangdi_2_doa.png",
-    "thumbnail_uri": "shipicon/xiangdi_2_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiangdi_2_doa.png",
+      "thumbnail_uri": "shipicon/xiangdi_2_doa.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiangdi_2_doa/xiangdi_2_doa.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiangdi_2_doa/xiangdi_2_doa.atlas",
+      "texture_uris": [
+        "spine/xiangdi_2_doa/xiangdi_2_DOA.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "香迪",
     "舰种": "重巡",

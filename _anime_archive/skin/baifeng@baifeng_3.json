@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "baifeng@baifeng_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "白凤 · 晴雨狐嫁"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/baifeng_3.png",
-    "thumbnail_uri": "shipicon/baifeng_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/baifeng_3.png",
+      "thumbnail_uri": "shipicon/baifeng_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/baifeng_3/baifeng_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/baifeng_3/baifeng_3.atlas",
+      "texture_uris": [
+        "spine/baifeng_3/baifeng_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "白凤",
     "舰种": "航母",

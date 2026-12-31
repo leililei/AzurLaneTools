@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "beikaluolaina@beikaluolaina",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "北卡罗来纳 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beikaluolaina.png",
-    "thumbnail_uri": "shipicon/beikaluolaina.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beikaluolaina.png",
+      "thumbnail_uri": "shipicon/beikaluolaina.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/beikaluolaina/beikaluolaina.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/beikaluolaina/beikaluolaina.atlas",
+      "texture_uris": [
+        "spine/beikaluolaina/beikaluolaina.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "北卡罗来纳",
     "舰种": "战列",

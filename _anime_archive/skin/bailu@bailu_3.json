@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bailu@bailu_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "白露 · 雪融烟火夜"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bailu_3.png",
-    "thumbnail_uri": "shipicon/bailu_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bailu_3.png",
+      "thumbnail_uri": "shipicon/bailu_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bailu_3/bailu_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bailu_3/bailu_3.atlas",
+      "texture_uris": [
+        "spine/bailu_3/bailu_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "白露",
     "舰种": "驱逐",

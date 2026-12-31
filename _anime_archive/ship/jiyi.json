@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "jiyi",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "纪伊"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiyi.png",
-    "thumbnail_uri": "shipicon/jiyi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiyi.png",
+      "thumbnail_uri": "shipicon/jiyi.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "超稀有",

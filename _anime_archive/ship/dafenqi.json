@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "dafenqi",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "莱昂纳多·达·芬奇"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dafenqi.png",
-    "thumbnail_uri": "shipicon/dafenqi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dafenqi.png",
+      "thumbnail_uri": "shipicon/dafenqi.png"
+    }
+  ],
   "attributes": {
     "舰种": "潜艇",
     "稀有度": "超稀有",

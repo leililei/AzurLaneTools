@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nigulasi@nigulasi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "尼古拉斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nigulasi.png",
-    "thumbnail_uri": "shipicon/nigulasi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nigulasi.png",
+      "thumbnail_uri": "shipicon/nigulasi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nigulasi/nigulasi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nigulasi/nigulasi.atlas",
+      "texture_uris": [
+        "spine/nigulasi/nigulasi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "尼古拉斯",
     "舰种": "驱逐",

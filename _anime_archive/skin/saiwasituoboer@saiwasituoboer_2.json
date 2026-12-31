@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "saiwasituoboer@saiwasituoboer_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "塞瓦斯托波尔 · 不止微醺？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/saiwasituoboer_2.png",
-    "thumbnail_uri": "shipicon/saiwasituoboer_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/saiwasituoboer_2.png",
+      "thumbnail_uri": "shipicon/saiwasituoboer_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/saiwasituoboer_2/saiwasituoboer_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/saiwasituoboer_2/saiwasituoboer_2.atlas",
+      "texture_uris": [
+        "spine/saiwasituoboer_2/saiwasituoboer_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "塞瓦斯托波尔",
     "舰种": "战列",

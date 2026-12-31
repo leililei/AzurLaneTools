@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "gaoliang",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "高梁"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gaoliang.png",
-    "thumbnail_uri": "shipicon/gaoliang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gaoliang.png",
+      "thumbnail_uri": "shipicon/gaoliang.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "最高方案",

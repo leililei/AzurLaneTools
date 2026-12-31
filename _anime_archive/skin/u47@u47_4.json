@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "u47@u47_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "U-47 · 女仆极速达"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u47_4.png",
-    "thumbnail_uri": "shipicon/u47_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u47_4.png",
+      "thumbnail_uri": "shipicon/u47_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/u47_4/u47_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/u47_4/u47_4.atlas",
+      "texture_uris": [
+        "spine/u47_4/u47_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "U-47",
     "舰种": "潜艇",

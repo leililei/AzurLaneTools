@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lila@lila",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "莉拉·德西亚斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lila.png",
-    "thumbnail_uri": "shipicon/lila.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lila.png",
+      "thumbnail_uri": "shipicon/lila.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lila/lila.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lila/lila.atlas",
+      "texture_uris": [
+        "spine/lila/lila.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "莉拉·德西亚斯",
     "舰种": "重巡",

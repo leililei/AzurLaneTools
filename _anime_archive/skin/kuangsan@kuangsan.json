@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kuangsan@kuangsan",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "时崎狂三 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kuangsan.png",
-    "thumbnail_uri": "shipicon/kuangsan.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kuangsan.png",
+      "thumbnail_uri": "shipicon/kuangsan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kuangsan/kuangsan.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kuangsan/kuangsan.atlas",
+      "texture_uris": [
+        "spine/kuangsan/kuangsan.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "时崎狂三",
     "舰种": "轻巡",

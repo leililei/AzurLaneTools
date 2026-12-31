@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wuerlixi@wuerlixi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "乌尔里希·冯·胡滕 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wuerlixi.png",
-    "thumbnail_uri": "shipicon/wuerlixi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wuerlixi.png",
+      "thumbnail_uri": "shipicon/wuerlixi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wuerlixi/wuerlixi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wuerlixi/wuerlixi.atlas",
+      "texture_uris": [
+        "spine/wuerlixi/wuerlixi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "乌尔里希·冯·胡滕",
     "舰种": "战列",

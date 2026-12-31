@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tikangdeluojia@tikangdeluojia",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "提康德罗加 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tikangdeluojia.png",
-    "thumbnail_uri": "shipicon/tikangdeluojia.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tikangdeluojia.png",
+      "thumbnail_uri": "shipicon/tikangdeluojia.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tikangdeluojia/tikangdeluojia.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tikangdeluojia/tikangdeluojia.atlas",
+      "texture_uris": [
+        "spine/tikangdeluojia/tikangdeluojia.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "提康德罗加",
     "舰种": "航母",

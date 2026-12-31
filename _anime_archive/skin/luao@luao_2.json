@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "luao@luao_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "陆奥 · 战国风云少女"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/luao_2.png",
-    "thumbnail_uri": "shipicon/luao_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/luao_2.png",
+      "thumbnail_uri": "shipicon/luao_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/luao_2/luao_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/luao_2/luao_2.atlas",
+      "texture_uris": [
+        "spine/luao_2/luao_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "陆奥",
     "舰种": "战列",

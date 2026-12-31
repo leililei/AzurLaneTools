@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "anninvwang",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "安妮女王复仇号"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/anninvwang.png",
-    "thumbnail_uri": "shipicon/anninvwang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/anninvwang.png",
+      "thumbnail_uri": "shipicon/anninvwang.png"
+    }
+  ],
   "attributes": {
     "舰种": "风帆",
     "稀有度": "超稀有",

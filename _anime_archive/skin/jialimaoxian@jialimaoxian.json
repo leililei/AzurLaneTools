@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jialimaoxian@jialimaoxian",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "加里冒险号 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jialimaoxian.png",
-    "thumbnail_uri": "shipicon/jialimaoxian.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jialimaoxian.png",
+      "thumbnail_uri": "shipicon/jialimaoxian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jialimaoxian/jialimaoxian.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jialimaoxian/jialimaoxian.atlas",
+      "texture_uris": [
+        "spine/jialimaoxian/jialimaoxian.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "加里冒险号",
     "舰种": "风帆",

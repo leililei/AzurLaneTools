@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiahezhanlie@jiahezhanlie",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "加贺 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiahezhanlie.png",
-    "thumbnail_uri": "shipicon/jiahezhanlie.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiahezhanlie.png",
+      "thumbnail_uri": "shipicon/jiahezhanlie.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiahezhanlie/jiahezhanlie.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiahezhanlie/jiahezhanlie.atlas",
+      "texture_uris": [
+        "spine/jiahezhanlie/jiahezhanlie.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "加贺",
     "舰种": "战列",

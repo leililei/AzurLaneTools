@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yingxianzuo@yingxianzuo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "英仙座 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yingxianzuo.png",
-    "thumbnail_uri": "shipicon/yingxianzuo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yingxianzuo.png",
+      "thumbnail_uri": "shipicon/yingxianzuo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yingxianzuo/yingxianzuo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yingxianzuo/yingxianzuo.atlas",
+      "texture_uris": [
+        "spine/yingxianzuo/yingxianzuo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "英仙座",
     "舰种": "轻航",

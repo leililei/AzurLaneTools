@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiuyuan@jiuyuan_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "久远 · 久远(传颂之物)"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiuyuan_2.png",
-    "thumbnail_uri": "shipicon/jiuyuan_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiuyuan_2.png",
+      "thumbnail_uri": "shipicon/jiuyuan_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiuyuan_2/jiuyuan_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiuyuan_2/jiuyuan_2.atlas",
+      "texture_uris": [
+        "spine/jiuyuan_2/jiuyuan_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "久远",
     "舰种": "重巡",

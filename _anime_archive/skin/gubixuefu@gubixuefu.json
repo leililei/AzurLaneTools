@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gubixuefu@gubixuefu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "古比雪夫 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gubixuefu.png",
-    "thumbnail_uri": "shipicon/gubixuefu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gubixuefu.png",
+      "thumbnail_uri": "shipicon/gubixuefu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gubixuefu/gubixuefu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gubixuefu/gubixuefu.atlas",
+      "texture_uris": [
+        "spine/gubixuefu/gubixuefu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "古比雪夫",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "biluokexi@biluokexi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "比洛克西 · 俊俏丽人"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/biluokexi_2.png",
-    "thumbnail_uri": "shipicon/biluokexi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/biluokexi_2.png",
+      "thumbnail_uri": "shipicon/biluokexi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/biluokexi_2/biluokexi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/biluokexi_2/biluokexi_2.atlas",
+      "texture_uris": [
+        "spine/biluokexi_2/biluokexi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "比洛克西",
     "舰种": "轻巡",

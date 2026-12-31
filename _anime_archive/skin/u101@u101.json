@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "u101@u101",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "U-101 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u101.png",
-    "thumbnail_uri": "shipicon/u101.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u101.png",
+      "thumbnail_uri": "shipicon/u101.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/u101/u101.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/u101/u101.atlas",
+      "texture_uris": [
+        "spine/u101/U101.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "U-101",
     "舰种": "潜艇",

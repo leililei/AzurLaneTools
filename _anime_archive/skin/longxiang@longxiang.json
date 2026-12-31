@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "longxiang@longxiang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "龙骧 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/longxiang.png",
-    "thumbnail_uri": "shipicon/longxiang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/longxiang.png",
+      "thumbnail_uri": "shipicon/longxiang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/longxiang/longxiang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/longxiang/longxiang.atlas",
+      "texture_uris": [
+        "spine/longxiang/longxiang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "龙骧",
     "舰种": "轻航",

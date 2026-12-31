@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "fage",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "法戈"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fage.png",
-    "thumbnail_uri": "shipicon/fage.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fage.png",
+      "thumbnail_uri": "shipicon/fage.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

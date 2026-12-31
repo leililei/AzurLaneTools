@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "waerpalaisuo@waerpalaisuo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "瓦尔帕莱索 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/waerpalaisuo.png",
-    "thumbnail_uri": "shipicon/waerpalaisuo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/waerpalaisuo.png",
+      "thumbnail_uri": "shipicon/waerpalaisuo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/waerpalaisuo/waerpalaisuo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/waerpalaisuo/waerpalaisuo.atlas",
+      "texture_uris": [
+        "spine/waerpalaisuo/waerpalaisuo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "瓦尔帕莱索",
     "舰种": "战列",

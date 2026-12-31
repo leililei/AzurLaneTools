@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "huobi",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "霍比"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huobi.png",
-    "thumbnail_uri": "shipicon/huobi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huobi.png",
+      "thumbnail_uri": "shipicon/huobi.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "稀有",

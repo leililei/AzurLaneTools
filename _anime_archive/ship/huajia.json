@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "huajia",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "华甲"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huajia.png",
-    "thumbnail_uri": "shipicon/huajia.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huajia.png",
+      "thumbnail_uri": "shipicon/huajia.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻航",
     "稀有度": "精锐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nandaketa@nandaketa_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "南达科他 · 剧场上的独奏"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nandaketa_2.png",
-    "thumbnail_uri": "shipicon/nandaketa_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nandaketa_2.png",
+      "thumbnail_uri": "shipicon/nandaketa_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nandaketa_2/nandaketa_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nandaketa_2/nandaketa_2.atlas",
+      "texture_uris": [
+        "spine/nandaketa_2/nandaketa_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "南达科他",
     "舰种": "战列",

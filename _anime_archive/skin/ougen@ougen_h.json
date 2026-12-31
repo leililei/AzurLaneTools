@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ougen@ougen_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "欧根亲王 · 命运交响曲"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ougen_h.png",
-    "thumbnail_uri": "shipicon/ougen_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ougen_h.png",
+      "thumbnail_uri": "shipicon/ougen_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ougen_h/ougen_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ougen_h/ougen_h.atlas",
+      "texture_uris": [
+        "spine/ougen_h/ougen_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "欧根亲王",
     "舰种": "重巡",

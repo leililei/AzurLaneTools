@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "maoyin@maoyin",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "猫音 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/maoyin.png",
-    "thumbnail_uri": "shipicon/maoyin.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/maoyin.png",
+      "thumbnail_uri": "shipicon/maoyin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/maoyin/maoyin.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/maoyin/maoyin.atlas",
+      "texture_uris": [
+        "spine/maoyin/maoyin.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "猫音",
     "舰种": "驱逐",

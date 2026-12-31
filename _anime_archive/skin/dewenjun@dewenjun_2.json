@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dewenjun@dewenjun_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "德文郡 · 红月下的恶魔"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dewenjun_2.png",
-    "thumbnail_uri": "shipicon/dewenjun_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dewenjun_2.png",
+      "thumbnail_uri": "shipicon/dewenjun_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dewenjun_2/dewenjun_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dewenjun_2/dewenjun_2.atlas",
+      "texture_uris": [
+        "spine/dewenjun_2/dewenjun_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "德文郡",
     "舰种": "重巡",

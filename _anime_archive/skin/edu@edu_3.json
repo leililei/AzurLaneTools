@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "edu@edu_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "恶毒 · 秘密基地的Mercredi"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/edu_3.png",
-    "thumbnail_uri": "shipicon/edu_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/edu_3.png",
+      "thumbnail_uri": "shipicon/edu_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/edu_3/edu_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/edu_3/edu_3.atlas",
+      "texture_uris": [
+        "spine/edu_3/edu_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "恶毒",
     "舰种": "驱逐",

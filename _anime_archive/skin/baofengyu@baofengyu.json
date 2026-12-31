@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "baofengyu@baofengyu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "暴风雨 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/baofengyu.png",
-    "thumbnail_uri": "shipicon/baofengyu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/baofengyu.png",
+      "thumbnail_uri": "shipicon/baofengyu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/baofengyu/baofengyu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/baofengyu/baofengyu.atlas",
+      "texture_uris": [
+        "spine/baofengyu/baofengyu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "暴风雨",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qibolin@qibolin",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "齐柏林伯爵 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qibolin.png",
-    "thumbnail_uri": "shipicon/qibolin.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qibolin.png",
+      "thumbnail_uri": "shipicon/qibolin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qibolin/qibolin.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qibolin/qibolin.atlas",
+      "texture_uris": [
+        "spine/qibolin/qibolin.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "齐柏林伯爵",
     "舰种": "航母",

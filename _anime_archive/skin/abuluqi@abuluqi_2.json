@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "abuluqi@abuluqi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿布鲁齐公爵 · 漆黑的人鱼公主"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/abuluqi_2.png",
-    "thumbnail_uri": "shipicon/abuluqi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/abuluqi_2.png",
+      "thumbnail_uri": "shipicon/abuluqi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/abuluqi_2/abuluqi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/abuluqi_2/abuluqi_2.atlas",
+      "texture_uris": [
+        "spine/abuluqi_2/abuluqi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿布鲁齐公爵",
     "舰种": "轻巡",

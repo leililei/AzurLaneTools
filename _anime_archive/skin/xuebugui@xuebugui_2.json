@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xuebugui@xuebugui_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "雪不归 · 落日魔女"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xuebugui_2.png",
-    "thumbnail_uri": "shipicon/xuebugui_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xuebugui_2.png",
+      "thumbnail_uri": "shipicon/xuebugui_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xuebugui_2/xuebugui_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xuebugui_2/xuebugui_2.atlas",
+      "texture_uris": [
+        "spine/xuebugui_2/xuebugui_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "雪不归",
     "舰种": "战列",

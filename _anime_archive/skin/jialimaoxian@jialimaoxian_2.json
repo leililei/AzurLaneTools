@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jialimaoxian@jialimaoxian_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "加里冒险号 · 赤月下的“晚餐会”"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jialimaoxian_2.png",
-    "thumbnail_uri": "shipicon/jialimaoxian_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jialimaoxian_2.png",
+      "thumbnail_uri": "shipicon/jialimaoxian_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jialimaoxian_2/jialimaoxian_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jialimaoxian_2/jialimaoxian_2.atlas",
+      "texture_uris": [
+        "spine/jialimaoxian_2/jialimaoxian_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "加里冒险号",
     "舰种": "风帆",

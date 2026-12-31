@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shitelasai@shitelasai_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "彼得·史特拉塞 · 节庆的Chronos"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shitelasai_2.png",
-    "thumbnail_uri": "shipicon/shitelasai_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shitelasai_2.png",
+      "thumbnail_uri": "shipicon/shitelasai_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shitelasai_2/shitelasai_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shitelasai_2/shitelasai_2.atlas",
+      "texture_uris": [
+        "spine/shitelasai_2/shitelasai_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "彼得·史特拉塞",
     "舰种": "航母",

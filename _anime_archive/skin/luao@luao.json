@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "luao@luao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "陆奥 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/luao.png",
-    "thumbnail_uri": "shipicon/luao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/luao.png",
+      "thumbnail_uri": "shipicon/luao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/luao/luao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/luao/luao.atlas",
+      "texture_uris": [
+        "spine/luao/luao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "陆奥",
     "舰种": "战列",

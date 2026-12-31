@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kuersike@kuersike_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "库尔斯克 · 雾中雪狼"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kuersike_2.png",
-    "thumbnail_uri": "shipicon/kuersike_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kuersike_2.png",
+      "thumbnail_uri": "shipicon/kuersike_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kuersike_2/kuersike_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kuersike_2/kuersike_2.atlas",
+      "texture_uris": [
+        "spine/kuersike_2/kuersike_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "库尔斯克",
     "舰种": "重巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "kunibeierdi",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "维托里奥·库尼贝尔蒂"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kunibeierdi.png",
-    "thumbnail_uri": "shipicon/kunibeierdi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kunibeierdi.png",
+      "thumbnail_uri": "shipicon/kunibeierdi.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "最高方案",

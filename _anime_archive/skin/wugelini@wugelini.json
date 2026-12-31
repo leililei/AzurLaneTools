@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wugelini@wugelini",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "乌戈里诺·维瓦尔迪 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wugelini.png",
-    "thumbnail_uri": "shipicon/wugelini.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wugelini.png",
+      "thumbnail_uri": "shipicon/wugelini.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wugelini/wugelini.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wugelini/wugelini.atlas",
+      "texture_uris": [
+        "spine/wugelini/wugelini.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "乌戈里诺·维瓦尔迪",
     "舰种": "驱逐",

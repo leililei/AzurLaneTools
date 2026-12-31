@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiaolietuquan@xiaolietuquan",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "小猎兔犬 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiaolietuquan.png",
-    "thumbnail_uri": "shipicon/xiaolietuquan.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiaolietuquan.png",
+      "thumbnail_uri": "shipicon/xiaolietuquan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiaolietuquan/xiaolietuquan.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiaolietuquan/xiaolietuquan.atlas",
+      "texture_uris": [
+        "spine/xiaolietuquan/xiaolietuquan.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "小猎兔犬",
     "舰种": "驱逐",

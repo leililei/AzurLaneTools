@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xinuopu@xinuopu_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "锡诺普 · 沉溺妄想"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xinuopu_2.png",
-    "thumbnail_uri": "shipicon/xinuopu_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xinuopu_2.png",
+      "thumbnail_uri": "shipicon/xinuopu_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xinuopu_2/xinuopu_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xinuopu_2/xinuopu_2.atlas",
+      "texture_uris": [
+        "spine/xinuopu_2/xinuopu_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "锡诺普",
     "舰种": "战列",

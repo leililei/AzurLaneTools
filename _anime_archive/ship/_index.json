@@ -1,6 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
   "category": "ship",
   "category_name_i18n": {
     "zh-CN": "舰船",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "guandao@guandao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "关岛 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/guandao.png",
-    "thumbnail_uri": "shipicon/guandao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/guandao.png",
+      "thumbnail_uri": "shipicon/guandao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/guandao/guandao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/guandao/guandao.atlas",
+      "texture_uris": [
+        "spine/guandao/guandao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "关岛",
     "舰种": "超巡",

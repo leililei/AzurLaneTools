@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "shuixinghao",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "水星号"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shuixinghao.png",
-    "thumbnail_uri": "shipicon/shuixinghao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shuixinghao.png",
+      "thumbnail_uri": "shipicon/shuixinghao.png"
+    }
+  ],
   "attributes": {
     "舰种": "风帆",
     "稀有度": "超稀有",

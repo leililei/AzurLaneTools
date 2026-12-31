@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiaoyue@xiaoyue_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "宵月 · 爆竹除岁"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiaoyue_3.png",
-    "thumbnail_uri": "shipicon/xiaoyue_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiaoyue_3.png",
+      "thumbnail_uri": "shipicon/xiaoyue_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiaoyue_3/xiaoyue_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiaoyue_3/xiaoyue_3.atlas",
+      "texture_uris": [
+        "spine/xiaoyue_3/xiaoyue_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "宵月",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lundun@lundun",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伦敦 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lundun.png",
-    "thumbnail_uri": "shipicon/lundun.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lundun.png",
+      "thumbnail_uri": "shipicon/lundun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lundun/lundun.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lundun/lundun.atlas",
+      "texture_uris": [
+        "spine/lundun/lundun.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伦敦",
     "舰种": "重巡",

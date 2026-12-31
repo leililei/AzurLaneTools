@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "binxifaniya@binxifaniya_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "宾夕法尼亚 · 石州飞将"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/binxifaniya_2.png",
-    "thumbnail_uri": "shipicon/binxifaniya_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/binxifaniya_2.png",
+      "thumbnail_uri": "shipicon/binxifaniya_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/binxifaniya_2/binxifaniya_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/binxifaniya_2/binxifaniya_2.atlas",
+      "texture_uris": [
+        "spine/binxifaniya_2/binxifaniya_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "宾夕法尼亚",
     "舰种": "战列",

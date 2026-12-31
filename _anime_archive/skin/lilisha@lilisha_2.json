@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lilisha@lilisha_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "莉莉艾露 天使空降队/理理沙 · 身心皆奉"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lilisha_2.png",
-    "thumbnail_uri": "shipicon/lilisha_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lilisha_2.png",
+      "thumbnail_uri": "shipicon/lilisha_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lilisha_2/lilisha_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lilisha_2/lilisha_2.atlas",
+      "texture_uris": [
+        "spine/lilisha_2/lilisha_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "莉莉艾露 天使空降队/理理沙",
     "舰种": "轻航",

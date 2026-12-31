@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiye@qiye_8",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "企业 · 旅行的启程"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiye_8.png",
-    "thumbnail_uri": "shipicon/qiye_8.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiye_8.png",
+      "thumbnail_uri": "shipicon/qiye_8.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiye_8/qiye_8.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiye_8/qiye_8.atlas",
+      "texture_uris": [
+        "spine/qiye_8/qiye_8.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "企业",
     "舰种": "航母",

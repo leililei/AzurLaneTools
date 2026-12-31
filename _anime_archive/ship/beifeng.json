@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "beifeng",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "北风"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beifeng.png",
-    "thumbnail_uri": "shipicon/beifeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beifeng.png",
+      "thumbnail_uri": "shipicon/beifeng.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "最高方案",

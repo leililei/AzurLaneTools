@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhala@zhala",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "扎拉 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhala.png",
-    "thumbnail_uri": "shipicon/zhala.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhala.png",
+      "thumbnail_uri": "shipicon/zhala.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhala/zhala.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhala/zhala.atlas",
+      "texture_uris": [
+        "spine/zhala/zhala.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "扎拉",
     "舰种": "重巡",

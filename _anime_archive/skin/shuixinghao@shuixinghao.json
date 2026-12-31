@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shuixinghao@shuixinghao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "水星号 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shuixinghao.png",
-    "thumbnail_uri": "shipicon/shuixinghao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shuixinghao.png",
+      "thumbnail_uri": "shipicon/shuixinghao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shuixinghao/shuixinghao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shuixinghao/shuixinghao.atlas",
+      "texture_uris": [
+        "spine/shuixinghao/shuixinghao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "水星号",
     "舰种": "风帆",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huangjiazhanmusi@huangjiazhanmusi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "皇家詹姆斯号 · 初生禁忌的啜吸"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huangjiazhanmusi_2.png",
-    "thumbnail_uri": "shipicon/huangjiazhanmusi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huangjiazhanmusi_2.png",
+      "thumbnail_uri": "shipicon/huangjiazhanmusi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huangjiazhanmusi_2/huangjiazhanmusi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huangjiazhanmusi_2/huangjiazhanmusi_2.atlas",
+      "texture_uris": [
+        "spine/huangjiazhanmusi_2/huangjiazhanmusi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "皇家詹姆斯号",
     "舰种": "风帆",

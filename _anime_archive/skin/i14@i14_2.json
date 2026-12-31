@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "i14@i14_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伊14 · 千面皆虚无"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/i14_2.png",
-    "thumbnail_uri": "shipicon/i14_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/i14_2.png",
+      "thumbnail_uri": "shipicon/i14_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/i14_2/i14_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/i14_2/i14_2.atlas",
+      "texture_uris": [
+        "spine/i14_2/i14_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伊14",
     "舰种": "潜母",

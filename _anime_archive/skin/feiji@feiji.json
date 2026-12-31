@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "feiji@feiji",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "斐济 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/feiji.png",
-    "thumbnail_uri": "shipicon/feiji.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/feiji.png",
+      "thumbnail_uri": "shipicon/feiji.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/feiji/feiji.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/feiji/feiji.atlas",
+      "texture_uris": [
+        "spine/feiji/feiji.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "斐济",
     "舰种": "轻巡",

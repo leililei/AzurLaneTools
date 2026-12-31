@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qianzao@qianzao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "如月千早 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qianzao.png",
-    "thumbnail_uri": "shipicon/qianzao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qianzao.png",
+      "thumbnail_uri": "shipicon/qianzao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qianzao/qianzao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qianzao/qianzao.atlas",
+      "texture_uris": [
+        "spine/qianzao/qianzao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "如月千早",
     "舰种": "航母",

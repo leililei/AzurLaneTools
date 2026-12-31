@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kebensi@kebensi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "科本斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kebensi.png",
-    "thumbnail_uri": "shipicon/kebensi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kebensi.png",
+      "thumbnail_uri": "shipicon/kebensi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kebensi/kebensi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kebensi/kebensi.atlas",
+      "texture_uris": [
+        "spine/kebensi/kebensi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "科本斯",
     "舰种": "轻航",

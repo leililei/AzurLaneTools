@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiuyun@jiuyun",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "酒匂 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiuyun.png",
-    "thumbnail_uri": "shipicon/jiuyun.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiuyun.png",
+      "thumbnail_uri": "shipicon/jiuyun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiuyun/jiuyun.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiuyun/jiuyun.atlas",
+      "texture_uris": [
+        "spine/jiuyun/jiuyun.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "酒匂",
     "舰种": "轻巡",

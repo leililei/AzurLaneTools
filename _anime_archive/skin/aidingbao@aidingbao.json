@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aidingbao@aidingbao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "爱丁堡 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aidingbao.png",
-    "thumbnail_uri": "shipicon/aidingbao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aidingbao.png",
+      "thumbnail_uri": "shipicon/aidingbao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aidingbao/aidingbao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aidingbao/aidingbao.atlas",
+      "texture_uris": [
+        "spine/aidingbao/aidingbao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "爱丁堡",
     "舰种": "轻巡",

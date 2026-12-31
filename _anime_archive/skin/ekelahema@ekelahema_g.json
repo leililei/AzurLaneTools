@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ekelahema@ekelahema_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "俄克拉荷马 · 俄克拉荷马.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ekelahema_g.png",
-    "thumbnail_uri": "shipicon/ekelahema_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ekelahema_g.png",
+      "thumbnail_uri": "shipicon/ekelahema_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ekelahema_g/ekelahema_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ekelahema_g/ekelahema_g.atlas",
+      "texture_uris": [
+        "spine/ekelahema_g/ekelahema_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "俄克拉荷马",
     "舰种": "战列",

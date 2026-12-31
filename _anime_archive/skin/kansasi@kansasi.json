@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kansasi@kansasi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "堪萨斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kansasi.png",
-    "thumbnail_uri": "shipicon/kansasi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kansasi.png",
+      "thumbnail_uri": "shipicon/kansasi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kansasi/kansasi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kansasi/kansasi.atlas",
+      "texture_uris": [
+        "spine/kansasi/kansasi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "堪萨斯",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "zuozhiya",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "佐治亚"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zuozhiya.png",
-    "thumbnail_uri": "shipicon/zuozhiya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zuozhiya.png",
+      "thumbnail_uri": "shipicon/zuozhiya.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "最高方案",

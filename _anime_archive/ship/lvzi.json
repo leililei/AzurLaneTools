@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "lvzi",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "秋月律子"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lvzi.png",
-    "thumbnail_uri": "shipicon/lvzi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lvzi.png",
+      "thumbnail_uri": "shipicon/lvzi.png"
+    }
+  ],
   "attributes": {
     "舰种": "运输",
     "稀有度": "精锐",

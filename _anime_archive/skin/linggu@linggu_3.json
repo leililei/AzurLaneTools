@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "linggu@linggu_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "铃谷 · Midnight Care"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/linggu_3.png",
-    "thumbnail_uri": "shipicon/linggu_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/linggu_3.png",
+      "thumbnail_uri": "shipicon/linggu_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/linggu_3/linggu_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/linggu_3/linggu_3.atlas",
+      "texture_uris": [
+        "spine/linggu_3/linggu_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "铃谷",
     "舰种": "重巡",

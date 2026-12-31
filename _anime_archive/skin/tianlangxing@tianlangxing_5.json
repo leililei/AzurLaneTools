@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tianlangxing@tianlangxing_5",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "天狼星 · 至高乐园的白兔"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tianlangxing_5.png",
-    "thumbnail_uri": "shipicon/tianlangxing_5.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tianlangxing_5.png",
+      "thumbnail_uri": "shipicon/tianlangxing_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tianlangxing_5/tianlangxing_5.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tianlangxing_5/tianlangxing_5.atlas",
+      "texture_uris": [
+        "spine/tianlangxing_5/tianlangxing_5.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "天狼星",
     "舰种": "轻巡",

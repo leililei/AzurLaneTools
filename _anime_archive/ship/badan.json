@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "badan",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "巴丹"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/badan.png",
-    "thumbnail_uri": "shipicon/badan.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/badan.png",
+      "thumbnail_uri": "shipicon/badan.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻航",
     "稀有度": "精锐",

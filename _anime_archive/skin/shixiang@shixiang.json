@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shixiang@shixiang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "夜刀神十香 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shixiang.png",
-    "thumbnail_uri": "shipicon/shixiang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shixiang.png",
+      "thumbnail_uri": "shipicon/shixiang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shixiang/shixiang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shixiang/shixiang.atlas",
+      "texture_uris": [
+        "spine/shixiang/shixiang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "夜刀神十香",
     "舰种": "重巡",

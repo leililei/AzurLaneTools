@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fulangxisike@fulangxisike",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "弗朗西斯科·卡拉乔洛 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fulangxisike.png",
-    "thumbnail_uri": "shipicon/fulangxisike.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fulangxisike.png",
+      "thumbnail_uri": "shipicon/fulangxisike.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fulangxisike/fulangxisike.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fulangxisike/fulangxisike.atlas",
+      "texture_uris": [
+        "spine/fulangxisike/fulangxisike.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "弗朗西斯科·卡拉乔洛",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "hufeng@hufeng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "胡蜂 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hufeng.png",
-    "thumbnail_uri": "shipicon/hufeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hufeng.png",
+      "thumbnail_uri": "shipicon/hufeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/hufeng/hufeng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/hufeng/hufeng.atlas",
+      "texture_uris": [
+        "spine/hufeng/hufeng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "胡蜂",
     "舰种": "航母",

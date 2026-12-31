@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wuwei@wuwei_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "无畏 · 无畏的一投"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wuwei_2.png",
-    "thumbnail_uri": "shipicon/wuwei_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wuwei_2.png",
+      "thumbnail_uri": "shipicon/wuwei_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wuwei_2/wuwei_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wuwei_2/wuwei_2.atlas",
+      "texture_uris": [
+        "spine/wuwei_2/wuwei_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "无畏",
     "舰种": "航母",

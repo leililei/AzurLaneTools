@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "manchao@manchao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "满潮 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/manchao.png",
-    "thumbnail_uri": "shipicon/manchao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/manchao.png",
+      "thumbnail_uri": "shipicon/manchao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/manchao/manchao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/manchao/manchao.atlas",
+      "texture_uris": [
+        "spine/manchao/manchao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "满潮",
     "舰种": "驱逐",

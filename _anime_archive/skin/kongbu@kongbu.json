@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kongbu@kongbu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "恐怖 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kongbu.png",
-    "thumbnail_uri": "shipicon/kongbu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kongbu.png",
+      "thumbnail_uri": "shipicon/kongbu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kongbu/kongbu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kongbu/kongbu.atlas",
+      "texture_uris": [
+        "spine/kongbu/kongbu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "恐怖",
     "舰种": "重炮",

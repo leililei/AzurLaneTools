@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aijiangbb@aijiangbb",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "绊爱·SuperGamer · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aijiangbb.png",
-    "thumbnail_uri": "shipicon/aijiangbb.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aijiangbb.png",
+      "thumbnail_uri": "shipicon/aijiangbb.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aijiangbb/aijiangbb.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aijiangbb/aijiangbb.atlas",
+      "texture_uris": [
+        "spine/aijiangbb/aijiangBB.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "绊爱·SuperGamer",
     "舰种": "战列",

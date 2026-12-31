@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ruoye@ruoye",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "若叶 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ruoye.png",
-    "thumbnail_uri": "shipicon/ruoye.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ruoye.png",
+      "thumbnail_uri": "shipicon/ruoye.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ruoye/ruoye.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ruoye/ruoye.atlas",
+      "texture_uris": [
+        "spine/ruoye/ruoye.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "若叶",
     "舰种": "驱逐",

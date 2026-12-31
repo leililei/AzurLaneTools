@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "fubo",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "伏波"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fubo.png",
-    "thumbnail_uri": "shipicon/fubo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fubo.png",
+      "thumbnail_uri": "shipicon/fubo.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kewei_idol@kewei_idol",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "可畏(μ兵装) · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kewei_idol.png",
-    "thumbnail_uri": "shipicon/kewei_idol.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kewei_idol.png",
+      "thumbnail_uri": "shipicon/kewei_idol.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kewei_idol/kewei_idol.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kewei_idol/kewei_idol.atlas",
+      "texture_uris": [
+        "spine/kewei_idol/kewei_idol.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "可畏(μ兵装)",
     "舰种": "航母",

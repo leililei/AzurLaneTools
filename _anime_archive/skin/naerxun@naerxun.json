@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "naerxun@naerxun",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "纳尔逊 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/naerxun.png",
-    "thumbnail_uri": "shipicon/naerxun.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/naerxun.png",
+      "thumbnail_uri": "shipicon/naerxun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/naerxun/naerxun.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/naerxun/naerxun.atlas",
+      "texture_uris": [
+        "spine/naerxun/naerxun.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "纳尔逊",
     "舰种": "战列",

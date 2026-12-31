@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "rangbaer@rangbaer_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "让·巴尔 · 不羁的BloodStone"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/rangbaer_2.png",
-    "thumbnail_uri": "shipicon/rangbaer_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/rangbaer_2.png",
+      "thumbnail_uri": "shipicon/rangbaer_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/rangbaer_2/rangbaer_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/rangbaer_2/rangbaer_2.atlas",
+      "texture_uris": [
+        "spine/rangbaer_2/rangbaer_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "让·巴尔",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "qiaozhilaige",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "乔治·莱格"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiaozhilaige.png",
-    "thumbnail_uri": "shipicon/qiaozhilaige.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiaozhilaige.png",
+      "thumbnail_uri": "shipicon/qiaozhilaige.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

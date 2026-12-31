@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "daqinghuayu_idol@daqinghuayu_idol",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "大青花鱼(μ兵装) · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/daqinghuayu_idol.png",
-    "thumbnail_uri": "shipicon/daqinghuayu_idol.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/daqinghuayu_idol.png",
+      "thumbnail_uri": "shipicon/daqinghuayu_idol.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/daqinghuayu_idol/daqinghuayu_idol.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/daqinghuayu_idol/daqinghuayu_idol.atlas",
+      "texture_uris": [
+        "spine/daqinghuayu_idol/daqinghuayu_idol.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "大青花鱼(μ兵装)",
     "舰种": "潜艇",

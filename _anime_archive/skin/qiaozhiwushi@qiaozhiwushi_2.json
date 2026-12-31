@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiaozhiwushi@qiaozhiwushi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "英王乔治五世 · 温莎的玫瑰"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiaozhiwushi_2.png",
-    "thumbnail_uri": "shipicon/qiaozhiwushi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiaozhiwushi_2.png",
+      "thumbnail_uri": "shipicon/qiaozhiwushi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiaozhiwushi_2/qiaozhiwushi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiaozhiwushi_2/qiaozhiwushi_2.atlas",
+      "texture_uris": [
+        "spine/qiaozhiwushi_2/qiaozhiwushi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "英王乔治五世",
     "舰种": "战列",

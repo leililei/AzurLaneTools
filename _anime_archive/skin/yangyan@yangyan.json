@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yangyan@yangyan",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阳炎 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yangyan.png",
-    "thumbnail_uri": "shipicon/yangyan.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yangyan.png",
+      "thumbnail_uri": "shipicon/yangyan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yangyan/yangyan.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yangyan/yangyan.atlas",
+      "texture_uris": [
+        "spine/yangyan/yangyan.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阳炎",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "aerfuleiduo",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "阿尔弗雷多·奥里亚尼"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aerfuleiduo.png",
-    "thumbnail_uri": "shipicon/aerfuleiduo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aerfuleiduo.png",
+      "thumbnail_uri": "shipicon/aerfuleiduo.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

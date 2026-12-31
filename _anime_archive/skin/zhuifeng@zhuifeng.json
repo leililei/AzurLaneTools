@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhuifeng@zhuifeng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "追风 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhuifeng.png",
-    "thumbnail_uri": "shipicon/zhuifeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhuifeng.png",
+      "thumbnail_uri": "shipicon/zhuifeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhuifeng/zhuifeng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhuifeng/zhuifeng.atlas",
+      "texture_uris": [
+        "spine/zhuifeng/zhuifeng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "追风",
     "舰种": "驱逐",

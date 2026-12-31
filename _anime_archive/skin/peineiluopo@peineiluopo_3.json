@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "peineiluopo@peineiluopo_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "佩内洛珀 · 盐系女仆？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/peineiluopo_3.png",
-    "thumbnail_uri": "shipicon/peineiluopo_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/peineiluopo_3.png",
+      "thumbnail_uri": "shipicon/peineiluopo_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/peineiluopo_3/peineiluopo_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/peineiluopo_3/peineiluopo_3.atlas",
+      "texture_uris": [
+        "spine/peineiluopo_3/peineiluopo_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "佩内洛珀",
     "舰种": "轻巡",

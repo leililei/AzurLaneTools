@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ajiakesi@ajiakesi_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿贾克斯 · 阿贾克斯.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ajiakesi_g.png",
-    "thumbnail_uri": "shipicon/ajiakesi_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ajiakesi_g.png",
+      "thumbnail_uri": "shipicon/ajiakesi_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ajiakesi_g/ajiakesi_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ajiakesi_g/ajiakesi_g.atlas",
+      "texture_uris": [
+        "spine/ajiakesi_g/ajiakesi_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿贾克斯",
     "舰种": "轻巡",

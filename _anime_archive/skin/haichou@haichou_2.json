@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "haichou@haichou_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "海筹 · 醒梦芳醇"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/haichou_2.png",
-    "thumbnail_uri": "shipicon/haichou_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/haichou_2.png",
+      "thumbnail_uri": "shipicon/haichou_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/haichou_2/haichou_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/haichou_2/haichou_2.atlas",
+      "texture_uris": [
+        "spine/haichou_2/haichou_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "海筹",
     "舰种": "轻巡",

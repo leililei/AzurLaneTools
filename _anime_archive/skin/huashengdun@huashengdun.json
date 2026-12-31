@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huashengdun@huashengdun",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "华盛顿 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huashengdun.png",
-    "thumbnail_uri": "shipicon/huashengdun.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huashengdun.png",
+      "thumbnail_uri": "shipicon/huashengdun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huashengdun/huashengdun.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huashengdun/huashengdun.atlas",
+      "texture_uris": [
+        "spine/huashengdun/huashengdun.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "华盛顿",
     "舰种": "战列",

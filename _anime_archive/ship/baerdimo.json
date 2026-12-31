@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "baerdimo",
   "links": [
     {
@@ -64,11 +61,13 @@
   "name_i18n": {
     "zh-CN": "巴尔的摩"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/baerdimo.png",
-    "thumbnail_uri": "shipicon/baerdimo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/baerdimo.png",
+      "thumbnail_uri": "shipicon/baerdimo.png"
+    }
+  ],
   "attributes": {
     "舰种": "重巡",
     "稀有度": "超稀有",

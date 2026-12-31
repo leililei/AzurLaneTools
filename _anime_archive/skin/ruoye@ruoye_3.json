@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ruoye@ruoye_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "若叶 · 暖阳与午睡时光"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ruoye_3.png",
-    "thumbnail_uri": "shipicon/ruoye_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ruoye_3.png",
+      "thumbnail_uri": "shipicon/ruoye_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ruoye_3/ruoye_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ruoye_3/ruoye_3.atlas",
+      "texture_uris": [
+        "spine/ruoye_3/ruoye_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "若叶",
     "舰种": "驱逐",

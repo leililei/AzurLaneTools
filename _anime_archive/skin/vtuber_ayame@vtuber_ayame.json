@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "vtuber_ayame@vtuber_ayame",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "百鬼绫目 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/vtuber_ayame.png",
-    "thumbnail_uri": "shipicon/vtuber_ayame.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/vtuber_ayame.png",
+      "thumbnail_uri": "shipicon/vtuber_ayame.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/vtuber_ayame/vtuber_ayame.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/vtuber_ayame/vtuber_ayame.atlas",
+      "texture_uris": [
+        "spine/vtuber_ayame/Vtuber_Ayame.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "百鬼绫目",
     "舰种": "重巡",

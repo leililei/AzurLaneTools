@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "haiwangxing@haiwangxing_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "海王星 · 圣诞麋鹿公主"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/haiwangxing_2.png",
-    "thumbnail_uri": "shipicon/haiwangxing_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/haiwangxing_2.png",
+      "thumbnail_uri": "shipicon/haiwangxing_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/haiwangxing_2/haiwangxing_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/haiwangxing_2/haiwangxing_2.atlas",
+      "texture_uris": [
+        "spine/haiwangxing_2/haiwangxing_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "海王星",
     "舰种": "轻巡",

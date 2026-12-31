@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gecheng@gecheng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "葛城 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gecheng.png",
-    "thumbnail_uri": "shipicon/gecheng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gecheng.png",
+      "thumbnail_uri": "shipicon/gecheng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gecheng/gecheng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gecheng/gecheng.atlas",
+      "texture_uris": [
+        "spine/gecheng/gecheng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "葛城",
     "舰种": "航母",

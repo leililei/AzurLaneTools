@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "banjiu@banjiu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "斑鸠 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/banjiu.png",
-    "thumbnail_uri": "shipicon/banjiu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/banjiu.png",
+      "thumbnail_uri": "shipicon/banjiu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/banjiu/banjiu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/banjiu/banjiu.atlas",
+      "texture_uris": [
+        "spine/banjiu/banjiu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "斑鸠",
     "舰种": "重巡",

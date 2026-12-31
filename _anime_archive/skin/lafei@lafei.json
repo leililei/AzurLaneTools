@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lafei@lafei",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "拉菲 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lafei.png",
-    "thumbnail_uri": "shipicon/lafei.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lafei.png",
+      "thumbnail_uri": "shipicon/lafei.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lafei/lafei.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lafei/lafei.atlas",
+      "texture_uris": [
+        "spine/lafei/lafei.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "拉菲",
     "舰种": "驱逐",

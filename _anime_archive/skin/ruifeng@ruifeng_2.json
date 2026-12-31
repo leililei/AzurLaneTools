@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ruifeng@ruifeng_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "瑞凤 · 幸运气球分发员"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ruifeng_2.png",
-    "thumbnail_uri": "shipicon/ruifeng_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ruifeng_2.png",
+      "thumbnail_uri": "shipicon/ruifeng_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ruifeng_2/ruifeng_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ruifeng_2/ruifeng_2.atlas",
+      "texture_uris": [
+        "spine/ruifeng_2/ruifeng_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "瑞凤",
     "舰种": "轻航",

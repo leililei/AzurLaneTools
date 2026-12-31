@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "canglong@canglong_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "苍龙 · 松间鹤"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/canglong_2.png",
-    "thumbnail_uri": "shipicon/canglong_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/canglong_2.png",
+      "thumbnail_uri": "shipicon/canglong_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/canglong_2/canglong_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/canglong_2/canglong_2.atlas",
+      "texture_uris": [
+        "spine/canglong_2/canglong_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "苍龙",
     "舰种": "航母",

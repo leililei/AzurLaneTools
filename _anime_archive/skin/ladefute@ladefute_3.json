@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ladefute@ladefute_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "拉德福特 · Candy Magic！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ladefute_3.png",
-    "thumbnail_uri": "shipicon/ladefute_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ladefute_3.png",
+      "thumbnail_uri": "shipicon/ladefute_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ladefute_3/ladefute_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ladefute_3/ladefute_3.atlas",
+      "texture_uris": [
+        "spine/ladefute_3/ladefute_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "拉德福特",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "banerwei@banerwei_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伴尔维 · 清凉的甜蜜滋味"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/banerwei_3.png",
-    "thumbnail_uri": "shipicon/banerwei_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/banerwei_3.png",
+      "thumbnail_uri": "shipicon/banerwei_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/banerwei_3/banerwei_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/banerwei_3/banerwei_3.atlas",
+      "texture_uris": [
+        "spine/banerwei_3/banerwei_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伴尔维",
     "舰种": "航母",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiaotiane@xiaotiane",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "小天鹅 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiaotiane.png",
-    "thumbnail_uri": "shipicon/xiaotiane.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiaotiane.png",
+      "thumbnail_uri": "shipicon/xiaotiane.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiaotiane/xiaotiane.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiaotiane/xiaotiane.atlas",
+      "texture_uris": [
+        "spine/xiaotiane/xiaotiane.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "小天鹅",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "yatelanda",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "亚特兰大"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yatelanda.png",
-    "thumbnail_uri": "shipicon/yatelanda.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yatelanda.png",
+      "thumbnail_uri": "shipicon/yatelanda.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "稀有",

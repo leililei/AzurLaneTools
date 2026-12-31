@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jinqu@jinqu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "进取 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jinqu.png",
-    "thumbnail_uri": "shipicon/jinqu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jinqu.png",
+      "thumbnail_uri": "shipicon/jinqu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jinqu/jinqu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jinqu/jinqu.atlas",
+      "texture_uris": [
+        "spine/jinqu/jinqu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "进取",
     "舰种": "轻巡",

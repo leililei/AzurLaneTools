@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "linglai@linglai_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "绫濑 · 兔子小姐的更衣时间"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/linglai_2.png",
-    "thumbnail_uri": "shipicon/linglai_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/linglai_2.png",
+      "thumbnail_uri": "shipicon/linglai_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/linglai_2/linglai_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/linglai_2/linglai_2.atlas",
+      "texture_uris": [
+        "spine/linglai_2/linglai_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "绫濑",
     "舰种": "轻巡",

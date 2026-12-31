@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dengken@dengken",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "邓肯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dengken.png",
-    "thumbnail_uri": "shipicon/dengken.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dengken.png",
+      "thumbnail_uri": "shipicon/dengken.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dengken/dengken.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dengken/dengken.atlas",
+      "texture_uris": [
+        "spine/dengken/dengken.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "邓肯",
     "舰种": "战巡",

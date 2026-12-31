@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "chuixue",
   "links": [
     {
@@ -64,11 +61,13 @@
   "name_i18n": {
     "zh-CN": "吹雪"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/chuixue.png",
-    "thumbnail_uri": "shipicon/chuixue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/chuixue.png",
+      "thumbnail_uri": "shipicon/chuixue.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

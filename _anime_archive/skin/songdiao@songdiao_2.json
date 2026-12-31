@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "songdiao@songdiao_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "松鲷 · 小店长的忙碌Time"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/songdiao_2.png",
-    "thumbnail_uri": "shipicon/songdiao_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/songdiao_2.png",
+      "thumbnail_uri": "shipicon/songdiao_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/songdiao_2/songdiao_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/songdiao_2/songdiao_2.atlas",
+      "texture_uris": [
+        "spine/songdiao_2/songdiao_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "松鲷",
     "舰种": "潜艇",

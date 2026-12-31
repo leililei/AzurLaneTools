@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wugelini@wugelini_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "乌戈里诺·维瓦尔迪 · 意外捕获·稀有款！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wugelini_2.png",
-    "thumbnail_uri": "shipicon/wugelini_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wugelini_2.png",
+      "thumbnail_uri": "shipicon/wugelini_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wugelini_2/wugelini_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wugelini_2/wugelini_2.atlas",
+      "texture_uris": [
+        "spine/wugelini_2/wugelini_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "乌戈里诺·维瓦尔迪",
     "舰种": "驱逐",

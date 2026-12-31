@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aerfuleiduo@aerfuleiduo_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿尔弗雷多·奥里亚尼 · 华丽的Vivace"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aerfuleiduo_2.png",
-    "thumbnail_uri": "shipicon/aerfuleiduo_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aerfuleiduo_2.png",
+      "thumbnail_uri": "shipicon/aerfuleiduo_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aerfuleiduo_2/aerfuleiduo_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aerfuleiduo_2/aerfuleiduo_2.atlas",
+      "texture_uris": [
+        "spine/aerfuleiduo_2/aerfuleiduo_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿尔弗雷多·奥里亚尼",
     "舰种": "驱逐",

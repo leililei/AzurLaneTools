@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "guinu",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "鬼怒"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/guinu.png",
-    "thumbnail_uri": "shipicon/guinu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/guinu.png",
+      "thumbnail_uri": "shipicon/guinu.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "精锐",

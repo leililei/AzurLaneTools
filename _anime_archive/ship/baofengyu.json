@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "baofengyu",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "暴风雨"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/baofengyu.png",
-    "thumbnail_uri": "shipicon/baofengyu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/baofengyu.png",
+      "thumbnail_uri": "shipicon/baofengyu.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "最高方案",

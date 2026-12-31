@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhenhai@zhenhai_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "镇海 · 锦帐良宵"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhenhai_h.png",
-    "thumbnail_uri": "shipicon/zhenhai_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhenhai_h.png",
+      "thumbnail_uri": "shipicon/zhenhai_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhenhai_h/zhenhai_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhenhai_h/zhenhai_h.atlas",
+      "texture_uris": [
+        "spine/zhenhai_h/zhenhai_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "镇海",
     "舰种": "轻航",

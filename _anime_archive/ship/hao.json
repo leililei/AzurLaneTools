@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "hao",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "豪"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hao.png",
-    "thumbnail_uri": "shipicon/hao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hao.png",
+      "thumbnail_uri": "shipicon/hao.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "超稀有",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "qiabayefu",
   "links": [
     {
@@ -48,11 +45,13 @@
   "name_i18n": {
     "zh-CN": "恰巴耶夫"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiabayefu.png",
-    "thumbnail_uri": "shipicon/qiabayefu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiabayefu.png",
+      "thumbnail_uri": "shipicon/qiabayefu.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

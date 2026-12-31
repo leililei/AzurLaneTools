@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wuqi@wuqi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "吾妻 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wuqi.png",
-    "thumbnail_uri": "shipicon/wuqi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wuqi.png",
+      "thumbnail_uri": "shipicon/wuqi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wuqi/wuqi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wuqi/wuqi.atlas",
+      "texture_uris": [
+        "spine/wuqi/wuqi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "吾妻",
     "舰种": "超巡",

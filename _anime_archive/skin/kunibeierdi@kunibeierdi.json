@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kunibeierdi@kunibeierdi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "维托里奥·库尼贝尔蒂 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kunibeierdi.png",
-    "thumbnail_uri": "shipicon/kunibeierdi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kunibeierdi.png",
+      "thumbnail_uri": "shipicon/kunibeierdi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kunibeierdi/kunibeierdi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kunibeierdi/kunibeierdi.atlas",
+      "texture_uris": [
+        "spine/kunibeierdi/kunibeierdi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "维托里奥·库尼贝尔蒂",
     "舰种": "驱逐",

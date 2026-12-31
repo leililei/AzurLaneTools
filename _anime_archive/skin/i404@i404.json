@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "i404@i404",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伊404 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/i404.png",
-    "thumbnail_uri": "shipicon/i404.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/i404.png",
+      "thumbnail_uri": "shipicon/i404.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/i404/i404.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/i404/i404.atlas",
+      "texture_uris": [
+        "spine/i404/i404.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伊404",
     "舰种": "潜母",

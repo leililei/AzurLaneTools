@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fengyun@fengyun_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "风云 · 热茶与女仆修行"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fengyun_4.png",
-    "thumbnail_uri": "shipicon/fengyun_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fengyun_4.png",
+      "thumbnail_uri": "shipicon/fengyun_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fengyun_4/fengyun_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fengyun_4/fengyun_4.atlas",
+      "texture_uris": [
+        "spine/fengyun_4/fengyun_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "风云",
     "舰种": "驱逐",

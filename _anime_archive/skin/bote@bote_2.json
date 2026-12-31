@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bote@bote_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "威廉·D·波特 · 女仆服务？天翻地覆！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bote_2.png",
-    "thumbnail_uri": "shipicon/bote_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bote_2.png",
+      "thumbnail_uri": "shipicon/bote_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bote_2/bote_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bote_2/bote_2.atlas",
+      "texture_uris": [
+        "spine/bote_2/bote_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "威廉·D·波特",
     "舰种": "驱逐",

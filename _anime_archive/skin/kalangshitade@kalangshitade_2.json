@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kalangshitade@kalangshitade_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "喀琅施塔得 · 突击行动开始！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kalangshitade_2.png",
-    "thumbnail_uri": "shipicon/kalangshitade_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kalangshitade_2.png",
+      "thumbnail_uri": "shipicon/kalangshitade_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kalangshitade_2/kalangshitade_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kalangshitade_2/kalangshitade_2.atlas",
+      "texture_uris": [
+        "spine/kalangshitade_2/kalangshitade_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "喀琅施塔得",
     "舰种": "超巡",

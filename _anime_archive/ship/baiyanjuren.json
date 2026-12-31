@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "baiyanjuren",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "百眼巨人"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/baiyanjuren.png",
-    "thumbnail_uri": "shipicon/baiyanjuren.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/baiyanjuren.png",
+      "thumbnail_uri": "shipicon/baiyanjuren.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻航",
     "稀有度": "精锐",

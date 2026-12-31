@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "yikaluosi",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "伊卡洛斯"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yikaluosi.png",
-    "thumbnail_uri": "shipicon/yikaluosi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yikaluosi.png",
+      "thumbnail_uri": "shipicon/yikaluosi.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

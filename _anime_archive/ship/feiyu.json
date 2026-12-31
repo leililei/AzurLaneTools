@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "feiyu",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "鲱鱼"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/feiyu.png",
-    "thumbnail_uri": "shipicon/feiyu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/feiyu.png",
+      "thumbnail_uri": "shipicon/feiyu.png"
+    }
+  ],
   "attributes": {
     "舰种": "潜艇",
     "稀有度": "精锐",

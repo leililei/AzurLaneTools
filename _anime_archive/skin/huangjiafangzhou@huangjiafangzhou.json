@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huangjiafangzhou@huangjiafangzhou",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "皇家方舟 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huangjiafangzhou.png",
-    "thumbnail_uri": "shipicon/huangjiafangzhou.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huangjiafangzhou.png",
+      "thumbnail_uri": "shipicon/huangjiafangzhou.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huangjiafangzhou/huangjiafangzhou.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huangjiafangzhou/huangjiafangzhou.atlas",
+      "texture_uris": [
+        "spine/huangjiafangzhou/huangjiafangzhou.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "皇家方舟",
     "舰种": "航母",

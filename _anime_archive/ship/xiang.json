@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "xiang",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "响"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiang.png",
-    "thumbnail_uri": "shipicon/xiang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiang.png",
+      "thumbnail_uri": "shipicon/xiang.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

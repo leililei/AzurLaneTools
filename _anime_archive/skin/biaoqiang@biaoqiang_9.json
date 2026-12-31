@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "biaoqiang@biaoqiang_9",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "标枪 · 夜宴的新风格？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/biaoqiang_9.png",
-    "thumbnail_uri": "shipicon/biaoqiang_9.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/biaoqiang_9.png",
+      "thumbnail_uri": "shipicon/biaoqiang_9.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/biaoqiang_9/biaoqiang_9.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/biaoqiang_9/biaoqiang_9.atlas",
+      "texture_uris": [
+        "spine/biaoqiang_9/biaoqiang_9.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "标枪",
     "舰种": "驱逐",

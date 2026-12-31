@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mengmeng_tolove@mengmeng_tolove",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "梦梦·贝莉雅·戴比路克 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mengmeng_tolove.png",
-    "thumbnail_uri": "shipicon/mengmeng_tolove.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mengmeng_tolove.png",
+      "thumbnail_uri": "shipicon/mengmeng_tolove.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mengmeng_tolove/mengmeng_tolove.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mengmeng_tolove/mengmeng_tolove.atlas",
+      "texture_uris": [
+        "spine/mengmeng_tolove/mengmeng_tolove.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "梦梦·贝莉雅·戴比路克",
     "舰种": "轻巡",

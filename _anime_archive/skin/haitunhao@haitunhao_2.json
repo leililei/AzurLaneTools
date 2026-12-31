@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "haitunhao@haitunhao_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "海豚号 · 复苏的魔咒"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/haitunhao_2.png",
-    "thumbnail_uri": "shipicon/haitunhao_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/haitunhao_2.png",
+      "thumbnail_uri": "shipicon/haitunhao_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/haitunhao_2/haitunhao_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/haitunhao_2/haitunhao_2.atlas",
+      "texture_uris": [
+        "spine/haitunhao_2/haitunhao_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "海豚号",
     "舰种": "风帆",

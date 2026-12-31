@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "hailunna@hailunna_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "海伦娜 · 与君共舞"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hailunna_3.png",
-    "thumbnail_uri": "shipicon/hailunna_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hailunna_3.png",
+      "thumbnail_uri": "shipicon/hailunna_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/hailunna_3/hailunna_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/hailunna_3/hailunna_3.atlas",
+      "texture_uris": [
+        "spine/hailunna_3/hailunna_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "海伦娜",
     "舰种": "轻巡",

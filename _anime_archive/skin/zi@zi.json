@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zi@zi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "三浦 梓 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zi.png",
-    "thumbnail_uri": "shipicon/zi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zi.png",
+      "thumbnail_uri": "shipicon/zi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zi/zi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zi/zi.atlas",
+      "texture_uris": [
+        "spine/zi/zi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "三浦 梓",
     "舰种": "重巡",

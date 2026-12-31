@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "he@he_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "貉 · 金色的步行道"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/he_2.png",
-    "thumbnail_uri": "shipicon/he_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/he_2.png",
+      "thumbnail_uri": "shipicon/he_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/he_2/he_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/he_2/he_2.atlas",
+      "texture_uris": [
+        "spine/he_2/he_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "貉",
     "舰种": "战列",

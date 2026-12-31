@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "sali@sali",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "萨里 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sali.png",
-    "thumbnail_uri": "shipicon/sali.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sali.png",
+      "thumbnail_uri": "shipicon/sali.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/sali/sali.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/sali/sali.atlas",
+      "texture_uris": [
+        "spine/sali/sali.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "萨里",
     "舰种": "重巡",

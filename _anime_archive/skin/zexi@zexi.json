@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zexi@zexi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "泽西 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zexi.png",
-    "thumbnail_uri": "shipicon/zexi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zexi.png",
+      "thumbnail_uri": "shipicon/zexi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zexi/zexi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zexi/zexi.atlas",
+      "texture_uris": [
+        "spine/zexi/zexi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "泽西",
     "舰种": "驱逐",

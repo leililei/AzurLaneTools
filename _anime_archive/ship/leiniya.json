@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "leiniya",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "蕾妮雅"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/leiniya.png",
-    "thumbnail_uri": "shipicon/leiniya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/leiniya.png",
+      "thumbnail_uri": "shipicon/leiniya.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "超稀有",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "suweiaibeilaluosi@suweiaibeilaluosi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "苏维埃贝拉罗斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/suweiaibeilaluosi.png",
-    "thumbnail_uri": "shipicon/suweiaibeilaluosi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/suweiaibeilaluosi.png",
+      "thumbnail_uri": "shipicon/suweiaibeilaluosi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/suweiaibeilaluosi/suweiaibeilaluosi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/suweiaibeilaluosi/suweiaibeilaluosi.atlas",
+      "texture_uris": [
+        "spine/suweiaibeilaluosi/suweiaibeilaluosi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "苏维埃贝拉罗斯",
     "舰种": "战列",

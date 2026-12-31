@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ajilisi@ajilisi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿基里斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ajilisi.png",
-    "thumbnail_uri": "shipicon/ajilisi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ajilisi.png",
+      "thumbnail_uri": "shipicon/ajilisi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ajilisi/ajilisi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ajilisi/ajilisi.atlas",
+      "texture_uris": [
+        "spine/ajilisi/ajilisi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿基里斯",
     "舰种": "轻巡",

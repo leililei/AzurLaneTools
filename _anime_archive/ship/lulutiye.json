@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "lulutiye",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "露露缇耶"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lulutiye.png",
-    "thumbnail_uri": "shipicon/lulutiye.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lulutiye.png",
+      "thumbnail_uri": "shipicon/lulutiye.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

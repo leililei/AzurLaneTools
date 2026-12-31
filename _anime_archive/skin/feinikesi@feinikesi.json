@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "feinikesi@feinikesi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "菲尼克斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/feinikesi.png",
-    "thumbnail_uri": "shipicon/feinikesi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/feinikesi.png",
+      "thumbnail_uri": "shipicon/feinikesi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/feinikesi/feinikesi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/feinikesi/feinikesi.atlas",
+      "texture_uris": [
+        "spine/feinikesi/feinikesi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "菲尼克斯",
     "舰种": "轻巡",

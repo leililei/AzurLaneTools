@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "masaiqu@masaiqu_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "马赛曲 · 战斗天使的健身训练"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/masaiqu_2.png",
-    "thumbnail_uri": "shipicon/masaiqu_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/masaiqu_2.png",
+      "thumbnail_uri": "shipicon/masaiqu_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/masaiqu_2/masaiqu_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/masaiqu_2/masaiqu_2.atlas",
+      "texture_uris": [
+        "spine/masaiqu_2/masaiqu_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "马赛曲",
     "舰种": "轻巡",

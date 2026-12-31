@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "zhaozhi",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "朝凪"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhaozhi.png",
-    "thumbnail_uri": "shipicon/zhaozhi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhaozhi.png",
+      "thumbnail_uri": "shipicon/zhaozhi.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

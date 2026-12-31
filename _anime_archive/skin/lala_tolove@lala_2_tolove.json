@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lala_tolove@lala_2_tolove",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "菈菈·撒塔琳·戴比路克 · 被束缚的王女殿下"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lala_2_tolove.png",
-    "thumbnail_uri": "shipicon/lala_2_tolove.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lala_2_tolove.png",
+      "thumbnail_uri": "shipicon/lala_2_tolove.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lala_2_tolove/lala_2_tolove.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lala_2_tolove/lala_2_tolove.atlas",
+      "texture_uris": [
+        "spine/lala_2_tolove/lala_2_tolove.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "菈菈·撒塔琳·戴比路克",
     "舰种": "重巡",

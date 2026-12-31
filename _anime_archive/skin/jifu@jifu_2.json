@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jifu@jifu_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "基辅 · 夜巷的银色奏鸣曲"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jifu_2.png",
-    "thumbnail_uri": "shipicon/jifu_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jifu_2.png",
+      "thumbnail_uri": "shipicon/jifu_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jifu_2/jifu_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jifu_2/jifu_2.atlas",
+      "texture_uris": [
+        "spine/jifu_2/jifu_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "基辅",
     "舰种": "驱逐",

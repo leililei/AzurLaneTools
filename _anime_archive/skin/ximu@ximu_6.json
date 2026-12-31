@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ximu@ximu_6",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "夕暮 · 庆典购物时"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ximu_6.png",
-    "thumbnail_uri": "shipicon/ximu_6.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ximu_6.png",
+      "thumbnail_uri": "shipicon/ximu_6.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ximu_6/ximu_6.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ximu_6/ximu_6.atlas",
+      "texture_uris": [
+        "spine/ximu_6/ximu_6.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "夕暮",
     "舰种": "驱逐",

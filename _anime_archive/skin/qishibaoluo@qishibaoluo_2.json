@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qishibaoluo@qishibaoluo_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "骑士保罗 · 吧台下，避难中——"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qishibaoluo_2.png",
-    "thumbnail_uri": "shipicon/qishibaoluo_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qishibaoluo_2.png",
+      "thumbnail_uri": "shipicon/qishibaoluo_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qishibaoluo_2/qishibaoluo_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qishibaoluo_2/qishibaoluo_2.atlas",
+      "texture_uris": [
+        "spine/qishibaoluo_2/qishibaoluo_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "骑士保罗",
     "舰种": "驱逐",

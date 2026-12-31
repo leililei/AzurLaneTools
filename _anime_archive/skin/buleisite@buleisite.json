@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "buleisite@buleisite",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "布雷斯特 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/buleisite.png",
-    "thumbnail_uri": "shipicon/buleisite.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/buleisite.png",
+      "thumbnail_uri": "shipicon/buleisite.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/buleisite/buleisite.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/buleisite/buleisite.atlas",
+      "texture_uris": [
+        "spine/buleisite/buleisite.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "布雷斯特",
     "舰种": "超巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "heitaizi@heitaizi_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "黑太子 · Love's Greeting（爱的礼赞）"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/heitaizi_h.png",
-    "thumbnail_uri": "shipicon/heitaizi_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/heitaizi_h.png",
+      "thumbnail_uri": "shipicon/heitaizi_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/heitaizi_h/heitaizi_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/heitaizi_h/heitaizi_h.atlas",
+      "texture_uris": [
+        "spine/heitaizi_h/heitaizi_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "黑太子",
     "舰种": "轻巡",

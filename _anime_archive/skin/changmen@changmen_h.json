@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "changmen@changmen_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "长门 · 御狐的白装束"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/changmen_h.png",
-    "thumbnail_uri": "shipicon/changmen_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/changmen_h.png",
+      "thumbnail_uri": "shipicon/changmen_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/changmen_h/changmen_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/changmen_h/changmen_h.atlas",
+      "texture_uris": [
+        "spine/changmen_h/changmen_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "长门",
     "舰种": "战列",

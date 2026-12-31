@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "haerbin@haerbin_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "哈尔滨 · 奔放的水天一色"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/haerbin_2.png",
-    "thumbnail_uri": "shipicon/haerbin_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/haerbin_2.png",
+      "thumbnail_uri": "shipicon/haerbin_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/haerbin_2/haerbin_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/haerbin_2/haerbin_2.atlas",
+      "texture_uris": [
+        "spine/haerbin_2/haerbin_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "哈尔滨",
     "舰种": "轻巡",

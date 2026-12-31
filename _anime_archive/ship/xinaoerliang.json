@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "xinaoerliang",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "新奥尔良"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xinaoerliang.png",
-    "thumbnail_uri": "shipicon/xinaoerliang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xinaoerliang.png",
+      "thumbnail_uri": "shipicon/xinaoerliang.png"
+    }
+  ],
   "attributes": {
     "舰种": "重巡",
     "稀有度": "超稀有",

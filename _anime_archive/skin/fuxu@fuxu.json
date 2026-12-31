@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fuxu@fuxu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "福煦 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fuxu.png",
-    "thumbnail_uri": "shipicon/fuxu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fuxu.png",
+      "thumbnail_uri": "shipicon/fuxu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fuxu/fuxu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fuxu/fuxu.atlas",
+      "texture_uris": [
+        "spine/fuxu/fuxu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "福煦",
     "舰种": "重巡",

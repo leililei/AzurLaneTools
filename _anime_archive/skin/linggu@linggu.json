@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "linggu@linggu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "铃谷 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/linggu.png",
-    "thumbnail_uri": "shipicon/linggu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/linggu.png",
+      "thumbnail_uri": "shipicon/linggu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/linggu/linggu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/linggu/linggu.atlas",
+      "texture_uris": [
+        "spine/linggu/linggu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "铃谷",
     "舰种": "重巡",

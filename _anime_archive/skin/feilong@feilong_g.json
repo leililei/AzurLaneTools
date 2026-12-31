@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "feilong@feilong_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "飞龙 · 飞龙.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/feilong_g.png",
-    "thumbnail_uri": "shipicon/feilong_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/feilong_g.png",
+      "thumbnail_uri": "shipicon/feilong_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/feilong_g/feilong_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/feilong_g/feilong_g.atlas",
+      "texture_uris": [
+        "spine/feilong_g/feilong_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "飞龙",
     "舰种": "航母",

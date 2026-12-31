@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yuanchou@yuanchou",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "怨仇 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yuanchou.png",
-    "thumbnail_uri": "shipicon/yuanchou.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yuanchou.png",
+      "thumbnail_uri": "shipicon/yuanchou.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yuanchou/yuanchou.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yuanchou/yuanchou.atlas",
+      "texture_uris": [
+        "spine/yuanchou/yuanchou.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "怨仇",
     "舰种": "航母",

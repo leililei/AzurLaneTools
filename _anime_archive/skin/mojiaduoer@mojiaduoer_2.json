@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mojiaduoer@mojiaduoer_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "莫加多尔 · 静谧一隅的燥热"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mojiaduoer_2.png",
-    "thumbnail_uri": "shipicon/mojiaduoer_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mojiaduoer_2.png",
+      "thumbnail_uri": "shipicon/mojiaduoer_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mojiaduoer_2/mojiaduoer_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mojiaduoer_2/mojiaduoer_2.atlas",
+      "texture_uris": [
+        "spine/mojiaduoer_2/mojiaduoer_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "莫加多尔",
     "舰种": "驱逐",

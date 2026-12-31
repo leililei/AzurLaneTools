@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "benningdun@benningdun_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "本宁顿 · 全速！盛夏逐光企划"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/benningdun_2.png",
-    "thumbnail_uri": "shipicon/benningdun_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/benningdun_2.png",
+      "thumbnail_uri": "shipicon/benningdun_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/benningdun_2/benningdun_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/benningdun_2/benningdun_2.atlas",
+      "texture_uris": [
+        "spine/benningdun_2/benningdun_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "本宁顿",
     "舰种": "航母",

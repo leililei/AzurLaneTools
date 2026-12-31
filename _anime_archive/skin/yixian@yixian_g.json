@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yixian@yixian_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "逸仙 · 逸仙.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yixian_g.png",
-    "thumbnail_uri": "shipicon/yixian_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yixian_g.png",
+      "thumbnail_uri": "shipicon/yixian_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yixian_g/yixian_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yixian_g/yixian_g.atlas",
+      "texture_uris": [
+        "spine/yixian_g/yixian_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "逸仙",
     "舰种": "轻巡",

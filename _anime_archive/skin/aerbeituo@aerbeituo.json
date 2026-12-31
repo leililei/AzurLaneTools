@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aerbeituo@aerbeituo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿尔贝托·迪·朱塞诺 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aerbeituo.png",
-    "thumbnail_uri": "shipicon/aerbeituo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aerbeituo.png",
+      "thumbnail_uri": "shipicon/aerbeituo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aerbeituo/aerbeituo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aerbeituo/aerbeituo.atlas",
+      "texture_uris": [
+        "spine/aerbeituo/aerbeituo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿尔贝托·迪·朱塞诺",
     "舰种": "轻巡",

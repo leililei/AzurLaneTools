@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "rixiang@rixiang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "日向 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/rixiang.png",
-    "thumbnail_uri": "shipicon/rixiang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/rixiang.png",
+      "thumbnail_uri": "shipicon/rixiang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/rixiang/rixiang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/rixiang/rixiang.atlas",
+      "texture_uris": [
+        "spine/rixiang/rixiang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "日向",
     "舰种": "战列",

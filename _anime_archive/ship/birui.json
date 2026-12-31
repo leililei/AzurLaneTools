@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "birui",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "比叡"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/birui.png",
-    "thumbnail_uri": "shipicon/birui.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/birui.png",
+      "thumbnail_uri": "shipicon/birui.png"
+    }
+  ],
   "attributes": {
     "舰种": "战巡",
     "稀有度": "精锐",

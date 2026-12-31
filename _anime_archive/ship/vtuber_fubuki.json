@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "vtuber_fubuki",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "白上吹雪"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/vtuber_fubuki.png",
-    "thumbnail_uri": "shipicon/vtuber_fubuki.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/vtuber_fubuki.png",
+      "thumbnail_uri": "shipicon/vtuber_fubuki.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "超稀有",

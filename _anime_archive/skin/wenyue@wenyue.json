@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wenyue@wenyue",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "文月 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wenyue.png",
-    "thumbnail_uri": "shipicon/wenyue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wenyue.png",
+      "thumbnail_uri": "shipicon/wenyue.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wenyue/wenyue.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wenyue/wenyue.atlas",
+      "texture_uris": [
+        "spine/wenyue/wenyue.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "文月",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "aimudeng",
   "links": [
     {
@@ -48,11 +45,13 @@
   "name_i18n": {
     "zh-CN": "埃姆登"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aimudeng.png",
-    "thumbnail_uri": "shipicon/aimudeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aimudeng.png",
+      "thumbnail_uri": "shipicon/aimudeng.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

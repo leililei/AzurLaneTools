@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shenghaxintuo@shenghaxintuo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "圣哈辛托 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shenghaxintuo.png",
-    "thumbnail_uri": "shipicon/shenghaxintuo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shenghaxintuo.png",
+      "thumbnail_uri": "shipicon/shenghaxintuo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shenghaxintuo/shenghaxintuo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shenghaxintuo/shenghaxintuo.atlas",
+      "texture_uris": [
+        "spine/shenghaxintuo/shenghaxintuo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "圣哈辛托",
     "舰种": "轻航",

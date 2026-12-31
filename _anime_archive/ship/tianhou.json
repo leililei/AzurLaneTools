@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "tianhou",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "天后"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tianhou.png",
-    "thumbnail_uri": "shipicon/tianhou.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tianhou.png",
+      "thumbnail_uri": "shipicon/tianhou.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "稀有",

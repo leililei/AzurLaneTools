@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "suixiang_doa@suixiang_2_doa",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "穗香 · 礁石边的盛夏天使"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/suixiang_2_doa.png",
-    "thumbnail_uri": "shipicon/suixiang_2_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/suixiang_2_doa.png",
+      "thumbnail_uri": "shipicon/suixiang_2_doa.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/suixiang_2_doa/suixiang_2_doa.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/suixiang_2_doa/suixiang_2_doa.atlas",
+      "texture_uris": [
+        "spine/suixiang_2_doa/suixiang_2_doa.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "穗香",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lingmin@lingmin_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "灵敏 · 天才生物机械师？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lingmin_2.png",
-    "thumbnail_uri": "shipicon/lingmin_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lingmin_2.png",
+      "thumbnail_uri": "shipicon/lingmin_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lingmin_2/lingmin_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lingmin_2/lingmin_2.atlas",
+      "texture_uris": [
+        "spine/lingmin_2/lingmin_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "灵敏",
     "舰种": "驱逐",

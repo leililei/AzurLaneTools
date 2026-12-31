@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dafeng@dafeng_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "大凤 · 潮风的吸引"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dafeng_h.png",
-    "thumbnail_uri": "shipicon/dafeng_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dafeng_h.png",
+      "thumbnail_uri": "shipicon/dafeng_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dafeng_h/dafeng_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dafeng_h/dafeng_h.atlas",
+      "texture_uris": [
+        "spine/dafeng_h/dafeng_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "大凤",
     "舰种": "航母",

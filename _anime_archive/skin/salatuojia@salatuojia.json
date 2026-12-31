@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "salatuojia@salatuojia",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "萨拉托加 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/salatuojia.png",
-    "thumbnail_uri": "shipicon/salatuojia.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/salatuojia.png",
+      "thumbnail_uri": "shipicon/salatuojia.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/salatuojia/salatuojia.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/salatuojia/salatuojia.atlas",
+      "texture_uris": [
+        "spine/salatuojia/salatuojia.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "萨拉托加",
     "舰种": "航母",

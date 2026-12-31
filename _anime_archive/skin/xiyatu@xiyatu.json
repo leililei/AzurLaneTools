@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiyatu@xiyatu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "西雅图 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiyatu.png",
-    "thumbnail_uri": "shipicon/xiyatu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiyatu.png",
+      "thumbnail_uri": "shipicon/xiyatu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiyatu/xiyatu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiyatu/xiyatu.atlas",
+      "texture_uris": [
+        "spine/xiyatu/xiyatu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "西雅图",
     "舰种": "轻巡",

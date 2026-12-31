@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "feiyun@feiyun_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "飞云 · 飞云大人的糖衣炮弹"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/feiyun_3.png",
-    "thumbnail_uri": "shipicon/feiyun_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/feiyun_3.png",
+      "thumbnail_uri": "shipicon/feiyun_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/feiyun_3/feiyun_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/feiyun_3/feiyun_3.atlas",
+      "texture_uris": [
+        "spine/feiyun_3/feiyun_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "飞云",
     "舰种": "驱逐",

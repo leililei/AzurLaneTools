@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gaoliang@gaoliang_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "高梁 · 新巢，对饮，不眠夜"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gaoliang_2.png",
-    "thumbnail_uri": "shipicon/gaoliang_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gaoliang_2.png",
+      "thumbnail_uri": "shipicon/gaoliang_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gaoliang_2/gaoliang_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gaoliang_2/gaoliang_2.atlas",
+      "texture_uris": [
+        "spine/gaoliang_2/gaoliang_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "高梁",
     "舰种": "轻巡",

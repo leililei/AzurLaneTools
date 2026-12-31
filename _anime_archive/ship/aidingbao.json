@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "aidingbao",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "爱丁堡"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aidingbao.png",
-    "thumbnail_uri": "shipicon/aidingbao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aidingbao.png",
+      "thumbnail_uri": "shipicon/aidingbao.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "精锐",

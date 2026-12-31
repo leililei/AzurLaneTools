@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yingwuluo@yingwuluo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "鹦鹉螺 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yingwuluo.png",
-    "thumbnail_uri": "shipicon/yingwuluo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yingwuluo.png",
+      "thumbnail_uri": "shipicon/yingwuluo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yingwuluo/yingwuluo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yingwuluo/yingwuluo.atlas",
+      "texture_uris": [
+        "spine/yingwuluo/yingwuluo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "鹦鹉螺",
     "舰种": "潜艇",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "banerwei@banerwei",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伴尔维 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/banerwei.png",
-    "thumbnail_uri": "shipicon/banerwei.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/banerwei.png",
+      "thumbnail_uri": "shipicon/banerwei.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/banerwei/banerwei.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/banerwei/banerwei.atlas",
+      "texture_uris": [
+        "spine/banerwei/banerwei.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伴尔维",
     "舰种": "航母",

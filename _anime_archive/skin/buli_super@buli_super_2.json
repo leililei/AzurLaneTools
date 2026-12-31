@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "buli_super@buli_super_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "特装型布里MKIII · BurinBurin★正义使者"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/buli_super_2.png",
-    "thumbnail_uri": "shipicon/buli_super_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/buli_super_2.png",
+      "thumbnail_uri": "shipicon/buli_super_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/buli_super_2/buli_super_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/buli_super_2/buli_super_2.atlas",
+      "texture_uris": [
+        "spine/buli_super_2/buli_super_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "特装型布里MKIII",
     "舰种": "驱逐",

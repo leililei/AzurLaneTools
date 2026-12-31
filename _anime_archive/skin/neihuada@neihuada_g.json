@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "neihuada@neihuada_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "内华达 · 内华达.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/neihuada_g.png",
-    "thumbnail_uri": "shipicon/neihuada_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/neihuada_g.png",
+      "thumbnail_uri": "shipicon/neihuada_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/neihuada_g/neihuada_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/neihuada_g/neihuada_g.atlas",
+      "texture_uris": [
+        "spine/neihuada_g/neihuada_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "内华达",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "pinghai@pinghai_7",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "平海 · 二宝的伙伴！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/pinghai_7.png",
-    "thumbnail_uri": "shipicon/pinghai_7.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/pinghai_7.png",
+      "thumbnail_uri": "shipicon/pinghai_7.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/pinghai_7/pinghai_7.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/pinghai_7/pinghai_7.atlas",
+      "texture_uris": [
+        "spine/pinghai_7/pinghai_7.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "平海",
     "舰种": "轻巡",

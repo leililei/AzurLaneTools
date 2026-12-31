@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "deyizhi@deyizhi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "德意志 · 漆黑的魔姬"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/deyizhi_2.png",
-    "thumbnail_uri": "shipicon/deyizhi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/deyizhi_2.png",
+      "thumbnail_uri": "shipicon/deyizhi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/deyizhi_2/deyizhi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/deyizhi_2/deyizhi_2.atlas",
+      "texture_uris": [
+        "spine/deyizhi_2/deyizhi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "德意志",
     "舰种": "重巡",

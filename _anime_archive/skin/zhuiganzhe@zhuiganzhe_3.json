@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhuiganzhe@zhuiganzhe_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "追赶者 · Gamer Style"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhuiganzhe_3.png",
-    "thumbnail_uri": "shipicon/zhuiganzhe_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhuiganzhe_3.png",
+      "thumbnail_uri": "shipicon/zhuiganzhe_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhuiganzhe_3/zhuiganzhe_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhuiganzhe_3/zhuiganzhe_3.atlas",
+      "texture_uris": [
+        "spine/zhuiganzhe_3/zhuiganzhe_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "追赶者",
     "舰种": "轻航",

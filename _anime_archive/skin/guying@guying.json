@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "guying@guying",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "古鹰 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/guying.png",
-    "thumbnail_uri": "shipicon/guying.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/guying.png",
+      "thumbnail_uri": "shipicon/guying.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/guying/guying.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/guying/guying.atlas",
+      "texture_uris": [
+        "spine/guying/guying.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "古鹰",
     "舰种": "重巡",

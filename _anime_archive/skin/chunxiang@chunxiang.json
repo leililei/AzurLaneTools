@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "chunxiang@chunxiang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "天海春香 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/chunxiang.png",
-    "thumbnail_uri": "shipicon/chunxiang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/chunxiang.png",
+      "thumbnail_uri": "shipicon/chunxiang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/chunxiang/chunxiang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/chunxiang/chunxiang.atlas",
+      "texture_uris": [
+        "spine/chunxiang/chunxiang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "天海春香",
     "舰种": "轻巡",

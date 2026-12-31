@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "beiyaen",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "贝亚恩"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beiyaen.png",
-    "thumbnail_uri": "shipicon/beiyaen.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beiyaen.png",
+      "thumbnail_uri": "shipicon/beiyaen.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "精锐",

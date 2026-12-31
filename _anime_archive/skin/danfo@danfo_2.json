@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "danfo@danfo_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "丹佛 · 假日悠悠"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/danfo_2.png",
-    "thumbnail_uri": "shipicon/danfo_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/danfo_2.png",
+      "thumbnail_uri": "shipicon/danfo_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/danfo_2/danfo_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/danfo_2/danfo_2.atlas",
+      "texture_uris": [
+        "spine/danfo_2/danfo_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "丹佛",
     "舰种": "轻巡",

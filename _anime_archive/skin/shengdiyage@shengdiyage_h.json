@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shengdiyage@shengdiyage_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "圣地亚哥 · June Bride No.1！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shengdiyage_h.png",
-    "thumbnail_uri": "shipicon/shengdiyage_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shengdiyage_h.png",
+      "thumbnail_uri": "shipicon/shengdiyage_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shengdiyage_h/shengdiyage_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shengdiyage_h/shengdiyage_h.atlas",
+      "texture_uris": [
+        "spine/shengdiyage_h/shengdiyage_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "圣地亚哥",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "malilan@malilan_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "马里兰 · 真红鼓手"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/malilan_3.png",
-    "thumbnail_uri": "shipicon/malilan_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/malilan_3.png",
+      "thumbnail_uri": "shipicon/malilan_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/malilan_3/malilan_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/malilan_3/malilan_3.atlas",
+      "texture_uris": [
+        "spine/malilan_3/malilan_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "马里兰",
     "舰种": "战列",

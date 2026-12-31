@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "vtuber_fubuki@vtuber_fubuki",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "白上吹雪 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/vtuber_fubuki.png",
-    "thumbnail_uri": "shipicon/vtuber_fubuki.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/vtuber_fubuki.png",
+      "thumbnail_uri": "shipicon/vtuber_fubuki.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/vtuber_fubuki/vtuber_fubuki.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/vtuber_fubuki/vtuber_fubuki.atlas",
+      "texture_uris": [
+        "spine/vtuber_fubuki/Vtuber_Fubuki.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "白上吹雪",
     "舰种": "驱逐",

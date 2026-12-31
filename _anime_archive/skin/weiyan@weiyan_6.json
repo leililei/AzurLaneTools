@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "weiyan@weiyan_6",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "威严 · 野兔和蒸汽房"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/weiyan_6.png",
-    "thumbnail_uri": "shipicon/weiyan_6.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/weiyan_6.png",
+      "thumbnail_uri": "shipicon/weiyan_6.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/weiyan_6/weiyan_6.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/weiyan_6/weiyan_6.atlas",
+      "texture_uris": [
+        "spine/weiyan_6/weiyan_6.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "威严",
     "舰种": "驱逐",

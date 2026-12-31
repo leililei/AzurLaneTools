@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kala@kala",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "卡菈·伊迪亚斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kala.png",
-    "thumbnail_uri": "shipicon/kala.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kala.png",
+      "thumbnail_uri": "shipicon/kala.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kala/kala.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kala/kala.atlas",
+      "texture_uris": [
+        "spine/kala/kala.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "卡菈·伊迪亚斯",
     "舰种": "超巡",

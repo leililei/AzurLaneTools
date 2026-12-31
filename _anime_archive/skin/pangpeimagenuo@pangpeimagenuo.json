@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "pangpeimagenuo@pangpeimagenuo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "庞培·马格诺 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/pangpeimagenuo.png",
-    "thumbnail_uri": "shipicon/pangpeimagenuo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/pangpeimagenuo.png",
+      "thumbnail_uri": "shipicon/pangpeimagenuo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/pangpeimagenuo/pangpeimagenuo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/pangpeimagenuo/pangpeimagenuo.atlas",
+      "texture_uris": [
+        "spine/pangpeimagenuo/pangpeimagenuo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "庞培·马格诺",
     "舰种": "驱逐",

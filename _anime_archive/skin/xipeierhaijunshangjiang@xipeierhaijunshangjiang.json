@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xipeierhaijunshangjiang@xipeierhaijunshangjiang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "希佩尔海军上将 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xipeierhaijunshangjiang.png",
-    "thumbnail_uri": "shipicon/xipeierhaijunshangjiang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xipeierhaijunshangjiang.png",
+      "thumbnail_uri": "shipicon/xipeierhaijunshangjiang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xipeierhaijunshangjiang/xipeierhaijunshangjiang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xipeierhaijunshangjiang/xipeierhaijunshangjiang.atlas",
+      "texture_uris": [
+        "spine/xipeierhaijunshangjiang/xipeierhaijunshangjiang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "希佩尔海军上将",
     "舰种": "重巡",

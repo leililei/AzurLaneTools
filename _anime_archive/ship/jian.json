@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "jian",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "济安"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jian.png",
-    "thumbnail_uri": "shipicon/jian.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jian.png",
+      "thumbnail_uri": "shipicon/jian.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "精锐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "makesi@makesi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "马克斯·殷麦曼 · 宝藏与守护之龙"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/makesi_2.png",
-    "thumbnail_uri": "shipicon/makesi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/makesi_2.png",
+      "thumbnail_uri": "shipicon/makesi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/makesi_2/makesi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/makesi_2/makesi_2.atlas",
+      "texture_uris": [
+        "spine/makesi_2/makesi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "马克斯·殷麦曼",
     "舰种": "航母",

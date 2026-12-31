@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "luoen@luoen_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "罗恩 · 拥抱深渊"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/luoen_h.png",
-    "thumbnail_uri": "shipicon/luoen_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/luoen_h.png",
+      "thumbnail_uri": "shipicon/luoen_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/luoen_h/luoen_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/luoen_h/luoen_h.atlas",
+      "texture_uris": [
+        "spine/luoen_h/luoen_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "罗恩",
     "舰种": "重巡",

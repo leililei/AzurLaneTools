@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ougen@ougen_7",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "欧根亲王 · 闪耀达阵！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ougen_7.png",
-    "thumbnail_uri": "shipicon/ougen_7.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ougen_7.png",
+      "thumbnail_uri": "shipicon/ougen_7.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ougen_7/ougen_7.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ougen_7/ougen_7.atlas",
+      "texture_uris": [
+        "spine/ougen_7/ougen_7.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "欧根亲王",
     "舰种": "重巡",

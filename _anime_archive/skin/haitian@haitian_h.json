@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "haitian@haitian_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "海天 · 鸾凤和鸣"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/haitian_h.png",
-    "thumbnail_uri": "shipicon/haitian_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/haitian_h.png",
+      "thumbnail_uri": "shipicon/haitian_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/haitian_h/haitian_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/haitian_h/haitian_h.atlas",
+      "texture_uris": [
+        "spine/haitian_h/haitian_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "海天",
     "舰种": "轻巡",

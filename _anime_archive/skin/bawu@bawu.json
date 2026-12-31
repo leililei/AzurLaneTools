@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bawu@bawu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "八舞耶俱矢·八舞夕弦 · 八舞耶俱矢・八舞夕弦"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bawu.png",
-    "thumbnail_uri": "shipicon/bawu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bawu.png",
+      "thumbnail_uri": "shipicon/bawu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bawu/bawu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bawu/bawu.atlas",
+      "texture_uris": [
+        "spine/bawu/bawu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "八舞耶俱矢·八舞夕弦",
     "舰种": "轻巡",

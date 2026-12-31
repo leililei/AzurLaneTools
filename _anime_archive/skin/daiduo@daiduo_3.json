@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "daiduo@daiduo_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "黛朵 · 白羽的祈祷"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/daiduo_3.png",
-    "thumbnail_uri": "shipicon/daiduo_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/daiduo_3.png",
+      "thumbnail_uri": "shipicon/daiduo_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/daiduo_3/daiduo_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/daiduo_3/daiduo_3.atlas",
+      "texture_uris": [
+        "spine/daiduo_3/daiduo_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "黛朵",
     "舰种": "轻巡",

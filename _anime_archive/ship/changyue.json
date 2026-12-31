@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "changyue",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "长月"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/changyue.png",
-    "thumbnail_uri": "shipicon/changyue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/changyue.png",
+      "thumbnail_uri": "shipicon/changyue.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "稀有",

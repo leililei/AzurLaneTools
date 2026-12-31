@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bisimai@bisimai_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "俾斯麦 · Wedding Dominion"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bisimai_h.png",
-    "thumbnail_uri": "shipicon/bisimai_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bisimai_h.png",
+      "thumbnail_uri": "shipicon/bisimai_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bisimai_h/bisimai_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bisimai_h/bisimai_h.atlas",
+      "texture_uris": [
+        "spine/bisimai_h/bisimai_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "俾斯麦",
     "舰种": "战列",

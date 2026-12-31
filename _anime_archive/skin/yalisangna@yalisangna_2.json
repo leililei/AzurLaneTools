@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yalisangna@yalisangna_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "亚利桑那 · 异域的舞姬"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yalisangna_2.png",
-    "thumbnail_uri": "shipicon/yalisangna_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yalisangna_2.png",
+      "thumbnail_uri": "shipicon/yalisangna_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yalisangna_2/yalisangna_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yalisangna_2/yalisangna_2.atlas",
+      "texture_uris": [
+        "spine/yalisangna_2/yalisangna_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "亚利桑那",
     "舰种": "战列",

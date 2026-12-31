@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "yingxianzuo",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "英仙座"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yingxianzuo.png",
-    "thumbnail_uri": "shipicon/yingxianzuo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yingxianzuo.png",
+      "thumbnail_uri": "shipicon/yingxianzuo.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻航",
     "稀有度": "超稀有",

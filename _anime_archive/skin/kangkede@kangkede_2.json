@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kangkede@kangkede_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "康克德 · 红色苹果糖"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kangkede_2.png",
-    "thumbnail_uri": "shipicon/kangkede_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kangkede_2.png",
+      "thumbnail_uri": "shipicon/kangkede_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kangkede_2/kangkede_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kangkede_2/kangkede_2.atlas",
+      "texture_uris": [
+        "spine/kangkede_2/kangkede_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "康克德",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "biluokexi",
   "links": [
     {
@@ -48,11 +45,13 @@
   "name_i18n": {
     "zh-CN": "比洛克西"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/biluokexi.png",
-    "thumbnail_uri": "shipicon/biluokexi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/biluokexi.png",
+      "thumbnail_uri": "shipicon/biluokexi.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "精锐",

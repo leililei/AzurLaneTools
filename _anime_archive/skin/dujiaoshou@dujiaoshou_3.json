@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dujiaoshou@dujiaoshou_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "独角兽 · 春之礼"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dujiaoshou_3.png",
-    "thumbnail_uri": "shipicon/dujiaoshou_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dujiaoshou_3.png",
+      "thumbnail_uri": "shipicon/dujiaoshou_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dujiaoshou_3/dujiaoshou_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dujiaoshou_3/dujiaoshou_3.atlas",
+      "texture_uris": [
+        "spine/dujiaoshou_3/dujiaoshou_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "独角兽",
     "舰种": "轻航",

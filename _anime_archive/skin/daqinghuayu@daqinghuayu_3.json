@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "daqinghuayu@daqinghuayu_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "大青花鱼 · 箱子里的“惊喜”"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/daqinghuayu_3.png",
-    "thumbnail_uri": "shipicon/daqinghuayu_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/daqinghuayu_3.png",
+      "thumbnail_uri": "shipicon/daqinghuayu_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/daqinghuayu_3/daqinghuayu_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/daqinghuayu_3/daqinghuayu_3.atlas",
+      "texture_uris": [
+        "spine/daqinghuayu_3/daqinghuayu_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "大青花鱼",
     "舰种": "潜艇",

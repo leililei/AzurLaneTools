@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "weikesibao@weikesibao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "维克斯堡 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/weikesibao.png",
-    "thumbnail_uri": "shipicon/weikesibao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/weikesibao.png",
+      "thumbnail_uri": "shipicon/weikesibao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/weikesibao/weikesibao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/weikesibao/weikesibao.atlas",
+      "texture_uris": [
+        "spine/weikesibao/weikesibao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "维克斯堡",
     "舰种": "轻巡",

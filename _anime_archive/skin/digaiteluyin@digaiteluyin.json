@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "digaiteluyin@digaiteluyin",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "迪盖·特鲁因 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/digaiteluyin.png",
-    "thumbnail_uri": "shipicon/digaiteluyin.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/digaiteluyin.png",
+      "thumbnail_uri": "shipicon/digaiteluyin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/digaiteluyin/digaiteluyin.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/digaiteluyin/digaiteluyin.atlas",
+      "texture_uris": [
+        "spine/digaiteluyin/digaiteluyin.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "迪盖·特鲁因",
     "舰种": "轻巡",

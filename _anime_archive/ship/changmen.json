@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "changmen",
   "links": [
     {
@@ -64,11 +61,13 @@
   "name_i18n": {
     "zh-CN": "长门"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/changmen.png",
-    "thumbnail_uri": "shipicon/changmen.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/changmen.png",
+      "thumbnail_uri": "shipicon/changmen.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "超稀有",

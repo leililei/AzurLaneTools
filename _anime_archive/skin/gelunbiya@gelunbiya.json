@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gelunbiya@gelunbiya",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "哥伦比亚 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gelunbiya.png",
-    "thumbnail_uri": "shipicon/gelunbiya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gelunbiya.png",
+      "thumbnail_uri": "shipicon/gelunbiya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gelunbiya/gelunbiya.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gelunbiya/gelunbiya.atlas",
+      "texture_uris": [
+        "spine/gelunbiya/gelunbiya.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "哥伦比亚",
     "舰种": "轻巡",

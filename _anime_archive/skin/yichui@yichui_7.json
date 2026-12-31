@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yichui@yichui_7",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伊吹 · 夏日恋迹"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yichui_7.png",
-    "thumbnail_uri": "shipicon/yichui_7.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yichui_7.png",
+      "thumbnail_uri": "shipicon/yichui_7.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yichui_7/yichui_7.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yichui_7/yichui_7.atlas",
+      "texture_uris": [
+        "spine/yichui_7/yichui_7.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伊吹",
     "舰种": "重巡",

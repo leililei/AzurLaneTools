@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "i19@i19_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伊19 · 枕头天堂"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/i19_3.png",
-    "thumbnail_uri": "shipicon/i19_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/i19_3.png",
+      "thumbnail_uri": "shipicon/i19_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/i19_3/i19_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/i19_3/i19_3.atlas",
+      "texture_uris": [
+        "spine/i19_3/I19_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伊19",
     "舰种": "潜艇",

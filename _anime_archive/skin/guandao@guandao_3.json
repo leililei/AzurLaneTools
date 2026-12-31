@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "guandao@guandao_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "关岛 · 女忍者的危险综艺秀"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/guandao_3.png",
-    "thumbnail_uri": "shipicon/guandao_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/guandao_3.png",
+      "thumbnail_uri": "shipicon/guandao_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/guandao_3/guandao_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/guandao_3/guandao_3.atlas",
+      "texture_uris": [
+        "spine/guandao_3/guandao_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "关岛",
     "舰种": "超巡",

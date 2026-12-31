@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "xingdengbao",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "兴登堡"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xingdengbao.png",
-    "thumbnail_uri": "shipicon/xingdengbao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xingdengbao.png",
+      "thumbnail_uri": "shipicon/xingdengbao.png"
+    }
+  ],
   "attributes": {
     "舰种": "重巡",
     "稀有度": "决战方案",

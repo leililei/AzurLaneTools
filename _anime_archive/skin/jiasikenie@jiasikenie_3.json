@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiasikenie@jiasikenie_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "加斯科涅 · 旅情机巧"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiasikenie_3.png",
-    "thumbnail_uri": "shipicon/jiasikenie_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiasikenie_3.png",
+      "thumbnail_uri": "shipicon/jiasikenie_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiasikenie_3/jiasikenie_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiasikenie_3/jiasikenie_3.atlas",
+      "texture_uris": [
+        "spine/jiasikenie_3/jiasikenie_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "加斯科涅",
     "舰种": "战列",

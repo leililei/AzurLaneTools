@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bulukelin@bulukelin",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "布鲁克林 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bulukelin.png",
-    "thumbnail_uri": "shipicon/bulukelin.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bulukelin.png",
+      "thumbnail_uri": "shipicon/bulukelin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bulukelin/bulukelin.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bulukelin/bulukelin.atlas",
+      "texture_uris": [
+        "spine/bulukelin/bulukelin.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "布鲁克林",
     "舰种": "轻巡",

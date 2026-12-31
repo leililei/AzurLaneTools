@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shenghuan@shenghuan_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "圣胡安 · Loinging Princess"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shenghuan_2.png",
-    "thumbnail_uri": "shipicon/shenghuan_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shenghuan_2.png",
+      "thumbnail_uri": "shipicon/shenghuan_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shenghuan_2/shenghuan_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shenghuan_2/shenghuan_2.atlas",
+      "texture_uris": [
+        "spine/shenghuan_2/shenghuan_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "圣胡安",
     "舰种": "轻巡",

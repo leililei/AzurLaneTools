@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wuzang_younv@wuzang_younv",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "小武藏 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wuzang_younv.png",
-    "thumbnail_uri": "shipicon/wuzang_younv.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wuzang_younv.png",
+      "thumbnail_uri": "shipicon/wuzang_younv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wuzang_younv/wuzang_younv.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wuzang_younv/wuzang_younv.atlas",
+      "texture_uris": [
+        "spine/wuzang_younv/wuzang_younv.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "小武藏",
     "舰种": "战列",

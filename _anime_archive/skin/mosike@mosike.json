@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mosike@mosike",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "莫斯科 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mosike.png",
-    "thumbnail_uri": "shipicon/mosike.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mosike.png",
+      "thumbnail_uri": "shipicon/mosike.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mosike/mosike.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mosike/mosike.atlas",
+      "texture_uris": [
+        "spine/mosike/mosike.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "莫斯科",
     "舰种": "重巡",

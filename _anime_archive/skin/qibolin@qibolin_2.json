@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qibolin@qibolin_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "齐柏林伯爵 · 沙滩上的乌尔德"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qibolin_2.png",
-    "thumbnail_uri": "shipicon/qibolin_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qibolin_2.png",
+      "thumbnail_uri": "shipicon/qibolin_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qibolin_2/qibolin_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qibolin_2/qibolin_2.atlas",
+      "texture_uris": [
+        "spine/qibolin_2/qibolin_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "齐柏林伯爵",
     "舰种": "航母",

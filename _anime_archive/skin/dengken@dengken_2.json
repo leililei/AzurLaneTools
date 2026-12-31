@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dengken@dengken_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "邓肯 · 寻觅秘密的兔女郎"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dengken_2.png",
-    "thumbnail_uri": "shipicon/dengken_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dengken_2.png",
+      "thumbnail_uri": "shipicon/dengken_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dengken_2/dengken_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dengken_2/dengken_2.atlas",
+      "texture_uris": [
+        "spine/dengken_2/dengken_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "邓肯",
     "舰种": "战巡",

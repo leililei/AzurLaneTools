@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "boerzhanuo",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "博尔扎诺"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/boerzhanuo.png",
-    "thumbnail_uri": "shipicon/boerzhanuo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/boerzhanuo.png",
+      "thumbnail_uri": "shipicon/boerzhanuo.png"
+    }
+  ],
   "attributes": {
     "舰种": "重巡",
     "稀有度": "精锐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "guanghui@guanghui",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "光辉 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/guanghui.png",
-    "thumbnail_uri": "shipicon/guanghui.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/guanghui.png",
+      "thumbnail_uri": "shipicon/guanghui.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/guanghui/guanghui.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/guanghui/guanghui.atlas",
+      "texture_uris": [
+        "spine/guanghui/guanghui.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "光辉",
     "舰种": "航母",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "pucimaosi@pucimaosi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "朴茨茅斯冒险号 · 精心准备的“惊喜”"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/pucimaosi_2.png",
-    "thumbnail_uri": "shipicon/pucimaosi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/pucimaosi_2.png",
+      "thumbnail_uri": "shipicon/pucimaosi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/pucimaosi_2/pucimaosi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/pucimaosi_2/pucimaosi_2.atlas",
+      "texture_uris": [
+        "spine/pucimaosi_2/pucimaosi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "朴茨茅斯冒险号",
     "舰种": "风帆",

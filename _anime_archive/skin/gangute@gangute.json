@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gangute@gangute",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "甘古特 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gangute.png",
-    "thumbnail_uri": "shipicon/gangute.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gangute.png",
+      "thumbnail_uri": "shipicon/gangute.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gangute/gangute.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gangute/gangute.atlas",
+      "texture_uris": [
+        "spine/gangute/gangute.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "甘古特",
     "舰种": "战列",

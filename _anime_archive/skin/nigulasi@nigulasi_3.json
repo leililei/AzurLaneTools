@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nigulasi@nigulasi_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "尼古拉斯 · 装错的圣诞礼物"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nigulasi_3.png",
-    "thumbnail_uri": "shipicon/nigulasi_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nigulasi_3.png",
+      "thumbnail_uri": "shipicon/nigulasi_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nigulasi_3/nigulasi_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nigulasi_3/nigulasi_3.atlas",
+      "texture_uris": [
+        "spine/nigulasi_3/nigulasi_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "尼古拉斯",
     "舰种": "驱逐",

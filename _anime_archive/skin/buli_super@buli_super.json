@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "buli_super@buli_super",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "特装型布里MKIII · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/buli_super.png",
-    "thumbnail_uri": "shipicon/buli_super.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/buli_super.png",
+      "thumbnail_uri": "shipicon/buli_super.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/buli_super/buli_super.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/buli_super/buli_super.atlas",
+      "texture_uris": [
+        "spine/buli_super/buli_super.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "特装型布里MKIII",
     "舰种": "驱逐",

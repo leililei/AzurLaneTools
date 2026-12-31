@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "shuiwuyue",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "水无月"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shuiwuyue.png",
-    "thumbnail_uri": "shipicon/shuiwuyue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shuiwuyue.png",
+      "thumbnail_uri": "shipicon/shuiwuyue.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "普通",

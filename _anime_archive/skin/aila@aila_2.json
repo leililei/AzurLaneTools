@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aila@aila_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "艾菈·冯·杜勒 · 假日的户外风格"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aila_2.png",
-    "thumbnail_uri": "shipicon/aila_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aila_2.png",
+      "thumbnail_uri": "shipicon/aila_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aila_2/aila_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aila_2/aila_2.atlas",
+      "texture_uris": [
+        "spine/aila_2/aila_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "艾菈·冯·杜勒",
     "舰种": "轻巡",

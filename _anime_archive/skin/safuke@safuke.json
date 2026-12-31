@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "safuke@safuke",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "萨福克 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/safuke.png",
-    "thumbnail_uri": "shipicon/safuke.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/safuke.png",
+      "thumbnail_uri": "shipicon/safuke.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/safuke/safuke.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/safuke/safuke.atlas",
+      "texture_uris": [
+        "spine/safuke/safuke.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "萨福克",
     "舰种": "重巡",

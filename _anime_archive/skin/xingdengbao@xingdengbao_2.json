@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xingdengbao@xingdengbao_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "兴登堡 · 微醺胜负"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xingdengbao_2.png",
-    "thumbnail_uri": "shipicon/xingdengbao_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xingdengbao_2.png",
+      "thumbnail_uri": "shipicon/xingdengbao_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xingdengbao_2/xingdengbao_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xingdengbao_2/xingdengbao_2.atlas",
+      "texture_uris": [
+        "spine/xingdengbao_2/xingdengbao_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "兴登堡",
     "舰种": "重巡",

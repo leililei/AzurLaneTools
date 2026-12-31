@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "sebao@sebao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "瑟堡 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sebao.png",
-    "thumbnail_uri": "shipicon/sebao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sebao.png",
+      "thumbnail_uri": "shipicon/sebao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/sebao/sebao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/sebao/sebao.atlas",
+      "texture_uris": [
+        "spine/sebao/sebao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "瑟堡",
     "舰种": "超巡",

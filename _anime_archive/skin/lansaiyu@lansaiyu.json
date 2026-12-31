@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lansaiyu@lansaiyu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "蓝鳃鱼 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lansaiyu.png",
-    "thumbnail_uri": "shipicon/lansaiyu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lansaiyu.png",
+      "thumbnail_uri": "shipicon/lansaiyu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lansaiyu/lansaiyu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lansaiyu/lansaiyu.atlas",
+      "texture_uris": [
+        "spine/lansaiyu/lansaiyu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "蓝鳃鱼",
     "舰种": "潜艇",

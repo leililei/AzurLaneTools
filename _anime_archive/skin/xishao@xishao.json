@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xishao@xishao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "夕烧 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xishao.png",
-    "thumbnail_uri": "shipicon/xishao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xishao.png",
+      "thumbnail_uri": "shipicon/xishao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xishao/xishao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xishao/xishao.atlas",
+      "texture_uris": [
+        "spine/xishao/xishao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "夕烧",
     "舰种": "重巡",

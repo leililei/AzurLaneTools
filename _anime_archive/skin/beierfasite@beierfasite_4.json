@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "beierfasite@beierfasite_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "贝尔法斯特 · 女仆长的购物日"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beierfasite_4.png",
-    "thumbnail_uri": "shipicon/beierfasite_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beierfasite_4.png",
+      "thumbnail_uri": "shipicon/beierfasite_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/beierfasite_4/beierfasite_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/beierfasite_4/beierfasite_4.atlas",
+      "texture_uris": [
+        "spine/beierfasite_4/beierfasite_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "贝尔法斯特",
     "舰种": "轻巡",

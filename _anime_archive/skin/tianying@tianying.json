@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tianying@tianying",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "天鹰 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tianying.png",
-    "thumbnail_uri": "shipicon/tianying.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tianying.png",
+      "thumbnail_uri": "shipicon/tianying.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tianying/tianying.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tianying/tianying.atlas",
+      "texture_uris": [
+        "spine/tianying/tianying.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "天鹰",
     "舰种": "航母",

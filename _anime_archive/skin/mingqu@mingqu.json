@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mingqu@mingqu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "名取 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mingqu.png",
-    "thumbnail_uri": "shipicon/mingqu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mingqu.png",
+      "thumbnail_uri": "shipicon/mingqu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mingqu/mingqu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mingqu/mingqu.atlas",
+      "texture_uris": [
+        "spine/mingqu/mingqu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "名取",
     "舰种": "轻巡",

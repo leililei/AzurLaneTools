@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "adaerbote@adaerbote",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿达尔伯特亲王 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/adaerbote.png",
-    "thumbnail_uri": "shipicon/adaerbote.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/adaerbote.png",
+      "thumbnail_uri": "shipicon/adaerbote.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/adaerbote/adaerbote.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/adaerbote/adaerbote.atlas",
+      "texture_uris": [
+        "spine/adaerbote/adaerbote.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿达尔伯特亲王",
     "舰种": "重巡",

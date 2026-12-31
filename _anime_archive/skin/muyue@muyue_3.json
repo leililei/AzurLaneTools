@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "muyue@muyue_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "睦月 · 糖果祭典！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/muyue_3.png",
-    "thumbnail_uri": "shipicon/muyue_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/muyue_3.png",
+      "thumbnail_uri": "shipicon/muyue_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/muyue_3/muyue_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/muyue_3/muyue_3.atlas",
+      "texture_uris": [
+        "spine/muyue_3/muyue_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "睦月",
     "舰种": "驱逐",

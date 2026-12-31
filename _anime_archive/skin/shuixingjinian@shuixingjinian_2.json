@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shuixingjinian@shuixingjinian_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "水星纪念 · 囚牢与诱惑"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shuixingjinian_2.png",
-    "thumbnail_uri": "shipicon/shuixingjinian_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shuixingjinian_2.png",
+      "thumbnail_uri": "shipicon/shuixingjinian_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shuixingjinian_2/shuixingjinian_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shuixingjinian_2/shuixingjinian_2.atlas",
+      "texture_uris": [
+        "spine/shuixingjinian_2/shuixingjinian_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "水星纪念",
     "舰种": "轻巡",

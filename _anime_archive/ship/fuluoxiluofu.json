@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "fuluoxiluofu",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "伏罗希洛夫"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fuluoxiluofu.png",
-    "thumbnail_uri": "shipicon/fuluoxiluofu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fuluoxiluofu.png",
+      "thumbnail_uri": "shipicon/fuluoxiluofu.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

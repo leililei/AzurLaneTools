@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dian@dian_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "电 · 花火Inazuma"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dian_3.png",
-    "thumbnail_uri": "shipicon/dian_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dian_3.png",
+      "thumbnail_uri": "shipicon/dian_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dian_3/dian_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dian_3/dian_3.atlas",
+      "texture_uris": [
+        "spine/dian_3/dian_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "电",
     "舰种": "驱逐",

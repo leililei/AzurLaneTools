@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wenqinzuojiaobeidi@wenqinzuojiaobeidi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "文琴佐·焦贝蒂 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wenqinzuojiaobeidi.png",
-    "thumbnail_uri": "shipicon/wenqinzuojiaobeidi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wenqinzuojiaobeidi.png",
+      "thumbnail_uri": "shipicon/wenqinzuojiaobeidi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wenqinzuojiaobeidi/wenqinzuojiaobeidi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wenqinzuojiaobeidi/wenqinzuojiaobeidi.atlas",
+      "texture_uris": [
+        "spine/wenqinzuojiaobeidi/wenqinzuojiaobeidi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "文琴佐·焦贝蒂",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gangute@gangute_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "甘古特 · 坚定的执行者"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gangute_2.png",
-    "thumbnail_uri": "shipicon/gangute_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gangute_2.png",
+      "thumbnail_uri": "shipicon/gangute_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gangute_2/gangute_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gangute_2/gangute_2.atlas",
+      "texture_uris": [
+        "spine/gangute_2/gangute_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "甘古特",
     "舰种": "战列",

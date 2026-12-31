@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "diguo@diguo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "帝国 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/diguo.png",
-    "thumbnail_uri": "shipicon/diguo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/diguo.png",
+      "thumbnail_uri": "shipicon/diguo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/diguo/diguo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/diguo/diguo.atlas",
+      "texture_uris": [
+        "spine/diguo/diguo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "帝国",
     "舰种": "航母",

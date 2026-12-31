@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lvzuofu@lvzuofu_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "吕佐夫 · 纯白的睡美人"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lvzuofu_h.png",
-    "thumbnail_uri": "shipicon/lvzuofu_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lvzuofu_h.png",
+      "thumbnail_uri": "shipicon/lvzuofu_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lvzuofu_h/lvzuofu_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lvzuofu_h/lvzuofu_h.atlas",
+      "texture_uris": [
+        "spine/lvzuofu_h/lvzuofu_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "吕佐夫",
     "舰种": "战巡",

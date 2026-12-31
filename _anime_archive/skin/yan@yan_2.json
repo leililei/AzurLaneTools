@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yan@yan_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "焰 · 钓鱼大师"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yan_2.png",
-    "thumbnail_uri": "shipicon/yan_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yan_2.png",
+      "thumbnail_uri": "shipicon/yan_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yan_2/yan_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yan_2/yan_2.atlas",
+      "texture_uris": [
+        "spine/yan_2/yan_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "焰",
     "舰种": "潜艇",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xili@xili_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "夕立 · 肉肉之宴！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xili_4.png",
-    "thumbnail_uri": "shipicon/xili_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xili_4.png",
+      "thumbnail_uri": "shipicon/xili_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xili_4/xili_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xili_4/xili_4.atlas",
+      "texture_uris": [
+        "spine/xili_4/xili_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "夕立",
     "舰种": "驱逐",

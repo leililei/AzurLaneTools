@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aogusite@aogusite",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "奥古斯特·冯·帕塞瓦尔 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aogusite.png",
-    "thumbnail_uri": "shipicon/aogusite.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aogusite.png",
+      "thumbnail_uri": "shipicon/aogusite.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aogusite/aogusite.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aogusite/aogusite.atlas",
+      "texture_uris": [
+        "spine/aogusite/aogusite.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "奥古斯特·冯·帕塞瓦尔",
     "舰种": "航母",

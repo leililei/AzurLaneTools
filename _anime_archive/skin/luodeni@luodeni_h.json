@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "luodeni@luodeni_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "罗德尼 · 幸福殿堂"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/luodeni_h.png",
-    "thumbnail_uri": "shipicon/luodeni_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/luodeni_h.png",
+      "thumbnail_uri": "shipicon/luodeni_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/luodeni_h/luodeni_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/luodeni_h/luodeni_h.atlas",
+      "texture_uris": [
+        "spine/luodeni_h/luodeni_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "罗德尼",
     "舰种": "战列",

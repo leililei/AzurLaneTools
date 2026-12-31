@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhenming@zhenming_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "榛名 · 雅致莲华"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhenming_4.png",
-    "thumbnail_uri": "shipicon/zhenming_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhenming_4.png",
+      "thumbnail_uri": "shipicon/zhenming_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhenming_4/zhenming_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhenming_4/zhenming_4.atlas",
+      "texture_uris": [
+        "spine/zhenming_4/zhenming_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "榛名",
     "舰种": "战巡",

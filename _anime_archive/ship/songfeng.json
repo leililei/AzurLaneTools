@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "songfeng",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "松风"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/songfeng.png",
-    "thumbnail_uri": "shipicon/songfeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/songfeng.png",
+      "thumbnail_uri": "shipicon/songfeng.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "稀有",

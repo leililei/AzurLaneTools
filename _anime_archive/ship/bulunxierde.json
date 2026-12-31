@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "bulunxierde",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "布伦希尔德"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bulunxierde.png",
-    "thumbnail_uri": "shipicon/bulunxierde.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bulunxierde.png",
+      "thumbnail_uri": "shipicon/bulunxierde.png"
+    }
+  ],
   "attributes": {
     "舰种": "战巡",
     "稀有度": "超稀有",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "ninghai",
   "links": [
     {
@@ -80,11 +77,13 @@
   "name_i18n": {
     "zh-CN": "宁海"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ninghai.png",
-    "thumbnail_uri": "shipicon/ninghai.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ninghai.png",
+      "thumbnail_uri": "shipicon/ninghai.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "精锐",

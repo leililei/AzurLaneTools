@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aersasi@aersasi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿尔萨斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aersasi.png",
-    "thumbnail_uri": "shipicon/aersasi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aersasi.png",
+      "thumbnail_uri": "shipicon/aersasi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aersasi/aersasi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aersasi/aersasi.atlas",
+      "texture_uris": [
+        "spine/aersasi/aersasi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿尔萨斯",
     "舰种": "战列",

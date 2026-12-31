@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "niukasier@niukasier_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "纽卡斯尔 · 木槿风情"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/niukasier_2.png",
-    "thumbnail_uri": "shipicon/niukasier_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/niukasier_2.png",
+      "thumbnail_uri": "shipicon/niukasier_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/niukasier_2/niukasier_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/niukasier_2/niukasier_2.atlas",
+      "texture_uris": [
+        "spine/niukasier_2/niukasier_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "纽卡斯尔",
     "舰种": "轻巡",

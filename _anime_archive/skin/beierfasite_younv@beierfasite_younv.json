@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "beierfasite_younv@beierfasite_younv",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "小贝法 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beierfasite_younv.png",
-    "thumbnail_uri": "shipicon/beierfasite_younv.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beierfasite_younv.png",
+      "thumbnail_uri": "shipicon/beierfasite_younv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/beierfasite_younv/beierfasite_younv.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/beierfasite_younv/beierfasite_younv.atlas",
+      "texture_uris": [
+        "spine/beierfasite_younv/beierfasite_younv.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "小贝法",
     "舰种": "轻巡",

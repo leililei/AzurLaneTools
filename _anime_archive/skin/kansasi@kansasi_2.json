@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kansasi@kansasi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "堪萨斯 · 午夜休憩线"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kansasi_2.png",
-    "thumbnail_uri": "shipicon/kansasi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kansasi_2.png",
+      "thumbnail_uri": "shipicon/kansasi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kansasi_2/kansasi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kansasi_2/kansasi_2.atlas",
+      "texture_uris": [
+        "spine/kansasi_2/kansasi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "堪萨斯",
     "舰种": "战列",

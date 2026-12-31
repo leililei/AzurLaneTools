@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "niulunbao@niulunbao_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "纽伦堡 · 正月的漫游"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/niulunbao_2.png",
-    "thumbnail_uri": "shipicon/niulunbao_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/niulunbao_2.png",
+      "thumbnail_uri": "shipicon/niulunbao_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/niulunbao_2/niulunbao_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/niulunbao_2/niulunbao_2.atlas",
+      "texture_uris": [
+        "spine/niulunbao_2/niulunbao_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "纽伦堡",
     "舰种": "轻巡",

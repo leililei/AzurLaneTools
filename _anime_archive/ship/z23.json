@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "z23",
   "links": [
     {
@@ -128,11 +125,13 @@
   "name_i18n": {
     "zh-CN": "Z23"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/z23.png",
-    "thumbnail_uri": "shipicon/z23.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/z23.png",
+      "thumbnail_uri": "shipicon/z23.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhaohe@zhaohe",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "肇和 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhaohe.png",
-    "thumbnail_uri": "shipicon/zhaohe.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhaohe.png",
+      "thumbnail_uri": "shipicon/zhaohe.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhaohe/zhaohe.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhaohe/zhaohe.atlas",
+      "texture_uris": [
+        "spine/zhaohe/zhaohe.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "肇和",
     "舰种": "轻巡",

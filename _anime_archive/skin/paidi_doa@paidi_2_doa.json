@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "paidi_doa@paidi_2_doa",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "派蒂 · 毛茸茸乐园"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/paidi_2_doa.png",
-    "thumbnail_uri": "shipicon/paidi_2_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/paidi_2_doa.png",
+      "thumbnail_uri": "shipicon/paidi_2_doa.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/paidi_2_doa/paidi_2_doa.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/paidi_2_doa/paidi_2_doa.atlas",
+      "texture_uris": [
+        "spine/paidi_2_doa/paidi_2_DOA.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "派蒂",
     "舰种": "潜艇",

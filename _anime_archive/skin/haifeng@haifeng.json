@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "haifeng@haifeng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "海风 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/haifeng.png",
-    "thumbnail_uri": "shipicon/haifeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/haifeng.png",
+      "thumbnail_uri": "shipicon/haifeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/haifeng/haifeng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/haifeng/haifeng.atlas",
+      "texture_uris": [
+        "spine/haifeng/haifeng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "海风",
     "舰种": "驱逐",

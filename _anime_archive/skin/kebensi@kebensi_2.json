@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kebensi@kebensi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "科本斯 · 心动营养灌输中"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kebensi_2.png",
-    "thumbnail_uri": "shipicon/kebensi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kebensi_2.png",
+      "thumbnail_uri": "shipicon/kebensi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kebensi_2/kebensi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kebensi_2/kebensi_2.atlas",
+      "texture_uris": [
+        "spine/kebensi_2/kebensi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "科本斯",
     "舰种": "轻航",

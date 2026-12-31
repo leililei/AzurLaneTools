@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bulunnusi@bulunnusi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "布伦努斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bulunnusi.png",
-    "thumbnail_uri": "shipicon/bulunnusi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bulunnusi.png",
+      "thumbnail_uri": "shipicon/bulunnusi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bulunnusi/bulunnusi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bulunnusi/bulunnusi.atlas",
+      "texture_uris": [
+        "spine/bulunnusi/bulunnusi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "布伦努斯",
     "舰种": "重巡",

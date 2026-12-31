@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "hesitiya@hesitiya",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "赫斯缇雅 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hesitiya.png",
-    "thumbnail_uri": "shipicon/hesitiya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hesitiya.png",
+      "thumbnail_uri": "shipicon/hesitiya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/hesitiya/hesitiya.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/hesitiya/hesitiya.atlas",
+      "texture_uris": [
+        "spine/hesitiya/hesitiya.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "赫斯缇雅",
     "舰种": "维修",

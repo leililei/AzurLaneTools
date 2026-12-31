@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "pizibao@pizibao_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "匹兹堡 · 斟酒女郎的赌局"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/pizibao_2.png",
-    "thumbnail_uri": "shipicon/pizibao_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/pizibao_2.png",
+      "thumbnail_uri": "shipicon/pizibao_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/pizibao_2/pizibao_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/pizibao_2/pizibao_2.atlas",
+      "texture_uris": [
+        "spine/pizibao_2/pizibao_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "匹兹堡",
     "舰种": "重巡",

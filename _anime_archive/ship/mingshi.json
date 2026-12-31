@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "mingshi",
   "links": [
     {
@@ -56,11 +53,13 @@
   "name_i18n": {
     "zh-CN": "明石"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mingshi.png",
-    "thumbnail_uri": "shipicon/mingshi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mingshi.png",
+      "thumbnail_uri": "shipicon/mingshi.png"
+    }
+  ],
   "attributes": {
     "舰种": "维修",
     "稀有度": "超稀有",

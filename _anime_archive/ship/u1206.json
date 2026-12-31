@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "u1206",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "U-1206"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u1206.png",
-    "thumbnail_uri": "shipicon/u1206.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u1206.png",
+      "thumbnail_uri": "shipicon/u1206.png"
+    }
+  ],
   "attributes": {
     "舰种": "潜艇",
     "稀有度": "精锐",

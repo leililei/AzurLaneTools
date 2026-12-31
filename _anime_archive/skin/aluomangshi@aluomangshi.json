@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aluomangshi@aluomangshi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿罗芒什 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aluomangshi.png",
-    "thumbnail_uri": "shipicon/aluomangshi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aluomangshi.png",
+      "thumbnail_uri": "shipicon/aluomangshi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aluomangshi/aluomangshi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aluomangshi/aluomangshi.atlas",
+      "texture_uris": [
+        "spine/aluomangshi/aluomangshi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿罗芒什",
     "舰种": "轻航",

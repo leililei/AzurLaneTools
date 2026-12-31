@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tangsi@tangsi_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "唐斯 · 唐斯.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tangsi_g.png",
-    "thumbnail_uri": "shipicon/tangsi_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tangsi_g.png",
+      "thumbnail_uri": "shipicon/tangsi_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tangsi_g/tangsi_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tangsi_g/tangsi_g.atlas",
+      "texture_uris": [
+        "spine/tangsi_g/tangsi_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "唐斯",
     "舰种": "驱逐",

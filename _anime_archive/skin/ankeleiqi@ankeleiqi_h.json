@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ankeleiqi@ankeleiqi_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "安克雷奇 · 落日与烟花的誓言"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ankeleiqi_h.png",
-    "thumbnail_uri": "shipicon/ankeleiqi_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ankeleiqi_h.png",
+      "thumbnail_uri": "shipicon/ankeleiqi_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ankeleiqi_h/ankeleiqi_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ankeleiqi_h/ankeleiqi_h.atlas",
+      "texture_uris": [
+        "spine/ankeleiqi_h/ankeleiqi_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "安克雷奇",
     "舰种": "重巡",

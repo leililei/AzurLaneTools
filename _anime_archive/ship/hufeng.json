@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "hufeng",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "胡蜂"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hufeng.png",
-    "thumbnail_uri": "shipicon/hufeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hufeng.png",
+      "thumbnail_uri": "shipicon/hufeng.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "稀有",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aidang@aidang_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "爱宕 · 白花的誓言"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aidang_h.png",
-    "thumbnail_uri": "shipicon/aidang_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aidang_h.png",
+      "thumbnail_uri": "shipicon/aidang_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aidang_h/aidang_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aidang_h/aidang_h.atlas",
+      "texture_uris": [
+        "spine/aidang_h/aidang_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "爱宕",
     "舰种": "重巡",

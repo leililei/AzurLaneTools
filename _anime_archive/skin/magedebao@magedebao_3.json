@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "magedebao@magedebao_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "马格德堡 · 扫除？喵喵骚乱！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/magedebao_3.png",
-    "thumbnail_uri": "shipicon/magedebao_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/magedebao_3.png",
+      "thumbnail_uri": "shipicon/magedebao_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/magedebao_3/magedebao_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/magedebao_3/magedebao_3.atlas",
+      "texture_uris": [
+        "spine/magedebao_3/magedebao_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "马格德堡",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiafei@xiafei_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "霞飞 · 笼中的白雪公主"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiafei_2.png",
-    "thumbnail_uri": "shipicon/xiafei_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiafei_2.png",
+      "thumbnail_uri": "shipicon/xiafei_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiafei_2/xiafei_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiafei_2/xiafei_2.atlas",
+      "texture_uris": [
+        "spine/xiafei_2/xiafei_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "霞飞",
     "舰种": "航母",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "sizhannvshen",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "司战女神"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sizhannvshen.png",
-    "thumbnail_uri": "shipicon/sizhannvshen.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sizhannvshen.png",
+      "thumbnail_uri": "shipicon/sizhannvshen.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "精锐",

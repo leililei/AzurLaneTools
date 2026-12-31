@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mujin@mujin_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "木津 · “落网”之龙"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mujin_2.png",
-    "thumbnail_uri": "shipicon/mujin_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mujin_2.png",
+      "thumbnail_uri": "shipicon/mujin_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mujin_2/mujin_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mujin_2/mujin_2.atlas",
+      "texture_uris": [
+        "spine/mujin_2/mujin_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "木津",
     "舰种": "轻巡",

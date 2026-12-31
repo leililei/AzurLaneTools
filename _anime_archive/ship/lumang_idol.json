@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "lumang_idol",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "鲁莽(μ兵装)"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lumang_idol.png",
-    "thumbnail_uri": "shipicon/lumang_idol.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lumang_idol.png",
+      "thumbnail_uri": "shipicon/lumang_idol.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kashan@kashan",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "喀山 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kashan.png",
-    "thumbnail_uri": "shipicon/kashan.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kashan.png",
+      "thumbnail_uri": "shipicon/kashan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kashan/kashan.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kashan/kashan.atlas",
+      "texture_uris": [
+        "spine/kashan/kashan.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "喀山",
     "舰种": "战列",

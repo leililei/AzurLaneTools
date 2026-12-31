@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yanhucheng@yanhucheng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "盐湖城 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yanhucheng.png",
-    "thumbnail_uri": "shipicon/yanhucheng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yanhucheng.png",
+      "thumbnail_uri": "shipicon/yanhucheng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yanhucheng/yanhucheng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yanhucheng/yanhucheng.atlas",
+      "texture_uris": [
+        "spine/yanhucheng/yanhucheng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "盐湖城",
     "舰种": "重巡",

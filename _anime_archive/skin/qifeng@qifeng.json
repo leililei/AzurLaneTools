@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qifeng@qifeng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "旗风 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qifeng.png",
-    "thumbnail_uri": "shipicon/qifeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qifeng.png",
+      "thumbnail_uri": "shipicon/qifeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qifeng/qifeng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qifeng/qifeng.atlas",
+      "texture_uris": [
+        "spine/qifeng/qifeng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "旗风",
     "舰种": "驱逐",

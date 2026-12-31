@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wensensi@wensensi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "文森斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wensensi.png",
-    "thumbnail_uri": "shipicon/wensensi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wensensi.png",
+      "thumbnail_uri": "shipicon/wensensi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wensensi/wensensi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wensensi/wensensi.atlas",
+      "texture_uris": [
+        "spine/wensensi/wensensi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "文森斯",
     "舰种": "重巡",

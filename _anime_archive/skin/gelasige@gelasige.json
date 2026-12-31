@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gelasige@gelasige",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "格拉斯哥 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gelasige.png",
-    "thumbnail_uri": "shipicon/gelasige.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gelasige.png",
+      "thumbnail_uri": "shipicon/gelasige.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gelasige/gelasige.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gelasige/gelasige.atlas",
+      "texture_uris": [
+        "spine/gelasige/gelasige.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "格拉斯哥",
     "舰种": "轻巡",

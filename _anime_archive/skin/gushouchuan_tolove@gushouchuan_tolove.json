@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gushouchuan_tolove@gushouchuan_tolove",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "古手川唯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gushouchuan_tolove.png",
-    "thumbnail_uri": "shipicon/gushouchuan_tolove.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gushouchuan_tolove.png",
+      "thumbnail_uri": "shipicon/gushouchuan_tolove.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gushouchuan_tolove/gushouchuan_tolove.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gushouchuan_tolove/gushouchuan_tolove.atlas",
+      "texture_uris": [
+        "spine/gushouchuan_tolove/gushouchuan_tolove.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "古手川唯",
     "舰种": "航母",

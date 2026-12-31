@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yuekechengii@yuekechengii_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "约克城II · 白昼美人鱼"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yuekechengii_2.png",
-    "thumbnail_uri": "shipicon/yuekechengii_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yuekechengii_2.png",
+      "thumbnail_uri": "shipicon/yuekechengii_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yuekechengii_2/yuekechengii_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yuekechengii_2/yuekechengii_2.atlas",
+      "texture_uris": [
+        "spine/yuekechengii_2/yuekechengII_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "约克城II",
     "舰种": "航母",

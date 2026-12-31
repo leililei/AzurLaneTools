@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "sanwei@sanwei",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "三隈 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sanwei.png",
-    "thumbnail_uri": "shipicon/sanwei.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sanwei.png",
+      "thumbnail_uri": "shipicon/sanwei.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/sanwei/sanwei.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/sanwei/sanwei.atlas",
+      "texture_uris": [
+        "spine/sanwei/sanwei.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "三隈",
     "舰种": "轻巡",

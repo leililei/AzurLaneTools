@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kelalunsi@kelalunsi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "克拉伦斯·K·布朗森 · 特殊连接测试"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kelalunsi_2.png",
-    "thumbnail_uri": "shipicon/kelalunsi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kelalunsi_2.png",
+      "thumbnail_uri": "shipicon/kelalunsi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kelalunsi_2/kelalunsi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kelalunsi_2/kelalunsi_2.atlas",
+      "texture_uris": [
+        "spine/kelalunsi_2/kelalunsi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "克拉伦斯·K·布朗森",
     "舰种": "驱逐",

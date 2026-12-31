@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "deyizhi@deyizhi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "德意志 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/deyizhi.png",
-    "thumbnail_uri": "shipicon/deyizhi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/deyizhi.png",
+      "thumbnail_uri": "shipicon/deyizhi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/deyizhi/deyizhi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/deyizhi/deyizhi.atlas",
+      "texture_uris": [
+        "spine/deyizhi/deyizhi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "德意志",
     "舰种": "重巡",

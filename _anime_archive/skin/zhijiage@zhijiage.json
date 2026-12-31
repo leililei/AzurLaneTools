@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhijiage@zhijiage",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "芝加哥 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhijiage.png",
-    "thumbnail_uri": "shipicon/zhijiage.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhijiage.png",
+      "thumbnail_uri": "shipicon/zhijiage.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhijiage/zhijiage.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhijiage/zhijiage.atlas",
+      "texture_uris": [
+        "spine/zhijiage/zhijiage.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "芝加哥",
     "舰种": "重巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fushun@fushun_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "抚顺 · “钓”包游戏"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fushun_2.png",
-    "thumbnail_uri": "shipicon/fushun_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fushun_2.png",
+      "thumbnail_uri": "shipicon/fushun_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fushun_2/fushun_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fushun_2/fushun_2.atlas",
+      "texture_uris": [
+        "spine/fushun_2/fushun_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "抚顺",
     "舰种": "驱逐",

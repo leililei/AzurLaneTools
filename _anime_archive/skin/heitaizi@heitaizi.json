@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "heitaizi@heitaizi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "黑太子 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/heitaizi.png",
-    "thumbnail_uri": "shipicon/heitaizi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/heitaizi.png",
+      "thumbnail_uri": "shipicon/heitaizi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/heitaizi/heitaizi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/heitaizi/heitaizi.atlas",
+      "texture_uris": [
+        "spine/heitaizi/heitaizi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "黑太子",
     "舰种": "轻巡",

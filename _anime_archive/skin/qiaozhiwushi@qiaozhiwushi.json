@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiaozhiwushi@qiaozhiwushi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "英王乔治五世 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiaozhiwushi.png",
-    "thumbnail_uri": "shipicon/qiaozhiwushi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiaozhiwushi.png",
+      "thumbnail_uri": "shipicon/qiaozhiwushi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiaozhiwushi/qiaozhiwushi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiaozhiwushi/qiaozhiwushi.atlas",
+      "texture_uris": [
+        "spine/qiaozhiwushi/qiaozhiwushi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "英王乔治五世",
     "舰种": "战列",

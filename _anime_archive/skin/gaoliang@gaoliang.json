@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gaoliang@gaoliang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "高梁 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gaoliang.png",
-    "thumbnail_uri": "shipicon/gaoliang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gaoliang.png",
+      "thumbnail_uri": "shipicon/gaoliang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gaoliang/gaoliang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gaoliang/gaoliang.atlas",
+      "texture_uris": [
+        "spine/gaoliang/gaoliang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "高梁",
     "舰种": "轻巡",

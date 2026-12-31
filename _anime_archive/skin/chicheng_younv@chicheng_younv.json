@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "chicheng_younv@chicheng_younv",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "小赤城 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/chicheng_younv.png",
-    "thumbnail_uri": "shipicon/chicheng_younv.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/chicheng_younv.png",
+      "thumbnail_uri": "shipicon/chicheng_younv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/chicheng_younv/chicheng_younv.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/chicheng_younv/chicheng_younv.atlas",
+      "texture_uris": [
+        "spine/chicheng_younv/chicheng_younv.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "小赤城",
     "舰种": "航母",

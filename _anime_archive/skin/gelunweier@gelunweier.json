@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gelunweier@gelunweier",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "格伦维尔 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gelunweier.png",
-    "thumbnail_uri": "shipicon/gelunweier.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gelunweier.png",
+      "thumbnail_uri": "shipicon/gelunweier.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gelunweier/gelunweier.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gelunweier/gelunweier.atlas",
+      "texture_uris": [
+        "spine/gelunweier/gelunweier.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "格伦维尔",
     "舰种": "驱逐",

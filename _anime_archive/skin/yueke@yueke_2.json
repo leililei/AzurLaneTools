@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yueke@yueke_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "约克 · 真理探寻者/truth seeker"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yueke_2.png",
-    "thumbnail_uri": "shipicon/yueke_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yueke_2.png",
+      "thumbnail_uri": "shipicon/yueke_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yueke_2/yueke_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yueke_2/yueke_2.atlas",
+      "texture_uris": [
+        "spine/yueke_2/yueke_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "约克",
     "舰种": "重巡",

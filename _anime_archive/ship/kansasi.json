@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "kansasi",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "堪萨斯"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kansasi.png",
-    "thumbnail_uri": "shipicon/kansasi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kansasi.png",
+      "thumbnail_uri": "shipicon/kansasi.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "最高方案",

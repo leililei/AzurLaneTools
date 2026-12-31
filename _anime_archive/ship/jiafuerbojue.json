@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "jiafuerbojue",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "加富尔伯爵"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiafuerbojue.png",
-    "thumbnail_uri": "shipicon/jiafuerbojue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiafuerbojue.png",
+      "thumbnail_uri": "shipicon/jiafuerbojue.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "稀有",

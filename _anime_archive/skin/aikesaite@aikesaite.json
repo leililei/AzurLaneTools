@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aikesaite@aikesaite",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "埃克塞特 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aikesaite.png",
-    "thumbnail_uri": "shipicon/aikesaite.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aikesaite.png",
+      "thumbnail_uri": "shipicon/aikesaite.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aikesaite/aikesaite.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aikesaite/aikesaite.atlas",
+      "texture_uris": [
+        "spine/aikesaite/aikesaite.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "埃克塞特",
     "舰种": "重巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiongmeng@xiongmeng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "凶猛 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiongmeng.png",
-    "thumbnail_uri": "shipicon/xiongmeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiongmeng.png",
+      "thumbnail_uri": "shipicon/xiongmeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiongmeng/xiongmeng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiongmeng/xiongmeng.atlas",
+      "texture_uris": [
+        "spine/xiongmeng/xiongmeng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "凶猛",
     "舰种": "驱逐",

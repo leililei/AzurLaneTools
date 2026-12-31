@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiubite@qiubite",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "丘比特 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiubite.png",
-    "thumbnail_uri": "shipicon/qiubite.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiubite.png",
+      "thumbnail_uri": "shipicon/qiubite.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiubite/qiubite.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiubite/qiubite.atlas",
+      "texture_uris": [
+        "spine/qiubite/qiubite.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "丘比特",
     "舰种": "驱逐",

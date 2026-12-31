@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shengli@shengli_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "胜利 · 晚夏良宵"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shengli_4.png",
-    "thumbnail_uri": "shipicon/shengli_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shengli_4.png",
+      "thumbnail_uri": "shipicon/shengli_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shengli_4/shengli_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shengli_4/shengli_4.atlas",
+      "texture_uris": [
+        "spine/shengli_4/shengli_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "胜利",
     "舰种": "航母",

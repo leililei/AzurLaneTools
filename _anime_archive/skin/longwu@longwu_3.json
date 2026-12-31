@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "longwu@longwu_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "龙武 · 悠然碧海行"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/longwu_3.png",
-    "thumbnail_uri": "shipicon/longwu_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/longwu_3.png",
+      "thumbnail_uri": "shipicon/longwu_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/longwu_3/longwu_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/longwu_3/longwu_3.atlas",
+      "texture_uris": [
+        "spine/longwu_3/longwu_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "龙武",
     "舰种": "驱逐",

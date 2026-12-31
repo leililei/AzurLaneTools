@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "aijiangbb",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "绊爱·SuperGamer"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aijiangbb.png",
-    "thumbnail_uri": "shipicon/aijiangbb.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aijiangbb.png",
+      "thumbnail_uri": "shipicon/aijiangbb.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "超稀有",

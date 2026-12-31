@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xixuegui@xixuegui_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "吸血鬼 · 以罗伊的赐福"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xixuegui_h.png",
-    "thumbnail_uri": "shipicon/xixuegui_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xixuegui_h.png",
+      "thumbnail_uri": "shipicon/xixuegui_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xixuegui_h/xixuegui_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xixuegui_h/xixuegui_h.atlas",
+      "texture_uris": [
+        "spine/xixuegui_h/xixuegui_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "吸血鬼",
     "舰种": "驱逐",

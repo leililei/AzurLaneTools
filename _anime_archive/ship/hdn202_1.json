@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "hdn202_1",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "圣黑之心"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hdn202_1.png",
-    "thumbnail_uri": "shipicon/hdn202_1.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hdn202_1.png",
+      "thumbnail_uri": "shipicon/hdn202_1.png"
+    }
+  ],
   "attributes": {
     "舰种": "重巡",
     "稀有度": "超稀有",

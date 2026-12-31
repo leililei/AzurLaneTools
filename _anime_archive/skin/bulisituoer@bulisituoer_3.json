@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bulisituoer@bulisituoer_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "布里斯托尔 · “头”号调查员"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bulisituoer_3.png",
-    "thumbnail_uri": "shipicon/bulisituoer_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bulisituoer_3.png",
+      "thumbnail_uri": "shipicon/bulisituoer_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bulisituoer_3/bulisituoer_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bulisituoer_3/bulisituoer_3.atlas",
+      "texture_uris": [
+        "spine/bulisituoer_3/bulisituoer_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "布里斯托尔",
     "舰种": "驱逐",

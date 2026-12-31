@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kenisibao@kenisibao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "柯尼斯堡 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kenisibao.png",
-    "thumbnail_uri": "shipicon/kenisibao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kenisibao.png",
+      "thumbnail_uri": "shipicon/kenisibao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kenisibao/kenisibao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kenisibao/kenisibao.atlas",
+      "texture_uris": [
+        "spine/kenisibao/kenisibao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "柯尼斯堡",
     "舰种": "轻巡",

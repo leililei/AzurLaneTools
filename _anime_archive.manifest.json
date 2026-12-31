@@ -1,6 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
   "game_name_i18n": {
     "zh-CN": "碧蓝航线",
     "en-US": "Azur Lane"
@@ -9,7 +7,6 @@
     "zh-CN"
   ],
   "base_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/",
-  "updated_at": "2026-12-31T03:19:58.450Z",
   "shards": [
     {
       "category": "ship",

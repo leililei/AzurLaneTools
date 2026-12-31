@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "simoli",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "斯莫利"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/simoli.png",
-    "thumbnail_uri": "shipicon/simoli.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/simoli.png",
+      "thumbnail_uri": "shipicon/simoli.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "稀有",

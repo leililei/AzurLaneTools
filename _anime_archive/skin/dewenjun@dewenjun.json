@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dewenjun@dewenjun",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "德文郡 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dewenjun.png",
-    "thumbnail_uri": "shipicon/dewenjun.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dewenjun.png",
+      "thumbnail_uri": "shipicon/dewenjun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dewenjun/dewenjun.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dewenjun/dewenjun.atlas",
+      "texture_uris": [
+        "spine/dewenjun/dewenjun.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "德文郡",
     "舰种": "重巡",

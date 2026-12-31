@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "buzhihuo@buzhihuo_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "不知火 · 月饼、不来一点吗？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/buzhihuo_2.png",
-    "thumbnail_uri": "shipicon/buzhihuo_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/buzhihuo_2.png",
+      "thumbnail_uri": "shipicon/buzhihuo_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/buzhihuo_2/buzhihuo_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/buzhihuo_2/buzhihuo_2.atlas",
+      "texture_uris": [
+        "spine/buzhihuo_2/buzhihuo_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "不知火",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "youmiya@youmiya_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "优米雅·利斯菲尔德 · 我们家的甜点师"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/youmiya_2.png",
-    "thumbnail_uri": "shipicon/youmiya_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/youmiya_2.png",
+      "thumbnail_uri": "shipicon/youmiya_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/youmiya_2/youmiya_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/youmiya_2/youmiya_2.atlas",
+      "texture_uris": [
+        "spine/youmiya_2/youmiya_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "优米雅·利斯菲尔德",
     "舰种": "轻航",

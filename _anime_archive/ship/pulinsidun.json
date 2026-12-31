@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "pulinsidun",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "普林斯顿"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/pulinsidun.png",
-    "thumbnail_uri": "shipicon/pulinsidun.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/pulinsidun.png",
+      "thumbnail_uri": "shipicon/pulinsidun.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻航",
     "稀有度": "精锐",

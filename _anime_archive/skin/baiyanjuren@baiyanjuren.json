@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "baiyanjuren@baiyanjuren",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "百眼巨人 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/baiyanjuren.png",
-    "thumbnail_uri": "shipicon/baiyanjuren.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/baiyanjuren.png",
+      "thumbnail_uri": "shipicon/baiyanjuren.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/baiyanjuren/baiyanjuren.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/baiyanjuren/baiyanjuren.atlas",
+      "texture_uris": [
+        "spine/baiyanjuren/baiyanjuren.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "百眼巨人",
     "舰种": "轻航",

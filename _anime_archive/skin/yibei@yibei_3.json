@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yibei@yibei_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "易北 · 清纯的“反派小姐”？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yibei_3.png",
-    "thumbnail_uri": "shipicon/yibei_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yibei_3.png",
+      "thumbnail_uri": "shipicon/yibei_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yibei_3/yibei_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yibei_3/yibei_3.atlas",
+      "texture_uris": [
+        "spine/yibei_3/yibei_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "易北",
     "舰种": "轻航",

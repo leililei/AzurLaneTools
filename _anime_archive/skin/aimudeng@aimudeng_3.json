@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aimudeng@aimudeng_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "埃姆登 · 探求的水月之涧"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aimudeng_3.png",
-    "thumbnail_uri": "shipicon/aimudeng_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aimudeng_3.png",
+      "thumbnail_uri": "shipicon/aimudeng_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aimudeng_3/aimudeng_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aimudeng_3/aimudeng_3.atlas",
+      "texture_uris": [
+        "spine/aimudeng_3/aimudeng_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "埃姆登",
     "舰种": "轻巡",

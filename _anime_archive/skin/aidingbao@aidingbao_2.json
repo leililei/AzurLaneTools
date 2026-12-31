@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aidingbao@aidingbao_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "爱丁堡 · 图书室的妖精"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aidingbao_2.png",
-    "thumbnail_uri": "shipicon/aidingbao_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aidingbao_2.png",
+      "thumbnail_uri": "shipicon/aidingbao_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aidingbao_2/aidingbao_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aidingbao_2/aidingbao_2.atlas",
+      "texture_uris": [
+        "spine/aidingbao_2/aidingbao_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "爱丁堡",
     "舰种": "轻巡",

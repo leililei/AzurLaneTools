@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mingniabolisi@mingniabolisi_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "明尼阿波利斯 · 极限运动X"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mingniabolisi_3.png",
-    "thumbnail_uri": "shipicon/mingniabolisi_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mingniabolisi_3.png",
+      "thumbnail_uri": "shipicon/mingniabolisi_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mingniabolisi_3/mingniabolisi_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mingniabolisi_3/mingniabolisi_3.atlas",
+      "texture_uris": [
+        "spine/mingniabolisi_3/mingniabolisi_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "明尼阿波利斯",
     "舰种": "重巡",

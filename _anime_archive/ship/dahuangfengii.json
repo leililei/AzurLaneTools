@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "dahuangfengii",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "大黄蜂II"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dahuangfengii.png",
-    "thumbnail_uri": "shipicon/dahuangfengii.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dahuangfengii.png",
+      "thumbnail_uri": "shipicon/dahuangfengii.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "超稀有",

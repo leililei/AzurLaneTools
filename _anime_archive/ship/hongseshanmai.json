@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "hongseshanmai",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "红色山脉"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hongseshanmai.png",
-    "thumbnail_uri": "shipicon/hongseshanmai.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hongseshanmai.png",
+      "thumbnail_uri": "shipicon/hongseshanmai.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "精锐",

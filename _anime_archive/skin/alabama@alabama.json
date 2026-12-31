@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "alabama@alabama",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿拉巴马 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/alabama.png",
-    "thumbnail_uri": "shipicon/alabama.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/alabama.png",
+      "thumbnail_uri": "shipicon/alabama.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/alabama/alabama.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/alabama/alabama.atlas",
+      "texture_uris": [
+        "spine/alabama/alabama.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿拉巴马",
     "舰种": "战列",

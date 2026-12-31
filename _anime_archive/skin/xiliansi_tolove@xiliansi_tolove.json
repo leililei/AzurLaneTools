@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiliansi_tolove@xiliansi_tolove",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "西连寺春菜 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiliansi_tolove.png",
-    "thumbnail_uri": "shipicon/xiliansi_tolove.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiliansi_tolove.png",
+      "thumbnail_uri": "shipicon/xiliansi_tolove.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiliansi_tolove/xiliansi_tolove.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiliansi_tolove/xiliansi_tolove.atlas",
+      "texture_uris": [
+        "spine/xiliansi_tolove/xiliansi_tolove.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "西连寺春菜",
     "舰种": "战巡",

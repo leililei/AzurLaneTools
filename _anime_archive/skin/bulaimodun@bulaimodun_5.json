@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bulaimodun@bulaimodun_5",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "布莱默顿 · 悠然放松时光"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bulaimodun_5.png",
-    "thumbnail_uri": "shipicon/bulaimodun_5.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bulaimodun_5.png",
+      "thumbnail_uri": "shipicon/bulaimodun_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bulaimodun_5/bulaimodun_5.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bulaimodun_5/bulaimodun_5.atlas",
+      "texture_uris": [
+        "spine/bulaimodun_5/bulaimodun_5.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "布莱默顿",
     "舰种": "重巡",

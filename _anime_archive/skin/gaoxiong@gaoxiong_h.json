@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gaoxiong@gaoxiong_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "高雄 · 神护樱华"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gaoxiong_h.png",
-    "thumbnail_uri": "shipicon/gaoxiong_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gaoxiong_h.png",
+      "thumbnail_uri": "shipicon/gaoxiong_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gaoxiong_h/gaoxiong_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gaoxiong_h/gaoxiong_h.atlas",
+      "texture_uris": [
+        "spine/gaoxiong_h/gaoxiong_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "高雄",
     "舰种": "重巡",

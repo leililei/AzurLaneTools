@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "hdn201@hdn201",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "诺瓦露 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hdn201.png",
-    "thumbnail_uri": "shipicon/hdn201.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hdn201.png",
+      "thumbnail_uri": "shipicon/hdn201.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/hdn201/hdn201.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/hdn201/hdn201.atlas",
+      "texture_uris": [
+        "spine/hdn201/HDN201.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "诺瓦露",
     "舰种": "重巡",

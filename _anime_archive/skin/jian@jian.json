@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jian@jian",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "济安 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jian.png",
-    "thumbnail_uri": "shipicon/jian.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jian.png",
+      "thumbnail_uri": "shipicon/jian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jian/jian.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jian/jian.atlas",
+      "texture_uris": [
+        "spine/jian/jian.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "济安",
     "舰种": "轻巡",

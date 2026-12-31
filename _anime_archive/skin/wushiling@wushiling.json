@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wushiling@wushiling",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "五十铃 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wushiling.png",
-    "thumbnail_uri": "shipicon/wushiling.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wushiling.png",
+      "thumbnail_uri": "shipicon/wushiling.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wushiling/wushiling.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wushiling/wushiling.atlas",
+      "texture_uris": [
+        "spine/wushiling/wushiling.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "五十铃",
     "舰种": "轻巡",

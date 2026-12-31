@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jian@jian_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "济安 · 华灯夜游"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jian_2.png",
-    "thumbnail_uri": "shipicon/jian_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jian_2.png",
+      "thumbnail_uri": "shipicon/jian_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jian_2/jian_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jian_2/jian_2.atlas",
+      "texture_uris": [
+        "spine/jian_2/jian_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "济安",
     "舰种": "轻巡",

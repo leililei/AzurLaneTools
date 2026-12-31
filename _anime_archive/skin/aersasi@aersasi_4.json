@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aersasi@aersasi_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿尔萨斯 · 受缚的幻梦"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aersasi_4.png",
-    "thumbnail_uri": "shipicon/aersasi_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aersasi_4.png",
+      "thumbnail_uri": "shipicon/aersasi_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aersasi_4/aersasi_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aersasi_4/aersasi_4.atlas",
+      "texture_uris": [
+        "spine/aersasi_4/aersasi_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿尔萨斯",
     "舰种": "战列",

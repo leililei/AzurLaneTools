@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "zhenmei",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "双海真美"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhenmei.png",
-    "thumbnail_uri": "shipicon/zhenmei.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhenmei.png",
+      "thumbnail_uri": "shipicon/zhenmei.png"
+    }
+  ],
   "attributes": {
     "舰种": "潜艇",
     "稀有度": "精锐",

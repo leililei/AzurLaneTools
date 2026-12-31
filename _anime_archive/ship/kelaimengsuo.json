@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "kelaimengsuo",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "克莱蒙梭"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kelaimengsuo.png",
-    "thumbnail_uri": "shipicon/kelaimengsuo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kelaimengsuo.png",
+      "thumbnail_uri": "shipicon/kelaimengsuo.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "超稀有",

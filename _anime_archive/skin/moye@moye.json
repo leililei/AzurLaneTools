@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "moye@moye",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "摩耶 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/moye.png",
-    "thumbnail_uri": "shipicon/moye.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/moye.png",
+      "thumbnail_uri": "shipicon/moye.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/moye/moye.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/moye/moye.atlas",
+      "texture_uris": [
+        "spine/moye/moye.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "摩耶",
     "舰种": "重巡",

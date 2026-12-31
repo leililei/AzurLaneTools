@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "keluodiya@keluodiya",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "科洛蒂娅·巴兰茨 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/keluodiya.png",
-    "thumbnail_uri": "shipicon/keluodiya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/keluodiya.png",
+      "thumbnail_uri": "shipicon/keluodiya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/keluodiya/keluodiya.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/keluodiya/keluodiya.atlas",
+      "texture_uris": [
+        "spine/keluodiya/keluodiya.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "科洛蒂娅·巴兰茨",
     "舰种": "轻航",

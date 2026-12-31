@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fusang@fusang_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "扶桑 · 扶桑.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fusang_g.png",
-    "thumbnail_uri": "shipicon/fusang_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fusang_g.png",
+      "thumbnail_uri": "shipicon/fusang_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fusang_g/fusang_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fusang_g/fusang_g.atlas",
+      "texture_uris": [
+        "spine/fusang_g/fusang_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "扶桑",
     "舰种": "战列",

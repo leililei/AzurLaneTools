@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yilishabai@yilishabai",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伊丽莎白女王 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yilishabai.png",
-    "thumbnail_uri": "shipicon/yilishabai.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yilishabai.png",
+      "thumbnail_uri": "shipicon/yilishabai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yilishabai/yilishabai.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yilishabai/yilishabai.atlas",
+      "texture_uris": [
+        "spine/yilishabai/yilishabai.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伊丽莎白女王",
     "舰种": "战列",

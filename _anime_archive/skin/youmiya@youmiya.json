@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "youmiya@youmiya",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "优米雅·利斯菲尔德 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/youmiya.png",
-    "thumbnail_uri": "shipicon/youmiya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/youmiya.png",
+      "thumbnail_uri": "shipicon/youmiya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/youmiya/youmiya.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/youmiya/youmiya.atlas",
+      "texture_uris": [
+        "spine/youmiya/youmiya.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "优米雅·利斯菲尔德",
     "舰种": "轻航",

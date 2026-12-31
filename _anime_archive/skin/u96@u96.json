@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "u96@u96",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "U-96 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u96.png",
-    "thumbnail_uri": "shipicon/u96.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u96.png",
+      "thumbnail_uri": "shipicon/u96.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/u96/u96.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/u96/u96.atlas",
+      "texture_uris": [
+        "spine/u96/U96.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "U-96",
     "舰种": "潜艇",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "weizhang@weizhang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "尾张 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/weizhang.png",
-    "thumbnail_uri": "shipicon/weizhang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/weizhang.png",
+      "thumbnail_uri": "shipicon/weizhang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/weizhang/weizhang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/weizhang/weizhang.atlas",
+      "texture_uris": [
+        "spine/weizhang/weizhang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "尾张",
     "舰种": "战列",

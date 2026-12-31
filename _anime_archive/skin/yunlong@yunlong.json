@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yunlong@yunlong",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "云龙 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yunlong.png",
-    "thumbnail_uri": "shipicon/yunlong.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yunlong.png",
+      "thumbnail_uri": "shipicon/yunlong.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yunlong/yunlong.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yunlong/yunlong.atlas",
+      "texture_uris": [
+        "spine/yunlong/yunlong.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "云龙",
     "舰种": "航母",

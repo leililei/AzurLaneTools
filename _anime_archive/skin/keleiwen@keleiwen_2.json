@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "keleiwen@keleiwen_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "克雷文 · 操场边的拉拉队长"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/keleiwen_2.png",
-    "thumbnail_uri": "shipicon/keleiwen_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/keleiwen_2.png",
+      "thumbnail_uri": "shipicon/keleiwen_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/keleiwen_2/keleiwen_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/keleiwen_2/keleiwen_2.atlas",
+      "texture_uris": [
+        "spine/keleiwen_2/keleiwen_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "克雷文",
     "舰种": "驱逐",

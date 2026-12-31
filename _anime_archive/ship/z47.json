@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "z47",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "Z47"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/z47.png",
-    "thumbnail_uri": "shipicon/z47.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/z47.png",
+      "thumbnail_uri": "shipicon/z47.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "超稀有",

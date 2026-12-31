@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wuerlixi@wuerlixi_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "乌尔里希·冯·胡滕 · Liebestrank（迷魂酒/爱情魔药）"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wuerlixi_h.png",
-    "thumbnail_uri": "shipicon/wuerlixi_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wuerlixi_h.png",
+      "thumbnail_uri": "shipicon/wuerlixi_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wuerlixi_h/wuerlixi_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wuerlixi_h/wuerlixi_h.atlas",
+      "texture_uris": [
+        "spine/wuerlixi_h/wuerlixi_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "乌尔里希·冯·胡滕",
     "舰种": "战列",

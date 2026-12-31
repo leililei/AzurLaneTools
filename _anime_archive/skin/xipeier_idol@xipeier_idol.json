@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xipeier_idol@xipeier_idol",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "希佩尔海军上将(μ兵装) · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xipeier_idol.png",
-    "thumbnail_uri": "shipicon/xipeier_idol.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xipeier_idol.png",
+      "thumbnail_uri": "shipicon/xipeier_idol.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xipeier_idol/xipeier_idol.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xipeier_idol/xipeier_idol.atlas",
+      "texture_uris": [
+        "spine/xipeier_idol/xipeier_idol.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "希佩尔海军上将(μ兵装)",
     "舰种": "重巡",

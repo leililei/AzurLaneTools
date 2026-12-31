@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "dimiteli",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "迪米特里·顿斯科伊"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dimiteli.png",
-    "thumbnail_uri": "shipicon/dimiteli.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dimiteli.png",
+      "thumbnail_uri": "shipicon/dimiteli.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "最高方案",

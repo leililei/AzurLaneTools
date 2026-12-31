@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "xili",
   "links": [
     {
@@ -64,11 +61,13 @@
   "name_i18n": {
     "zh-CN": "夕立"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xili.png",
-    "thumbnail_uri": "shipicon/xili.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xili.png",
+      "thumbnail_uri": "shipicon/xili.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "超稀有",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiannai_doa@qiannai_doa",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "千乃 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiannai_doa.png",
-    "thumbnail_uri": "shipicon/qiannai_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiannai_doa.png",
+      "thumbnail_uri": "shipicon/qiannai_doa.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiannai_doa/qiannai_doa.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiannai_doa/qiannai_doa.atlas",
+      "texture_uris": [
+        "spine/qiannai_doa/qiannai_DOA.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "千乃",
     "舰种": "轻巡",

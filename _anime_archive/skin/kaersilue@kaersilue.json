@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kaersilue@kaersilue",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "卡尔斯鲁厄 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kaersilue.png",
-    "thumbnail_uri": "shipicon/kaersilue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kaersilue.png",
+      "thumbnail_uri": "shipicon/kaersilue.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kaersilue/kaersilue.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kaersilue/kaersilue.atlas",
+      "texture_uris": [
+        "spine/kaersilue/kaersilue.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "卡尔斯鲁厄",
     "舰种": "轻巡",

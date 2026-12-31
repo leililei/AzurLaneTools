@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "leiniya@leiniya",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "蕾妮雅 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/leiniya.png",
-    "thumbnail_uri": "shipicon/leiniya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/leiniya.png",
+      "thumbnail_uri": "shipicon/leiniya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/leiniya/leiniya.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/leiniya/leiniya.atlas",
+      "texture_uris": [
+        "spine/leiniya/leiniya.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "蕾妮雅",
     "舰种": "驱逐",

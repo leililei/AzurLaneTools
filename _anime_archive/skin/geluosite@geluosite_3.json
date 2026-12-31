@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "geluosite@geluosite_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "格罗斯特 · 魅紫旋舞"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/geluosite_3.png",
-    "thumbnail_uri": "shipicon/geluosite_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/geluosite_3.png",
+      "thumbnail_uri": "shipicon/geluosite_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/geluosite_3/geluosite_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/geluosite_3/geluosite_3.atlas",
+      "texture_uris": [
+        "spine/geluosite_3/geluosite_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "格罗斯特",
     "舰种": "轻巡",

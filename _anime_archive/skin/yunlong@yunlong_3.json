@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yunlong@yunlong_3",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "云龙 · 溶于重重夜色"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yunlong_3.png",
-    "thumbnail_uri": "shipicon/yunlong_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yunlong_3.png",
+      "thumbnail_uri": "shipicon/yunlong_3.png"
+    }
+  ],
   "attributes": {
     "舰船": "云龙",
     "舰种": "航母",

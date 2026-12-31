@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "keluodiya@keluodiya_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "科洛蒂娅·巴兰茨 · 晚安前的夜话"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/keluodiya_2.png",
-    "thumbnail_uri": "shipicon/keluodiya_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/keluodiya_2.png",
+      "thumbnail_uri": "shipicon/keluodiya_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/keluodiya_2/keluodiya_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/keluodiya_2/keluodiya_2.atlas",
+      "texture_uris": [
+        "spine/keluodiya_2/keluodiya_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "科洛蒂娅·巴兰茨",
     "舰种": "轻航",

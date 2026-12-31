@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gin@gin_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "泛用型布里 · 变身！魔法少女★buli！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gin_3.png",
-    "thumbnail_uri": "shipicon/gin_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gin_3.png",
+      "thumbnail_uri": "shipicon/gin_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gin_3/gin_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gin_3/gin_3.atlas",
+      "texture_uris": [
+        "spine/gin_3/gin_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "泛用型布里",
     "舰种": "驱逐",

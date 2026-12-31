@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "batuoluomeiao@batuoluomeiao_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "巴托洛梅奥·科莱奥尼 · 艳后的浪漫攻心计"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/batuoluomeiao_2.png",
-    "thumbnail_uri": "shipicon/batuoluomeiao_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/batuoluomeiao_2.png",
+      "thumbnail_uri": "shipicon/batuoluomeiao_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/batuoluomeiao_2/batuoluomeiao_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/batuoluomeiao_2/batuoluomeiao_2.atlas",
+      "texture_uris": [
+        "spine/batuoluomeiao_2/batuoluomeiao_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "巴托洛梅奥·科莱奥尼",
     "舰种": "轻巡",

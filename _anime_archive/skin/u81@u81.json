@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "u81@u81",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "U-81 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u81.png",
-    "thumbnail_uri": "shipicon/u81.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u81.png",
+      "thumbnail_uri": "shipicon/u81.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/u81/u81.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/u81/u81.atlas",
+      "texture_uris": [
+        "spine/u81/U81.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "U-81",
     "舰种": "潜艇",

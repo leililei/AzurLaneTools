@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "sikula@sikula_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "斯库拉 · 花海中的无瑕誓约"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sikula_h.png",
-    "thumbnail_uri": "shipicon/sikula_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sikula_h.png",
+      "thumbnail_uri": "shipicon/sikula_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/sikula_h/sikula_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/sikula_h/sikula_h.atlas",
+      "texture_uris": [
+        "spine/sikula_h/sikula_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "斯库拉",
     "舰种": "轻巡",

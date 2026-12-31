@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "telinida@telinida",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "特立尼达 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/telinida.png",
-    "thumbnail_uri": "shipicon/telinida.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/telinida.png",
+      "thumbnail_uri": "shipicon/telinida.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/telinida/telinida.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/telinida/telinida.atlas",
+      "texture_uris": [
+        "spine/telinida/telinida.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "特立尼达",
     "舰种": "轻巡",

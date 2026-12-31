@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yizhi@yizhi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "水濑伊织 · 黄昏的小秘密"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yizhi_2.png",
-    "thumbnail_uri": "shipicon/yizhi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yizhi_2.png",
+      "thumbnail_uri": "shipicon/yizhi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yizhi_2/yizhi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yizhi_2/yizhi_2.atlas",
+      "texture_uris": [
+        "spine/yizhi_2/yizhi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "水濑伊织",
     "舰种": "战列",

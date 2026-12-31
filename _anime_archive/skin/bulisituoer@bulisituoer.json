@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bulisituoer@bulisituoer",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "布里斯托尔 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bulisituoer.png",
-    "thumbnail_uri": "shipicon/bulisituoer.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bulisituoer.png",
+      "thumbnail_uri": "shipicon/bulisituoer.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bulisituoer/bulisituoer.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bulisituoer/bulisituoer.atlas",
+      "texture_uris": [
+        "spine/bulisituoer/bulisituoer.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "布里斯托尔",
     "舰种": "驱逐",

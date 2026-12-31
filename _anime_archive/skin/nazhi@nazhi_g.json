@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nazhi@nazhi_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "那智 · 那智.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nazhi_g.png",
-    "thumbnail_uri": "shipicon/nazhi_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nazhi_g.png",
+      "thumbnail_uri": "shipicon/nazhi_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nazhi_g/nazhi_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nazhi_g/nazhi_g.atlas",
+      "texture_uris": [
+        "spine/nazhi_g/nazhi_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "那智",
     "舰种": "重巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "haixiao_doa@haixiao_doa",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "海咲 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/haixiao_doa.png",
-    "thumbnail_uri": "shipicon/haixiao_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/haixiao_doa.png",
+      "thumbnail_uri": "shipicon/haixiao_doa.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/haixiao_doa/haixiao_doa.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/haixiao_doa/haixiao_doa.atlas",
+      "texture_uris": [
+        "spine/haixiao_doa/haixiao_DOA.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "海咲",
     "舰种": "轻巡",

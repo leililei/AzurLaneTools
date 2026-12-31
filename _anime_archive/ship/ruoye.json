@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "ruoye",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "若叶"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ruoye.png",
-    "thumbnail_uri": "shipicon/ruoye.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ruoye.png",
+      "thumbnail_uri": "shipicon/ruoye.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "稀有",

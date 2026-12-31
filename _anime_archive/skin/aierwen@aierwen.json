@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aierwen@aierwen",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "艾尔温 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aierwen.png",
-    "thumbnail_uri": "shipicon/aierwen.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aierwen.png",
+      "thumbnail_uri": "shipicon/aierwen.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aierwen/aierwen.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aierwen/aierwen.atlas",
+      "texture_uris": [
+        "spine/aierwen/aierwen.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "艾尔温",
     "舰种": "驱逐",

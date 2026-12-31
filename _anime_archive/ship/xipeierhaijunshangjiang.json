@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "xipeierhaijunshangjiang",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "希佩尔海军上将"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xipeierhaijunshangjiang.png",
-    "thumbnail_uri": "shipicon/xipeierhaijunshangjiang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xipeierhaijunshangjiang.png",
+      "thumbnail_uri": "shipicon/xipeierhaijunshangjiang.png"
+    }
+  ],
   "attributes": {
     "舰种": "重巡",
     "稀有度": "精锐",

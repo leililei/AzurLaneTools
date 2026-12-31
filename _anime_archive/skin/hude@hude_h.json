@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "hude@hude_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "胡德 · 蔷薇恋诗"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hude_h.png",
-    "thumbnail_uri": "shipicon/hude_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hude_h.png",
+      "thumbnail_uri": "shipicon/hude_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/hude_h/hude_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/hude_h/hude_h.atlas",
+      "texture_uris": [
+        "spine/hude_h/hude_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "胡德",
     "舰种": "战巡",

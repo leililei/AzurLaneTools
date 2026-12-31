@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yuekecheng@yuekecheng_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "约克城 · 微风拂煦的未来"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yuekecheng_h.png",
-    "thumbnail_uri": "shipicon/yuekecheng_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yuekecheng_h.png",
+      "thumbnail_uri": "shipicon/yuekecheng_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yuekecheng_h/yuekecheng_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yuekecheng_h/yuekecheng_h.atlas",
+      "texture_uris": [
+        "spine/yuekecheng_h/yuekecheng_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "约克城",
     "舰种": "航母",

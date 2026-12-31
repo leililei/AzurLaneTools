@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "haerfude@haerfude",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "哈尔福德 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/haerfude.png",
-    "thumbnail_uri": "shipicon/haerfude.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/haerfude.png",
+      "thumbnail_uri": "shipicon/haerfude.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/haerfude/haerfude.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/haerfude/haerfude.atlas",
+      "texture_uris": [
+        "spine/haerfude/haerfude.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "哈尔福德",
     "舰种": "驱逐",

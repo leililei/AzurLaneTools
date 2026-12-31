@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tulingen@tulingen",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "图林根 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tulingen.png",
-    "thumbnail_uri": "shipicon/tulingen.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tulingen.png",
+      "thumbnail_uri": "shipicon/tulingen.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tulingen/tulingen.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tulingen/tulingen.atlas",
+      "texture_uris": [
+        "spine/tulingen/tulingen.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "图林根",
     "舰种": "战列",

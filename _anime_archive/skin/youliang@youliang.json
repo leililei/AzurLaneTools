@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "youliang@youliang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "由良 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/youliang.png",
-    "thumbnail_uri": "shipicon/youliang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/youliang.png",
+      "thumbnail_uri": "shipicon/youliang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/youliang/youliang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/youliang/youliang.atlas",
+      "texture_uris": [
+        "spine/youliang/youliang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "由良",
     "舰种": "轻巡",

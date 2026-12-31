@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wokelan@wokelan_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "沃克兰 · 天然纯真夏日骑士"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wokelan_2.png",
-    "thumbnail_uri": "shipicon/wokelan_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wokelan_2.png",
+      "thumbnail_uri": "shipicon/wokelan_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wokelan_2/wokelan_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wokelan_2/wokelan_2.atlas",
+      "texture_uris": [
+        "spine/wokelan_2/wokelan_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "沃克兰",
     "舰种": "驱逐",

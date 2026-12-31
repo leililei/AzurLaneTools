@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aidang@aidang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "爱宕 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aidang.png",
-    "thumbnail_uri": "shipicon/aidang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aidang.png",
+      "thumbnail_uri": "shipicon/aidang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aidang/aidang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aidang/aidang.atlas",
+      "texture_uris": [
+        "spine/aidang/aidang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "爱宕",
     "舰种": "重巡",

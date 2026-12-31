@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "leiming@leiming",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "雷鸣 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/leiming.png",
-    "thumbnail_uri": "shipicon/leiming.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/leiming.png",
+      "thumbnail_uri": "shipicon/leiming.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/leiming/leiming.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/leiming/leiming.atlas",
+      "texture_uris": [
+        "spine/leiming/leiming.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "雷鸣",
     "舰种": "驱逐",

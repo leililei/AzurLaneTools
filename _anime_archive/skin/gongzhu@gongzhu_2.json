@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gongzhu@gongzhu_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "公主 · 晚酌时间"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gongzhu_2.png",
-    "thumbnail_uri": "shipicon/gongzhu_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gongzhu_2.png",
+      "thumbnail_uri": "shipicon/gongzhu_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gongzhu_2/gongzhu_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gongzhu_2/gongzhu_2.atlas",
+      "texture_uris": [
+        "spine/gongzhu_2/gongzhu_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "公主",
     "舰种": "运输",

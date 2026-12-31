@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiyi@jiyi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "纪伊 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiyi.png",
-    "thumbnail_uri": "shipicon/jiyi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiyi.png",
+      "thumbnail_uri": "shipicon/jiyi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiyi/jiyi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiyi/jiyi.atlas",
+      "texture_uris": [
+        "spine/jiyi/jiyi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "纪伊",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aierdeliqi@aierdeliqi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "埃尔德里奇 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aierdeliqi.png",
-    "thumbnail_uri": "shipicon/aierdeliqi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aierdeliqi.png",
+      "thumbnail_uri": "shipicon/aierdeliqi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aierdeliqi/aierdeliqi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aierdeliqi/aierdeliqi.atlas",
+      "texture_uris": [
+        "spine/aierdeliqi/aierdeliqi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "埃尔德里奇",
     "舰种": "驱逐",

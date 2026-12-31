@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jingang@jingang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "金刚 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jingang.png",
-    "thumbnail_uri": "shipicon/jingang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jingang.png",
+      "thumbnail_uri": "shipicon/jingang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jingang/jingang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jingang/jingang.atlas",
+      "texture_uris": [
+        "spine/jingang/jingang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "金刚",
     "舰种": "战巡",

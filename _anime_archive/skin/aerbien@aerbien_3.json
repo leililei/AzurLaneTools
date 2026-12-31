@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aerbien@aerbien_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿尔比恩 · 香气来朱阁"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aerbien_3.png",
-    "thumbnail_uri": "shipicon/aerbien_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aerbien_3.png",
+      "thumbnail_uri": "shipicon/aerbien_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aerbien_3/aerbien_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aerbien_3/aerbien_3.atlas",
+      "texture_uris": [
+        "spine/aerbien_3/aerbien_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿尔比恩",
     "舰种": "轻航",

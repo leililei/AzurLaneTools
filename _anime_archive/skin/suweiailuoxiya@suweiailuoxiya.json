@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "suweiailuoxiya@suweiailuoxiya",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "苏维埃罗西亚 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/suweiailuoxiya.png",
-    "thumbnail_uri": "shipicon/suweiailuoxiya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/suweiailuoxiya.png",
+      "thumbnail_uri": "shipicon/suweiailuoxiya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/suweiailuoxiya/suweiailuoxiya.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/suweiailuoxiya/suweiailuoxiya.atlas",
+      "texture_uris": [
+        "spine/suweiailuoxiya/suweiailuoxiya.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "苏维埃罗西亚",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lvzi@lvzi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "秋月律子 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lvzi.png",
-    "thumbnail_uri": "shipicon/lvzi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lvzi.png",
+      "thumbnail_uri": "shipicon/lvzi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lvzi/lvzi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lvzi/lvzi.atlas",
+      "texture_uris": [
+        "spine/lvzi/lvzi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "秋月律子",
     "舰种": "运输",

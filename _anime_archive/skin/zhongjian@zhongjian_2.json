@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhongjian@zhongjian_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "重剑 · 角落的小小骑士"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhongjian_2.png",
-    "thumbnail_uri": "shipicon/zhongjian_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhongjian_2.png",
+      "thumbnail_uri": "shipicon/zhongjian_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhongjian_2/zhongjian_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhongjian_2/zhongjian_2.atlas",
+      "texture_uris": [
+        "spine/zhongjian_2/zhongjian_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "重剑",
     "舰种": "驱逐",

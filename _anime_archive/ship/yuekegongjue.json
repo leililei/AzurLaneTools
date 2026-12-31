@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "yuekegongjue",
   "links": [
     {
@@ -48,11 +45,13 @@
   "name_i18n": {
     "zh-CN": "约克公爵"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yuekegongjue.png",
-    "thumbnail_uri": "shipicon/yuekegongjue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yuekegongjue.png",
+      "thumbnail_uri": "shipicon/yuekegongjue.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "超稀有",

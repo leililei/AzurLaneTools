@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "youmiya",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "优米雅·利斯菲尔德"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/youmiya.png",
-    "thumbnail_uri": "shipicon/youmiya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/youmiya.png",
+      "thumbnail_uri": "shipicon/youmiya.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻航",
     "稀有度": "超稀有",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "lingbo",
   "links": [
     {
@@ -136,11 +133,13 @@
   "name_i18n": {
     "zh-CN": "绫波"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lingbo.png",
-    "thumbnail_uri": "shipicon/lingbo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lingbo.png",
+      "thumbnail_uri": "shipicon/lingbo.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

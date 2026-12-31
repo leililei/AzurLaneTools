@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "patelixia@patelixia",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "帕特莉夏·阿贝尔海姆 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/patelixia.png",
-    "thumbnail_uri": "shipicon/patelixia.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/patelixia.png",
+      "thumbnail_uri": "shipicon/patelixia.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/patelixia/patelixia.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/patelixia/patelixia.atlas",
+      "texture_uris": [
+        "spine/patelixia/patelixia.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "帕特莉夏·阿贝尔海姆",
     "舰种": "战列",

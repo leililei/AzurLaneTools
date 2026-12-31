@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tiannaxi@tiannaxi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "田纳西 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tiannaxi.png",
-    "thumbnail_uri": "shipicon/tiannaxi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tiannaxi.png",
+      "thumbnail_uri": "shipicon/tiannaxi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tiannaxi/tiannaxi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tiannaxi/tiannaxi.atlas",
+      "texture_uris": [
+        "spine/tiannaxi/tiannaxi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "田纳西",
     "舰种": "战列",

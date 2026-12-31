@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "feiyu@feiyu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "鲱鱼 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/feiyu.png",
-    "thumbnail_uri": "shipicon/feiyu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/feiyu.png",
+      "thumbnail_uri": "shipicon/feiyu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/feiyu/feiyu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/feiyu/feiyu.atlas",
+      "texture_uris": [
+        "spine/feiyu/feiyu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "鲱鱼",
     "舰种": "潜艇",

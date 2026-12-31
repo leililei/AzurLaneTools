@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "banrenma",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "半人马"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/banrenma.png",
-    "thumbnail_uri": "shipicon/banrenma.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/banrenma.png",
+      "thumbnail_uri": "shipicon/banrenma.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻航",
     "稀有度": "超稀有",

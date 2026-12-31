@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "u2501@u2501",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "U-2501 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u2501.png",
-    "thumbnail_uri": "shipicon/u2501.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u2501.png",
+      "thumbnail_uri": "shipicon/u2501.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/u2501/u2501.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/u2501/u2501.atlas",
+      "texture_uris": [
+        "spine/u2501/u2501.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "U-2501",
     "舰种": "潜艇",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "niulunbao@niulunbao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "纽伦堡 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/niulunbao.png",
-    "thumbnail_uri": "shipicon/niulunbao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/niulunbao.png",
+      "thumbnail_uri": "shipicon/niulunbao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/niulunbao/niulunbao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/niulunbao/niulunbao.atlas",
+      "texture_uris": [
+        "spine/niulunbao/niulunbao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "纽伦堡",
     "舰种": "轻巡",

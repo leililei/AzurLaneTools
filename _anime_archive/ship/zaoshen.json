@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "zaoshen",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "女灶神"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zaoshen.png",
-    "thumbnail_uri": "shipicon/zaoshen.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zaoshen.png",
+      "thumbnail_uri": "shipicon/zaoshen.png"
+    }
+  ],
   "attributes": {
     "舰种": "维修",
     "稀有度": "精锐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shaenhuosite@shaenhuosite_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "沙恩霍斯特 · 雪豹与白梅"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shaenhuosite_2.png",
-    "thumbnail_uri": "shipicon/shaenhuosite_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shaenhuosite_2.png",
+      "thumbnail_uri": "shipicon/shaenhuosite_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shaenhuosite_2/shaenhuosite_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shaenhuosite_2/shaenhuosite_2.atlas",
+      "texture_uris": [
+        "spine/shaenhuosite_2/shaenhuosite_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "沙恩霍斯特",
     "舰种": "战巡",

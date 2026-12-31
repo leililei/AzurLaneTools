@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gelifen@gelifen_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "格里芬 · 紧张的放松疗愈"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gelifen_2.png",
-    "thumbnail_uri": "shipicon/gelifen_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gelifen_2.png",
+      "thumbnail_uri": "shipicon/gelifen_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gelifen_2/gelifen_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gelifen_2/gelifen_2.atlas",
+      "texture_uris": [
+        "spine/gelifen_2/gelifen_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "格里芬",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "maoyue@maoyue",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "卯月 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/maoyue.png",
-    "thumbnail_uri": "shipicon/maoyue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/maoyue.png",
+      "thumbnail_uri": "shipicon/maoyue.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/maoyue/maoyue.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/maoyue/maoyue.atlas",
+      "texture_uris": [
+        "spine/maoyue/maoyue.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "卯月",
     "舰种": "驱逐",

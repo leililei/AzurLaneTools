@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kunibeierdi@kunibeierdi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "维托里奥·库尼贝尔蒂 · 猫的习性研究"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kunibeierdi_2.png",
-    "thumbnail_uri": "shipicon/kunibeierdi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kunibeierdi_2.png",
+      "thumbnail_uri": "shipicon/kunibeierdi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kunibeierdi_2/kunibeierdi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kunibeierdi_2/kunibeierdi_2.atlas",
+      "texture_uris": [
+        "spine/kunibeierdi_2/kunibeierdi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "维托里奥·库尼贝尔蒂",
     "舰种": "驱逐",

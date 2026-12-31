@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "weiqita@weiqita",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "威奇塔 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/weiqita.png",
-    "thumbnail_uri": "shipicon/weiqita.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/weiqita.png",
+      "thumbnail_uri": "shipicon/weiqita.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/weiqita/weiqita.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/weiqita/weiqita.atlas",
+      "texture_uris": [
+        "spine/weiqita/weiqita.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "威奇塔",
     "舰种": "重巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "baoduoliuhua@baoduoliuhua",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "宝多六花 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/baoduoliuhua.png",
-    "thumbnail_uri": "shipicon/baoduoliuhua.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/baoduoliuhua.png",
+      "thumbnail_uri": "shipicon/baoduoliuhua.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/baoduoliuhua/baoduoliuhua.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/baoduoliuhua/baoduoliuhua.atlas",
+      "texture_uris": [
+        "spine/baoduoliuhua/baoduoliuhua.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "宝多六花",
     "舰种": "轻巡",

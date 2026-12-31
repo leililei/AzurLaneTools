@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiansui@qiansui",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "千岁 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiansui.png",
-    "thumbnail_uri": "shipicon/qiansui.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiansui.png",
+      "thumbnail_uri": "shipicon/qiansui.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiansui/qiansui.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiansui/qiansui.atlas",
+      "texture_uris": [
+        "spine/qiansui/qiansui.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "千岁",
     "舰种": "轻航",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yuekecheng@yuekecheng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "约克城 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yuekecheng.png",
-    "thumbnail_uri": "shipicon/yuekecheng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yuekecheng.png",
+      "thumbnail_uri": "shipicon/yuekecheng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yuekecheng/yuekecheng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yuekecheng/yuekecheng.atlas",
+      "texture_uris": [
+        "spine/yuekecheng/yuekecheng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "约克城",
     "舰种": "航母",

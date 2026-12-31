@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "halisen@halisen",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "哈里森 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/halisen.png",
-    "thumbnail_uri": "shipicon/halisen.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/halisen.png",
+      "thumbnail_uri": "shipicon/halisen.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/halisen/halisen.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/halisen/halisen.atlas",
+      "texture_uris": [
+        "spine/halisen/halisen.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "哈里森",
     "舰种": "驱逐",

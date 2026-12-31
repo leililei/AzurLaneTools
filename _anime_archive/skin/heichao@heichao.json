@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "heichao@heichao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "黑潮 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/heichao.png",
-    "thumbnail_uri": "shipicon/heichao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/heichao.png",
+      "thumbnail_uri": "shipicon/heichao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/heichao/heichao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/heichao/heichao.atlas",
+      "texture_uris": [
+        "spine/heichao/heichao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "黑潮",
     "舰种": "驱逐",

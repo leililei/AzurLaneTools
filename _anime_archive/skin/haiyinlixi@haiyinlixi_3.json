@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "haiyinlixi@haiyinlixi_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "海因里希亲王 · 花火烂漫的春绘卷"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/haiyinlixi_3.png",
-    "thumbnail_uri": "shipicon/haiyinlixi_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/haiyinlixi_3.png",
+      "thumbnail_uri": "shipicon/haiyinlixi_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/haiyinlixi_3/haiyinlixi_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/haiyinlixi_3/haiyinlixi_3.atlas",
+      "texture_uris": [
+        "spine/haiyinlixi_3/haiyinlixi_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "海因里希亲王",
     "舰种": "重巡",

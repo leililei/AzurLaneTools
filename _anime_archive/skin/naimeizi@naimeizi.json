@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "naimeizi@naimeizi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "奈美子 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/naimeizi.png",
-    "thumbnail_uri": "shipicon/naimeizi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/naimeizi.png",
+      "thumbnail_uri": "shipicon/naimeizi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/naimeizi/naimeizi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/naimeizi/naimeizi.atlas",
+      "texture_uris": [
+        "spine/naimeizi/naimeizi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "奈美子",
     "舰种": "重巡",

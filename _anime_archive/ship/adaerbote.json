@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "adaerbote",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "阿达尔伯特亲王"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/adaerbote.png",
-    "thumbnail_uri": "shipicon/adaerbote.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/adaerbote.png",
+      "thumbnail_uri": "shipicon/adaerbote.png"
+    }
+  ],
   "attributes": {
     "舰种": "重巡",
     "稀有度": "超稀有",

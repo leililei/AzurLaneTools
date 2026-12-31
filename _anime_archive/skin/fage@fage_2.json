@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fage@fage_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "法戈 · 纯白热潮"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fage_2.png",
-    "thumbnail_uri": "shipicon/fage_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fage_2.png",
+      "thumbnail_uri": "shipicon/fage_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fage_2/fage_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fage_2/fage_2.atlas",
+      "texture_uris": [
+        "spine/fage_2/fage_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "法戈",
     "舰种": "轻巡",

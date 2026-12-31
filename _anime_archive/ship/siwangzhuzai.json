@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "siwangzhuzai",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "死亡主宰"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/siwangzhuzai.png",
-    "thumbnail_uri": "shipicon/siwangzhuzai.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/siwangzhuzai.png",
+      "thumbnail_uri": "shipicon/siwangzhuzai.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "超稀有",

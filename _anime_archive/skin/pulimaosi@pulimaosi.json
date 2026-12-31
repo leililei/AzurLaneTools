@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "pulimaosi@pulimaosi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "普利茅斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/pulimaosi.png",
-    "thumbnail_uri": "shipicon/pulimaosi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/pulimaosi.png",
+      "thumbnail_uri": "shipicon/pulimaosi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/pulimaosi/pulimaosi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/pulimaosi/pulimaosi.atlas",
+      "texture_uris": [
+        "spine/pulimaosi/pulimaosi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "普利茅斯",
     "舰种": "轻巡",

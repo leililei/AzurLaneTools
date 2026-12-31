@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiangfeng@jiangfeng_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "江风 · 间奏·黑白"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiangfeng_2.png",
-    "thumbnail_uri": "shipicon/jiangfeng_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiangfeng_2.png",
+      "thumbnail_uri": "shipicon/jiangfeng_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiangfeng_2/jiangfeng_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiangfeng_2/jiangfeng_2.atlas",
+      "texture_uris": [
+        "spine/jiangfeng_2/jiangfeng_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "江风",
     "舰种": "驱逐",

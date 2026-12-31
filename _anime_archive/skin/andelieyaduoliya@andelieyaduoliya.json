@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "andelieyaduoliya@andelieyaduoliya",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "安德烈亚·多利亚 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/andelieyaduoliya.png",
-    "thumbnail_uri": "shipicon/andelieyaduoliya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/andelieyaduoliya.png",
+      "thumbnail_uri": "shipicon/andelieyaduoliya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/andelieyaduoliya/andelieyaduoliya.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/andelieyaduoliya/andelieyaduoliya.atlas",
+      "texture_uris": [
+        "spine/andelieyaduoliya/andelieyaduoliya.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "安德烈亚·多利亚",
     "舰种": "战列",

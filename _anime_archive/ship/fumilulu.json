@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "fumilulu",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "芙米露露"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fumilulu.png",
-    "thumbnail_uri": "shipicon/fumilulu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fumilulu.png",
+      "thumbnail_uri": "shipicon/fumilulu.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "精锐",

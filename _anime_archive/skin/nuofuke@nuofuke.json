@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nuofuke@nuofuke",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "诺福克 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nuofuke.png",
-    "thumbnail_uri": "shipicon/nuofuke.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nuofuke.png",
+      "thumbnail_uri": "shipicon/nuofuke.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nuofuke/nuofuke.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nuofuke/nuofuke.atlas",
+      "texture_uris": [
+        "spine/nuofuke/nuofuke.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "诺福克",
     "舰种": "重巡",

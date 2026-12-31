@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dimiteli@dimiteli",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "迪米特里·顿斯科伊 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dimiteli.png",
-    "thumbnail_uri": "shipicon/dimiteli.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dimiteli.png",
+      "thumbnail_uri": "shipicon/dimiteli.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dimiteli/dimiteli.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dimiteli/dimiteli.atlas",
+      "texture_uris": [
+        "spine/dimiteli/dimiteli.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "迪米特里·顿斯科伊",
     "舰种": "轻巡",

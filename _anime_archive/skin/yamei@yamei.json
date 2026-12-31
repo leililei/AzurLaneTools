@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yamei@yamei",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "双海亚美 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yamei.png",
-    "thumbnail_uri": "shipicon/yamei.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yamei.png",
+      "thumbnail_uri": "shipicon/yamei.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yamei/yamei.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yamei/yamei.atlas",
+      "texture_uris": [
+        "spine/yamei/yamei.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "双海亚美",
     "舰种": "潜艇",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiao@xiao_5",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "晓 · 压轴！忍者戏法！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiao_5.png",
-    "thumbnail_uri": "shipicon/xiao_5.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiao_5.png",
+      "thumbnail_uri": "shipicon/xiao_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiao_5/xiao_5.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiao_5/xiao_5.atlas",
+      "texture_uris": [
+        "spine/xiao_5/xiao_5.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "晓",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "anninvwang@anninvwang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "安妮女王复仇号 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/anninvwang.png",
-    "thumbnail_uri": "shipicon/anninvwang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/anninvwang.png",
+      "thumbnail_uri": "shipicon/anninvwang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/anninvwang/anninvwang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/anninvwang/anninvwang.atlas",
+      "texture_uris": [
+        "spine/anninvwang/anninvwang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "安妮女王复仇号",
     "舰种": "风帆",

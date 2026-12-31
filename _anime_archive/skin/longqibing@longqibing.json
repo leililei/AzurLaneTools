@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "longqibing@longqibing",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "龙骑兵 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/longqibing.png",
-    "thumbnail_uri": "shipicon/longqibing.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/longqibing.png",
+      "thumbnail_uri": "shipicon/longqibing.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/longqibing/longqibing.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/longqibing/longqibing.atlas",
+      "texture_uris": [
+        "spine/longqibing/longqibing.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "龙骑兵",
     "舰种": "驱逐",

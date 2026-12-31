@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiluofu@jiluofu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "基洛夫 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiluofu.png",
-    "thumbnail_uri": "shipicon/jiluofu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiluofu.png",
+      "thumbnail_uri": "shipicon/jiluofu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiluofu/jiluofu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiluofu/jiluofu.atlas",
+      "texture_uris": [
+        "spine/jiluofu/jiluofu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "基洛夫",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fuluoxiluofu@fuluoxiluofu_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伏罗希洛夫 · 山间暖雪"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fuluoxiluofu_2.png",
-    "thumbnail_uri": "shipicon/fuluoxiluofu_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fuluoxiluofu_2.png",
+      "thumbnail_uri": "shipicon/fuluoxiluofu_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fuluoxiluofu_2/fuluoxiluofu_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fuluoxiluofu_2/fuluoxiluofu_2.atlas",
+      "texture_uris": [
+        "spine/fuluoxiluofu_2/fuluoxiluofu_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伏罗希洛夫",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "meiyinci@meiyinci",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "美因茨 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/meiyinci.png",
-    "thumbnail_uri": "shipicon/meiyinci.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/meiyinci.png",
+      "thumbnail_uri": "shipicon/meiyinci.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/meiyinci/meiyinci.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/meiyinci/meiyinci.atlas",
+      "texture_uris": [
+        "spine/meiyinci/meiyinci.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "美因茨",
     "舰种": "轻巡",

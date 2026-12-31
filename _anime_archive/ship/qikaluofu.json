@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "qikaluofu",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "契卡洛夫"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qikaluofu.png",
-    "thumbnail_uri": "shipicon/qikaluofu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qikaluofu.png",
+      "thumbnail_uri": "shipicon/qikaluofu.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "最高方案",

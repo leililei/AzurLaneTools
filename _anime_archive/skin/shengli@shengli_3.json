@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shengli@shengli_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "胜利 · 春之女神的引导"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shengli_3.png",
-    "thumbnail_uri": "shipicon/shengli_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shengli_3.png",
+      "thumbnail_uri": "shipicon/shengli_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shengli_3/shengli_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shengli_3/shengli_3.atlas",
+      "texture_uris": [
+        "spine/shengli_3/shengli_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "胜利",
     "舰种": "航母",

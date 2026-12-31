@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiye@qiye_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "企业 · 驯鹿之主"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiye_2.png",
-    "thumbnail_uri": "shipicon/qiye_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiye_2.png",
+      "thumbnail_uri": "shipicon/qiye_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiye_2/qiye_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiye_2/qiye_2.atlas",
+      "texture_uris": [
+        "spine/qiye_2/qiye_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "企业",
     "舰种": "航母",

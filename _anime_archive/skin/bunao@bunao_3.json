@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bunao@bunao_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "不挠 · 慵懒的领航员小姐"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bunao_3.png",
-    "thumbnail_uri": "shipicon/bunao_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bunao_3.png",
+      "thumbnail_uri": "shipicon/bunao_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bunao_3/bunao_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bunao_3/bunao_3.atlas",
+      "texture_uris": [
+        "spine/bunao_3/bunao_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "不挠",
     "舰种": "航母",

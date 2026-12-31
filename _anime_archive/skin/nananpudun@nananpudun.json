@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nananpudun@nananpudun",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "南安普顿 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nananpudun.png",
-    "thumbnail_uri": "shipicon/nananpudun.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nananpudun.png",
+      "thumbnail_uri": "shipicon/nananpudun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nananpudun/nananpudun.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nananpudun/nananpudun.atlas",
+      "texture_uris": [
+        "spine/nananpudun/nananpudun.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "南安普顿",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "wensensi",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "文森斯"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wensensi.png",
-    "thumbnail_uri": "shipicon/wensensi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wensensi.png",
+      "thumbnail_uri": "shipicon/wensensi.png"
+    }
+  ],
   "attributes": {
     "舰种": "重巡",
     "稀有度": "精锐",

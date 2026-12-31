@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ying@ying",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "鹰 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ying.png",
-    "thumbnail_uri": "shipicon/ying.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ying.png",
+      "thumbnail_uri": "shipicon/ying.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ying/ying.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ying/ying.atlas",
+      "texture_uris": [
+        "spine/ying/ying.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "鹰",
     "舰种": "航母",

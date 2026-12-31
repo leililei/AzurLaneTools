@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "vtuber_shion@vtuber_shion",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "紫咲诗音 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/vtuber_shion.png",
-    "thumbnail_uri": "shipicon/vtuber_shion.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/vtuber_shion.png",
+      "thumbnail_uri": "shipicon/vtuber_shion.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/vtuber_shion/vtuber_shion.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/vtuber_shion/vtuber_shion.atlas",
+      "texture_uris": [
+        "spine/vtuber_shion/Vtuber_Shion.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "紫咲诗音",
     "舰种": "轻航",

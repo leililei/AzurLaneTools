@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qinchao@qinchao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "亲潮 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qinchao.png",
-    "thumbnail_uri": "shipicon/qinchao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qinchao.png",
+      "thumbnail_uri": "shipicon/qinchao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qinchao/qinchao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qinchao/qinchao.atlas",
+      "texture_uris": [
+        "spine/qinchao/qinchao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "亲潮",
     "舰种": "驱逐",

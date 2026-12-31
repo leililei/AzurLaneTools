@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aierdeliqi@aierdeliqi_7",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "埃尔德里奇 · 太空中秋节"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aierdeliqi_7.png",
-    "thumbnail_uri": "shipicon/aierdeliqi_7.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aierdeliqi_7.png",
+      "thumbnail_uri": "shipicon/aierdeliqi_7.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aierdeliqi_7/aierdeliqi_7.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aierdeliqi_7/aierdeliqi_7.atlas",
+      "texture_uris": [
+        "spine/aierdeliqi_7/aierdeliqi_7.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "埃尔德里奇",
     "舰种": "驱逐",

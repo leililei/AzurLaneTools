@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "beilaosenlin@beilaosenlin_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "贝劳森林 · 水色疗愈"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beilaosenlin_2.png",
-    "thumbnail_uri": "shipicon/beilaosenlin_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beilaosenlin_2.png",
+      "thumbnail_uri": "shipicon/beilaosenlin_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/beilaosenlin_2/beilaosenlin_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/beilaosenlin_2/beilaosenlin_2.atlas",
+      "texture_uris": [
+        "spine/beilaosenlin_2/beilaosenlin_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "贝劳森林",
     "舰种": "轻航",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "saiwasituoboer@saiwasituoboer",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "塞瓦斯托波尔 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/saiwasituoboer.png",
-    "thumbnail_uri": "shipicon/saiwasituoboer.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/saiwasituoboer.png",
+      "thumbnail_uri": "shipicon/saiwasituoboer.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/saiwasituoboer/saiwasituoboer.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/saiwasituoboer/saiwasituoboer.atlas",
+      "texture_uris": [
+        "spine/saiwasituoboer/saiwasituoboer.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "塞瓦斯托波尔",
     "舰种": "战列",

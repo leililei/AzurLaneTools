@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aimierbeierding@aimierbeierding_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "埃米尔·贝尔汀 · 芬芳的舞姬"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aimierbeierding_4.png",
-    "thumbnail_uri": "shipicon/aimierbeierding_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aimierbeierding_4.png",
+      "thumbnail_uri": "shipicon/aimierbeierding_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aimierbeierding_4/aimierbeierding_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aimierbeierding_4/aimierbeierding_4.atlas",
+      "texture_uris": [
+        "spine/aimierbeierding_4/aimierbeierding_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "埃米尔·贝尔汀",
     "舰种": "轻巡",

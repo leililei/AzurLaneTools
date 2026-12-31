@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "changbo@changbo_5",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "长波 · 温软甜乡"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/changbo_5.png",
-    "thumbnail_uri": "shipicon/changbo_5.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/changbo_5.png",
+      "thumbnail_uri": "shipicon/changbo_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/changbo_5/changbo_5.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/changbo_5/changbo_5.atlas",
+      "texture_uris": [
+        "spine/changbo_5/changbo_5.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "长波",
     "舰种": "驱逐",

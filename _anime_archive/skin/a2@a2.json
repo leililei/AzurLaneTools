@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "a2@a2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "A2 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/a2.png",
-    "thumbnail_uri": "shipicon/a2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/a2.png",
+      "thumbnail_uri": "shipicon/a2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/a2/a2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/a2/a2.atlas",
+      "texture_uris": [
+        "spine/a2/A2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "A2",
     "舰种": "重巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "pucimaosi@pucimaosi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "朴茨茅斯冒险号 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/pucimaosi.png",
-    "thumbnail_uri": "shipicon/pucimaosi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/pucimaosi.png",
+      "thumbnail_uri": "shipicon/pucimaosi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/pucimaosi/pucimaosi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/pucimaosi/pucimaosi.atlas",
+      "texture_uris": [
+        "spine/pucimaosi/pucimaosi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "朴茨茅斯冒险号",
     "舰种": "风帆",

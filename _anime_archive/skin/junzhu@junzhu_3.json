@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "junzhu@junzhu_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "君主 · 赭红爵祿"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/junzhu_3.png",
-    "thumbnail_uri": "shipicon/junzhu_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/junzhu_3.png",
+      "thumbnail_uri": "shipicon/junzhu_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/junzhu_3/junzhu_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/junzhu_3/junzhu_3.atlas",
+      "texture_uris": [
+        "spine/junzhu_3/junzhu_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "君主",
     "舰种": "战列",

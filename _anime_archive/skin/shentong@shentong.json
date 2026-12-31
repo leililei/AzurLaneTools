@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shentong@shentong",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "神通 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shentong.png",
-    "thumbnail_uri": "shipicon/shentong.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shentong.png",
+      "thumbnail_uri": "shipicon/shentong.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shentong/shentong.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shentong/shentong.atlas",
+      "texture_uris": [
+        "spine/shentong/shentong.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "神通",
     "舰种": "轻巡",

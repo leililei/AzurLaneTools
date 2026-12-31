@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "bangfeng",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "滨风"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bangfeng.png",
-    "thumbnail_uri": "shipicon/bangfeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bangfeng.png",
+      "thumbnail_uri": "shipicon/bangfeng.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "稀有",

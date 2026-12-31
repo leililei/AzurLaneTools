@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lafeiii@lafeiii_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "拉菲II · 兔兔城主的巡游间隙"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lafeiii_4.png",
-    "thumbnail_uri": "shipicon/lafeiii_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lafeiii_4.png",
+      "thumbnail_uri": "shipicon/lafeiii_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lafeiii_4/lafeiii_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lafeiii_4/lafeiii_4.atlas",
+      "texture_uris": [
+        "spine/lafeiii_4/lafeiII_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "拉菲II",
     "舰种": "驱逐",

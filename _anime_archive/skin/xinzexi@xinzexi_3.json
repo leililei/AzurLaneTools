@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xinzexi@xinzexi_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "新泽西 · 盛夏的闲暇"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xinzexi_3.png",
-    "thumbnail_uri": "shipicon/xinzexi_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xinzexi_3.png",
+      "thumbnail_uri": "shipicon/xinzexi_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xinzexi_3/xinzexi_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xinzexi_3/xinzexi_3.atlas",
+      "texture_uris": [
+        "spine/xinzexi_3/xinzexi_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "新泽西",
     "舰种": "战列",

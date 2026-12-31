@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "songfeng@songfeng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "松风 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/songfeng.png",
-    "thumbnail_uri": "shipicon/songfeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/songfeng.png",
+      "thumbnail_uri": "shipicon/songfeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/songfeng/songfeng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/songfeng/songfeng.atlas",
+      "texture_uris": [
+        "spine/songfeng/songfeng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "松风",
     "舰种": "驱逐",

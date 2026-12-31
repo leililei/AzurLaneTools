@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lafei@lafei_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "拉菲 · 雪兔与苹果糖"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lafei_3.png",
-    "thumbnail_uri": "shipicon/lafei_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lafei_3.png",
+      "thumbnail_uri": "shipicon/lafei_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lafei_3/lafei_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lafei_3/lafei_3.atlas",
+      "texture_uris": [
+        "spine/lafei_3/lafei_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "拉菲",
     "舰种": "驱逐",

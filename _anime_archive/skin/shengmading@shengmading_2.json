@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shengmading@shengmading_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "圣马丁号 · 光辉之影"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shengmading_2.png",
-    "thumbnail_uri": "shipicon/shengmading_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shengmading_2.png",
+      "thumbnail_uri": "shipicon/shengmading_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shengmading_2/shengmading_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shengmading_2/shengmading_2.atlas",
+      "texture_uris": [
+        "spine/shengmading_2/shengmading_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "圣马丁号",
     "舰种": "风帆",

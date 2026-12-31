@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhuifeng@zhuifeng_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "追风 · 纸砚墨梅"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhuifeng_2.png",
-    "thumbnail_uri": "shipicon/zhuifeng_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhuifeng_2.png",
+      "thumbnail_uri": "shipicon/zhuifeng_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhuifeng_2/zhuifeng_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhuifeng_2/zhuifeng_2.atlas",
+      "texture_uris": [
+        "spine/zhuifeng_2/zhuifeng_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "追风",
     "舰种": "驱逐",

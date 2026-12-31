@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aerhangeersike@aerhangeersike",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿尔汉格尔斯克 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aerhangeersike.png",
-    "thumbnail_uri": "shipicon/aerhangeersike.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aerhangeersike.png",
+      "thumbnail_uri": "shipicon/aerhangeersike.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aerhangeersike/aerhangeersike.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aerhangeersike/aerhangeersike.atlas",
+      "texture_uris": [
+        "spine/aerhangeersike/aerhangeersike.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿尔汉格尔斯克",
     "舰种": "战列",

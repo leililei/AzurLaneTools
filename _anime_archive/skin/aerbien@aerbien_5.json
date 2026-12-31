@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aerbien@aerbien_5",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿尔比恩 · 生涩的游戏时光"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aerbien_5.png",
-    "thumbnail_uri": "shipicon/aerbien_5.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aerbien_5.png",
+      "thumbnail_uri": "shipicon/aerbien_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aerbien_5/aerbien_5.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aerbien_5/aerbien_5.atlas",
+      "texture_uris": [
+        "spine/aerbien_5/aerbien_5.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿尔比恩",
     "舰种": "轻航",

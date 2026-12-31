@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "quejie@quejie_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "确捷 · 盛夏的特别服务"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/quejie_4.png",
-    "thumbnail_uri": "shipicon/quejie_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/quejie_4.png",
+      "thumbnail_uri": "shipicon/quejie_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/quejie_4/quejie_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/quejie_4/quejie_4.atlas",
+      "texture_uris": [
+        "spine/quejie_4/quejie_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "确捷",
     "舰种": "轻巡",

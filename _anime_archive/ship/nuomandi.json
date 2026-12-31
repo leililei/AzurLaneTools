@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "nuomandi",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "诺曼底"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nuomandi.png",
-    "thumbnail_uri": "shipicon/nuomandi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nuomandi.png",
+      "thumbnail_uri": "shipicon/nuomandi.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "海上传奇",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yindianna@yindianna_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "印第安纳 · 酒馆大劫案"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yindianna_2.png",
-    "thumbnail_uri": "shipicon/yindianna_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yindianna_2.png",
+      "thumbnail_uri": "shipicon/yindianna_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yindianna_2/yindianna_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yindianna_2/yindianna_2.atlas",
+      "texture_uris": [
+        "spine/yindianna_2/yindianna_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "印第安纳",
     "舰种": "战列",

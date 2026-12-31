@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yade@yade",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "亚德 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yade.png",
-    "thumbnail_uri": "shipicon/yade.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yade.png",
+      "thumbnail_uri": "shipicon/yade.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yade/yade.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yade/yade.atlas",
+      "texture_uris": [
+        "spine/yade/yade.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "亚德",
     "舰种": "轻航",

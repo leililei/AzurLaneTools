@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aierdeliqi@aierdeliqi_5",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "埃尔德里奇 · 喵喵偶像团？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aierdeliqi_5.png",
-    "thumbnail_uri": "shipicon/aierdeliqi_5.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aierdeliqi_5.png",
+      "thumbnail_uri": "shipicon/aierdeliqi_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aierdeliqi_5/aierdeliqi_5.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aierdeliqi_5/aierdeliqi_5.atlas",
+      "texture_uris": [
+        "spine/aierdeliqi_5/aierdeliqi_5.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "埃尔德里奇",
     "舰种": "驱逐",

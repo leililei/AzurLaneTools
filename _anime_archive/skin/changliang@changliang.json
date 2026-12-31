@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "changliang@changliang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "长良 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/changliang.png",
-    "thumbnail_uri": "shipicon/changliang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/changliang.png",
+      "thumbnail_uri": "shipicon/changliang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/changliang/changliang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/changliang/changliang.atlas",
+      "texture_uris": [
+        "spine/changliang/changliang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "长良",
     "舰种": "轻巡",

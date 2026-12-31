@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "hongseshanmai@hongseshanmai_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "红色山脉 · 盲打练习：触觉麻将"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hongseshanmai_2.png",
-    "thumbnail_uri": "shipicon/hongseshanmai_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hongseshanmai_2.png",
+      "thumbnail_uri": "shipicon/hongseshanmai_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/hongseshanmai_2/hongseshanmai_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/hongseshanmai_2/hongseshanmai_2.atlas",
+      "texture_uris": [
+        "spine/hongseshanmai_2/hongseshanmai_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "红色山脉",
     "舰种": "轻巡",

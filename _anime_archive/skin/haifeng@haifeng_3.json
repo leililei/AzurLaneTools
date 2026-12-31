@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "haifeng@haifeng_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "海风 · 渐近的步伐"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/haifeng_3.png",
-    "thumbnail_uri": "shipicon/haifeng_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/haifeng_3.png",
+      "thumbnail_uri": "shipicon/haifeng_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/haifeng_3/haifeng_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/haifeng_3/haifeng_3.atlas",
+      "texture_uris": [
+        "spine/haifeng_3/haifeng_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "海风",
     "舰种": "驱逐",

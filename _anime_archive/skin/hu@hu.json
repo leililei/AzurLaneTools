@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "hu@hu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "虎 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hu.png",
-    "thumbnail_uri": "shipicon/hu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hu.png",
+      "thumbnail_uri": "shipicon/hu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/hu/hu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/hu/hu.atlas",
+      "texture_uris": [
+        "spine/hu/hu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "虎",
     "舰种": "轻巡",

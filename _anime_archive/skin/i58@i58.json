@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "i58@i58",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伊58 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/i58.png",
-    "thumbnail_uri": "shipicon/i58.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/i58.png",
+      "thumbnail_uri": "shipicon/i58.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/i58/i58.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/i58/i58.atlas",
+      "texture_uris": [
+        "spine/i58/I58.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伊58",
     "舰种": "潜艇",

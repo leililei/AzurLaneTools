@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "beiqi@beiqi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "贝奇 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beiqi.png",
-    "thumbnail_uri": "shipicon/beiqi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beiqi.png",
+      "thumbnail_uri": "shipicon/beiqi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/beiqi/beiqi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/beiqi/beiqi.atlas",
+      "texture_uris": [
+        "spine/beiqi/beiqi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "贝奇",
     "舰种": "驱逐",

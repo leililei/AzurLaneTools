@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huayue@huayue_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "花月 · 白昼月、盛夏之华"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huayue_3.png",
-    "thumbnail_uri": "shipicon/huayue_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huayue_3.png",
+      "thumbnail_uri": "shipicon/huayue_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huayue_3/huayue_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huayue_3/huayue_3.atlas",
+      "texture_uris": [
+        "spine/huayue_3/huayue_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "花月",
     "舰种": "驱逐",

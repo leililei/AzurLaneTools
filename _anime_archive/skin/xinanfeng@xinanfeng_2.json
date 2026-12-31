@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xinanfeng@xinanfeng_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "西南风 · 水手向西南进发！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xinanfeng_2.png",
-    "thumbnail_uri": "shipicon/xinanfeng_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xinanfeng_2.png",
+      "thumbnail_uri": "shipicon/xinanfeng_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xinanfeng_2/xinanfeng_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xinanfeng_2/xinanfeng_2.atlas",
+      "texture_uris": [
+        "spine/xinanfeng_2/xinanfeng_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "西南风",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aerfuleiduo@aerfuleiduo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿尔弗雷多·奥里亚尼 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aerfuleiduo.png",
-    "thumbnail_uri": "shipicon/aerfuleiduo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aerfuleiduo.png",
+      "thumbnail_uri": "shipicon/aerfuleiduo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aerfuleiduo/aerfuleiduo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aerfuleiduo/aerfuleiduo.atlas",
+      "texture_uris": [
+        "spine/aerfuleiduo/aerfuleiduo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿尔弗雷多·奥里亚尼",
     "舰种": "驱逐",

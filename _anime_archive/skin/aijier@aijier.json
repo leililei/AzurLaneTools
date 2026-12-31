@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aijier@aijier",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "埃吉尔 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aijier.png",
-    "thumbnail_uri": "shipicon/aijier.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aijier.png",
+      "thumbnail_uri": "shipicon/aijier.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aijier/aijier.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aijier/aijier.atlas",
+      "texture_uris": [
+        "spine/aijier/aijier.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "埃吉尔",
     "舰种": "超巡",

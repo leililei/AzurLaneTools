@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "kaixuan",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "凯旋"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kaixuan.png",
-    "thumbnail_uri": "shipicon/kaixuan.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kaixuan.png",
+      "thumbnail_uri": "shipicon/kaixuan.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "超稀有",

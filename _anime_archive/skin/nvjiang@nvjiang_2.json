@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nvjiang@nvjiang_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "女将 · 小小的管弦乐队"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nvjiang_2.png",
-    "thumbnail_uri": "shipicon/nvjiang_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nvjiang_2.png",
+      "thumbnail_uri": "shipicon/nvjiang_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nvjiang_2/nvjiang_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nvjiang_2/nvjiang_2.atlas",
+      "texture_uris": [
+        "spine/nvjiang_2/nvjiang_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "女将",
     "舰种": "驱逐",

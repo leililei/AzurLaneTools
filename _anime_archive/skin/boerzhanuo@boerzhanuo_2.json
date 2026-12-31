@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "boerzhanuo@boerzhanuo_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "博尔扎诺 · 旋舞之刻"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/boerzhanuo_2.png",
-    "thumbnail_uri": "shipicon/boerzhanuo_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/boerzhanuo_2.png",
+      "thumbnail_uri": "shipicon/boerzhanuo_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/boerzhanuo_2/boerzhanuo_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/boerzhanuo_2/boerzhanuo_2.atlas",
+      "texture_uris": [
+        "spine/boerzhanuo_2/boerzhanuo_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "博尔扎诺",
     "舰种": "重巡",

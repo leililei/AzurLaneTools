@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "haiqi",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "海圻"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/haiqi.png",
-    "thumbnail_uri": "shipicon/haiqi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/haiqi.png",
+      "thumbnail_uri": "shipicon/haiqi.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "精锐",

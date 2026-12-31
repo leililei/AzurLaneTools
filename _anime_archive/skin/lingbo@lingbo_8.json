@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lingbo@lingbo_8",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "绫波 · 新年的愿望"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lingbo_8.png",
-    "thumbnail_uri": "shipicon/lingbo_8.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lingbo_8.png",
+      "thumbnail_uri": "shipicon/lingbo_8.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lingbo_8/lingbo_8.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lingbo_8/lingbo_8.atlas",
+      "texture_uris": [
+        "spine/lingbo_8/lingbo_8.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "绫波",
     "舰种": "驱逐",

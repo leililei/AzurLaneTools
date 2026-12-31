@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "banrenma@banrenma",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "半人马 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/banrenma.png",
-    "thumbnail_uri": "shipicon/banrenma.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/banrenma.png",
+      "thumbnail_uri": "shipicon/banrenma.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/banrenma/banrenma.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/banrenma/banrenma.atlas",
+      "texture_uris": [
+        "spine/banrenma/banrenma.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "半人马",
     "舰种": "轻航",

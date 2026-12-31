@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xinnong_younv@xinnong_younv",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "小信浓 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xinnong_younv.png",
-    "thumbnail_uri": "shipicon/xinnong_younv.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xinnong_younv.png",
+      "thumbnail_uri": "shipicon/xinnong_younv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xinnong_younv/xinnong_younv.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xinnong_younv/xinnong_younv.atlas",
+      "texture_uris": [
+        "spine/xinnong_younv/xinnong_younv.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "小信浓",
     "舰种": "航母",

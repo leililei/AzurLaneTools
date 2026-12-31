@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiafuerbojue@jiafuerbojue_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "加富尔伯爵 · 激战的盛夏海滩"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiafuerbojue_2.png",
-    "thumbnail_uri": "shipicon/jiafuerbojue_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiafuerbojue_2.png",
+      "thumbnail_uri": "shipicon/jiafuerbojue_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiafuerbojue_2/jiafuerbojue_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiafuerbojue_2/jiafuerbojue_2.atlas",
+      "texture_uris": [
+        "spine/jiafuerbojue_2/jiafuerbojue_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "加富尔伯爵",
     "舰种": "战列",

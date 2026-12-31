@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lafeier@lafeier_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "拉斐尔 · 爱与美的秘密珍藏"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lafeier_2.png",
-    "thumbnail_uri": "shipicon/lafeier_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lafeier_2.png",
+      "thumbnail_uri": "shipicon/lafeier_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lafeier_2/lafeier_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lafeier_2/lafeier_2.atlas",
+      "texture_uris": [
+        "spine/lafeier_2/lafeier_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "拉斐尔",
     "舰种": "战列",

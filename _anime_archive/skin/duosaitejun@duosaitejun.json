@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "duosaitejun@duosaitejun",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "多塞特郡 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/duosaitejun.png",
-    "thumbnail_uri": "shipicon/duosaitejun.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/duosaitejun.png",
+      "thumbnail_uri": "shipicon/duosaitejun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/duosaitejun/duosaitejun.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/duosaitejun/duosaitejun.atlas",
+      "texture_uris": [
+        "spine/duosaitejun/duosaitejun.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "多塞特郡",
     "舰种": "重巡",

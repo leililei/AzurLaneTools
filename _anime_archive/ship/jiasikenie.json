@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "jiasikenie",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "加斯科涅"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiasikenie.png",
-    "thumbnail_uri": "shipicon/jiasikenie.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiasikenie.png",
+      "thumbnail_uri": "shipicon/jiasikenie.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "最高方案",

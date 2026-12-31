@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ladefute@ladefute",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "拉德福特 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ladefute.png",
-    "thumbnail_uri": "shipicon/ladefute.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ladefute.png",
+      "thumbnail_uri": "shipicon/ladefute.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ladefute/ladefute.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ladefute/ladefute.atlas",
+      "texture_uris": [
+        "spine/ladefute/ladefute.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "拉德福特",
     "舰种": "驱逐",

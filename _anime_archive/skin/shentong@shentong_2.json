@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shentong@shentong_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "神通 · 军师大人@休假中"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shentong_2.png",
-    "thumbnail_uri": "shipicon/shentong_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shentong_2.png",
+      "thumbnail_uri": "shipicon/shentong_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shentong_2/shentong_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shentong_2/shentong_2.atlas",
+      "texture_uris": [
+        "spine/shentong_2/shentong_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "神通",
     "舰种": "轻巡",

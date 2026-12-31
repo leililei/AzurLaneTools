@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "daofeng@daofeng_7",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "岛风 · 白兔一动也不动"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/daofeng_7.png",
-    "thumbnail_uri": "shipicon/daofeng_7.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/daofeng_7.png",
+      "thumbnail_uri": "shipicon/daofeng_7.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/daofeng_7/daofeng_7.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/daofeng_7/daofeng_7.atlas",
+      "texture_uris": [
+        "spine/daofeng_7/daofeng_7.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "岛风",
     "舰种": "驱逐",

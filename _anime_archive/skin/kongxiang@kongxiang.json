@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kongxiang@kongxiang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "空想 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kongxiang.png",
-    "thumbnail_uri": "shipicon/kongxiang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kongxiang.png",
+      "thumbnail_uri": "shipicon/kongxiang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kongxiang/kongxiang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kongxiang/kongxiang.atlas",
+      "texture_uris": [
+        "spine/kongxiang/kongxiang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "空想",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gaoxiong@gaoxiong_7",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "高雄 · 武者的“内在”修养"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gaoxiong_7.png",
-    "thumbnail_uri": "shipicon/gaoxiong_7.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gaoxiong_7.png",
+      "thumbnail_uri": "shipicon/gaoxiong_7.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gaoxiong_7/gaoxiong_7.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gaoxiong_7/gaoxiong_7.atlas",
+      "texture_uris": [
+        "spine/gaoxiong_7/gaoxiong_7.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "高雄",
     "舰种": "重巡",

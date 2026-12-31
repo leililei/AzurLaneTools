@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "beierfasite",
   "links": [
     {
@@ -88,11 +85,13 @@
   "name_i18n": {
     "zh-CN": "贝尔法斯特"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beierfasite.png",
-    "thumbnail_uri": "shipicon/beierfasite.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beierfasite.png",
+      "thumbnail_uri": "shipicon/beierfasite.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

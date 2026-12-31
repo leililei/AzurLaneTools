@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiefeierde@xiefeierde_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "谢菲尔德 · 二重生活？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiefeierde_2.png",
-    "thumbnail_uri": "shipicon/xiefeierde_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiefeierde_2.png",
+      "thumbnail_uri": "shipicon/xiefeierde_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiefeierde_2/xiefeierde_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiefeierde_2/xiefeierde_2.atlas",
+      "texture_uris": [
+        "spine/xiefeierde_2/xiefeierde_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "谢菲尔德",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wuzang@wuzang_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "武藏 · 紫藤花的无瑕心意"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wuzang_h.png",
-    "thumbnail_uri": "shipicon/wuzang_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wuzang_h.png",
+      "thumbnail_uri": "shipicon/wuzang_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wuzang_h/wuzang_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wuzang_h/wuzang_h.atlas",
+      "texture_uris": [
+        "spine/wuzang_h/wuzang_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "武藏",
     "舰种": "战列",

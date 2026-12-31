@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "nana_tolove",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "娜娜·阿丝达·戴比路克"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nana_tolove.png",
-    "thumbnail_uri": "shipicon/nana_tolove.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nana_tolove.png",
+      "thumbnail_uri": "shipicon/nana_tolove.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "超稀有",

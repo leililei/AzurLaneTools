@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shengluyisi@shengluyisi_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "圣路易斯 · 圣路易斯·改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shengluyisi_g.png",
-    "thumbnail_uri": "shipicon/shengluyisi_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shengluyisi_g.png",
+      "thumbnail_uri": "shipicon/shengluyisi_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shengluyisi_g/shengluyisi_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shengluyisi_g/shengluyisi_g.atlas",
+      "texture_uris": [
+        "spine/shengluyisi_g/shengluyisi_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "圣路易斯",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "anshan",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "鞍山"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/anshan.png",
-    "thumbnail_uri": "shipicon/anshan.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/anshan.png",
+      "thumbnail_uri": "shipicon/anshan.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

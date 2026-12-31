@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "liekexingdunii@liekexingdunii",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "列克星敦II · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/liekexingdunii.png",
-    "thumbnail_uri": "shipicon/liekexingdunii.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/liekexingdunii.png",
+      "thumbnail_uri": "shipicon/liekexingdunii.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/liekexingdunii/liekexingdunii.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/liekexingdunii/liekexingdunii.atlas",
+      "texture_uris": [
+        "spine/liekexingdunii/liekexingdunII.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "列克星敦II",
     "舰种": "航母",

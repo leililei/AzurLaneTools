@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiagu@jiagu_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "加古 · 加古.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiagu_g.png",
-    "thumbnail_uri": "shipicon/jiagu_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiagu_g.png",
+      "thumbnail_uri": "shipicon/jiagu_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiagu_g/jiagu_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiagu_g/jiagu_g.atlas",
+      "texture_uris": [
+        "spine/jiagu_g/jiagu_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "加古",
     "舰种": "重巡",

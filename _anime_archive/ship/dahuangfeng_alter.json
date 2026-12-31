@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "dahuangfeng_alter",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "大黄蜂·META"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dahuangfeng_alter.png",
-    "thumbnail_uri": "shipicon/dahuangfeng_alter.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dahuangfeng_alter.png",
+      "thumbnail_uri": "shipicon/dahuangfeng_alter.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "超稀有",

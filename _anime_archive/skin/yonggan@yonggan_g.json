@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yonggan@yonggan_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "勇敢 · 勇敢·改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yonggan_g.png",
-    "thumbnail_uri": "shipicon/yonggan_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yonggan_g.png",
+      "thumbnail_uri": "shipicon/yonggan_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yonggan_g/yonggan_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yonggan_g/yonggan_g.atlas",
+      "texture_uris": [
+        "spine/yonggan_g/yonggan_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "勇敢",
     "舰种": "驱逐",

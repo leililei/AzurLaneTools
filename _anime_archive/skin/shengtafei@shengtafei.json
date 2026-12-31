@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shengtafei@shengtafei",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "圣塔菲 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shengtafei.png",
-    "thumbnail_uri": "shipicon/shengtafei.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shengtafei.png",
+      "thumbnail_uri": "shipicon/shengtafei.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shengtafei/shengtafei.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shengtafei/shengtafei.atlas",
+      "texture_uris": [
+        "spine/shengtafei/shengtafei.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "圣塔菲",
     "舰种": "轻巡",

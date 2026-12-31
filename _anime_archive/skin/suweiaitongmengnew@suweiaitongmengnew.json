@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "suweiaitongmengnew@suweiaitongmengnew",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "苏维埃同盟 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/suweiaitongmengnew.png",
-    "thumbnail_uri": "shipicon/suweiaitongmengnew.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/suweiaitongmengnew.png",
+      "thumbnail_uri": "shipicon/suweiaitongmengnew.png"
+    }
+  ],
   "attributes": {
     "舰船": "苏维埃同盟",
     "舰种": "战列",

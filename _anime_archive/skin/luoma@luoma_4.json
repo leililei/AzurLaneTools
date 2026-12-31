@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "luoma@luoma_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "罗马 · 罗马的假日"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/luoma_4.png",
-    "thumbnail_uri": "shipicon/luoma_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/luoma_4.png",
+      "thumbnail_uri": "shipicon/luoma_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/luoma_4/luoma_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/luoma_4/luoma_4.atlas",
+      "texture_uris": [
+        "spine/luoma_4/luoma_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "罗马",
     "舰种": "战列",

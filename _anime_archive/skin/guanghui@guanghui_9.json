@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "guanghui@guanghui_9",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "光辉 · 幽影徘徊之夜"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/guanghui_9.png",
-    "thumbnail_uri": "shipicon/guanghui_9.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/guanghui_9.png",
+      "thumbnail_uri": "shipicon/guanghui_9.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/guanghui_9/guanghui_9.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/guanghui_9/guanghui_9.atlas",
+      "texture_uris": [
+        "spine/guanghui_9/guanghui_9.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "光辉",
     "舰种": "航母",

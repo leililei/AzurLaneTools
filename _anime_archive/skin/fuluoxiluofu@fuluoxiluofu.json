@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fuluoxiluofu@fuluoxiluofu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伏罗希洛夫 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fuluoxiluofu.png",
-    "thumbnail_uri": "shipicon/fuluoxiluofu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fuluoxiluofu.png",
+      "thumbnail_uri": "shipicon/fuluoxiluofu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fuluoxiluofu/fuluoxiluofu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fuluoxiluofu/fuluoxiluofu.atlas",
+      "texture_uris": [
+        "spine/fuluoxiluofu/fuluoxiluofu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伏罗希洛夫",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yingyong@yingyong",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "英勇 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yingyong.png",
-    "thumbnail_uri": "shipicon/yingyong.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yingyong.png",
+      "thumbnail_uri": "shipicon/yingyong.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yingyong/yingyong.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yingyong/yingyong.atlas",
+      "texture_uris": [
+        "spine/yingyong/yingyong.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "英勇",
     "舰种": "战列",

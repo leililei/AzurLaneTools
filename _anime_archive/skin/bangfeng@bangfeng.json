@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bangfeng@bangfeng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "滨风 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bangfeng.png",
-    "thumbnail_uri": "shipicon/bangfeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bangfeng.png",
+      "thumbnail_uri": "shipicon/bangfeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bangfeng/bangfeng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bangfeng/bangfeng.atlas",
+      "texture_uris": [
+        "spine/bangfeng/bangfeng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "滨风",
     "舰种": "驱逐",

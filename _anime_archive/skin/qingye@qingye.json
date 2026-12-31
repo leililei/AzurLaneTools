@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qingye@qingye",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "青叶 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qingye.png",
-    "thumbnail_uri": "shipicon/qingye.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qingye.png",
+      "thumbnail_uri": "shipicon/qingye.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qingye/qingye.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qingye/qingye.atlas",
+      "texture_uris": [
+        "spine/qingye/qingye.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "青叶",
     "舰种": "重巡",

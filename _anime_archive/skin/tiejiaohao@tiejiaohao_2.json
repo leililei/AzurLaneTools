@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tiejiaohao@tiejiaohao_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "铁角号 · 迷惘的堕天使"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tiejiaohao_2.png",
-    "thumbnail_uri": "shipicon/tiejiaohao_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tiejiaohao_2.png",
+      "thumbnail_uri": "shipicon/tiejiaohao_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tiejiaohao_2/tiejiaohao_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tiejiaohao_2/tiejiaohao_2.atlas",
+      "texture_uris": [
+        "spine/tiejiaohao_2/tiejiaohao_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "铁角号",
     "舰种": "风帆",

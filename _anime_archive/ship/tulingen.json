@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "tulingen",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "图林根"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tulingen.png",
-    "thumbnail_uri": "shipicon/tulingen.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tulingen.png",
+      "thumbnail_uri": "shipicon/tulingen.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "精锐",

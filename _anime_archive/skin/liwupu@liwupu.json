@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "liwupu@liwupu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "利物浦 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/liwupu.png",
-    "thumbnail_uri": "shipicon/liwupu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/liwupu.png",
+      "thumbnail_uri": "shipicon/liwupu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/liwupu/liwupu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/liwupu/liwupu.atlas",
+      "texture_uris": [
+        "spine/liwupu/liwupu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "利物浦",
     "舰种": "轻巡",

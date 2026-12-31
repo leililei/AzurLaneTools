@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aimannuaier@aimannuaier_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "埃曼努埃尔·佩萨格诺 · 后台准备时间"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aimannuaier_2.png",
-    "thumbnail_uri": "shipicon/aimannuaier_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aimannuaier_2.png",
+      "thumbnail_uri": "shipicon/aimannuaier_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aimannuaier_2/aimannuaier_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aimannuaier_2/aimannuaier_2.atlas",
+      "texture_uris": [
+        "spine/aimannuaier_2/aimannuaier_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "埃曼努埃尔·佩萨格诺",
     "舰种": "驱逐",

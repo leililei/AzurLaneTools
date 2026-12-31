@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "qibolin",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "齐柏林伯爵"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qibolin.png",
-    "thumbnail_uri": "shipicon/qibolin.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qibolin.png",
+      "thumbnail_uri": "shipicon/qibolin.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "超稀有",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "qiannai_doa",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "千乃"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiannai_doa.png",
-    "thumbnail_uri": "shipicon/qiannai_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiannai_doa.png",
+      "thumbnail_uri": "shipicon/qiannai_doa.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

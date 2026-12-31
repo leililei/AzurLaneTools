@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zuishang@zuishang_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "最上 · 最上.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zuishang_g.png",
-    "thumbnail_uri": "shipicon/zuishang_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zuishang_g.png",
+      "thumbnail_uri": "shipicon/zuishang_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zuishang_g/zuishang_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zuishang_g/zuishang_g.atlas",
+      "texture_uris": [
+        "spine/zuishang_g/zuishang_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "最上",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mali@mali",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "玛丽·西莱斯特号 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mali.png",
-    "thumbnail_uri": "shipicon/mali.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mali.png",
+      "thumbnail_uri": "shipicon/mali.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mali/mali.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mali/mali.atlas",
+      "texture_uris": [
+        "spine/mali/mali.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "玛丽·西莱斯特号",
     "舰种": "风帆",

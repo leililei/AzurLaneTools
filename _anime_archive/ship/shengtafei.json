@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "shengtafei",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "圣塔菲"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shengtafei.png",
-    "thumbnail_uri": "shipicon/shengtafei.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shengtafei.png",
+      "thumbnail_uri": "shipicon/shengtafei.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

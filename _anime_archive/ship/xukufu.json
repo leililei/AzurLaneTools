@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "xukufu",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "絮库夫"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xukufu.png",
-    "thumbnail_uri": "shipicon/xukufu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xukufu.png",
+      "thumbnail_uri": "shipicon/xukufu.png"
+    }
+  ],
   "attributes": {
     "舰种": "潜艇",
     "稀有度": "精锐",

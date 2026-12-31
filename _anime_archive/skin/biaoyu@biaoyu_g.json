@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "biaoyu@biaoyu_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "杓鹬 · 杓鹬.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/biaoyu_g.png",
-    "thumbnail_uri": "shipicon/biaoyu_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/biaoyu_g.png",
+      "thumbnail_uri": "shipicon/biaoyu_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/biaoyu_g/biaoyu_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/biaoyu_g/biaoyu_g.atlas",
+      "texture_uris": [
+        "spine/biaoyu_g/biaoyu_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "杓鹬",
     "舰种": "轻巡",

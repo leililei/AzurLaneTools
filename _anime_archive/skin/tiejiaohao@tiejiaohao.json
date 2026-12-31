@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tiejiaohao@tiejiaohao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "铁角号 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tiejiaohao.png",
-    "thumbnail_uri": "shipicon/tiejiaohao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tiejiaohao.png",
+      "thumbnail_uri": "shipicon/tiejiaohao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tiejiaohao/tiejiaohao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tiejiaohao/tiejiaohao.atlas",
+      "texture_uris": [
+        "spine/tiejiaohao/tiejiaohao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "铁角号",
     "舰种": "风帆",

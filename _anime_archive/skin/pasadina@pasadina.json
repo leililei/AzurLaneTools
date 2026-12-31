@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "pasadina@pasadina",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "帕萨迪纳 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/pasadina.png",
-    "thumbnail_uri": "shipicon/pasadina.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/pasadina.png",
+      "thumbnail_uri": "shipicon/pasadina.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/pasadina/pasadina.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/pasadina/pasadina.atlas",
+      "texture_uris": [
+        "spine/pasadina/pasadina.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "帕萨迪纳",
     "舰种": "轻巡",

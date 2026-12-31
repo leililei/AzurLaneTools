@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yibei@yibei",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "易北 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yibei.png",
-    "thumbnail_uri": "shipicon/yibei.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yibei.png",
+      "thumbnail_uri": "shipicon/yibei.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yibei/yibei.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yibei/yibei.atlas",
+      "texture_uris": [
+        "spine/yibei/yibei.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "易北",
     "舰种": "轻航",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "laibixi@laibixi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "莱比锡 · 前台接待·练习中"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/laibixi_2.png",
-    "thumbnail_uri": "shipicon/laibixi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/laibixi_2.png",
+      "thumbnail_uri": "shipicon/laibixi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/laibixi_2/laibixi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/laibixi_2/laibixi_2.atlas",
+      "texture_uris": [
+        "spine/laibixi_2/laibixi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "莱比锡",
     "舰种": "轻巡",

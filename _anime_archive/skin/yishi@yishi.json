@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yishi@yishi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伊势 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yishi.png",
-    "thumbnail_uri": "shipicon/yishi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yishi.png",
+      "thumbnail_uri": "shipicon/yishi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yishi/yishi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yishi/yishi.atlas",
+      "texture_uris": [
+        "spine/yishi/yishi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伊势",
     "舰种": "战列",

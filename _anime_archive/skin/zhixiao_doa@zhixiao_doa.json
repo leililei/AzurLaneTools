@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhixiao_doa@zhixiao_doa",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "凪咲 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhixiao_doa.png",
-    "thumbnail_uri": "shipicon/zhixiao_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhixiao_doa.png",
+      "thumbnail_uri": "shipicon/zhixiao_doa.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhixiao_doa/zhixiao_doa.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhixiao_doa/zhixiao_doa.atlas",
+      "texture_uris": [
+        "spine/zhixiao_doa/zhixiao_DOA.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "凪咲",
     "舰种": "战列",

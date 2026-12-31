@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "muyue",
   "links": [
     {
@@ -56,11 +53,13 @@
   "name_i18n": {
     "zh-CN": "睦月"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/muyue.png",
-    "thumbnail_uri": "shipicon/muyue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/muyue.png",
+      "thumbnail_uri": "shipicon/muyue.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "普通",

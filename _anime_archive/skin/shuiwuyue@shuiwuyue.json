@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shuiwuyue@shuiwuyue",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "水无月 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shuiwuyue.png",
-    "thumbnail_uri": "shipicon/shuiwuyue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shuiwuyue.png",
+      "thumbnail_uri": "shipicon/shuiwuyue.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shuiwuyue/shuiwuyue.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shuiwuyue/shuiwuyue.atlas",
+      "texture_uris": [
+        "spine/shuiwuyue/shuiwuyue.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "水无月",
     "舰种": "驱逐",

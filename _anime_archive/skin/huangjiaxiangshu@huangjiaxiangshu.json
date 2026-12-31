@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huangjiaxiangshu@huangjiaxiangshu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "皇家橡树 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huangjiaxiangshu.png",
-    "thumbnail_uri": "shipicon/huangjiaxiangshu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huangjiaxiangshu.png",
+      "thumbnail_uri": "shipicon/huangjiaxiangshu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huangjiaxiangshu/huangjiaxiangshu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huangjiaxiangshu/huangjiaxiangshu.atlas",
+      "texture_uris": [
+        "spine/huangjiaxiangshu/huangjiaxiangshu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "皇家橡树",
     "舰种": "战列",

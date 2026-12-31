@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "leiyierbei@leiyierbei_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "雷伊尔·贝号 · 偶像天使☆闪耀练习中！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/leiyierbei_2.png",
-    "thumbnail_uri": "shipicon/leiyierbei_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/leiyierbei_2.png",
+      "thumbnail_uri": "shipicon/leiyierbei_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/leiyierbei_2/leiyierbei_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/leiyierbei_2/leiyierbei_2.atlas",
+      "texture_uris": [
+        "spine/leiyierbei_2/leiyierbei_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "雷伊尔·贝号",
     "舰种": "风帆",

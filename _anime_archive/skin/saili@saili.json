@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "saili@saili",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "赛莉·古劳斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/saili.png",
-    "thumbnail_uri": "shipicon/saili.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/saili.png",
+      "thumbnail_uri": "shipicon/saili.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/saili/saili.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/saili/saili.atlas",
+      "texture_uris": [
+        "spine/saili/saili.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "赛莉·古劳斯",
     "舰种": "航母",

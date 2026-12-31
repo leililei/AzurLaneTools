@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "naimeizi@naimeizi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "奈美子 · 街头的相遇"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/naimeizi_2.png",
-    "thumbnail_uri": "shipicon/naimeizi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/naimeizi_2.png",
+      "thumbnail_uri": "shipicon/naimeizi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/naimeizi_2/naimeizi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/naimeizi_2/naimeizi_2.atlas",
+      "texture_uris": [
+        "spine/naimeizi_2/naimeizi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "奈美子",
     "舰种": "重巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "abeikelongbi",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "阿贝克隆比"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/abeikelongbi.png",
-    "thumbnail_uri": "shipicon/abeikelongbi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/abeikelongbi.png",
+      "thumbnail_uri": "shipicon/abeikelongbi.png"
+    }
+  ],
   "attributes": {
     "舰种": "重炮",
     "稀有度": "精锐",

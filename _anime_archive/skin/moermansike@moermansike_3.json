@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "moermansike@moermansike_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "摩尔曼斯克 · 一室幽香"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/moermansike_3.png",
-    "thumbnail_uri": "shipicon/moermansike_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/moermansike_3.png",
+      "thumbnail_uri": "shipicon/moermansike_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/moermansike_3/moermansike_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/moermansike_3/moermansike_3.atlas",
+      "texture_uris": [
+        "spine/moermansike_3/moermansike_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "摩尔曼斯克",
     "舰种": "轻巡",

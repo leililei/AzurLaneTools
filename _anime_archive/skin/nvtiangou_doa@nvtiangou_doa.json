@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nvtiangou_doa@nvtiangou_doa",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "女天狗 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nvtiangou_doa.png",
-    "thumbnail_uri": "shipicon/nvtiangou_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nvtiangou_doa.png",
+      "thumbnail_uri": "shipicon/nvtiangou_doa.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nvtiangou_doa/nvtiangou_doa.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nvtiangou_doa/nvtiangou_doa.atlas",
+      "texture_uris": [
+        "spine/nvtiangou_doa/nvtiangou_DOA.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "女天狗",
     "舰种": "航母",

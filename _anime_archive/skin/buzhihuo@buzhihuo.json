@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "buzhihuo@buzhihuo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "不知火 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/buzhihuo.png",
-    "thumbnail_uri": "shipicon/buzhihuo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/buzhihuo.png",
+      "thumbnail_uri": "shipicon/buzhihuo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/buzhihuo/buzhihuo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/buzhihuo/buzhihuo.atlas",
+      "texture_uris": [
+        "spine/buzhihuo/buzhihuo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "不知火",
     "舰种": "驱逐",

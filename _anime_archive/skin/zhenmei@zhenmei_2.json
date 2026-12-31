@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhenmei@zhenmei_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "双海真美 · 性感嘉年华！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhenmei_2.png",
-    "thumbnail_uri": "shipicon/zhenmei_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhenmei_2.png",
+      "thumbnail_uri": "shipicon/zhenmei_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhenmei_2/zhenmei_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhenmei_2/zhenmei_2.atlas",
+      "texture_uris": [
+        "spine/zhenmei_2/zhenmei_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "双海真美",
     "舰种": "潜艇",

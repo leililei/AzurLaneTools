@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiershazhi@qiershazhi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "奇尔沙治 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiershazhi.png",
-    "thumbnail_uri": "shipicon/qiershazhi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiershazhi.png",
+      "thumbnail_uri": "shipicon/qiershazhi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiershazhi/qiershazhi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiershazhi/qiershazhi.atlas",
+      "texture_uris": [
+        "spine/qiershazhi/qiershazhi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "奇尔沙治",
     "舰种": "航战",

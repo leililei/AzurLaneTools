@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xifujiniya@xifujiniya",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "西弗吉尼亚 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xifujiniya.png",
-    "thumbnail_uri": "shipicon/xifujiniya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xifujiniya.png",
+      "thumbnail_uri": "shipicon/xifujiniya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xifujiniya/xifujiniya.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xifujiniya/xifujiniya.atlas",
+      "texture_uris": [
+        "spine/xifujiniya/xifujiniya.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "西弗吉尼亚",
     "舰种": "战列",

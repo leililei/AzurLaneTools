@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "u37@u37",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "U-37 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u37.png",
-    "thumbnail_uri": "shipicon/u37.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u37.png",
+      "thumbnail_uri": "shipicon/u37.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/u37/u37.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/u37/u37.atlas",
+      "texture_uris": [
+        "spine/u37/u37.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "U-37",
     "舰种": "潜艇",

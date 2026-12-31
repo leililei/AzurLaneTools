@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "xinzexi",
   "links": [
     {
@@ -56,11 +53,13 @@
   "name_i18n": {
     "zh-CN": "新泽西"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xinzexi.png",
-    "thumbnail_uri": "shipicon/xinzexi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xinzexi.png",
+      "thumbnail_uri": "shipicon/xinzexi.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "海上传奇",

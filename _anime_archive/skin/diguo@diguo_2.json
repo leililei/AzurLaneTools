@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "diguo@diguo_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "帝国 · 图书管理员的倦怠"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/diguo_2.png",
-    "thumbnail_uri": "shipicon/diguo_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/diguo_2.png",
+      "thumbnail_uri": "shipicon/diguo_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/diguo_2/diguo_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/diguo_2/diguo_2.atlas",
+      "texture_uris": [
+        "spine/diguo_2/diguo_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "帝国",
     "舰种": "航母",

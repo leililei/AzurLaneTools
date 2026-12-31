@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nake@nake",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "那珂 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nake.png",
-    "thumbnail_uri": "shipicon/nake.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nake.png",
+      "thumbnail_uri": "shipicon/nake.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nake/nake.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nake/nake.atlas",
+      "texture_uris": [
+        "spine/nake/nake.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "那珂",
     "舰种": "轻巡",

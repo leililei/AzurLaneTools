@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yanusi@yanusi_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "雅努斯 · 万圣喵喵惊悚夜"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yanusi_3.png",
-    "thumbnail_uri": "shipicon/yanusi_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yanusi_3.png",
+      "thumbnail_uri": "shipicon/yanusi_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yanusi_3/yanusi_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yanusi_3/yanusi_3.atlas",
+      "texture_uris": [
+        "spine/yanusi_3/yanusi_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "雅努斯",
     "舰种": "驱逐",

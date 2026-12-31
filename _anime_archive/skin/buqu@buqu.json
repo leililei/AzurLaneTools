@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "buqu@buqu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "不屈 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/buqu.png",
-    "thumbnail_uri": "shipicon/buqu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/buqu.png",
+      "thumbnail_uri": "shipicon/buqu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/buqu/buqu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/buqu/buqu.atlas",
+      "texture_uris": [
+        "spine/buqu/buqu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "不屈",
     "舰种": "驱逐",

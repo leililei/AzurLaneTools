@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "u110@u110_6",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "U-110 · 雪地小鲨鱼"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u110_6.png",
-    "thumbnail_uri": "shipicon/u110_6.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u110_6.png",
+      "thumbnail_uri": "shipicon/u110_6.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/u110_6/u110_6.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/u110_6/u110_6.atlas",
+      "texture_uris": [
+        "spine/u110_6/u110_6.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "U-110",
     "舰种": "潜艇",

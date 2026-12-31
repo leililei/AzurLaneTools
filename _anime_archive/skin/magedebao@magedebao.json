@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "magedebao@magedebao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "马格德堡 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/magedebao.png",
-    "thumbnail_uri": "shipicon/magedebao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/magedebao.png",
+      "thumbnail_uri": "shipicon/magedebao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/magedebao/magedebao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/magedebao/magedebao.atlas",
+      "texture_uris": [
+        "spine/magedebao/magedebao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "马格德堡",
     "舰种": "轻巡",

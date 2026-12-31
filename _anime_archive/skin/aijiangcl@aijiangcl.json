@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aijiangcl@aijiangcl",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "绊爱·Elegant · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aijiangcl.png",
-    "thumbnail_uri": "shipicon/aijiangcl.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aijiangcl.png",
+      "thumbnail_uri": "shipicon/aijiangcl.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aijiangcl/aijiangcl.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aijiangcl/aijiangcl.atlas",
+      "texture_uris": [
+        "spine/aijiangcl/aijiangCL.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "绊爱·Elegant",
     "舰种": "重巡",

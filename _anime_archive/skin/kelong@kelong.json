@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kelong@kelong",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "科隆 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kelong.png",
-    "thumbnail_uri": "shipicon/kelong.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kelong.png",
+      "thumbnail_uri": "shipicon/kelong.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kelong/kelong.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kelong/kelong.atlas",
+      "texture_uris": [
+        "spine/kelong/kelong.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "科隆",
     "舰种": "轻巡",

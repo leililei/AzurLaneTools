@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mingyunnvshen@mingyunnvshen",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "命运女神 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mingyunnvshen.png",
-    "thumbnail_uri": "shipicon/mingyunnvshen.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mingyunnvshen.png",
+      "thumbnail_uri": "shipicon/mingyunnvshen.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mingyunnvshen/mingyunnvshen.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mingyunnvshen/mingyunnvshen.atlas",
+      "texture_uris": [
+        "spine/mingyunnvshen/mingyunnvshen.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "命运女神",
     "舰种": "驱逐",

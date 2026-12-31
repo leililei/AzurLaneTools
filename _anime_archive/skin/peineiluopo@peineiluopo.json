@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "peineiluopo@peineiluopo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "佩内洛珀 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/peineiluopo.png",
-    "thumbnail_uri": "shipicon/peineiluopo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/peineiluopo.png",
+      "thumbnail_uri": "shipicon/peineiluopo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/peineiluopo/peineiluopo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/peineiluopo/peineiluopo.atlas",
+      "texture_uris": [
+        "spine/peineiluopo/peineiluopo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "佩内洛珀",
     "舰种": "轻巡",

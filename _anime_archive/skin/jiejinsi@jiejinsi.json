@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiejinsi@jiejinsi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "杰金斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiejinsi.png",
-    "thumbnail_uri": "shipicon/jiejinsi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiejinsi.png",
+      "thumbnail_uri": "shipicon/jiejinsi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiejinsi/jiejinsi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiejinsi/jiejinsi.atlas",
+      "texture_uris": [
+        "spine/jiejinsi/jiejinsi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "杰金斯",
     "舰种": "驱逐",

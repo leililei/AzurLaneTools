@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "suweiaibeilaluosi",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "苏维埃贝拉罗斯"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/suweiaibeilaluosi.png",
-    "thumbnail_uri": "shipicon/suweiaibeilaluosi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/suweiaibeilaluosi.png",
+      "thumbnail_uri": "shipicon/suweiaibeilaluosi.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "超稀有",

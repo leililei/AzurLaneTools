@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "mingyunnvshen_alter",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "命运女神·META"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mingyunnvshen_alter.png",
-    "thumbnail_uri": "shipicon/mingyunnvshen_alter.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mingyunnvshen_alter.png",
+      "thumbnail_uri": "shipicon/mingyunnvshen_alter.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

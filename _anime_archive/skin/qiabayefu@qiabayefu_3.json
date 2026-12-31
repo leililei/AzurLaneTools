@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiabayefu@qiabayefu_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "恰巴耶夫 · 白骑兵的假日"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiabayefu_3.png",
-    "thumbnail_uri": "shipicon/qiabayefu_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiabayefu_3.png",
+      "thumbnail_uri": "shipicon/qiabayefu_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiabayefu_3/qiabayefu_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiabayefu_3/qiabayefu_3.atlas",
+      "texture_uris": [
+        "spine/qiabayefu_3/qiabayefu_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "恰巴耶夫",
     "舰种": "轻巡",

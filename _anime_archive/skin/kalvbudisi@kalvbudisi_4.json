@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kalvbudisi@kalvbudisi_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "卡律布狄斯 · 清凉的水花"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kalvbudisi_4.png",
-    "thumbnail_uri": "shipicon/kalvbudisi_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kalvbudisi_4.png",
+      "thumbnail_uri": "shipicon/kalvbudisi_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kalvbudisi_4/kalvbudisi_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kalvbudisi_4/kalvbudisi_4.atlas",
+      "texture_uris": [
+        "spine/kalvbudisi_4/kalvbudisi_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "卡律布狄斯",
     "舰种": "轻巡",

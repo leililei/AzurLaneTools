@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dafenqi@dafenqi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "莱昂纳多·达·芬奇 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dafenqi.png",
-    "thumbnail_uri": "shipicon/dafenqi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dafenqi.png",
+      "thumbnail_uri": "shipicon/dafenqi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dafenqi/dafenqi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dafenqi/dafenqi.atlas",
+      "texture_uris": [
+        "spine/dafenqi/dafenqi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "莱昂纳多·达·芬奇",
     "舰种": "潜艇",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "bisimai",
   "links": [
     {
@@ -48,11 +45,13 @@
   "name_i18n": {
     "zh-CN": "俾斯麦"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bisimai.png",
-    "thumbnail_uri": "shipicon/bisimai.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bisimai.png",
+      "thumbnail_uri": "shipicon/bisimai.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "超稀有",

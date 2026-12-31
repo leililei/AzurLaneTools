@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tuolichaili@tuolichaili",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "托里拆利 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tuolichaili.png",
-    "thumbnail_uri": "shipicon/tuolichaili.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tuolichaili.png",
+      "thumbnail_uri": "shipicon/tuolichaili.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tuolichaili/tuolichaili.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tuolichaili/tuolichaili.atlas",
+      "texture_uris": [
+        "spine/tuolichaili/tuolichaili.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "托里拆利",
     "舰种": "潜艇",

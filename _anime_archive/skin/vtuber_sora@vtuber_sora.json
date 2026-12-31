@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "vtuber_sora@vtuber_sora",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "时乃空 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/vtuber_sora.png",
-    "thumbnail_uri": "shipicon/vtuber_sora.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/vtuber_sora.png",
+      "thumbnail_uri": "shipicon/vtuber_sora.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/vtuber_sora/vtuber_sora.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/vtuber_sora/vtuber_sora.atlas",
+      "texture_uris": [
+        "spine/vtuber_sora/vtuber_sora.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "时乃空",
     "舰种": "航母",

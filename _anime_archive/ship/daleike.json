@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "daleike",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "尼科洛索·达雷科"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/daleike.png",
-    "thumbnail_uri": "shipicon/daleike.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/daleike.png",
+      "thumbnail_uri": "shipicon/daleike.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

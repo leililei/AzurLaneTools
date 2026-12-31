@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tianying@tianying_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "天鹰 · 阳光与浅潮的假日"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tianying_2.png",
-    "thumbnail_uri": "shipicon/tianying_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tianying_2.png",
+      "thumbnail_uri": "shipicon/tianying_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tianying_2/tianying_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tianying_2/tianying_2.atlas",
+      "texture_uris": [
+        "spine/tianying_2/tianying_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "天鹰",
     "舰种": "航母",

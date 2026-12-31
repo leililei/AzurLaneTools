@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "changbo@changbo_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "长波 · 永恒相守"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/changbo_h.png",
-    "thumbnail_uri": "shipicon/changbo_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/changbo_h.png",
+      "thumbnail_uri": "shipicon/changbo_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/changbo_h/changbo_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/changbo_h/changbo_h.atlas",
+      "texture_uris": [
+        "spine/changbo_h/changbo_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "长波",
     "舰种": "驱逐",

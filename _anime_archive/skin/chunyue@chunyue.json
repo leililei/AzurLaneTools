@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "chunyue@chunyue",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "春月 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/chunyue.png",
-    "thumbnail_uri": "shipicon/chunyue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/chunyue.png",
+      "thumbnail_uri": "shipicon/chunyue.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/chunyue/chunyue.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/chunyue/chunyue.atlas",
+      "texture_uris": [
+        "spine/chunyue/chunyue.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "春月",
     "舰种": "驱逐",

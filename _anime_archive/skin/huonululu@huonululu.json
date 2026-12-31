@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huonululu@huonululu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "火奴鲁鲁 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huonululu.png",
-    "thumbnail_uri": "shipicon/huonululu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huonululu.png",
+      "thumbnail_uri": "shipicon/huonululu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huonululu/huonululu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huonululu/huonululu.atlas",
+      "texture_uris": [
+        "spine/huonululu/huonululu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "火奴鲁鲁",
     "舰种": "轻巡",

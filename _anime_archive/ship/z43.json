@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "z43",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "Z43"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/z43.png",
-    "thumbnail_uri": "shipicon/z43.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/z43.png",
+      "thumbnail_uri": "shipicon/z43.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

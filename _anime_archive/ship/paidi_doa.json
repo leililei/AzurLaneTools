@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "paidi_doa",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "派蒂"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/paidi_doa.png",
-    "thumbnail_uri": "shipicon/paidi_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/paidi_doa.png",
+      "thumbnail_uri": "shipicon/paidi_doa.png"
+    }
+  ],
   "attributes": {
     "舰种": "潜艇",
     "稀有度": "超稀有",

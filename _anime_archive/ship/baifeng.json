@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "baifeng",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "白凤"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/baifeng.png",
-    "thumbnail_uri": "shipicon/baifeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/baifeng.png",
+      "thumbnail_uri": "shipicon/baifeng.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "海上传奇",

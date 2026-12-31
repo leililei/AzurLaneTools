@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "pubo@pubo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "浦波 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/pubo.png",
-    "thumbnail_uri": "shipicon/pubo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/pubo.png",
+      "thumbnail_uri": "shipicon/pubo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/pubo/pubo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/pubo/pubo.atlas",
+      "texture_uris": [
+        "spine/pubo/pubo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "浦波",
     "舰种": "驱逐",

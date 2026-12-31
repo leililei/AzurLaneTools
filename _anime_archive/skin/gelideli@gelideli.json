@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gelideli@gelideli",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "格里德利 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gelideli.png",
-    "thumbnail_uri": "shipicon/gelideli.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gelideli.png",
+      "thumbnail_uri": "shipicon/gelideli.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gelideli/gelideli.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gelideli/gelideli.atlas",
+      "texture_uris": [
+        "spine/gelideli/gelideli.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "格里德利",
     "舰种": "驱逐",

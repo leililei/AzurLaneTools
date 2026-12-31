@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "ruifeng",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "瑞凤"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ruifeng.png",
-    "thumbnail_uri": "shipicon/ruifeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ruifeng.png",
+      "thumbnail_uri": "shipicon/ruifeng.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻航",
     "稀有度": "超稀有",

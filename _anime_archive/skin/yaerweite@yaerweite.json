@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yaerweite@yaerweite",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "亚尔薇特 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yaerweite.png",
-    "thumbnail_uri": "shipicon/yaerweite.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yaerweite.png",
+      "thumbnail_uri": "shipicon/yaerweite.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yaerweite/yaerweite.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yaerweite/yaerweite.atlas",
+      "texture_uris": [
+        "spine/yaerweite/yaerweite.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "亚尔薇特",
     "舰种": "战巡",

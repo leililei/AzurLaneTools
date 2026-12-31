@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "feiji@feiji_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "斐济 · 时尚风情？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/feiji_2.png",
-    "thumbnail_uri": "shipicon/feiji_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/feiji_2.png",
+      "thumbnail_uri": "shipicon/feiji_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/feiji_2/feiji_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/feiji_2/feiji_2.atlas",
+      "texture_uris": [
+        "spine/feiji_2/feiji_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "斐济",
     "舰种": "轻巡",

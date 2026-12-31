@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "longqibing_alter",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "龙骑兵·META"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/longqibing_alter.png",
-    "thumbnail_uri": "shipicon/longqibing_alter.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/longqibing_alter.png",
+      "thumbnail_uri": "shipicon/longqibing_alter.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

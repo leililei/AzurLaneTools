@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "moluotuofu@moluotuofu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "莫洛托夫 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/moluotuofu.png",
-    "thumbnail_uri": "shipicon/moluotuofu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/moluotuofu.png",
+      "thumbnail_uri": "shipicon/moluotuofu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/moluotuofu/moluotuofu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/moluotuofu/moluotuofu.atlas",
+      "texture_uris": [
+        "spine/moluotuofu/moluotuofu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "莫洛托夫",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "baiyanjuren@baiyanjuren_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "百眼巨人 · 特训中的威严之人"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/baiyanjuren_4.png",
-    "thumbnail_uri": "shipicon/baiyanjuren_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/baiyanjuren_4.png",
+      "thumbnail_uri": "shipicon/baiyanjuren_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/baiyanjuren_4/baiyanjuren_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/baiyanjuren_4/baiyanjuren_4.atlas",
+      "texture_uris": [
+        "spine/baiyanjuren_4/baiyanjuren_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "百眼巨人",
     "舰种": "轻航",

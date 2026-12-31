@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qishibaoluo@qishibaoluo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "骑士保罗 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qishibaoluo.png",
-    "thumbnail_uri": "shipicon/qishibaoluo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qishibaoluo.png",
+      "thumbnail_uri": "shipicon/qishibaoluo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qishibaoluo/qishibaoluo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qishibaoluo/qishibaoluo.atlas",
+      "texture_uris": [
+        "spine/qishibaoluo/qishibaoluo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "骑士保罗",
     "舰种": "驱逐",

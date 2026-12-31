@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "sunying@sunying",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "隼鹰 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sunying.png",
-    "thumbnail_uri": "shipicon/sunying.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sunying.png",
+      "thumbnail_uri": "shipicon/sunying.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/sunying/sunying.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/sunying/sunying.atlas",
+      "texture_uris": [
+        "spine/sunying/sunying.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "隼鹰",
     "舰种": "轻航",

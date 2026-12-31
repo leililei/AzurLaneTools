@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "beili@beili_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "贝利 · 圣诞兔兔驾到！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beili_3.png",
-    "thumbnail_uri": "shipicon/beili_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beili_3.png",
+      "thumbnail_uri": "shipicon/beili_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/beili_3/beili_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/beili_3/beili_3.atlas",
+      "texture_uris": [
+        "spine/beili_3/beili_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "贝利",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fuerjia@fuerjia",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伏尔加 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fuerjia.png",
-    "thumbnail_uri": "shipicon/fuerjia.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fuerjia.png",
+      "thumbnail_uri": "shipicon/fuerjia.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fuerjia/fuerjia.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fuerjia/fuerjia.atlas",
+      "texture_uris": [
+        "spine/fuerjia/fuerjia.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伏尔加",
     "舰种": "航母",

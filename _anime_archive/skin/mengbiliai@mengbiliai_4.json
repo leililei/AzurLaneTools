@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mengbiliai@mengbiliai_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "蒙彼利埃 · 微醺时的降温措施"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mengbiliai_4.png",
-    "thumbnail_uri": "shipicon/mengbiliai_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mengbiliai_4.png",
+      "thumbnail_uri": "shipicon/mengbiliai_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mengbiliai_4/mengbiliai_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mengbiliai_4/mengbiliai_4.atlas",
+      "texture_uris": [
+        "spine/mengbiliai_4/mengbiliai_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "蒙彼利埃",
     "舰种": "轻巡",

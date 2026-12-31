@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xia_doa@xia_2_doa",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "霞 · 水边的霞光"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xia_2_doa.png",
-    "thumbnail_uri": "shipicon/xia_2_doa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xia_2_doa.png",
+      "thumbnail_uri": "shipicon/xia_2_doa.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xia_2_doa/xia_2_doa.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xia_2_doa/xia_2_doa.atlas",
+      "texture_uris": [
+        "spine/xia_2_doa/xia_2_DOA.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "霞",
     "舰种": "重巡",

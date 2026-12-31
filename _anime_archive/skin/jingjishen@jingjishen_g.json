@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jingjishen@jingjishen_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "竞技神 · 竞技神.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jingjishen_g.png",
-    "thumbnail_uri": "shipicon/jingjishen_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jingjishen_g.png",
+      "thumbnail_uri": "shipicon/jingjishen_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jingjishen_g/jingjishen_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jingjishen_g/jingjishen_g.atlas",
+      "texture_uris": [
+        "spine/jingjishen_g/jingjishen_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "竞技神",
     "舰种": "轻航",

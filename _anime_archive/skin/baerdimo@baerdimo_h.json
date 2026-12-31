@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "baerdimo@baerdimo_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "巴尔的摩 · 微风拂过之时"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/baerdimo_h.png",
-    "thumbnail_uri": "shipicon/baerdimo_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/baerdimo_h.png",
+      "thumbnail_uri": "shipicon/baerdimo_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/baerdimo_h/baerdimo_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/baerdimo_h/baerdimo_h.atlas",
+      "texture_uris": [
+        "spine/baerdimo_h/baerdimo_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "巴尔的摩",
     "舰种": "重巡",

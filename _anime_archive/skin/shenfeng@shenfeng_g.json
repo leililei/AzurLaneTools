@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shenfeng@shenfeng_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "神风 · 神风.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shenfeng_g.png",
-    "thumbnail_uri": "shipicon/shenfeng_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shenfeng_g.png",
+      "thumbnail_uri": "shipicon/shenfeng_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shenfeng_g/shenfeng_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shenfeng_g/shenfeng_g.atlas",
+      "texture_uris": [
+        "spine/shenfeng_g/shenfeng_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "神风",
     "舰种": "驱逐",

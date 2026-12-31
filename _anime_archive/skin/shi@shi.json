@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shi@shi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "狮 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shi.png",
-    "thumbnail_uri": "shipicon/shi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shi.png",
+      "thumbnail_uri": "shipicon/shi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shi/shi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shi/shi.atlas",
+      "texture_uris": [
+        "spine/shi/shi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "狮",
     "舰种": "战列",

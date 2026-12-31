@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "haman@haman",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "哈曼 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/haman.png",
-    "thumbnail_uri": "shipicon/haman.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/haman.png",
+      "thumbnail_uri": "shipicon/haman.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/haman/haman.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/haman/haman.atlas",
+      "texture_uris": [
+        "spine/haman/haman.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "哈曼",
     "舰种": "驱逐",

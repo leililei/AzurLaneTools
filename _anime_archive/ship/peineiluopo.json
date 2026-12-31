@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "peineiluopo",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "佩内洛珀"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/peineiluopo.png",
-    "thumbnail_uri": "shipicon/peineiluopo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/peineiluopo.png",
+      "thumbnail_uri": "shipicon/peineiluopo.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "精锐",

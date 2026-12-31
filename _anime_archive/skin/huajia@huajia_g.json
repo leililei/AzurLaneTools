@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huajia@huajia_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "华甲 · 华甲.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huajia_g.png",
-    "thumbnail_uri": "shipicon/huajia_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huajia_g.png",
+      "thumbnail_uri": "shipicon/huajia_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huajia_g/huajia_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huajia_g/huajia_g.atlas",
+      "texture_uris": [
+        "spine/huajia_g/huajia_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "华甲",
     "舰种": "轻航",

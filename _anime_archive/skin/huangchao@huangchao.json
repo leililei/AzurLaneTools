@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huangchao@huangchao",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "荒潮 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huangchao.png",
-    "thumbnail_uri": "shipicon/huangchao.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huangchao.png",
+      "thumbnail_uri": "shipicon/huangchao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huangchao/huangchao.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huangchao/huangchao.atlas",
+      "texture_uris": [
+        "spine/huangchao/huangchao.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "荒潮",
     "舰种": "驱逐",

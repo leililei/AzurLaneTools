@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xibeifeng@xibeifeng_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "西北风 · 独处的沙滩一角"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xibeifeng_2.png",
-    "thumbnail_uri": "shipicon/xibeifeng_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xibeifeng_2.png",
+      "thumbnail_uri": "shipicon/xibeifeng_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xibeifeng_2/xibeifeng_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xibeifeng_2/xibeifeng_2.atlas",
+      "texture_uris": [
+        "spine/xibeifeng_2/xibeifeng_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "西北风",
     "舰种": "驱逐",

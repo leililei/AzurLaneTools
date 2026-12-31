@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yade@yade_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "亚德 · 魔女的心跳魔法"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yade_3.png",
-    "thumbnail_uri": "shipicon/yade_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yade_3.png",
+      "thumbnail_uri": "shipicon/yade_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yade_3/yade_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yade_3/yade_3.atlas",
+      "texture_uris": [
+        "spine/yade_3/yade_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "亚德",
     "舰种": "轻航",

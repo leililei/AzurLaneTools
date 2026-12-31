@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xia@xia",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "霞 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xia.png",
-    "thumbnail_uri": "shipicon/xia.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xia.png",
+      "thumbnail_uri": "shipicon/xia.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xia/xia.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xia/xia.atlas",
+      "texture_uris": [
+        "spine/xia/xia.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "霞",
     "舰种": "驱逐",

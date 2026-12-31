@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "keliaopeitela@keliaopeitela_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "克利奥佩特拉 · 清凉的祝福试炼"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/keliaopeitela_3.png",
-    "thumbnail_uri": "shipicon/keliaopeitela_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/keliaopeitela_3.png",
+      "thumbnail_uri": "shipicon/keliaopeitela_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/keliaopeitela_3/keliaopeitela_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/keliaopeitela_3/keliaopeitela_3.atlas",
+      "texture_uris": [
+        "spine/keliaopeitela_3/keliaopeitela_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "克利奥佩特拉",
     "舰种": "轻巡",

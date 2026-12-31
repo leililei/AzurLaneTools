@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "xingzuo",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "星座"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xingzuo.png",
-    "thumbnail_uri": "shipicon/xingzuo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xingzuo.png",
+      "thumbnail_uri": "shipicon/xingzuo.png"
+    }
+  ],
   "attributes": {
     "舰种": "战巡",
     "稀有度": "超稀有",

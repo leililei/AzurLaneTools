@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiye@qiye_9",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "企业 · 天际的潜水者"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiye_9.png",
-    "thumbnail_uri": "shipicon/qiye_9.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiye_9.png",
+      "thumbnail_uri": "shipicon/qiye_9.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiye_9/qiye_9.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiye_9/qiye_9.atlas",
+      "texture_uris": [
+        "spine/qiye_9/qiye_9.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "企业",
     "舰种": "航母",

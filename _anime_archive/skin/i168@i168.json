@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "i168@i168",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伊168 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/i168.png",
-    "thumbnail_uri": "shipicon/i168.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/i168.png",
+      "thumbnail_uri": "shipicon/i168.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/i168/i168.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/i168/i168.atlas",
+      "texture_uris": [
+        "spine/i168/I168.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伊168",
     "舰种": "潜艇",

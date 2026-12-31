@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "daleike@daleike_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "尼科洛索·达雷科 · 出航前的余兴"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/daleike_2.png",
-    "thumbnail_uri": "shipicon/daleike_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/daleike_2.png",
+      "thumbnail_uri": "shipicon/daleike_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/daleike_2/daleike_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/daleike_2/daleike_2.atlas",
+      "texture_uris": [
+        "spine/daleike_2/daleike_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "尼科洛索·达雷科",
     "舰种": "驱逐",

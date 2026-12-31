@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiaweisi@jiaweisi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "贾维斯 · 青空下的微风"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiaweisi_2.png",
-    "thumbnail_uri": "shipicon/jiaweisi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiaweisi_2.png",
+      "thumbnail_uri": "shipicon/jiaweisi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiaweisi_2/jiaweisi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiaweisi_2/jiaweisi_2.atlas",
+      "texture_uris": [
+        "spine/jiaweisi_2/jiaweisi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "贾维斯",
     "舰种": "驱逐",

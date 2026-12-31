@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhangwu@zhangwu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "彰武 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhangwu.png",
-    "thumbnail_uri": "shipicon/zhangwu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhangwu.png",
+      "thumbnail_uri": "shipicon/zhangwu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhangwu/zhangwu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhangwu/zhangwu.atlas",
+      "texture_uris": [
+        "spine/zhangwu/zhangwu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "彰武",
     "舰种": "重巡",

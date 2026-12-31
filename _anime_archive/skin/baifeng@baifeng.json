@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "baifeng@baifeng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "白凤 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/baifeng.png",
-    "thumbnail_uri": "shipicon/baifeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/baifeng.png",
+      "thumbnail_uri": "shipicon/baifeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/baifeng/baifeng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/baifeng/baifeng.atlas",
+      "texture_uris": [
+        "spine/baifeng/baifeng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "白凤",
     "舰种": "航母",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "bawu",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "八舞耶俱矢·八舞夕弦"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bawu.png",
-    "thumbnail_uri": "shipicon/bawu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bawu.png",
+      "thumbnail_uri": "shipicon/bawu.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

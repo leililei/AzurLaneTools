@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mabuerheide@mabuerheide_5",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "马布尔黑德 · 雨天的非偶然相遇?"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mabuerheide_5.png",
-    "thumbnail_uri": "shipicon/mabuerheide_5.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mabuerheide_5.png",
+      "thumbnail_uri": "shipicon/mabuerheide_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mabuerheide_5/mabuerheide_5.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mabuerheide_5/mabuerheide_5.atlas",
+      "texture_uris": [
+        "spine/mabuerheide_5/mabuerheide_5.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "马布尔黑德",
     "舰种": "轻巡",

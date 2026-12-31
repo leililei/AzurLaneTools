@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xinyue@xinyue_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "新月 · 新月.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xinyue_g.png",
-    "thumbnail_uri": "shipicon/xinyue_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xinyue_g.png",
+      "thumbnail_uri": "shipicon/xinyue_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xinyue_g/xinyue_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xinyue_g/xinyue_g.atlas",
+      "texture_uris": [
+        "spine/xinyue_g/xinyue_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "新月",
     "舰种": "驱逐",

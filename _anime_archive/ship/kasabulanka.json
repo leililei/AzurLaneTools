@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "kasabulanka",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "卡萨布兰卡"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kasabulanka.png",
-    "thumbnail_uri": "shipicon/kasabulanka.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kasabulanka.png",
+      "thumbnail_uri": "shipicon/kasabulanka.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻航",
     "稀有度": "稀有",

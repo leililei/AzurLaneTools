@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "vtuber_mio@vtuber_mio",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "大神澪 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/vtuber_mio.png",
-    "thumbnail_uri": "shipicon/vtuber_mio.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/vtuber_mio.png",
+      "thumbnail_uri": "shipicon/vtuber_mio.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/vtuber_mio/vtuber_mio.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/vtuber_mio/vtuber_mio.atlas",
+      "texture_uris": [
+        "spine/vtuber_mio/Vtuber_Mio.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "大神澪",
     "舰种": "航母",

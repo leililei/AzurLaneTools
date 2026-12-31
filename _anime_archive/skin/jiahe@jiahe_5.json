@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiahe@jiahe_5",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "加贺 · 白羽风华"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiahe_5.png",
-    "thumbnail_uri": "shipicon/jiahe_5.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiahe_5.png",
+      "thumbnail_uri": "shipicon/jiahe_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiahe_5/jiahe_5.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiahe_5/jiahe_5.atlas",
+      "texture_uris": [
+        "spine/jiahe_5/jiahe_5.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "加贺",
     "舰种": "航母",

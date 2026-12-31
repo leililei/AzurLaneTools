@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "boyixi_alter",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "博伊西·META"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/boyixi_alter.png",
-    "thumbnail_uri": "shipicon/boyixi_alter.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/boyixi_alter.png",
+      "thumbnail_uri": "shipicon/boyixi_alter.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "精锐",

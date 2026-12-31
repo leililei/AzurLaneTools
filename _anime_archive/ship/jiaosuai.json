@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "jiaosuai",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "焦苏埃·卡尔杜齐"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiaosuai.png",
-    "thumbnail_uri": "shipicon/jiaosuai.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiaosuai.png",
+      "thumbnail_uri": "shipicon/jiaosuai.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "精锐",

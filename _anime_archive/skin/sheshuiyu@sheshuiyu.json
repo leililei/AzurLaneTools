@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "sheshuiyu@sheshuiyu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "射水鱼 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sheshuiyu.png",
-    "thumbnail_uri": "shipicon/sheshuiyu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sheshuiyu.png",
+      "thumbnail_uri": "shipicon/sheshuiyu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/sheshuiyu/sheshuiyu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/sheshuiyu/sheshuiyu.atlas",
+      "texture_uris": [
+        "spine/sheshuiyu/sheshuiyu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "射水鱼",
     "舰种": "潜艇",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kaisa@kaisa",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "朱利奥·凯撒 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kaisa.png",
-    "thumbnail_uri": "shipicon/kaisa.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kaisa.png",
+      "thumbnail_uri": "shipicon/kaisa.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kaisa/kaisa.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kaisa/kaisa.atlas",
+      "texture_uris": [
+        "spine/kaisa/kaisa.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "朱利奥·凯撒",
     "舰种": "战列",

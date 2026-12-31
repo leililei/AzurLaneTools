@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fute@fute",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "富特 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fute.png",
-    "thumbnail_uri": "shipicon/fute.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fute.png",
+      "thumbnail_uri": "shipicon/fute.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fute/fute.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fute/fute.atlas",
+      "texture_uris": [
+        "spine/fute/fute.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "富特",
     "舰种": "驱逐",

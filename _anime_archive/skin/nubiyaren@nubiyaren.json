@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nubiyaren@nubiyaren",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "努比亚人 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nubiyaren.png",
-    "thumbnail_uri": "shipicon/nubiyaren.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nubiyaren.png",
+      "thumbnail_uri": "shipicon/nubiyaren.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nubiyaren/nubiyaren.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nubiyaren/nubiyaren.atlas",
+      "texture_uris": [
+        "spine/nubiyaren/nubiyaren.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "努比亚人",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "yilishabai",
   "links": [
     {
@@ -64,11 +61,13 @@
   "name_i18n": {
     "zh-CN": "伊丽莎白女王"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yilishabai.png",
-    "thumbnail_uri": "shipicon/yilishabai.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yilishabai.png",
+      "thumbnail_uri": "shipicon/yilishabai.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "精锐",

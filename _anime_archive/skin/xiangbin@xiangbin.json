@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiangbin@xiangbin",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "香槟 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiangbin.png",
-    "thumbnail_uri": "shipicon/xiangbin.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiangbin.png",
+      "thumbnail_uri": "shipicon/xiangbin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiangbin/xiangbin.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiangbin/xiangbin.atlas",
+      "texture_uris": [
+        "spine/xiangbin/xiangbin.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "香槟",
     "舰种": "战列",

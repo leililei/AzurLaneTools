@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "saidelici@saidelici_8",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "塞德利茨 · 双面危局"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/saidelici_8.png",
-    "thumbnail_uri": "shipicon/saidelici_8.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/saidelici_8.png",
+      "thumbnail_uri": "shipicon/saidelici_8.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/saidelici_8/saidelici_8.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/saidelici_8/saidelici_8.atlas",
+      "texture_uris": [
+        "spine/saidelici_8/saidelici_8.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "塞德利茨",
     "舰种": "战巡",

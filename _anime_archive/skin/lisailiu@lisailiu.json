@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lisailiu@lisailiu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "黎塞留 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lisailiu.png",
-    "thumbnail_uri": "shipicon/lisailiu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lisailiu.png",
+      "thumbnail_uri": "shipicon/lisailiu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lisailiu/lisailiu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lisailiu/lisailiu.atlas",
+      "texture_uris": [
+        "spine/lisailiu/lisailiu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "黎塞留",
     "舰种": "战列",

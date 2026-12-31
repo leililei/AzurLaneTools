@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yunxian_younv@yunxian_younv",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "小云仙 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yunxian_younv.png",
-    "thumbnail_uri": "shipicon/yunxian_younv.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yunxian_younv.png",
+      "thumbnail_uri": "shipicon/yunxian_younv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yunxian_younv/yunxian_younv.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yunxian_younv/yunxian_younv.atlas",
+      "texture_uris": [
+        "spine/yunxian_younv/yunxian_younv.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "小云仙",
     "舰种": "重巡",

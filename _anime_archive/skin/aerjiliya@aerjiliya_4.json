@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aerjiliya@aerjiliya_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿尔及利亚 · 严厉女仆不严厉"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aerjiliya_4.png",
-    "thumbnail_uri": "shipicon/aerjiliya_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aerjiliya_4.png",
+      "thumbnail_uri": "shipicon/aerjiliya_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aerjiliya_4/aerjiliya_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aerjiliya_4/aerjiliya_4.atlas",
+      "texture_uris": [
+        "spine/aerjiliya_4/aerjiliya_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿尔及利亚",
     "舰种": "重巡",

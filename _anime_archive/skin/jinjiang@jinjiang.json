@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jinjiang@jinjiang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "近江 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jinjiang.png",
-    "thumbnail_uri": "shipicon/jinjiang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jinjiang.png",
+      "thumbnail_uri": "shipicon/jinjiang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jinjiang/jinjiang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jinjiang/jinjiang.atlas",
+      "texture_uris": [
+        "spine/jinjiang/jinjiang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "近江",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dunkeerke@dunkeerke",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "敦刻尔克 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dunkeerke.png",
-    "thumbnail_uri": "shipicon/dunkeerke.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dunkeerke.png",
+      "thumbnail_uri": "shipicon/dunkeerke.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dunkeerke/dunkeerke.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dunkeerke/dunkeerke.atlas",
+      "texture_uris": [
+        "spine/dunkeerke/dunkeerke.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "敦刻尔克",
     "舰种": "战巡",

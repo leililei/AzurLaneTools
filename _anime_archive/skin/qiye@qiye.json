@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiye@qiye",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "企业 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiye.png",
-    "thumbnail_uri": "shipicon/qiye.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiye.png",
+      "thumbnail_uri": "shipicon/qiye.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiye/qiye.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiye/qiye.atlas",
+      "texture_uris": [
+        "spine/qiye/qiye.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "企业",
     "舰种": "航母",

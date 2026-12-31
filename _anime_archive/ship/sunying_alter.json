@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "sunying_alter",
   "links": [
     {
@@ -16,11 +13,13 @@
   "name_i18n": {
     "zh-CN": "隼鹰·META"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sunying_alter.png",
-    "thumbnail_uri": "shipicon/sunying_alter.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sunying_alter.png",
+      "thumbnail_uri": "shipicon/sunying_alter.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻航",
     "稀有度": "精锐",

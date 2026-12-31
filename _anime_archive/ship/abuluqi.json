@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "abuluqi",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "阿布鲁齐公爵"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/abuluqi.png",
-    "thumbnail_uri": "shipicon/abuluqi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/abuluqi.png",
+      "thumbnail_uri": "shipicon/abuluqi.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

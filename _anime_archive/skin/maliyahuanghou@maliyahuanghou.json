@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "maliyahuanghou@maliyahuanghou",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "玛丽亚皇后 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/maliyahuanghou.png",
-    "thumbnail_uri": "shipicon/maliyahuanghou.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/maliyahuanghou.png",
+      "thumbnail_uri": "shipicon/maliyahuanghou.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/maliyahuanghou/maliyahuanghou.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/maliyahuanghou/maliyahuanghou.atlas",
+      "texture_uris": [
+        "spine/maliyahuanghou/maliyahuanghou.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "玛丽亚皇后",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aijiangcv@aijiangcv",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "绊爱·Anniversary · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aijiangcv.png",
-    "thumbnail_uri": "shipicon/aijiangcv.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aijiangcv.png",
+      "thumbnail_uri": "shipicon/aijiangcv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aijiangcv/aijiangcv.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aijiangcv/aijiangcv.atlas",
+      "texture_uris": [
+        "spine/aijiangcv/aijiangCV.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "绊爱·Anniversary",
     "舰种": "航母",

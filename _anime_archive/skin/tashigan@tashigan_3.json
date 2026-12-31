@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tashigan@tashigan_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "塔什干 · 天蓝色的休息日"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tashigan_3.png",
-    "thumbnail_uri": "shipicon/tashigan_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tashigan_3.png",
+      "thumbnail_uri": "shipicon/tashigan_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tashigan_3/tashigan_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tashigan_3/tashigan_3.atlas",
+      "texture_uris": [
+        "spine/tashigan_3/tashigan_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "塔什干",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tianhou@tianhou_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "天后 · 美味的祭典？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tianhou_2.png",
-    "thumbnail_uri": "shipicon/tianhou_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tianhou_2.png",
+      "thumbnail_uri": "shipicon/tianhou_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tianhou_2/tianhou_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tianhou_2/tianhou_2.atlas",
+      "texture_uris": [
+        "spine/tianhou_2/tianhou_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "天后",
     "舰种": "驱逐",

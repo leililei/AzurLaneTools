@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "manchesite@manchesite",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "曼彻斯特 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/manchesite.png",
-    "thumbnail_uri": "shipicon/manchesite.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/manchesite.png",
+      "thumbnail_uri": "shipicon/manchesite.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/manchesite/manchesite.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/manchesite/manchesite.atlas",
+      "texture_uris": [
+        "spine/manchesite/manchesite.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "曼彻斯特",
     "舰种": "轻巡",

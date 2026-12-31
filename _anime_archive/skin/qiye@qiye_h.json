@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiye@qiye_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "企业 · 誓约的星光"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiye_h.png",
-    "thumbnail_uri": "shipicon/qiye_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiye_h.png",
+      "thumbnail_uri": "shipicon/qiye_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiye_h/qiye_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiye_h/qiye_h.atlas",
+      "texture_uris": [
+        "spine/qiye_h/qiye_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "企业",
     "舰种": "航母",

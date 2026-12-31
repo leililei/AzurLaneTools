@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aotuo@aotuo_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "奥托·冯·阿尔文斯莱本 · 笨女仆大危机？！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aotuo_3.png",
-    "thumbnail_uri": "shipicon/aotuo_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aotuo_3.png",
+      "thumbnail_uri": "shipicon/aotuo_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aotuo_3/aotuo_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aotuo_3/aotuo_3.atlas",
+      "texture_uris": [
+        "spine/aotuo_3/aotuo_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "奥托·冯·阿尔文斯莱本",
     "舰种": "驱逐",

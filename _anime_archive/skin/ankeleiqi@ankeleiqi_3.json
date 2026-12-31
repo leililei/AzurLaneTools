@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ankeleiqi@ankeleiqi_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "安克雷奇 · 舟畔共明月"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ankeleiqi_3.png",
-    "thumbnail_uri": "shipicon/ankeleiqi_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ankeleiqi_3.png",
+      "thumbnail_uri": "shipicon/ankeleiqi_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ankeleiqi_3/ankeleiqi_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ankeleiqi_3/ankeleiqi_3.atlas",
+      "texture_uris": [
+        "spine/ankeleiqi_3/ankeleiqi_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "安克雷奇",
     "舰种": "重巡",

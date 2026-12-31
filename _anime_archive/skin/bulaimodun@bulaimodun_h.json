@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bulaimodun@bulaimodun_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "布莱默顿 · 幸福的轨迹"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bulaimodun_h.png",
-    "thumbnail_uri": "shipicon/bulaimodun_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bulaimodun_h.png",
+      "thumbnail_uri": "shipicon/bulaimodun_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bulaimodun_h/bulaimodun_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bulaimodun_h/bulaimodun_h.atlas",
+      "texture_uris": [
+        "spine/bulaimodun_h/bulaimodun_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "布莱默顿",
     "舰种": "重巡",

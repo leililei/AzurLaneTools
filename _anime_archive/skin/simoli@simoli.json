@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "simoli@simoli",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "斯莫利 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/simoli.png",
-    "thumbnail_uri": "shipicon/simoli.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/simoli.png",
+      "thumbnail_uri": "shipicon/simoli.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/simoli/simoli.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/simoli/simoli.atlas",
+      "texture_uris": [
+        "spine/simoli/simoli.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "斯莫利",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aierwen@aierwen_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "艾尔温 · 星期天的水族馆"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aierwen_2.png",
-    "thumbnail_uri": "shipicon/aierwen_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aierwen_2.png",
+      "thumbnail_uri": "shipicon/aierwen_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aierwen_2/aierwen_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aierwen_2/aierwen_2.atlas",
+      "texture_uris": [
+        "spine/aierwen_2/aierwen_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "艾尔温",
     "舰种": "驱逐",

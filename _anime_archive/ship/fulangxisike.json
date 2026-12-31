@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "fulangxisike",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "弗朗西斯科·卡拉乔洛"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fulangxisike.png",
-    "thumbnail_uri": "shipicon/fulangxisike.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fulangxisike.png",
+      "thumbnail_uri": "shipicon/fulangxisike.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "超稀有",

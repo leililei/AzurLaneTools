@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qianwei@qianwei",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "前卫 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qianwei.png",
-    "thumbnail_uri": "shipicon/qianwei.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qianwei.png",
+      "thumbnail_uri": "shipicon/qianwei.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qianwei/qianwei.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qianwei/qianwei.atlas",
+      "texture_uris": [
+        "spine/qianwei/qianwei.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "前卫",
     "舰种": "战列",

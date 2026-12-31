@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yuekegongjue@yuekegongjue_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "约克公爵 · 盛誉的光荣方程"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yuekegongjue_2.png",
-    "thumbnail_uri": "shipicon/yuekegongjue_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yuekegongjue_2.png",
+      "thumbnail_uri": "shipicon/yuekegongjue_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yuekegongjue_2/yuekegongjue_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yuekegongjue_2/yuekegongjue_2.atlas",
+      "texture_uris": [
+        "spine/yuekegongjue_2/yuekegongjue_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "约克公爵",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "birui@birui_5",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "比叡 · 海滩瑰景"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/birui_5.png",
-    "thumbnail_uri": "shipicon/birui_5.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/birui_5.png",
+      "thumbnail_uri": "shipicon/birui_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/birui_5/birui_5.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/birui_5/birui_5.atlas",
+      "texture_uris": [
+        "spine/birui_5/birui_5.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "比叡",
     "舰种": "战巡",

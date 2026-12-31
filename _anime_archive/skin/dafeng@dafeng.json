@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dafeng@dafeng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "大凤 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dafeng.png",
-    "thumbnail_uri": "shipicon/dafeng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dafeng.png",
+      "thumbnail_uri": "shipicon/dafeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dafeng/dafeng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dafeng/dafeng.atlas",
+      "texture_uris": [
+        "spine/dafeng/dafeng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "大凤",
     "舰种": "航母",

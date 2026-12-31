@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "dian@dian",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "电 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/dian.png",
-    "thumbnail_uri": "shipicon/dian.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/dian.png",
+      "thumbnail_uri": "shipicon/dian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/dian/dian.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/dian/dian.atlas",
+      "texture_uris": [
+        "spine/dian/dian.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "电",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "guanghui_younv@guanghui_younv",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "小光辉 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/guanghui_younv.png",
-    "thumbnail_uri": "shipicon/guanghui_younv.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/guanghui_younv.png",
+      "thumbnail_uri": "shipicon/guanghui_younv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/guanghui_younv/guanghui_younv.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/guanghui_younv/guanghui_younv.atlas",
+      "texture_uris": [
+        "spine/guanghui_younv/guanghui_younv.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "小光辉",
     "舰种": "航母",

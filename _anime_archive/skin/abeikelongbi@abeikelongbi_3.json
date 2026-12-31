@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "abeikelongbi@abeikelongbi_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "阿贝克隆比 · 坏坏兔的恶作剧！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/abeikelongbi_3.png",
-    "thumbnail_uri": "shipicon/abeikelongbi_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/abeikelongbi_3.png",
+      "thumbnail_uri": "shipicon/abeikelongbi_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/abeikelongbi_3/abeikelongbi_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/abeikelongbi_3/abeikelongbi_3.atlas",
+      "texture_uris": [
+        "spine/abeikelongbi_3/abeikelongbi_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "阿贝克隆比",
     "舰种": "重炮",

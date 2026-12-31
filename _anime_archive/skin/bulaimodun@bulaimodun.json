@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bulaimodun@bulaimodun",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "布莱默顿 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bulaimodun.png",
-    "thumbnail_uri": "shipicon/bulaimodun.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bulaimodun.png",
+      "thumbnail_uri": "shipicon/bulaimodun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bulaimodun/bulaimodun.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bulaimodun/bulaimodun.atlas",
+      "texture_uris": [
+        "spine/bulaimodun/bulaimodun.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "布莱默顿",
     "舰种": "重巡",

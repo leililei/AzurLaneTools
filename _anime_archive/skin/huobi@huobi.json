@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huobi@huobi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "霍比 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huobi.png",
-    "thumbnail_uri": "shipicon/huobi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huobi.png",
+      "thumbnail_uri": "shipicon/huobi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huobi/huobi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huobi/huobi.atlas",
+      "texture_uris": [
+        "spine/huobi/huobi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "霍比",
     "舰种": "驱逐",

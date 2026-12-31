@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wuerlixi@wuerlixi_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "乌尔里希·冯·胡滕 · 在教室中等待"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wuerlixi_4.png",
-    "thumbnail_uri": "shipicon/wuerlixi_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wuerlixi_4.png",
+      "thumbnail_uri": "shipicon/wuerlixi_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wuerlixi_4/wuerlixi_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wuerlixi_4/wuerlixi_4.atlas",
+      "texture_uris": [
+        "spine/wuerlixi_4/wuerlixi_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "乌尔里希·冯·胡滕",
     "舰种": "战列",

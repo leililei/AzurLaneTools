@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "lei",
   "links": [
     {
@@ -48,11 +45,13 @@
   "name_i18n": {
     "zh-CN": "雷"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lei.png",
-    "thumbnail_uri": "shipicon/lei.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lei.png",
+      "thumbnail_uri": "shipicon/lei.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "稀有",

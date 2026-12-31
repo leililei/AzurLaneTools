@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "changchun@changchun_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "长春 · 春之嬉"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/changchun_2.png",
-    "thumbnail_uri": "shipicon/changchun_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/changchun_2.png",
+      "thumbnail_uri": "shipicon/changchun_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/changchun_2/changchun_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/changchun_2/changchun_2.atlas",
+      "texture_uris": [
+        "spine/changchun_2/changchun_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "长春",
     "舰种": "驱逐",

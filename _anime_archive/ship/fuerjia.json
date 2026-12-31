@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "fuerjia",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "伏尔加"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fuerjia.png",
-    "thumbnail_uri": "shipicon/fuerjia.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fuerjia.png",
+      "thumbnail_uri": "shipicon/fuerjia.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "超稀有",

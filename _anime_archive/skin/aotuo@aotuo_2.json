@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aotuo@aotuo_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "奥托·冯·阿尔文斯莱本 · 猎物与陷阱？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aotuo_2.png",
-    "thumbnail_uri": "shipicon/aotuo_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aotuo_2.png",
+      "thumbnail_uri": "shipicon/aotuo_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aotuo_2/aotuo_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aotuo_2/aotuo_2.atlas",
+      "texture_uris": [
+        "spine/aotuo_2/aotuo_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "奥托·冯·阿尔文斯莱本",
     "舰种": "驱逐",

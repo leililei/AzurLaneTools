@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tiaoyu@tiaoyu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "鲦鱼 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tiaoyu.png",
-    "thumbnail_uri": "shipicon/tiaoyu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tiaoyu.png",
+      "thumbnail_uri": "shipicon/tiaoyu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tiaoyu/tiaoyu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tiaoyu/tiaoyu.atlas",
+      "texture_uris": [
+        "spine/tiaoyu/tiaoyu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "鲦鱼",
     "舰种": "潜艇",

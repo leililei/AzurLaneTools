@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kelifulan_younv@kelifulan_younv",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "小克利夫兰 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kelifulan_younv.png",
-    "thumbnail_uri": "shipicon/kelifulan_younv.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kelifulan_younv.png",
+      "thumbnail_uri": "shipicon/kelifulan_younv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kelifulan_younv/kelifulan_younv.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kelifulan_younv/kelifulan_younv.atlas",
+      "texture_uris": [
+        "spine/kelifulan_younv/kelifulan_younv.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "小克利夫兰",
     "舰种": "轻巡",

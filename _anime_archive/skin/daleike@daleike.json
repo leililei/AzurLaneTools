@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "daleike@daleike",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "尼科洛索·达雷科 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/daleike.png",
-    "thumbnail_uri": "shipicon/daleike.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/daleike.png",
+      "thumbnail_uri": "shipicon/daleike.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/daleike/daleike.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/daleike/daleike.atlas",
+      "texture_uris": [
+        "spine/daleike/daleike.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "尼科洛索·达雷科",
     "舰种": "驱逐",

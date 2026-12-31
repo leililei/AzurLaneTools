@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "changbo@changbo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "长波 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/changbo.png",
-    "thumbnail_uri": "shipicon/changbo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/changbo.png",
+      "thumbnail_uri": "shipicon/changbo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/changbo/changbo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/changbo/changbo.atlas",
+      "texture_uris": [
+        "spine/changbo/changbo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "长波",
     "舰种": "驱逐",

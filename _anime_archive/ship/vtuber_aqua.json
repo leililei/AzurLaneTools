@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "vtuber_aqua",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "湊阿库娅"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/vtuber_aqua.png",
-    "thumbnail_uri": "shipicon/vtuber_aqua.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/vtuber_aqua.png",
+      "thumbnail_uri": "shipicon/vtuber_aqua.png"
+    }
+  ],
   "attributes": {
     "舰种": "潜艇",
     "稀有度": "超稀有",

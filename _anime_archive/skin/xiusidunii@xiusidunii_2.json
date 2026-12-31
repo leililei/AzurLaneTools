@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiusidunii@xiusidunii_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "休斯敦II · 新晋女仆已就绪"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiusidunii_2.png",
-    "thumbnail_uri": "shipicon/xiusidunii_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiusidunii_2.png",
+      "thumbnail_uri": "shipicon/xiusidunii_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiusidunii_2/xiusidunii_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiusidunii_2/xiusidunii_2.atlas",
+      "texture_uris": [
+        "spine/xiusidunii_2/xiusidunII_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "休斯敦II",
     "舰种": "轻巡",

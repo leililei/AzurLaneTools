@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "chuixue@chuixue",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "吹雪 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/chuixue.png",
-    "thumbnail_uri": "shipicon/chuixue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/chuixue.png",
+      "thumbnail_uri": "shipicon/chuixue.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/chuixue/chuixue.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/chuixue/chuixue.atlas",
+      "texture_uris": [
+        "spine/chuixue/chuixue.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "吹雪",
     "舰种": "驱逐",

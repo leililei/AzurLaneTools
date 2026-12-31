@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "aomaha@aomaha",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "奥马哈 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/aomaha.png",
-    "thumbnail_uri": "shipicon/aomaha.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/aomaha.png",
+      "thumbnail_uri": "shipicon/aomaha.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/aomaha/aomaha.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/aomaha/aomaha.atlas",
+      "texture_uris": [
+        "spine/aomaha/aomaha.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "奥马哈",
     "舰种": "轻巡",

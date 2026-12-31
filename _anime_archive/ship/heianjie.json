@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "heianjie",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "黑暗界"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/heianjie.png",
-    "thumbnail_uri": "shipicon/heianjie.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/heianjie.png",
+      "thumbnail_uri": "shipicon/heianjie.png"
+    }
+  ],
   "attributes": {
     "舰种": "重炮",
     "稀有度": "精锐",

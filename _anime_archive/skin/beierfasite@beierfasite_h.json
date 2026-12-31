@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "beierfasite@beierfasite_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "贝尔法斯特 · 克拉达的誓约"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/beierfasite_h.png",
-    "thumbnail_uri": "shipicon/beierfasite_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/beierfasite_h.png",
+      "thumbnail_uri": "shipicon/beierfasite_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/beierfasite_h/beierfasite_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/beierfasite_h/beierfasite_h.atlas",
+      "texture_uris": [
+        "spine/beierfasite_h/beierfasite_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "贝尔法斯特",
     "舰种": "轻巡",

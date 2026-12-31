@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "biluokexi@biluokexi_6",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "比洛克西 · 罗密欧or朱丽叶？"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/biluokexi_6.png",
-    "thumbnail_uri": "shipicon/biluokexi_6.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/biluokexi_6.png",
+      "thumbnail_uri": "shipicon/biluokexi_6.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/biluokexi_6/biluokexi_6.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/biluokexi_6/biluokexi_6.atlas",
+      "texture_uris": [
+        "spine/biluokexi_6/biluokexi_6.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "比洛克西",
     "舰种": "轻巡",

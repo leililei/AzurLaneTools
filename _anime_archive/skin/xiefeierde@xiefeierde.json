@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiefeierde@xiefeierde",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "谢菲尔德 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiefeierde.png",
-    "thumbnail_uri": "shipicon/xiefeierde.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiefeierde.png",
+      "thumbnail_uri": "shipicon/xiefeierde.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiefeierde/xiefeierde.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiefeierde/xiefeierde.atlas",
+      "texture_uris": [
+        "spine/xiefeierde/xiefeierde.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "谢菲尔德",
     "舰种": "轻巡",

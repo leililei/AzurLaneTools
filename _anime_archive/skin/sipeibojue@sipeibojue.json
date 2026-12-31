@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "sipeibojue@sipeibojue",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "斯佩伯爵海军上将 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sipeibojue.png",
-    "thumbnail_uri": "shipicon/sipeibojue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sipeibojue.png",
+      "thumbnail_uri": "shipicon/sipeibojue.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/sipeibojue/sipeibojue.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/sipeibojue/sipeibojue.atlas",
+      "texture_uris": [
+        "spine/sipeibojue/sipeibojue.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "斯佩伯爵海军上将",
     "舰种": "重巡",

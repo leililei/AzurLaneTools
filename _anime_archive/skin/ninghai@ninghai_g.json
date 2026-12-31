@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ninghai@ninghai_g",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "宁海 · 宁海.改"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ninghai_g.png",
-    "thumbnail_uri": "shipicon/ninghai_g.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ninghai_g.png",
+      "thumbnail_uri": "shipicon/ninghai_g.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ninghai_g/ninghai_g.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ninghai_g/ninghai_g.atlas",
+      "texture_uris": [
+        "spine/ninghai_g/ninghai_g.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "宁海",
     "舰种": "轻巡",

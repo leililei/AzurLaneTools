@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "bulvxieer",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "布吕歇尔"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bulvxieer.png",
-    "thumbnail_uri": "shipicon/bulvxieer.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bulvxieer.png",
+      "thumbnail_uri": "shipicon/bulvxieer.png"
+    }
+  ],
   "attributes": {
     "舰种": "重巡",
     "稀有度": "超稀有",

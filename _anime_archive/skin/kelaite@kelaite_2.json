@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kelaite@kelaite_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "柯莱特 · 飞高高的“自动”洗车法"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kelaite_2.png",
-    "thumbnail_uri": "shipicon/kelaite_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kelaite_2.png",
+      "thumbnail_uri": "shipicon/kelaite_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kelaite_2/kelaite_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kelaite_2/kelaite_2.atlas",
+      "texture_uris": [
+        "spine/kelaite_2/kelaite_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "柯莱特",
     "舰种": "驱逐",

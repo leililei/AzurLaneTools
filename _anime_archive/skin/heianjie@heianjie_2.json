@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "heianjie@heianjie_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "黑暗界 · 虚幻的幸福"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/heianjie_2.png",
-    "thumbnail_uri": "shipicon/heianjie_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/heianjie_2.png",
+      "thumbnail_uri": "shipicon/heianjie_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/heianjie_2/heianjie_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/heianjie_2/heianjie_2.atlas",
+      "texture_uris": [
+        "spine/heianjie_2/heianjie_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "黑暗界",
     "舰种": "重炮",

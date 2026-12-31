@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huben@huben",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "虎贲 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huben.png",
-    "thumbnail_uri": "shipicon/huben.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huben.png",
+      "thumbnail_uri": "shipicon/huben.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huben/huben.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huben/huben.atlas",
+      "texture_uris": [
+        "spine/huben/huben.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "虎贲",
     "舰种": "驱逐",

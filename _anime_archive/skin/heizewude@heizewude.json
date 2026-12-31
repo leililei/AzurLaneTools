@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "heizewude@heizewude",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "黑泽伍德 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/heizewude.png",
-    "thumbnail_uri": "shipicon/heizewude.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/heizewude.png",
+      "thumbnail_uri": "shipicon/heizewude.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/heizewude/heizewude.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/heizewude/heizewude.atlas",
+      "texture_uris": [
+        "spine/heizewude/heizewude.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "黑泽伍德",
     "舰种": "驱逐",

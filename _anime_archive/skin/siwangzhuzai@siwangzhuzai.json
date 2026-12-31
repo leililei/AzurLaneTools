@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "siwangzhuzai@siwangzhuzai",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "死亡主宰 · DEAD MASTER"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/siwangzhuzai.png",
-    "thumbnail_uri": "shipicon/siwangzhuzai.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/siwangzhuzai.png",
+      "thumbnail_uri": "shipicon/siwangzhuzai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/siwangzhuzai/siwangzhuzai.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/siwangzhuzai/siwangzhuzai.atlas",
+      "texture_uris": [
+        "spine/siwangzhuzai/siwangzhuzai.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "死亡主宰",
     "舰种": "航母",

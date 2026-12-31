@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "boge@boge",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "博格 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/boge.png",
-    "thumbnail_uri": "shipicon/boge.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/boge.png",
+      "thumbnail_uri": "shipicon/boge.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/boge/boge.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/boge/boge.atlas",
+      "texture_uris": [
+        "spine/boge/boge.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "博格",
     "舰种": "轻航",

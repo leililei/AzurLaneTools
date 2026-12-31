@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mingshi@mingshi_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "明石 · 白猫的报恩"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mingshi_h.png",
-    "thumbnail_uri": "shipicon/mingshi_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mingshi_h.png",
+      "thumbnail_uri": "shipicon/mingshi_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mingshi_h/mingshi_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mingshi_h/mingshi_h.atlas",
+      "texture_uris": [
+        "spine/mingshi_h/mingshi_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "明石",
     "舰种": "维修",

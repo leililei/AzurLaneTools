@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "hdn102_1@hdn102_1",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "绀紫之心 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/hdn102_1.png",
-    "thumbnail_uri": "shipicon/hdn102_1.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/hdn102_1.png",
+      "thumbnail_uri": "shipicon/hdn102_1.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/hdn102_1/hdn102_1.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/hdn102_1/hdn102_1.atlas",
+      "texture_uris": [
+        "spine/hdn102_1/HDN102_1.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "绀紫之心",
     "舰种": "轻巡",

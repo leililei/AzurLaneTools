@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "longwu@longwu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "龙武 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/longwu.png",
-    "thumbnail_uri": "shipicon/longwu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/longwu.png",
+      "thumbnail_uri": "shipicon/longwu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/longwu/longwu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/longwu/longwu.atlas",
+      "texture_uris": [
+        "spine/longwu/longwu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "龙武",
     "舰种": "驱逐",

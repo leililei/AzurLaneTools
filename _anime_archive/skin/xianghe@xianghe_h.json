@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xianghe@xianghe_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "翔鹤 · 鸣鹤衔禧"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xianghe_h.png",
-    "thumbnail_uri": "shipicon/xianghe_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xianghe_h.png",
+      "thumbnail_uri": "shipicon/xianghe_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xianghe_h/xianghe_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xianghe_h/xianghe_h.atlas",
+      "texture_uris": [
+        "spine/xianghe_h/xianghe_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "翔鹤",
     "舰种": "航母",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fulici@fulici",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "弗里茨·鲁梅 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fulici.png",
-    "thumbnail_uri": "shipicon/fulici.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fulici.png",
+      "thumbnail_uri": "shipicon/fulici.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fulici/fulici.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fulici/fulici.atlas",
+      "texture_uris": [
+        "spine/fulici/fulici.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "弗里茨·鲁梅",
     "舰种": "航母",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xianggelila@xianggelila_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "香格里拉 · 失落世界的探险者"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xianggelila_3.png",
-    "thumbnail_uri": "shipicon/xianggelila_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xianggelila_3.png",
+      "thumbnail_uri": "shipicon/xianggelila_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xianggelila_3/xianggelila_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xianggelila_3/xianggelila_3.atlas",
+      "texture_uris": [
+        "spine/xianggelila_3/xianggelila_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "香格里拉",
     "舰种": "航母",

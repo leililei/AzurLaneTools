@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "diliyasite@diliyasite_4",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "的里雅斯特 · 墨雅夜韵"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/diliyasite_4.png",
-    "thumbnail_uri": "shipicon/diliyasite_4.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/diliyasite_4.png",
+      "thumbnail_uri": "shipicon/diliyasite_4.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/diliyasite_4/diliyasite_4.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/diliyasite_4/diliyasite_4.atlas",
+      "texture_uris": [
+        "spine/diliyasite_4/diliyasite_4.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "的里雅斯特",
     "舰种": "重巡",

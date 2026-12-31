@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "xiusidunii",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "休斯敦II"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiusidunii.png",
-    "thumbnail_uri": "shipicon/xiusidunii.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiusidunii.png",
+      "thumbnail_uri": "shipicon/xiusidunii.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

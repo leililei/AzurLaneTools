@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "feilikesishuerci@feilikesishuerci",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "菲利克斯·舒尔茨 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/feilikesishuerci.png",
-    "thumbnail_uri": "shipicon/feilikesishuerci.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/feilikesishuerci.png",
+      "thumbnail_uri": "shipicon/feilikesishuerci.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/feilikesishuerci/feilikesishuerci.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/feilikesishuerci/feilikesishuerci.atlas",
+      "texture_uris": [
+        "spine/feilikesishuerci/feilikesishuerci.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "菲利克斯·舒尔茨",
     "舰种": "驱逐",

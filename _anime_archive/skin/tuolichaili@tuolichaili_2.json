@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tuolichaili@tuolichaili_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "托里拆利 · 阴暗的沙滩一角"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tuolichaili_2.png",
-    "thumbnail_uri": "shipicon/tuolichaili_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tuolichaili_2.png",
+      "thumbnail_uri": "shipicon/tuolichaili_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tuolichaili_2/tuolichaili_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tuolichaili_2/tuolichaili_2.atlas",
+      "texture_uris": [
+        "spine/tuolichaili_2/tuolichaili_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "托里拆利",
     "舰种": "潜艇",

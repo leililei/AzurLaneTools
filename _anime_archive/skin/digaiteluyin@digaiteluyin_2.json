@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "digaiteluyin@digaiteluyin_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "迪盖·特鲁因 · 温泉边的捕食者"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/digaiteluyin_2.png",
-    "thumbnail_uri": "shipicon/digaiteluyin_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/digaiteluyin_2.png",
+      "thumbnail_uri": "shipicon/digaiteluyin_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/digaiteluyin_2/digaiteluyin_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/digaiteluyin_2/digaiteluyin_2.atlas",
+      "texture_uris": [
+        "spine/digaiteluyin_2/digaiteluyin_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "迪盖·特鲁因",
     "舰种": "轻巡",

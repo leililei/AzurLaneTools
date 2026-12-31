@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kelifulan@kelifulan_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "克利夫兰 · 心动一刻"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kelifulan_h.png",
-    "thumbnail_uri": "shipicon/kelifulan_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kelifulan_h.png",
+      "thumbnail_uri": "shipicon/kelifulan_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kelifulan_h/kelifulan_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kelifulan_h/kelifulan_h.atlas",
+      "texture_uris": [
+        "spine/kelifulan_h/kelifulan_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "克利夫兰",
     "舰种": "轻巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "chunxiang@chunxiang_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "天海春香 · 喧嚣中的静谧"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/chunxiang_2.png",
-    "thumbnail_uri": "shipicon/chunxiang_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/chunxiang_2.png",
+      "thumbnail_uri": "shipicon/chunxiang_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/chunxiang_2/chunxiang_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/chunxiang_2/chunxiang_2.atlas",
+      "texture_uris": [
+        "spine/chunxiang_2/chunxiang_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "天海春香",
     "舰种": "轻巡",

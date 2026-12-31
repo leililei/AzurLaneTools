@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "quejie@quejie",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "确捷 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/quejie.png",
-    "thumbnail_uri": "shipicon/quejie.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/quejie.png",
+      "thumbnail_uri": "shipicon/quejie.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/quejie/quejie.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/quejie/quejie.atlas",
+      "texture_uris": [
+        "spine/quejie/quejie.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "确捷",
     "舰种": "轻巡",

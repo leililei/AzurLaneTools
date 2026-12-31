@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "baofengyu@baofengyu_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "暴风雨 · 兔女郎的秘密空间"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/baofengyu_2.png",
-    "thumbnail_uri": "shipicon/baofengyu_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/baofengyu_2.png",
+      "thumbnail_uri": "shipicon/baofengyu_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/baofengyu_2/baofengyu_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/baofengyu_2/baofengyu_2.atlas",
+      "texture_uris": [
+        "spine/baofengyu_2/baofengyu_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "暴风雨",
     "舰种": "驱逐",

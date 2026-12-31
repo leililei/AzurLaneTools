@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mengfeisi@mengfeisi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "孟菲斯 · 海风之旅"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mengfeisi_2.png",
-    "thumbnail_uri": "shipicon/mengfeisi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mengfeisi_2.png",
+      "thumbnail_uri": "shipicon/mengfeisi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mengfeisi_2/mengfeisi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mengfeisi_2/mengfeisi_2.atlas",
+      "texture_uris": [
+        "spine/mengfeisi_2/mengfeisi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "孟菲斯",
     "舰种": "轻巡",

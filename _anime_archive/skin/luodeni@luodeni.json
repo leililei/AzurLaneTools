@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "luodeni@luodeni",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "罗德尼 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/luodeni.png",
-    "thumbnail_uri": "shipicon/luodeni.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/luodeni.png",
+      "thumbnail_uri": "shipicon/luodeni.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/luodeni/luodeni.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/luodeni/luodeni.atlas",
+      "texture_uris": [
+        "spine/luodeni/luodeni.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "罗德尼",
     "舰种": "战列",

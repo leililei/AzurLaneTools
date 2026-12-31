@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "liangbo@liangbo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "凉波 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/liangbo.png",
-    "thumbnail_uri": "shipicon/liangbo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/liangbo.png",
+      "thumbnail_uri": "shipicon/liangbo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/liangbo/liangbo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/liangbo/liangbo.atlas",
+      "texture_uris": [
+        "spine/liangbo/liangbo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "凉波",
     "舰种": "驱逐",

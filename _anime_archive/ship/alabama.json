@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "alabama",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "阿拉巴马"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/alabama.png",
-    "thumbnail_uri": "shipicon/alabama.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/alabama.png",
+      "thumbnail_uri": "shipicon/alabama.png"
+    }
+  ],
   "attributes": {
     "舰种": "战列",
     "稀有度": "超稀有",

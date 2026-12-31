@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xiusidun@xiusidun",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "休斯敦 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xiusidun.png",
-    "thumbnail_uri": "shipicon/xiusidun.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xiusidun.png",
+      "thumbnail_uri": "shipicon/xiusidun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xiusidun/xiusidun.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xiusidun/xiusidun.atlas",
+      "texture_uris": [
+        "spine/xiusidun/xiusidun.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "休斯敦",
     "舰种": "重巡",

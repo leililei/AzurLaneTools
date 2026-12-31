@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "gelifen@gelifen",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "格里芬 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/gelifen.png",
-    "thumbnail_uri": "shipicon/gelifen.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/gelifen.png",
+      "thumbnail_uri": "shipicon/gelifen.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/gelifen/gelifen.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/gelifen/gelifen.atlas",
+      "texture_uris": [
+        "spine/gelifen/gelifen.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "格里芬",
     "舰种": "驱逐",

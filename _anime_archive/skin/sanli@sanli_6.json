@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "sanli@sanli_6",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "三笠 · 湛蓝回眸"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/sanli_6.png",
-    "thumbnail_uri": "shipicon/sanli_6.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/sanli_6.png",
+      "thumbnail_uri": "shipicon/sanli_6.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/sanli_6/sanli_6.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/sanli_6/sanli_6.atlas",
+      "texture_uris": [
+        "spine/sanli_6/sanli_6.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "三笠",
     "舰种": "战列",

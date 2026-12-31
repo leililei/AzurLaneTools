@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yizhi@yizhi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "水濑伊织 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yizhi.png",
-    "thumbnail_uri": "shipicon/yizhi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yizhi.png",
+      "thumbnail_uri": "shipicon/yizhi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yizhi/yizhi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yizhi/yizhi.atlas",
+      "texture_uris": [
+        "spine/yizhi/yizhi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "水濑伊织",
     "舰种": "战列",

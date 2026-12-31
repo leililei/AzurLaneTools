@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "suweiaibeilaluosi@suweiaibeilaluosi_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "苏维埃贝拉罗斯 · 消磨时间的方式"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/suweiaibeilaluosi_2.png",
-    "thumbnail_uri": "shipicon/suweiaibeilaluosi_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/suweiaibeilaluosi_2.png",
+      "thumbnail_uri": "shipicon/suweiaibeilaluosi_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/suweiaibeilaluosi_2/suweiaibeilaluosi_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/suweiaibeilaluosi_2/suweiaibeilaluosi_2.atlas",
+      "texture_uris": [
+        "spine/suweiaibeilaluosi_2/suweiaibeilaluosi_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "苏维埃贝拉罗斯",
     "舰种": "战列",

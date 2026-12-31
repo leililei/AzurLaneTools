@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "salana@salana",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "萨拉娜 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/salana.png",
-    "thumbnail_uri": "shipicon/salana.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/salana.png",
+      "thumbnail_uri": "shipicon/salana.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/salana/salana.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/salana/salana.atlas",
+      "texture_uris": [
+        "spine/salana/salana.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "萨拉娜",
     "舰种": "轻航",

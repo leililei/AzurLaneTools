@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kaixuan@kaixuan",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "凯旋 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kaixuan.png",
-    "thumbnail_uri": "shipicon/kaixuan.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kaixuan.png",
+      "thumbnail_uri": "shipicon/kaixuan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kaixuan/kaixuan.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kaixuan/kaixuan.atlas",
+      "texture_uris": [
+        "spine/kaixuan/kaixuan.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "凯旋",
     "舰种": "驱逐",

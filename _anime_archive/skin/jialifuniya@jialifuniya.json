@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jialifuniya@jialifuniya",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "加利福尼亚 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jialifuniya.png",
-    "thumbnail_uri": "shipicon/jialifuniya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jialifuniya.png",
+      "thumbnail_uri": "shipicon/jialifuniya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jialifuniya/jialifuniya.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jialifuniya/jialifuniya.atlas",
+      "texture_uris": [
+        "spine/jialifuniya/jialifuniya.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "加利福尼亚",
     "舰种": "战列",

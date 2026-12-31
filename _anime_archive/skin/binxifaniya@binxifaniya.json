@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "binxifaniya@binxifaniya",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "宾夕法尼亚 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/binxifaniya.png",
-    "thumbnail_uri": "shipicon/binxifaniya.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/binxifaniya.png",
+      "thumbnail_uri": "shipicon/binxifaniya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/binxifaniya/binxifaniya.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/binxifaniya/binxifaniya.atlas",
+      "texture_uris": [
+        "spine/binxifaniya/binxifaniya.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "宾夕法尼亚",
     "舰种": "战列",

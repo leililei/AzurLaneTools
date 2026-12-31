@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "zubing",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "足柄"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zubing.png",
-    "thumbnail_uri": "shipicon/zubing.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zubing.png",
+      "thumbnail_uri": "shipicon/zubing.png"
+    }
+  ],
   "attributes": {
     "舰种": "重巡",
     "稀有度": "精锐",

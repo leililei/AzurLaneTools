@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huayue@huayue",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "花月 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huayue.png",
-    "thumbnail_uri": "shipicon/huayue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huayue.png",
+      "thumbnail_uri": "shipicon/huayue.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huayue/huayue.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huayue/huayue.atlas",
+      "texture_uris": [
+        "spine/huayue/huayue.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "花月",
     "舰种": "驱逐",

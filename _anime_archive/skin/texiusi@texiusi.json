@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "texiusi@texiusi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "忒修斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/texiusi.png",
-    "thumbnail_uri": "shipicon/texiusi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/texiusi.png",
+      "thumbnail_uri": "shipicon/texiusi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/texiusi/texiusi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/texiusi/texiusi.atlas",
+      "texture_uris": [
+        "spine/texiusi/texiusi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "忒修斯",
     "舰种": "轻航",

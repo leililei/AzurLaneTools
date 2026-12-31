@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bailong@bailong",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "白龙 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bailong.png",
-    "thumbnail_uri": "shipicon/bailong.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bailong.png",
+      "thumbnail_uri": "shipicon/bailong.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bailong/bailong.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bailong/bailong.atlas",
+      "texture_uris": [
+        "spine/bailong/bailong.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "白龙",
     "舰种": "航母",

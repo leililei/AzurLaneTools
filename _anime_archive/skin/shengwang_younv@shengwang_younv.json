@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "shengwang_younv@shengwang_younv",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "小声望 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/shengwang_younv.png",
-    "thumbnail_uri": "shipicon/shengwang_younv.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/shengwang_younv.png",
+      "thumbnail_uri": "shipicon/shengwang_younv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/shengwang_younv/shengwang_younv.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/shengwang_younv/shengwang_younv.atlas",
+      "texture_uris": [
+        "spine/shengwang_younv/shengwang_younv.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "小声望",
     "舰种": "战巡",

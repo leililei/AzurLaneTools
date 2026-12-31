@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huangjiafangzhou@huangjiafangzhou_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "皇家方舟 · 晚会的守护者"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huangjiafangzhou_3.png",
-    "thumbnail_uri": "shipicon/huangjiafangzhou_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huangjiafangzhou_3.png",
+      "thumbnail_uri": "shipicon/huangjiafangzhou_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huangjiafangzhou_3/huangjiafangzhou_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huangjiafangzhou_3/huangjiafangzhou_3.atlas",
+      "texture_uris": [
+        "spine/huangjiafangzhou_3/huangjiafangzhou_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "皇家方舟",
     "舰种": "航母",

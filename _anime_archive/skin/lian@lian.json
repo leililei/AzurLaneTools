@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lian@lian",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "莲 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lian.png",
-    "thumbnail_uri": "shipicon/lian.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lian.png",
+      "thumbnail_uri": "shipicon/lian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lian/lian.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lian/lian.atlas",
+      "texture_uris": [
+        "spine/lian/lian.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "莲",
     "舰种": "轻巡",

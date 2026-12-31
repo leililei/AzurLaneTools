@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "jiaweisi@jiaweisi",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "贾维斯 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jiaweisi.png",
-    "thumbnail_uri": "shipicon/jiaweisi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jiaweisi.png",
+      "thumbnail_uri": "shipicon/jiaweisi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/jiaweisi/jiaweisi.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/jiaweisi/jiaweisi.atlas",
+      "texture_uris": [
+        "spine/jiaweisi/jiaweisi.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "贾维斯",
     "舰种": "驱逐",

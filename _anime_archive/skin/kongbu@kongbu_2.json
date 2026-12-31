@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "kongbu@kongbu_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "恐怖 · 万圣夜的恐怖"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/kongbu_2.png",
-    "thumbnail_uri": "shipicon/kongbu_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/kongbu_2.png",
+      "thumbnail_uri": "shipicon/kongbu_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/kongbu_2/kongbu_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/kongbu_2/kongbu_2.atlas",
+      "texture_uris": [
+        "spine/kongbu_2/kongbu_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "恐怖",
     "舰种": "重炮",

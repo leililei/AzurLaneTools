@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "mojiaduoer",
   "links": [
     {
@@ -48,11 +45,13 @@
   "name_i18n": {
     "zh-CN": "莫加多尔"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mojiaduoer.png",
-    "thumbnail_uri": "shipicon/mojiaduoer.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mojiaduoer.png",
+      "thumbnail_uri": "shipicon/mojiaduoer.png"
+    }
+  ],
   "attributes": {
     "舰种": "驱逐",
     "稀有度": "海上传奇",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fubo@fubo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "伏波 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fubo.png",
-    "thumbnail_uri": "shipicon/fubo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fubo.png",
+      "thumbnail_uri": "shipicon/fubo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fubo/fubo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fubo/fubo.atlas",
+      "texture_uris": [
+        "spine/fubo/fubo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "伏波",
     "舰种": "驱逐",

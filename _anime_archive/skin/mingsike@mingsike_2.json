@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mingsike@mingsike_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "明斯克 · 霹雳典狱长"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mingsike_2.png",
-    "thumbnail_uri": "shipicon/mingsike_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mingsike_2.png",
+      "thumbnail_uri": "shipicon/mingsike_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mingsike_2/mingsike_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mingsike_2/mingsike_2.atlas",
+      "texture_uris": [
+        "spine/mingsike_2/mingsike_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "明斯克",
     "舰种": "驱逐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "fulici@fulici_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "弗里茨·鲁梅 · 暮色邀约"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/fulici_3.png",
-    "thumbnail_uri": "shipicon/fulici_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/fulici_3.png",
+      "thumbnail_uri": "shipicon/fulici_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/fulici_3/fulici_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/fulici_3/fulici_3.atlas",
+      "texture_uris": [
+        "spine/fulici_3/fulici_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "弗里茨·鲁梅",
     "舰种": "航母",

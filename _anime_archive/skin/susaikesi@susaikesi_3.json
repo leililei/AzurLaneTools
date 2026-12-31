@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "susaikesi@susaikesi_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "苏塞克斯 · 葡萄酒与红玫瑰"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/susaikesi_3.png",
-    "thumbnail_uri": "shipicon/susaikesi_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/susaikesi_3.png",
+      "thumbnail_uri": "shipicon/susaikesi_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/susaikesi_3/susaikesi_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/susaikesi_3/susaikesi_3.atlas",
+      "texture_uris": [
+        "spine/susaikesi_3/susaikesi_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "苏塞克斯",
     "舰种": "重巡",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "guogan@guogan",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "果敢 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/guogan.png",
-    "thumbnail_uri": "shipicon/guogan.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/guogan.png",
+      "thumbnail_uri": "shipicon/guogan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/guogan/guogan.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/guogan/guogan.atlas",
+      "texture_uris": [
+        "spine/guogan/guogan.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "果敢",
     "舰种": "驱逐",

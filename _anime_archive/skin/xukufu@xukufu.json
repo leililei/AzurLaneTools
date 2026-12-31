@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "xukufu@xukufu",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "絮库夫 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/xukufu.png",
-    "thumbnail_uri": "shipicon/xukufu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/xukufu.png",
+      "thumbnail_uri": "shipicon/xukufu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/xukufu/xukufu.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/xukufu/xukufu.atlas",
+      "texture_uris": [
+        "spine/xukufu/xukufu.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "絮库夫",
     "舰种": "潜艇",

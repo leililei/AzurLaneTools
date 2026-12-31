@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "jishang",
   "links": [
     {
@@ -32,11 +29,13 @@
   "name_i18n": {
     "zh-CN": "吉尚"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/jishang.png",
-    "thumbnail_uri": "shipicon/jishang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/jishang.png",
+      "thumbnail_uri": "shipicon/jishang.png"
+    }
+  ],
   "attributes": {
     "舰种": "轻巡",
     "稀有度": "超稀有",

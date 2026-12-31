@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "wuwei",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "无畏"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wuwei.png",
-    "thumbnail_uri": "shipicon/wuwei.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wuwei.png",
+      "thumbnail_uri": "shipicon/wuwei.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "超稀有",

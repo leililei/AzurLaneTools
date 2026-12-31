@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "ruyue@ruyue",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "如月 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/ruyue.png",
-    "thumbnail_uri": "shipicon/ruyue.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/ruyue.png",
+      "thumbnail_uri": "shipicon/ruyue.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/ruyue/ruyue.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/ruyue/ruyue.atlas",
+      "texture_uris": [
+        "spine/ruyue/ruyue.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "如月",
     "舰种": "驱逐",

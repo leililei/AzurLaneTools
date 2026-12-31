@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "nabulesi@nabulesi_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "那不勒斯 · 误入纯白迷途"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/nabulesi_3.png",
-    "thumbnail_uri": "shipicon/nabulesi_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/nabulesi_3.png",
+      "thumbnail_uri": "shipicon/nabulesi_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/nabulesi_3/nabulesi_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/nabulesi_3/nabulesi_3.atlas",
+      "texture_uris": [
+        "spine/nabulesi_3/nabulesi_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "那不勒斯",
     "舰种": "重巡",

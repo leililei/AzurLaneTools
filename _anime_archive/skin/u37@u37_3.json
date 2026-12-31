@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "u37@u37_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "U-37 · 公路维和组，出击！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u37_3.png",
-    "thumbnail_uri": "shipicon/u37_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u37_3.png",
+      "thumbnail_uri": "shipicon/u37_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/u37_3/u37_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/u37_3/u37_3.atlas",
+      "texture_uris": [
+        "spine/u37_3/u37_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "U-37",
     "舰种": "潜艇",

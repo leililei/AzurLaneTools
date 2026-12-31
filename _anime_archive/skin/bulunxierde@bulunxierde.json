@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bulunxierde@bulunxierde",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "布伦希尔德 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bulunxierde.png",
-    "thumbnail_uri": "shipicon/bulunxierde.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bulunxierde.png",
+      "thumbnail_uri": "shipicon/bulunxierde.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bulunxierde/bulunxierde.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bulunxierde/bulunxierde.atlas",
+      "texture_uris": [
+        "spine/bulunxierde/bulunxierde.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "布伦希尔德",
     "舰种": "战巡",

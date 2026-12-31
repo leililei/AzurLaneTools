@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "weiershiqinwang@weiershiqinwang",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "威尔士亲王 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/weiershiqinwang.png",
-    "thumbnail_uri": "shipicon/weiershiqinwang.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/weiershiqinwang.png",
+      "thumbnail_uri": "shipicon/weiershiqinwang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/weiershiqinwang/weiershiqinwang.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/weiershiqinwang/weiershiqinwang.atlas",
+      "texture_uris": [
+        "spine/weiershiqinwang/weiershiqinwang.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "威尔士亲王",
     "舰种": "战列",

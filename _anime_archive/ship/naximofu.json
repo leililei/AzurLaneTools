@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "naximofu",
   "links": [
     {
@@ -40,11 +37,13 @@
   "name_i18n": {
     "zh-CN": "纳希莫夫海军上将"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/naximofu.png",
-    "thumbnail_uri": "shipicon/naximofu.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/naximofu.png",
+      "thumbnail_uri": "shipicon/naximofu.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "决战方案",

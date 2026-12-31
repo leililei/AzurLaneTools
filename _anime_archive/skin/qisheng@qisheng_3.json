@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qisheng@qisheng_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "七省 · 秽翼天使"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qisheng_3.png",
-    "thumbnail_uri": "shipicon/qisheng_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qisheng_3.png",
+      "thumbnail_uri": "shipicon/qisheng_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qisheng_3/qisheng_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qisheng_3/qisheng_3.atlas",
+      "texture_uris": [
+        "spine/qisheng_3/qisheng_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "七省",
     "舰种": "轻巡",

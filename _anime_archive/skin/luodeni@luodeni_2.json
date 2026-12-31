@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "luodeni@luodeni_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "罗德尼 · 未来的海滨上将"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/luodeni_2.png",
-    "thumbnail_uri": "shipicon/luodeni_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/luodeni_2.png",
+      "thumbnail_uri": "shipicon/luodeni_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/luodeni_2/luodeni_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/luodeni_2/luodeni_2.atlas",
+      "texture_uris": [
+        "spine/luodeni_2/luodeni_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "罗德尼",
     "舰种": "战列",

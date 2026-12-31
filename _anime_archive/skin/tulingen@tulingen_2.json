@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "tulingen@tulingen_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "图林根 · 月下的大清扫"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/tulingen_2.png",
-    "thumbnail_uri": "shipicon/tulingen_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/tulingen_2.png",
+      "thumbnail_uri": "shipicon/tulingen_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/tulingen_2/tulingen_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/tulingen_2/tulingen_2.atlas",
+      "texture_uris": [
+        "spine/tulingen_2/tulingen_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "图林根",
     "舰种": "战列",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "lei@lei_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "雷 · 樱花茶"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/lei_2.png",
-    "thumbnail_uri": "shipicon/lei_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/lei_2.png",
+      "thumbnail_uri": "shipicon/lei_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/lei_2/lei_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/lei_2/lei_2.atlas",
+      "texture_uris": [
+        "spine/lei_2/lei_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "雷",
     "舰种": "驱逐",

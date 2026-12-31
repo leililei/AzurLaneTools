@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "u410@u410_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "U-410 · 寒梅映春"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/u410_2.png",
-    "thumbnail_uri": "shipicon/u410_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/u410_2.png",
+      "thumbnail_uri": "shipicon/u410_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/u410_2/u410_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/u410_2/u410_2.atlas",
+      "texture_uris": [
+        "spine/u410_2/u410_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "U-410",
     "舰种": "潜艇",

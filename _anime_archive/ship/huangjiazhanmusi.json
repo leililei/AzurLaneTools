@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "huangjiazhanmusi",
   "links": [
     {
@@ -24,11 +21,13 @@
   "name_i18n": {
     "zh-CN": "皇家詹姆斯号"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huangjiazhanmusi.png",
-    "thumbnail_uri": "shipicon/huangjiazhanmusi.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huangjiazhanmusi.png",
+      "thumbnail_uri": "shipicon/huangjiazhanmusi.png"
+    }
+  ],
   "attributes": {
     "舰种": "风帆",
     "稀有度": "精锐",

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "wenyue@wenyue_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "文月 · 迷糊的妖精"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/wenyue_2.png",
-    "thumbnail_uri": "shipicon/wenyue_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/wenyue_2.png",
+      "thumbnail_uri": "shipicon/wenyue_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/wenyue_2/wenyue_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/wenyue_2/wenyue_2.atlas",
+      "texture_uris": [
+        "spine/wenyue_2/wenyue_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "文月",
     "舰种": "驱逐",

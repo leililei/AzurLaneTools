@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "maikaoer@maikaoer",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "麦考尔 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/maikaoer.png",
-    "thumbnail_uri": "shipicon/maikaoer.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/maikaoer.png",
+      "thumbnail_uri": "shipicon/maikaoer.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/maikaoer/maikaoer.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/maikaoer/maikaoer.atlas",
+      "texture_uris": [
+        "spine/maikaoer/maikaoer.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "麦考尔",
     "舰种": "驱逐",

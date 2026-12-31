@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "ship",
   "id": "bailong",
   "links": [
     {
@@ -48,11 +45,13 @@
   "name_i18n": {
     "zh-CN": "白龙"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bailong.png",
-    "thumbnail_uri": "shipicon/bailong.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bailong.png",
+      "thumbnail_uri": "shipicon/bailong.png"
+    }
+  ],
   "attributes": {
     "舰种": "航母",
     "稀有度": "决战方案",

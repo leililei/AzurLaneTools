@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "yingxiong@yingxiong_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "英雄 · 邻座的小恶魔"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/yingxiong_2.png",
-    "thumbnail_uri": "shipicon/yingxiong_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/yingxiong_2.png",
+      "thumbnail_uri": "shipicon/yingxiong_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/yingxiong_2/yingxiong_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/yingxiong_2/yingxiong_2.atlas",
+      "texture_uris": [
+        "spine/yingxiong_2/yingxiong_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "英雄",
     "舰种": "驱逐",

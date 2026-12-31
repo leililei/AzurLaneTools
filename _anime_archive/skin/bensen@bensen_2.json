@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "bensen@bensen_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "本森 · 万圣兔兔美少女！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/bensen_2.png",
-    "thumbnail_uri": "shipicon/bensen_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/bensen_2.png",
+      "thumbnail_uri": "shipicon/bensen_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/bensen_2/bensen_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/bensen_2/bensen_2.atlas",
+      "texture_uris": [
+        "spine/bensen_2/bensen_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "本森",
     "舰种": "驱逐",

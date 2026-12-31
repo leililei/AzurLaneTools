@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "zhala@zhala_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "扎拉 · 泳池边的“偶遇”"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/zhala_2.png",
-    "thumbnail_uri": "shipicon/zhala_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/zhala_2.png",
+      "thumbnail_uri": "shipicon/zhala_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/zhala_2/zhala_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/zhala_2/zhala_2.atlas",
+      "texture_uris": [
+        "spine/zhala_2/zhala_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "扎拉",
     "舰种": "重巡",

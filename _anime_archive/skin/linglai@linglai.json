@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "linglai@linglai",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "绫濑 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/linglai.png",
-    "thumbnail_uri": "shipicon/linglai.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/linglai.png",
+      "thumbnail_uri": "shipicon/linglai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/linglai/linglai.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/linglai/linglai.atlas",
+      "texture_uris": [
+        "spine/linglai/linglai.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "绫濑",
     "舰种": "轻巡",

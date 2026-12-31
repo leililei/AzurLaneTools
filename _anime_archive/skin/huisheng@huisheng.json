@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "huisheng@huisheng",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "回声 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/huisheng.png",
-    "thumbnail_uri": "shipicon/huisheng.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/huisheng.png",
+      "thumbnail_uri": "shipicon/huisheng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/huisheng/huisheng.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/huisheng/huisheng.atlas",
+      "texture_uris": [
+        "spine/huisheng/huisheng.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "回声",
     "舰种": "驱逐",

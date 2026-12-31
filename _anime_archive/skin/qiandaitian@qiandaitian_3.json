@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "qiandaitian@qiandaitian_3",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "千代田 · 荷畔酒香"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/qiandaitian_3.png",
-    "thumbnail_uri": "shipicon/qiandaitian_3.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/qiandaitian_3.png",
+      "thumbnail_uri": "shipicon/qiandaitian_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/qiandaitian_3/qiandaitian_3.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/qiandaitian_3/qiandaitian_3.atlas",
+      "texture_uris": [
+        "spine/qiandaitian_3/qiandaitian_3.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "千代田",
     "舰种": "轻航",

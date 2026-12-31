@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "mingqu@mingqu_2",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "名取 · 沙滩乐园"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/mingqu_2.png",
-    "thumbnail_uri": "shipicon/mingqu_2.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/mingqu_2.png",
+      "thumbnail_uri": "shipicon/mingqu_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/mingqu_2/mingqu_2.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/mingqu_2/mingqu_2.atlas",
+      "texture_uris": [
+        "spine/mingqu_2/mingqu_2.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "名取",
     "舰种": "轻巡",

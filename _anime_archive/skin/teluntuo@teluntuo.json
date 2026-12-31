@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "teluntuo@teluntuo",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "特伦托 · 默认"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/teluntuo.png",
-    "thumbnail_uri": "shipicon/teluntuo.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/teluntuo.png",
+      "thumbnail_uri": "shipicon/teluntuo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/teluntuo/teluntuo.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/teluntuo/teluntuo.atlas",
+      "texture_uris": [
+        "spine/teluntuo/teluntuo.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "特伦托",
     "舰种": "重巡",

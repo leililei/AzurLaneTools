@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "azur-lane",
-  "category": "skin",
   "id": "chaijun@chaijun_h",
   "links": [
     {
@@ -16,11 +13,23 @@
   "name_i18n": {
     "zh-CN": "柴郡 · White Seaside Melody！"
   },
-  "asset": {
-    "type": "image",
-    "uri": "shipicon/chaijun_h.png",
-    "thumbnail_uri": "shipicon/chaijun_h.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "shipicon/chaijun_h.png",
+      "thumbnail_uri": "shipicon/chaijun_h.png"
+    },
+    {
+      "type": "spine",
+      "uri": "spine/chaijun_h/chaijun_h.skel",
+      "format": "skel",
+      "spine_version": "4.3.23",
+      "atlas_uri": "spine/chaijun_h/chaijun_h.atlas",
+      "texture_uris": [
+        "spine/chaijun_h/chaijun_h.png"
+      ]
+    }
+  ],
   "attributes": {
     "舰船": "柴郡",
     "舰种": "重巡",
