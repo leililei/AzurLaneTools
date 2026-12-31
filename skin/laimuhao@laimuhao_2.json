@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "laimuhao@laimuhao_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "laimuhao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "莱姆号 · 魔蚀下的悸动"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/laimuhao_2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/laimuhao_2.png"
+  },
+  "attributes": {
+    "舰船": "莱姆号",
+    "舰种": "风帆",
+    "稀有度": "超稀有",
+    "阵营": "飓风",
+    "换装类型": "换装"
+  }
+}

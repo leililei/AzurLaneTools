@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "longxiang",
+  "links": [
+    {
+      "category": "skin",
+      "id": "longxiang@longxiang"
+    },
+    {
+      "category": "skin",
+      "id": "longxiang@longxiang_2"
+    },
+    {
+      "category": "skin",
+      "id": "longxiang@longxiang_3"
+    },
+    {
+      "category": "skin",
+      "id": "longxiang@longxiang_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "龙骧"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/longxiang.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/longxiang.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

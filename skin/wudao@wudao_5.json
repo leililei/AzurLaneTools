@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "wudao@wudao_5",
+  "links": [
+    {
+      "category": "ship",
+      "id": "wudao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "雾岛 · 雅致墨香"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/wudao_5.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/wudao_5.png"
+  },
+  "attributes": {
+    "舰船": "雾岛",
+    "舰种": "战巡",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

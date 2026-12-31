@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "beianpudunii",
+  "links": [
+    {
+      "category": "skin",
+      "id": "beianpudunii@beianpudunii"
+    },
+    {
+      "category": "skin",
+      "id": "beianpudunii@beianpudunii_2"
+    },
+    {
+      "category": "skin",
+      "id": "beianpudunii@beianpudunii_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "北安普敦II"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/beianpudunii.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/beianpudunii.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "白鹰"
+  }
+}

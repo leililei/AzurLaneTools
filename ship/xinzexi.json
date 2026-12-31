@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xinzexi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xinzexi@xinzexi"
+    },
+    {
+      "category": "skin",
+      "id": "xinzexi@xinzexi_2"
+    },
+    {
+      "category": "skin",
+      "id": "xinzexi@xinzexi_3"
+    },
+    {
+      "category": "skin",
+      "id": "xinzexi@xinzexi_4"
+    },
+    {
+      "category": "skin",
+      "id": "xinzexi@xinzexi_5"
+    },
+    {
+      "category": "skin",
+      "id": "xinzexi@xinzexi_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "新泽西"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xinzexi.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xinzexi.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "海上传奇",
+    "阵营": "白鹰"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yixian",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yixian@yixian"
+    },
+    {
+      "category": "skin",
+      "id": "yixian@yixian_2"
+    },
+    {
+      "category": "skin",
+      "id": "yixian@yixian_3"
+    },
+    {
+      "category": "skin",
+      "id": "yixian@yixian_4"
+    },
+    {
+      "category": "skin",
+      "id": "yixian@yixian_g"
+    },
+    {
+      "category": "skin",
+      "id": "yixian@yixian_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "逸仙"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yixian.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yixian.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "东煌"
+  }
+}

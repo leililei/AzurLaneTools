@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "biaoqiang",
+  "links": [
+    {
+      "category": "skin",
+      "id": "biaoqiang@biaoqiang"
+    },
+    {
+      "category": "skin",
+      "id": "biaoqiang@biaoqiang_10"
+    },
+    {
+      "category": "skin",
+      "id": "biaoqiang@biaoqiang_2"
+    },
+    {
+      "category": "skin",
+      "id": "biaoqiang@biaoqiang_3"
+    },
+    {
+      "category": "skin",
+      "id": "biaoqiang@biaoqiang_4"
+    },
+    {
+      "category": "skin",
+      "id": "biaoqiang@biaoqiang_5"
+    },
+    {
+      "category": "skin",
+      "id": "biaoqiang@biaoqiang_6"
+    },
+    {
+      "category": "skin",
+      "id": "biaoqiang@biaoqiang_7"
+    },
+    {
+      "category": "skin",
+      "id": "biaoqiang@biaoqiang_8"
+    },
+    {
+      "category": "skin",
+      "id": "biaoqiang@biaoqiang_9"
+    },
+    {
+      "category": "skin",
+      "id": "biaoqiang@biaoqiang_g"
+    },
+    {
+      "category": "skin",
+      "id": "biaoqiang@biaoqiang_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "标枪"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/biaoqiang.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/biaoqiang.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

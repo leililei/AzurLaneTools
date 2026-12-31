@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xiongye",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xiongye@xiongye"
+    },
+    {
+      "category": "skin",
+      "id": "xiongye@xiongye_2"
+    },
+    {
+      "category": "skin",
+      "id": "xiongye@xiongye_3"
+    },
+    {
+      "category": "skin",
+      "id": "xiongye@xiongye_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "熊野"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xiongye.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xiongye.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

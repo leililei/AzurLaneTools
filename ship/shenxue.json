@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shenxue",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shenxue@shenxue"
+    },
+    {
+      "category": "skin",
+      "id": "shenxue@shenxue_2"
+    },
+    {
+      "category": "skin",
+      "id": "shenxue@shenxue_3"
+    },
+    {
+      "category": "skin",
+      "id": "shenxue@shenxue_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "深雪"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shenxue.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shenxue.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

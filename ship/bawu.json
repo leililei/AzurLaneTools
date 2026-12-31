@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "bawu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "bawu@bawu"
+    },
+    {
+      "category": "skin",
+      "id": "bawu@bawu_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "八舞耶俱矢·八舞夕弦"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/bawu.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/bawu.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "Date A Live"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "telafaerjia",
+  "links": [
+    {
+      "category": "skin",
+      "id": "telafaerjia@telafaerjia"
+    },
+    {
+      "category": "skin",
+      "id": "telafaerjia@telafaerjia_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "特拉法尔加"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/telafaerjia.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/telafaerjia.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "海上传奇",
+    "阵营": "皇家"
+  }
+}

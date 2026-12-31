@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "z2",
+  "links": [
+    {
+      "category": "skin",
+      "id": "z2@z2"
+    },
+    {
+      "category": "skin",
+      "id": "z2@z2_2"
+    },
+    {
+      "category": "skin",
+      "id": "z2@z2_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "Z2"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/z2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/z2.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "铁血"
+  }
+}

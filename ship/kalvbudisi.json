@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kalvbudisi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kalvbudisi@kalvbudisi"
+    },
+    {
+      "category": "skin",
+      "id": "kalvbudisi@kalvbudisi_2"
+    },
+    {
+      "category": "skin",
+      "id": "kalvbudisi@kalvbudisi_3"
+    },
+    {
+      "category": "skin",
+      "id": "kalvbudisi@kalvbudisi_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "卡律布狄斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/kalvbudisi.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/kalvbudisi.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

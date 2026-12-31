@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "laimuhao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "laimuhao@laimuhao"
+    },
+    {
+      "category": "skin",
+      "id": "laimuhao@laimuhao_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "莱姆号"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/laimuhao.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/laimuhao.png"
+  },
+  "attributes": {
+    "舰种": "风帆",
+    "稀有度": "超稀有",
+    "阵营": "飓风"
+  }
+}

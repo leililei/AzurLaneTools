@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "xizhang@xizhang",
+  "links": [
+    {
+      "category": "ship",
+      "id": "xizhang"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "夕张 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xizhang.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xizhang.png"
+  },
+  "attributes": {
+    "舰船": "夕张",
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

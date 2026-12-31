@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "siwanshi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "siwanshi@siwanshi"
+    },
+    {
+      "category": "skin",
+      "id": "siwanshi@siwanshi_2"
+    },
+    {
+      "category": "skin",
+      "id": "siwanshi@siwanshi_3"
+    },
+    {
+      "category": "skin",
+      "id": "siwanshi@siwanshi_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "四万十"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/siwanshi.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/siwanshi.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "最高方案",
+    "阵营": "重樱"
+  }
+}

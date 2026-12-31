@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "yueke_ger@yueke_ger_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "yueke_ger"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "约克 · 相伴于泳池之夜"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yueke_ger_3.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yueke_ger_3.png"
+  },
+  "attributes": {
+    "舰船": "约克",
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "铁血",
+    "换装类型": "换装"
+  }
+}

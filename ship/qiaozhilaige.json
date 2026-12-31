@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "qiaozhilaige",
+  "links": [
+    {
+      "category": "skin",
+      "id": "qiaozhilaige@qiaozhilaige"
+    },
+    {
+      "category": "skin",
+      "id": "qiaozhilaige@qiaozhilaige_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "乔治·莱格"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/qiaozhilaige.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/qiaozhilaige.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "自由鸢尾"
+  }
+}

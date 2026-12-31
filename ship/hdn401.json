@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "hdn401",
+  "links": [
+    {
+      "category": "skin",
+      "id": "hdn401@hdn401"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "贝露"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/hdn401.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/hdn401.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "精锐",
+    "阵营": "海王星"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "luoli@luoli",
+  "links": [
+    {
+      "category": "ship",
+      "id": "luoli"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "罗利 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/luoli.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/luoli.png"
+  },
+  "attributes": {
+    "舰船": "罗利",
+    "舰种": "轻巡",
+    "稀有度": "普通",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

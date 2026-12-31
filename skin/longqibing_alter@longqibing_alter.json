@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "longqibing_alter@longqibing_alter",
+  "links": [
+    {
+      "category": "ship",
+      "id": "longqibing_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "龙骑兵·META · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/longqibing_alter.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/longqibing_alter.png"
+  },
+  "attributes": {
+    "舰船": "龙骑兵·META",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "META",
+    "换装类型": "默认"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "i14",
+  "links": [
+    {
+      "category": "skin",
+      "id": "i14@i14"
+    },
+    {
+      "category": "skin",
+      "id": "i14@i14_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伊14"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/i14.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/i14.png"
+  },
+  "attributes": {
+    "舰种": "潜母",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "game_name_i18n": {
+    "zh-CN": "碧蓝航线",
+    "en-US": "Azur Lane"
+  },
+  "locales": [
+    "zh-CN"
+  ],
+  "base_uri": "./",
+  "updated_at": "2026-12-31T02:50:21.580Z",
+  "shards": [
+    {
+      "category": "ship",
+      "category_name_i18n": {
+        "zh-CN": "舰船",
+        "en-US": "Ships"
+      },
+      "uri": "_anime_archive/ship/_index.json",
+      "count": 915
+    },
+    {
+      "category": "skin",
+      "category_name_i18n": {
+        "zh-CN": "换装",
+        "en-US": "Skins"
+      },
+      "uri": "_anime_archive/skin/_index.json",
+      "count": 2544
+    }
+  ]
+}

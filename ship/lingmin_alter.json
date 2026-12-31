@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "lingmin_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "lingmin_alter@lingmin_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "灵敏·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/lingmin_alter.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/lingmin_alter.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "META"
+  }
+}

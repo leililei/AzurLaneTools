@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "manchao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "manchao@manchao"
+    },
+    {
+      "category": "skin",
+      "id": "manchao@manchao_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "满潮"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/manchao.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/manchao.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

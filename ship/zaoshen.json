@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "zaoshen",
+  "links": [
+    {
+      "category": "skin",
+      "id": "zaoshen@zaoshen"
+    },
+    {
+      "category": "skin",
+      "id": "zaoshen@zaoshen_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "女灶神"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/zaoshen.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/zaoshen.png"
+  },
+  "attributes": {
+    "舰种": "维修",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

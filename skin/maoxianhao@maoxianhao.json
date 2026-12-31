@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "maoxianhao@maoxianhao",
+  "links": [
+    {
+      "category": "ship",
+      "id": "maoxianhao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "冒险号 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/maoxianhao.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/maoxianhao.png"
+  },
+  "attributes": {
+    "舰船": "冒险号",
+    "舰种": "风帆",
+    "稀有度": "精锐",
+    "阵营": "飓风",
+    "换装类型": "默认"
+  }
+}

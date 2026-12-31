@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "chuixue",
+  "links": [
+    {
+      "category": "skin",
+      "id": "chuixue@chuixue"
+    },
+    {
+      "category": "skin",
+      "id": "chuixue@chuixue_2"
+    },
+    {
+      "category": "skin",
+      "id": "chuixue@chuixue_3"
+    },
+    {
+      "category": "skin",
+      "id": "chuixue@chuixue_4"
+    },
+    {
+      "category": "skin",
+      "id": "chuixue@chuixue_5"
+    },
+    {
+      "category": "skin",
+      "id": "chuixue@chuixue_6"
+    },
+    {
+      "category": "skin",
+      "id": "chuixue@chuixue_7"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "吹雪"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/chuixue.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/chuixue.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

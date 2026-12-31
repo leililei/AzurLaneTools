@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "ougen",
+  "links": [
+    {
+      "category": "skin",
+      "id": "ougen@ougen"
+    },
+    {
+      "category": "skin",
+      "id": "ougen@ougen_2"
+    },
+    {
+      "category": "skin",
+      "id": "ougen@ougen_3"
+    },
+    {
+      "category": "skin",
+      "id": "ougen@ougen_4"
+    },
+    {
+      "category": "skin",
+      "id": "ougen@ougen_5"
+    },
+    {
+      "category": "skin",
+      "id": "ougen@ougen_6"
+    },
+    {
+      "category": "skin",
+      "id": "ougen@ougen_7"
+    },
+    {
+      "category": "skin",
+      "id": "ougen@ougen_8"
+    },
+    {
+      "category": "skin",
+      "id": "ougen@ougen_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "欧根亲王"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/ougen.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/ougen.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "铁血"
+  }
+}

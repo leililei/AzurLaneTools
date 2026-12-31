@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yinggelahan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yinggelahan@yinggelahan"
+    },
+    {
+      "category": "skin",
+      "id": "yinggelahan@yinggelahan_2"
+    },
+    {
+      "category": "skin",
+      "id": "yinggelahan@yinggelahan_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "英格拉罕"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yinggelahan.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yinggelahan.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "白鹰"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "dafeng",
+  "links": [
+    {
+      "category": "skin",
+      "id": "dafeng@dafeng"
+    },
+    {
+      "category": "skin",
+      "id": "dafeng@dafeng_2"
+    },
+    {
+      "category": "skin",
+      "id": "dafeng@dafeng_3"
+    },
+    {
+      "category": "skin",
+      "id": "dafeng@dafeng_4"
+    },
+    {
+      "category": "skin",
+      "id": "dafeng@dafeng_5"
+    },
+    {
+      "category": "skin",
+      "id": "dafeng@dafeng_6"
+    },
+    {
+      "category": "skin",
+      "id": "dafeng@dafeng_7"
+    },
+    {
+      "category": "skin",
+      "id": "dafeng@dafeng_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "大凤"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/dafeng.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/dafeng.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

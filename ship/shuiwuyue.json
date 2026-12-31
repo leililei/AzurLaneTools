@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shuiwuyue",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shuiwuyue@shuiwuyue"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "水无月"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shuiwuyue.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shuiwuyue.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "普通",
+    "阵营": "重樱"
+  }
+}

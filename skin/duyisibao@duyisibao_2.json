@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "duyisibao@duyisibao_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "duyisibao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "杜伊斯堡 · 两人的秘密特训！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/duyisibao_2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/duyisibao_2.png"
+  },
+  "attributes": {
+    "舰船": "杜伊斯堡",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "铁血",
+    "换装类型": "换装"
+  }
+}

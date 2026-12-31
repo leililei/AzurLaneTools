@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "banjiu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "banjiu@banjiu"
+    },
+    {
+      "category": "skin",
+      "id": "banjiu@banjiu_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "斑鸠"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/banjiu.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/banjiu.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "闪乱神乐"
+  }
+}

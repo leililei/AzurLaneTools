@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "gelunbiya",
+  "links": [
+    {
+      "category": "skin",
+      "id": "gelunbiya@gelunbiya"
+    },
+    {
+      "category": "skin",
+      "id": "gelunbiya@gelunbiya_2"
+    },
+    {
+      "category": "skin",
+      "id": "gelunbiya@gelunbiya_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "哥伦比亚"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/gelunbiya.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/gelunbiya.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

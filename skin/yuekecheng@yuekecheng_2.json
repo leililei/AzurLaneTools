@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "yuekecheng@yuekecheng_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "yuekecheng"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "约克城 · 优雅与朦胧之夜"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yuekecheng_2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yuekecheng_2.png"
+  },
+  "attributes": {
+    "舰船": "约克城",
+    "舰种": "航母",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

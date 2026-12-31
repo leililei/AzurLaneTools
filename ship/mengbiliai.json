@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "mengbiliai",
+  "links": [
+    {
+      "category": "skin",
+      "id": "mengbiliai@mengbiliai"
+    },
+    {
+      "category": "skin",
+      "id": "mengbiliai@mengbiliai_2"
+    },
+    {
+      "category": "skin",
+      "id": "mengbiliai@mengbiliai_3"
+    },
+    {
+      "category": "skin",
+      "id": "mengbiliai@mengbiliai_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "蒙彼利埃"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/mengbiliai.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/mengbiliai.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "白鹰"
+  }
+}

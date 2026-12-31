@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "guanghui_younv",
+  "links": [
+    {
+      "category": "skin",
+      "id": "guanghui_younv@guanghui_younv"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "小光辉"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/guanghui_younv.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/guanghui_younv.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

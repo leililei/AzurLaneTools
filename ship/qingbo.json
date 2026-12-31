@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "qingbo",
+  "links": [
+    {
+      "category": "skin",
+      "id": "qingbo@qingbo"
+    },
+    {
+      "category": "skin",
+      "id": "qingbo@qingbo_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "清波"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/qingbo.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/qingbo.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "xiefeierde@xiefeierde_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "xiefeierde"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "谢菲尔德 · 小憩一刻"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xiefeierde_3.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xiefeierde_3.png"
+  },
+  "attributes": {
+    "舰船": "谢菲尔德",
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "皇家",
+    "换装类型": "换装"
+  }
+}

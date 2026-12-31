@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "buli_super",
+  "links": [
+    {
+      "category": "skin",
+      "id": "buli_super@buli_super"
+    },
+    {
+      "category": "skin",
+      "id": "buli_super@buli_super_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "特装型布里MKIII"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/buli_super.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/buli_super.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "海上传奇",
+    "阵营": "其他"
+  }
+}

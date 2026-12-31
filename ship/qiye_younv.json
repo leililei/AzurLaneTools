@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "qiye_younv",
+  "links": [
+    {
+      "category": "skin",
+      "id": "qiye_younv@qiye_younv"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "小企业"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/qiye_younv.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/qiye_younv.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

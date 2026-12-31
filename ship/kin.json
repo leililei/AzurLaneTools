@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kin",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kin@kin"
+    },
+    {
+      "category": "skin",
+      "id": "kin@kin_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "试作型布里MKII"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/kin.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/kin.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "其他"
+  }
+}

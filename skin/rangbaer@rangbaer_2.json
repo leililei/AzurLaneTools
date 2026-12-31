@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "rangbaer@rangbaer_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "rangbaer"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "让·巴尔 · 不羁的BloodStone"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/rangbaer_2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/rangbaer_2.png"
+  },
+  "attributes": {
+    "舰船": "让·巴尔",
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "维希教廷",
+    "换装类型": "换装"
+  }
+}

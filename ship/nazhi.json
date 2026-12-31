@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "nazhi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "nazhi@nazhi"
+    },
+    {
+      "category": "skin",
+      "id": "nazhi@nazhi_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "那智"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/nazhi.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/nazhi.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

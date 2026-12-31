@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yinghuochong",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yinghuochong@yinghuochong"
+    },
+    {
+      "category": "skin",
+      "id": "yinghuochong@yinghuochong_2"
+    },
+    {
+      "category": "skin",
+      "id": "yinghuochong@yinghuochong_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "萤火虫"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yinghuochong.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yinghuochong.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

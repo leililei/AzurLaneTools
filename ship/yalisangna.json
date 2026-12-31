@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yalisangna",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yalisangna@yalisangna"
+    },
+    {
+      "category": "skin",
+      "id": "yalisangna@yalisangna_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "亚利桑那"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yalisangna.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yalisangna.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

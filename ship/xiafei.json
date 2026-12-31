@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xiafei",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xiafei@xiafei"
+    },
+    {
+      "category": "skin",
+      "id": "xiafei@xiafei_2"
+    },
+    {
+      "category": "skin",
+      "id": "xiafei@xiafei_3"
+    },
+    {
+      "category": "skin",
+      "id": "xiafei@xiafei_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "霞飞"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xiafei.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xiafei.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "维希教廷"
+  }
+}

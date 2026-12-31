@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "wugelini@wugelini",
+  "links": [
+    {
+      "category": "ship",
+      "id": "wugelini"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "乌戈里诺·维瓦尔迪 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/wugelini.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/wugelini.png"
+  },
+  "attributes": {
+    "舰船": "乌戈里诺·维瓦尔迪",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "撒丁帝国",
+    "换装类型": "默认"
+  }
+}

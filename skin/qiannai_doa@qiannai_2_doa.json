@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "qiannai_doa@qiannai_2_doa",
+  "links": [
+    {
+      "category": "ship",
+      "id": "qiannai_doa"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "千乃 · 可爱动物装"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/qiannai_2_doa.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/qiannai_2_doa.png"
+  },
+  "attributes": {
+    "舰船": "千乃",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "维纳斯假期",
+    "换装类型": "换装"
+  }
+}

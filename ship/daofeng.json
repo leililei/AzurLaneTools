@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "daofeng",
+  "links": [
+    {
+      "category": "skin",
+      "id": "daofeng@daofeng"
+    },
+    {
+      "category": "skin",
+      "id": "daofeng@daofeng_3"
+    },
+    {
+      "category": "skin",
+      "id": "daofeng@daofeng_4"
+    },
+    {
+      "category": "skin",
+      "id": "daofeng@daofeng_5"
+    },
+    {
+      "category": "skin",
+      "id": "daofeng@daofeng_6"
+    },
+    {
+      "category": "skin",
+      "id": "daofeng@daofeng_7"
+    },
+    {
+      "category": "skin",
+      "id": "daofeng@daofeng_8"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "岛风"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/daofeng.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/daofeng.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "海上传奇",
+    "阵营": "重樱"
+  }
+}

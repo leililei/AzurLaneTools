@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "naerxun@naerxun",
+  "links": [
+    {
+      "category": "ship",
+      "id": "naerxun"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "纳尔逊 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/naerxun.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/naerxun.png"
+  },
+  "attributes": {
+    "舰船": "纳尔逊",
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "皇家",
+    "换装类型": "默认"
+  }
+}

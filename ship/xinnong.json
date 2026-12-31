@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xinnong",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xinnong@xinnong"
+    },
+    {
+      "category": "skin",
+      "id": "xinnong@xinnong_2"
+    },
+    {
+      "category": "skin",
+      "id": "xinnong@xinnong_3"
+    },
+    {
+      "category": "skin",
+      "id": "xinnong@xinnong_4"
+    },
+    {
+      "category": "skin",
+      "id": "xinnong@xinnong_5"
+    },
+    {
+      "category": "skin",
+      "id": "xinnong@xinnong_6"
+    },
+    {
+      "category": "skin",
+      "id": "xinnong@xinnong_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "信浓"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xinnong.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xinnong.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "海上传奇",
+    "阵营": "重樱"
+  }
+}

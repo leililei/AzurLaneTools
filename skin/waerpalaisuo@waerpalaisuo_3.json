@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "waerpalaisuo@waerpalaisuo_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "waerpalaisuo"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "瓦尔帕莱索 · 独享偏爱"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/waerpalaisuo_3.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/waerpalaisuo_3.png"
+  },
+  "attributes": {
+    "舰船": "瓦尔帕莱索",
+    "舰种": "战列",
+    "稀有度": "决战方案",
+    "阵营": "晶环联盟",
+    "换装类型": "换装",
+    "新增": "是"
+  }
+}

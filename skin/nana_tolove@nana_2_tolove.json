@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "nana_tolove@nana_2_tolove",
+  "links": [
+    {
+      "category": "ship",
+      "id": "nana_tolove"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "娜娜·阿丝达·戴比路克 · 游戏时刻"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/nana_2_tolove.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/nana_2_tolove.png"
+  },
+  "attributes": {
+    "舰船": "娜娜·阿丝达·戴比路克",
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "To LOVE-Ru",
+    "换装类型": "换装"
+  }
+}

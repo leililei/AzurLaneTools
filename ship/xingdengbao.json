@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xingdengbao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xingdengbao@xingdengbao"
+    },
+    {
+      "category": "skin",
+      "id": "xingdengbao@xingdengbao_2"
+    },
+    {
+      "category": "skin",
+      "id": "xingdengbao@xingdengbao_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "兴登堡"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xingdengbao.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xingdengbao.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "决战方案",
+    "阵营": "铁血"
+  }
+}

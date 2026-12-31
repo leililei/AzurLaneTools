@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "tianjinfeng",
+  "links": [
+    {
+      "category": "skin",
+      "id": "tianjinfeng@tianjinfeng"
+    },
+    {
+      "category": "skin",
+      "id": "tianjinfeng@tianjinfeng_2"
+    },
+    {
+      "category": "skin",
+      "id": "tianjinfeng@tianjinfeng_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "天津风"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/tianjinfeng.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/tianjinfeng.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

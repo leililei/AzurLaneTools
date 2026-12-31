@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yan@yan"
+    },
+    {
+      "category": "skin",
+      "id": "yan@yan_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "焰"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yan.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yan.png"
+  },
+  "attributes": {
+    "舰种": "潜艇",
+    "稀有度": "超稀有",
+    "阵营": "闪乱神乐"
+  }
+}

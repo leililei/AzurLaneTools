@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "lila@lila_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "lila"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "莉拉·德西亚斯 · 月下的邂逅"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/lila_2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/lila_2.png"
+  },
+  "attributes": {
+    "舰船": "莉拉·德西亚斯",
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "Atelier Ryza",
+    "换装类型": "换装"
+  }
+}

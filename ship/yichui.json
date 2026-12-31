@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yichui",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yichui@yichui"
+    },
+    {
+      "category": "skin",
+      "id": "yichui@yichui_2"
+    },
+    {
+      "category": "skin",
+      "id": "yichui@yichui_3"
+    },
+    {
+      "category": "skin",
+      "id": "yichui@yichui_4"
+    },
+    {
+      "category": "skin",
+      "id": "yichui@yichui_5"
+    },
+    {
+      "category": "skin",
+      "id": "yichui@yichui_7"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伊吹"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yichui.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yichui.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "最高方案",
+    "阵营": "重樱"
+  }
+}

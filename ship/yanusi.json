@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yanusi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yanusi@yanusi"
+    },
+    {
+      "category": "skin",
+      "id": "yanusi@yanusi_3"
+    },
+    {
+      "category": "skin",
+      "id": "yanusi@yanusi_4"
+    },
+    {
+      "category": "skin",
+      "id": "yanusi@yanusi_5"
+    },
+    {
+      "category": "skin",
+      "id": "yanusi@yanusi_6"
+    },
+    {
+      "category": "skin",
+      "id": "yanusi@yanusi_7"
+    },
+    {
+      "category": "skin",
+      "id": "yanusi@yanusi_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "雅努斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yanusi.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/yanusi.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

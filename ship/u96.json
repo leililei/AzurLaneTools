@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "u96",
+  "links": [
+    {
+      "category": "skin",
+      "id": "u96@u96"
+    },
+    {
+      "category": "skin",
+      "id": "u96@u96_2"
+    },
+    {
+      "category": "skin",
+      "id": "u96@u96_3"
+    },
+    {
+      "category": "skin",
+      "id": "u96@u96_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "U-96"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/u96.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/u96.png"
+  },
+  "attributes": {
+    "舰种": "潜艇",
+    "稀有度": "超稀有",
+    "阵营": "铁血"
+  }
+}

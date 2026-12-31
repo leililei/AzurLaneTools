@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "changliang@changliang",
+  "links": [
+    {
+      "category": "ship",
+      "id": "changliang"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "长良 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/changliang.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/changliang.png"
+  },
+  "attributes": {
+    "舰船": "长良",
+    "舰种": "轻巡",
+    "稀有度": "普通",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

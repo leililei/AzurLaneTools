@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shitelasai",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shitelasai@shitelasai"
+    },
+    {
+      "category": "skin",
+      "id": "shitelasai@shitelasai_2"
+    },
+    {
+      "category": "skin",
+      "id": "shitelasai@shitelasai_3"
+    },
+    {
+      "category": "skin",
+      "id": "shitelasai@shitelasai_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "彼得·史特拉塞"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shitelasai.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shitelasai.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "铁血"
+  }
+}

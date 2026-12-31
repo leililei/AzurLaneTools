@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "sunying_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "sunying_alter@sunying_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "隼鹰·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/sunying_alter.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/sunying_alter.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "META"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "zhongjian",
+  "links": [
+    {
+      "category": "skin",
+      "id": "zhongjian@zhongjian"
+    },
+    {
+      "category": "skin",
+      "id": "zhongjian@zhongjian_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "重剑"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/zhongjian.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/zhongjian.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "维希教廷"
+  }
+}

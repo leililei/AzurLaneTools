@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "hude",
+  "links": [
+    {
+      "category": "skin",
+      "id": "hude@hude"
+    },
+    {
+      "category": "skin",
+      "id": "hude@hude_2"
+    },
+    {
+      "category": "skin",
+      "id": "hude@hude_3"
+    },
+    {
+      "category": "skin",
+      "id": "hude@hude_4"
+    },
+    {
+      "category": "skin",
+      "id": "hude@hude_5"
+    },
+    {
+      "category": "skin",
+      "id": "hude@hude_6"
+    },
+    {
+      "category": "skin",
+      "id": "hude@hude_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "胡德"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/hude.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/hude.png"
+  },
+  "attributes": {
+    "舰种": "战巡",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "beiyaen_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "beiyaen_alter@beiyaen_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "贝亚恩·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/beiyaen_alter.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/beiyaen_alter.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "META"
+  }
+}

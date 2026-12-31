@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "talin",
+  "links": [
+    {
+      "category": "skin",
+      "id": "talin@talin"
+    },
+    {
+      "category": "skin",
+      "id": "talin@talin_2"
+    },
+    {
+      "category": "skin",
+      "id": "talin@talin_3"
+    },
+    {
+      "category": "skin",
+      "id": "talin@talin_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "塔林"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/talin.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/talin.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "北方联合"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "salana",
+  "links": [
+    {
+      "category": "skin",
+      "id": "salana@salana"
+    },
+    {
+      "category": "skin",
+      "id": "salana@salana_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "萨拉娜"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/salana.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/salana.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "传颂之物"
+  }
+}

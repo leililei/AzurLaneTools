@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "salatuojia@salatuojia_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "salatuojia"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "萨拉托加 · 异国的偶像？"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/salatuojia_3.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/salatuojia_3.png"
+  },
+  "attributes": {
+    "舰船": "萨拉托加",
+    "舰种": "航母",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

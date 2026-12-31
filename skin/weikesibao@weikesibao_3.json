@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "weikesibao@weikesibao_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "weikesibao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "维克斯堡 · 闪亮的赛车偶像"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/weikesibao_3.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/weikesibao_3.png"
+  },
+  "attributes": {
+    "舰船": "维克斯堡",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

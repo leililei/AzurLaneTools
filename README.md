@@ -36,20 +36,20 @@ TODO
 
 ## 资源清单（pages 分支）
 
-`pages` 分支在根目录发布 Anime Archive Manifest v1：
+`pages` 分支在根目录发布 Anime Archive Manifest v1（metadata / shard / item 三级）：
 
-- `manifest.json`：根清单（`game_id: "azur-lane"`）
-- `data/ship.json`：舰船分片（915 条）
-- `data/skin.json`：换装分片（2,544 条）
+- `_anime_archive.manifest.json`：根元数据（`game_id: "azur-lane"`、`locales`、`base_uri`）
+- `_anime_archive/ship/_index.json`、`_anime_archive/skin/_index.json`：分片摘要
+- `ship/{id}.json`、`skin/{id}.json`：逐条完整详情（`ship` 915 条、`skin` 2,544 条）
 
-清单由 `scripts/build-manifest.mjs` 从公开 CDN 的 `option` / `ship` / `skin` / `new`
-数据生成，条目之间的关联使用 `links` 对象数组（例如换装指向所属舰船
-`{ "category": "ship", "id": "..." }`），不使用旧的 `parent_category` / `parent_id`。
+清单由 `_anime_archive.build.mjs` 从公开 CDN 的 `option` / `ship` / `skin` / `new`
+数据生成，条目之间的关联使用 `links` 对象数组：舰船列出所属全部换装，换装回指舰船
+（如 `{ "category": "ship", "id": "..." }`），不使用旧的 `parent_category` / `parent_id`。
 
 ```powershell
-node scripts/build-manifest.mjs
-node scripts/build-manifest.mjs --check
+node _anime_archive.build.mjs
+node _anime_archive.build.mjs --check
 ```
 
 脚本默认把产物写到仓库根目录；`--offline` 可改用本地数据目录，`--no-image-check` 可关闭
-图标 HEAD 抽检。发布时只需提交这三个 JSON 文件与脚本，图片仍直接链接上游 CDN。
+图标 HEAD 抽检。发布时提交元数据、分片、逐条详情与脚本，图片仍直接链接上游 CDN。

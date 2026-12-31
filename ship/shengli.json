@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shengli",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shengli@shengli"
+    },
+    {
+      "category": "skin",
+      "id": "shengli@shengli_2"
+    },
+    {
+      "category": "skin",
+      "id": "shengli@shengli_3"
+    },
+    {
+      "category": "skin",
+      "id": "shengli@shengli_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "胜利"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shengli.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shengli.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

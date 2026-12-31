@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "aisaikesi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "aisaikesi@aisaikesi"
+    },
+    {
+      "category": "skin",
+      "id": "aisaikesi@aisaikesi_10"
+    },
+    {
+      "category": "skin",
+      "id": "aisaikesi@aisaikesi_3"
+    },
+    {
+      "category": "skin",
+      "id": "aisaikesi@aisaikesi_4"
+    },
+    {
+      "category": "skin",
+      "id": "aisaikesi@aisaikesi_5"
+    },
+    {
+      "category": "skin",
+      "id": "aisaikesi@aisaikesi_6"
+    },
+    {
+      "category": "skin",
+      "id": "aisaikesi@aisaikesi_7"
+    },
+    {
+      "category": "skin",
+      "id": "aisaikesi@aisaikesi_8"
+    },
+    {
+      "category": "skin",
+      "id": "aisaikesi@aisaikesi_9"
+    },
+    {
+      "category": "skin",
+      "id": "aisaikesi@aisaikesi_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "埃塞克斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/aisaikesi.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/aisaikesi.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "白鹰"
+  }
+}

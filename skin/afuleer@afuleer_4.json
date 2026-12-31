@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "afuleer@afuleer_4",
+  "links": [
+    {
+      "category": "ship",
+      "id": "afuleer"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿芙乐尔 · 微醺的海风"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/afuleer_4.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/afuleer_4.png"
+  },
+  "attributes": {
+    "舰船": "阿芙乐尔",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "北方联合",
+    "换装类型": "换装"
+  }
+}

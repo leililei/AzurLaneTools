@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "a2",
+  "links": [
+    {
+      "category": "skin",
+      "id": "a2@a2"
+    },
+    {
+      "category": "skin",
+      "id": "a2@a2_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "A2"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/a2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/a2.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "NieR Automata"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "luyijiushi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "luyijiushi@luyijiushi"
+    },
+    {
+      "category": "skin",
+      "id": "luyijiushi@luyijiushi_2"
+    },
+    {
+      "category": "skin",
+      "id": "luyijiushi@luyijiushi_3"
+    },
+    {
+      "category": "skin",
+      "id": "luyijiushi@luyijiushi_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "路易九世"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/luyijiushi.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/luyijiushi.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "最高方案",
+    "阵营": "自由鸢尾"
+  }
+}

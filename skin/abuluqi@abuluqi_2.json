@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "abuluqi@abuluqi_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "abuluqi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿布鲁齐公爵 · 漆黑的人鱼公主"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/abuluqi_2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/abuluqi_2.png"
+  },
+  "attributes": {
+    "舰船": "阿布鲁齐公爵",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "撒丁帝国",
+    "换装类型": "换装"
+  }
+}

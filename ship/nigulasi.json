@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "nigulasi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "nigulasi@nigulasi"
+    },
+    {
+      "category": "skin",
+      "id": "nigulasi@nigulasi_2"
+    },
+    {
+      "category": "skin",
+      "id": "nigulasi@nigulasi_3"
+    },
+    {
+      "category": "skin",
+      "id": "nigulasi@nigulasi_4"
+    },
+    {
+      "category": "skin",
+      "id": "nigulasi@nigulasi_5"
+    },
+    {
+      "category": "skin",
+      "id": "nigulasi@nigulasi_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "尼古拉斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/nigulasi.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/nigulasi.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

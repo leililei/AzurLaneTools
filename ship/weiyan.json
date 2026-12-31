@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "weiyan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "weiyan@weiyan"
+    },
+    {
+      "category": "skin",
+      "id": "weiyan@weiyan_2"
+    },
+    {
+      "category": "skin",
+      "id": "weiyan@weiyan_3"
+    },
+    {
+      "category": "skin",
+      "id": "weiyan@weiyan_4"
+    },
+    {
+      "category": "skin",
+      "id": "weiyan@weiyan_5"
+    },
+    {
+      "category": "skin",
+      "id": "weiyan@weiyan_6"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "威严"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/weiyan.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/weiyan.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "北方联合"
+  }
+}

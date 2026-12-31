@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "z43",
+  "links": [
+    {
+      "category": "skin",
+      "id": "z43@z43"
+    },
+    {
+      "category": "skin",
+      "id": "z43@z43_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "Z43"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/z43.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/z43.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "铁血"
+  }
+}

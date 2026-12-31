@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "tengbo",
+  "links": [
+    {
+      "category": "skin",
+      "id": "tengbo@tengbo"
+    },
+    {
+      "category": "skin",
+      "id": "tengbo@tengbo_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "藤波"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/tengbo.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/tengbo.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

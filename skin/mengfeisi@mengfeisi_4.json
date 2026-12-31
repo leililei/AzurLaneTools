@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "mengfeisi@mengfeisi_4",
+  "links": [
+    {
+      "category": "ship",
+      "id": "mengfeisi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "孟菲斯 · 课间的微风"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/mengfeisi_4.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/mengfeisi_4.png"
+  },
+  "attributes": {
+    "舰船": "孟菲斯",
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

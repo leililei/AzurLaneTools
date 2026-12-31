@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "ajilisi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "ajilisi@ajilisi"
+    },
+    {
+      "category": "skin",
+      "id": "ajilisi@ajilisi_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿基里斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/ajilisi.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/ajilisi.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "皇家"
+  }
+}

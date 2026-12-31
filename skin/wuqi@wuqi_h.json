@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "wuqi@wuqi_h",
+  "links": [
+    {
+      "category": "ship",
+      "id": "wuqi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "吾妻 · 纯洁憧憬"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/wuqi_h.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/wuqi_h.png"
+  },
+  "attributes": {
+    "舰船": "吾妻",
+    "舰种": "超巡",
+    "稀有度": "决战方案",
+    "阵营": "重樱",
+    "换装类型": "誓约"
+  }
+}

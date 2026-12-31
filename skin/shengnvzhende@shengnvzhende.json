@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "shengnvzhende@shengnvzhende",
+  "links": [
+    {
+      "category": "ship",
+      "id": "shengnvzhende"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "圣女贞德 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shengnvzhende.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shengnvzhende.png"
+  },
+  "attributes": {
+    "舰船": "圣女贞德",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "自由鸢尾",
+    "换装类型": "默认"
+  }
+}

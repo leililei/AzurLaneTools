@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "jiuyun",
+  "links": [
+    {
+      "category": "skin",
+      "id": "jiuyun@jiuyun"
+    },
+    {
+      "category": "skin",
+      "id": "jiuyun@jiuyun_2"
+    },
+    {
+      "category": "skin",
+      "id": "jiuyun@jiuyun_3"
+    },
+    {
+      "category": "skin",
+      "id": "jiuyun@jiuyun_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "酒匂"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/jiuyun.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/jiuyun.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

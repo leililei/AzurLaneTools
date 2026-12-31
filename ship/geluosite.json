@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "geluosite",
+  "links": [
+    {
+      "category": "skin",
+      "id": "geluosite@geluosite"
+    },
+    {
+      "category": "skin",
+      "id": "geluosite@geluosite_2"
+    },
+    {
+      "category": "skin",
+      "id": "geluosite@geluosite_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "格罗斯特"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/geluosite.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/geluosite.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

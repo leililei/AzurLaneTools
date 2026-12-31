@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "biaoyu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "biaoyu@biaoyu"
+    },
+    {
+      "category": "skin",
+      "id": "biaoyu@biaoyu_2"
+    },
+    {
+      "category": "skin",
+      "id": "biaoyu@biaoyu_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "杓鹬"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/biaoyu.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/biaoyu.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "皇家"
+  }
+}

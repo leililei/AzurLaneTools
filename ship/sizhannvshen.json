@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "sizhannvshen",
+  "links": [
+    {
+      "category": "skin",
+      "id": "sizhannvshen@sizhannvshen"
+    },
+    {
+      "category": "skin",
+      "id": "sizhannvshen@sizhannvshen_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "司战女神"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/sizhannvshen.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/sizhannvshen.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "huayue",
+  "links": [
+    {
+      "category": "skin",
+      "id": "huayue@huayue"
+    },
+    {
+      "category": "skin",
+      "id": "huayue@huayue_3"
+    },
+    {
+      "category": "skin",
+      "id": "huayue@huayue_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "花月"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/huayue.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/huayue.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

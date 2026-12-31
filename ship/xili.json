@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xili",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xili@xili"
+    },
+    {
+      "category": "skin",
+      "id": "xili@xili_2"
+    },
+    {
+      "category": "skin",
+      "id": "xili@xili_3"
+    },
+    {
+      "category": "skin",
+      "id": "xili@xili_4"
+    },
+    {
+      "category": "skin",
+      "id": "xili@xili_5"
+    },
+    {
+      "category": "skin",
+      "id": "xili@xili_g"
+    },
+    {
+      "category": "skin",
+      "id": "xili@xili_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "夕立"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xili.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xili.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

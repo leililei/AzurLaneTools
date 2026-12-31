@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "jingang@jingang_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "jingang"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "金刚 · 华鸟风月"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/jingang_2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/jingang_2.png"
+  },
+  "attributes": {
+    "舰船": "金刚",
+    "舰种": "战巡",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

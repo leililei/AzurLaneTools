@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "beiyade@beiyade_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "beiyade"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "贝亚德 · 骑士的修行之“兔”！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/beiyade_2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/beiyade_2.png"
+  },
+  "attributes": {
+    "舰船": "贝亚德",
+    "舰种": "轻巡",
+    "稀有度": "最高方案",
+    "阵营": "自由鸢尾",
+    "换装类型": "换装"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "tianlangxing",
+  "links": [
+    {
+      "category": "skin",
+      "id": "tianlangxing@tianlangxing"
+    },
+    {
+      "category": "skin",
+      "id": "tianlangxing@tianlangxing_2"
+    },
+    {
+      "category": "skin",
+      "id": "tianlangxing@tianlangxing_3"
+    },
+    {
+      "category": "skin",
+      "id": "tianlangxing@tianlangxing_4"
+    },
+    {
+      "category": "skin",
+      "id": "tianlangxing@tianlangxing_5"
+    },
+    {
+      "category": "skin",
+      "id": "tianlangxing@tianlangxing_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "天狼星"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/tianlangxing.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/tianlangxing.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

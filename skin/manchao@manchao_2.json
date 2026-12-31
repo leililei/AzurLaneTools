@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "manchao@manchao_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "manchao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "满潮 · 缎带轻飘飘"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/manchao_2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/manchao_2.png"
+  },
+  "attributes": {
+    "舰船": "满潮",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

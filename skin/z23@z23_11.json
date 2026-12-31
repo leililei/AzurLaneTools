@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "z23@z23_11",
+  "links": [
+    {
+      "category": "ship",
+      "id": "z23"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "Z23 · 薯条，以及笑容！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/z23_11.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/z23_11.png"
+  },
+  "attributes": {
+    "舰船": "Z23",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "铁血",
+    "换装类型": "换装"
+  }
+}

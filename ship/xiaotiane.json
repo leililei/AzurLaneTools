@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xiaotiane",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xiaotiane@xiaotiane"
+    },
+    {
+      "category": "skin",
+      "id": "xiaotiane@xiaotiane_2"
+    },
+    {
+      "category": "skin",
+      "id": "xiaotiane@xiaotiane_3"
+    },
+    {
+      "category": "skin",
+      "id": "xiaotiane@xiaotiane_4"
+    },
+    {
+      "category": "skin",
+      "id": "xiaotiane@xiaotiane_5"
+    },
+    {
+      "category": "skin",
+      "id": "xiaotiane@xiaotiane_6"
+    },
+    {
+      "category": "skin",
+      "id": "xiaotiane@xiaotiane_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "小天鹅"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xiaotiane.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xiaotiane.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "普通",
+    "阵营": "皇家"
+  }
+}

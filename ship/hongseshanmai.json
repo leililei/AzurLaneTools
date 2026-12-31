@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "hongseshanmai",
+  "links": [
+    {
+      "category": "skin",
+      "id": "hongseshanmai@hongseshanmai"
+    },
+    {
+      "category": "skin",
+      "id": "hongseshanmai@hongseshanmai_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "红色山脉"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/hongseshanmai.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/hongseshanmai.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "北方联合"
+  }
+}

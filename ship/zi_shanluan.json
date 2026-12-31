@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "zi_shanluan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "zi_shanluan@zi_shanluan"
+    },
+    {
+      "category": "skin",
+      "id": "zi_shanluan@zi_2_shanluan"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "紫"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/zi_shanluan.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/zi_shanluan.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "闪乱神乐"
+  }
+}

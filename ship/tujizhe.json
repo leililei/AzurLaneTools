@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "tujizhe",
+  "links": [
+    {
+      "category": "skin",
+      "id": "tujizhe@tujizhe"
+    },
+    {
+      "category": "skin",
+      "id": "tujizhe@tujizhe_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "突击者"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/tujizhe.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/tujizhe.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "普通",
+    "阵营": "白鹰"
+  }
+}

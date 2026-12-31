@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xiefeierde",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xiefeierde@xiefeierde"
+    },
+    {
+      "category": "skin",
+      "id": "xiefeierde@xiefeierde_2"
+    },
+    {
+      "category": "skin",
+      "id": "xiefeierde@xiefeierde_3"
+    },
+    {
+      "category": "skin",
+      "id": "xiefeierde@xiefeierde_4"
+    },
+    {
+      "category": "skin",
+      "id": "xiefeierde@xiefeierde_5"
+    },
+    {
+      "category": "skin",
+      "id": "xiefeierde@xiefeierde_6"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "谢菲尔德"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xiefeierde.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xiefeierde.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

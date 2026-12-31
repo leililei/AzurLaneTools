@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "masaina@masaina",
+  "links": [
+    {
+      "category": "ship",
+      "id": "masaina"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "马塞纳 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/masaina.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/masaina.png"
+  },
+  "attributes": {
+    "舰船": "马塞纳",
+    "舰种": "战巡",
+    "稀有度": "超稀有",
+    "阵营": "自由鸢尾",
+    "换装类型": "默认"
+  }
+}

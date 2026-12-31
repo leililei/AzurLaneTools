@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "liang",
+  "links": [
+    {
+      "category": "skin",
+      "id": "liang@liang"
+    },
+    {
+      "category": "skin",
+      "id": "liang@liang_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "里昂"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/liang.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/liang.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "自由鸢尾"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "feiteliedadi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "feiteliedadi@feiteliedadi"
+    },
+    {
+      "category": "skin",
+      "id": "feiteliedadi@feiteliedadi_2"
+    },
+    {
+      "category": "skin",
+      "id": "feiteliedadi@feiteliedadi_3"
+    },
+    {
+      "category": "skin",
+      "id": "feiteliedadi@feiteliedadi_4"
+    },
+    {
+      "category": "skin",
+      "id": "feiteliedadi@feiteliedadi_5"
+    },
+    {
+      "category": "skin",
+      "id": "feiteliedadi@feiteliedadi_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "腓特烈大帝"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/feiteliedadi.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/feiteliedadi.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "决战方案",
+    "阵营": "铁血"
+  }
+}

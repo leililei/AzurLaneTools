@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "huangjiazhanmusi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "huangjiazhanmusi@huangjiazhanmusi"
+    },
+    {
+      "category": "skin",
+      "id": "huangjiazhanmusi@huangjiazhanmusi_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "皇家詹姆斯号"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/huangjiazhanmusi.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/huangjiazhanmusi.png"
+  },
+  "attributes": {
+    "舰种": "风帆",
+    "稀有度": "精锐",
+    "阵营": "飓风"
+  }
+}

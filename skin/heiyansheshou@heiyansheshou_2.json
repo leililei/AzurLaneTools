@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "heiyansheshou@heiyansheshou_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "heiyansheshou"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "BLACK★ROCK SHOOTER · 黑之女神"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/heiyansheshou_2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/heiyansheshou_2.png"
+  },
+  "attributes": {
+    "舰船": "BLACK★ROCK SHOOTER",
+    "舰种": "战巡",
+    "稀有度": "超稀有",
+    "阵营": "BLACK★ROCK SHOOTER",
+    "换装类型": "换装"
+  }
+}

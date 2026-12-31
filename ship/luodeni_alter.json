@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "luodeni_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "luodeni_alter@luodeni_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "罗德尼·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/luodeni_alter.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/luodeni_alter.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "META"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "niulunbao@niulunbao_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "niulunbao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "纽伦堡 · 正月的漫游"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/niulunbao_2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/niulunbao_2.png"
+  },
+  "attributes": {
+    "舰船": "纽伦堡",
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "铁血",
+    "换装类型": "换装"
+  }
+}

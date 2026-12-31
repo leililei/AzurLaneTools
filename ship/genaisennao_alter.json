@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "genaisennao_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "genaisennao_alter@genaisennao_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "格奈森瑙·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/genaisennao_alter.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/genaisennao_alter.png"
+  },
+  "attributes": {
+    "舰种": "战巡",
+    "稀有度": "超稀有",
+    "阵营": "META"
+  }
+}

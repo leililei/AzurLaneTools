@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "feilikesishuerci",
+  "links": [
+    {
+      "category": "skin",
+      "id": "feilikesishuerci@feilikesishuerci"
+    },
+    {
+      "category": "skin",
+      "id": "feilikesishuerci@feilikesishuerci_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "菲利克斯·舒尔茨"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/feilikesishuerci.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/feilikesishuerci.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "最高方案",
+    "阵营": "铁血"
+  }
+}

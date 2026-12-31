@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "haiqi@haiqi_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "haiqi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "海圻 · 清池乐舞"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/haiqi_2.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/haiqi_2.png"
+  },
+  "attributes": {
+    "舰船": "海圻",
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "东煌",
+    "换装类型": "换装"
+  }
+}

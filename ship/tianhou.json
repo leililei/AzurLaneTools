@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "tianhou",
+  "links": [
+    {
+      "category": "skin",
+      "id": "tianhou@tianhou"
+    },
+    {
+      "category": "skin",
+      "id": "tianhou@tianhou_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "天后"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/tianhou.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/tianhou.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "皇家"
+  }
+}

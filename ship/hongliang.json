@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "hongliang",
+  "links": [
+    {
+      "category": "skin",
+      "id": "hongliang@hongliang"
+    },
+    {
+      "category": "skin",
+      "id": "hongliang@hongliang_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "洪亮"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/hongliang.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/hongliang.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "北方联合"
+  }
+}

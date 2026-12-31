@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "dashan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "dashan@dashan"
+    },
+    {
+      "category": "skin",
+      "id": "dashan@dashan_2"
+    },
+    {
+      "category": "skin",
+      "id": "dashan@dashan_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "大山"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/dashan.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/dashan.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "最高方案",
+    "阵营": "重樱"
+  }
+}

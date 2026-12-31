@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shentong",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shentong@shentong"
+    },
+    {
+      "category": "skin",
+      "id": "shentong@shentong_2"
+    },
+    {
+      "category": "skin",
+      "id": "shentong@shentong_4"
+    },
+    {
+      "category": "skin",
+      "id": "shentong@shentong_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "神通"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shentong.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shentong.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

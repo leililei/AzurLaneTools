@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "u522",
+  "links": [
+    {
+      "category": "skin",
+      "id": "u522@u522"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "U-522"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/u522.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/u522.png"
+  },
+  "attributes": {
+    "舰种": "潜艇",
+    "稀有度": "精锐",
+    "阵营": "铁血"
+  }
+}

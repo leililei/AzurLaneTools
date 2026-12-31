@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "lala_tolove",
+  "links": [
+    {
+      "category": "skin",
+      "id": "lala_tolove@lala_tolove"
+    },
+    {
+      "category": "skin",
+      "id": "lala_tolove@lala_2_tolove"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "菈菈·撒塔琳·戴比路克"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/lala_tolove.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/lala_tolove.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "To LOVE-Ru"
+  }
+}

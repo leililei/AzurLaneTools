@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xuequan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xuequan@xuequan"
+    },
+    {
+      "category": "skin",
+      "id": "xuequan@xuequan_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "雪泉"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xuequan.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/xuequan.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "闪乱神乐"
+  }
+}

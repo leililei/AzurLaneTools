@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shengmading",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shengmading@shengmading"
+    },
+    {
+      "category": "skin",
+      "id": "shengmading@shengmading_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "圣马丁号"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shengmading.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/shengmading.png"
+  },
+  "attributes": {
+    "舰种": "风帆",
+    "稀有度": "超稀有",
+    "阵营": "飓风"
+  }
+}

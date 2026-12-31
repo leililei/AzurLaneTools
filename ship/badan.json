@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "badan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "badan@badan"
+    },
+    {
+      "category": "skin",
+      "id": "badan@badan_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "巴丹"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/badan.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/badan.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

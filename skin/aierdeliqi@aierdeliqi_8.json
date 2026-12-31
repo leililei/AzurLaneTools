@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "aierdeliqi@aierdeliqi_8",
+  "links": [
+    {
+      "category": "ship",
+      "id": "aierdeliqi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "埃尔德里奇 · 美好的放学时刻"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/aierdeliqi_8.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/aierdeliqi_8.png"
+  },
+  "attributes": {
+    "舰船": "埃尔德里奇",
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "aijier@aijier_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "aijier"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "埃吉尔 · 金龙腾祥云"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/aijier_3.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/aijier_3.png"
+  },
+  "attributes": {
+    "舰船": "埃吉尔",
+    "舰种": "超巡",
+    "稀有度": "决战方案",
+    "阵营": "铁血",
+    "换装类型": "换装"
+  }
+}

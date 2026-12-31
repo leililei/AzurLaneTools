@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "fengxiang",
+  "links": [
+    {
+      "category": "skin",
+      "id": "fengxiang@fengxiang"
+    },
+    {
+      "category": "skin",
+      "id": "fengxiang@fengxiang_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "凤翔"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/fengxiang.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/fengxiang.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

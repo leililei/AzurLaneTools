@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "tangsi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "tangsi@tangsi"
+    },
+    {
+      "category": "skin",
+      "id": "tangsi@tangsi_2"
+    },
+    {
+      "category": "skin",
+      "id": "tangsi@tangsi_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "唐斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/tangsi.png",
+    "thumbnail_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/shipicon/tangsi.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "普通",
+    "阵营": "白鹰"
+  }
+}
