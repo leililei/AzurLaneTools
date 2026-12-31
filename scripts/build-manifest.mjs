@@ -1,0 +1,1500 @@
+#!/usr/bin/env node
+/**
+ * 碧蓝航线（Azur Lane）清单适配器
+ *
+ * 从 AzurLaneTools 的公开数据 CDN 读取：
+ *   {CDN}/data/{option,ship,skin,new}.json
+ * 生成 Anime Archive Manifest v1（默认输出到仓库根目录，供 pages 分支发布）：
+ *   manifest.json
+ *   data/ship.json
+ *   data/skin.json
+ *
+ * 图标只使用已确认可用的 {CDN}/shipicon/{painting}.png，不打包、不代理图片。
+ * 仅依赖 Node 18+ 内置模块与全局 fetch。
+ */
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import path from 'node:path';
+import process from 'node:process';
+import { fileURLToPath } from 'node:url';
+
+const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
+const REPO_ROOT = path.resolve(SCRIPT_DIR, '..');
+const DEFAULT_OUT_DIR = REPO_ROOT;
+const OFFLINE_DATA_DIR = path.join(REPO_ROOT, '.research', 'azur');
+
+const CDN_ORIGIN = 'https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev';
+const DATA_DIR_URL = `${CDN_ORIGIN}/data`;
+const ICON_DIR_URL = `${CDN_ORIGIN}/shipicon`;
+const SOURCE_FILES = ['option', 'ship', 'skin', 'new'];
+const OUTPUT_RELS = ['data/ship.json', 'data/skin.json', 'manifest.json'];
+
+const SCHEMA_VERSION = 1;
+const GAME_ID = 'azur-lane';
+const GAME_NAME_I18N = { 'zh-CN': '碧蓝航线', 'en-US': 'Azur Lane' };
+const SHIP_CATEGORY = {
+  key: 'ship',
+  name_i18n: { 'zh-CN': '舰船', 'en-US': 'Ships' },
+  url: 'data/ship.json',
+};
+const SKIN_CATEGORY = {
+  key: 'skin',
+  name_i18n: { 'zh-CN': '换装', 'en-US': 'Skins' },
+  url: 'data/skin.json',
+};
+const SKIN_TYPE_ORDER = { 默认: 0, 换装: 1, 改造: 2, 誓约: 3 };
+const SKIN_TYPES = Object.keys(SKIN_TYPE_ORDER);
+
+const DEFAULT_HEAD_SAMPLE = 8;
+const MAX_HEAD_SAMPLE = 20;
+const USER_AGENT = 'anime-archive-azur-adapter/1.0 (+https://github.com/leililei/anime-archive)';
+
+class CliError extends Error {
+  constructor(message, exitCode = 1) {
+    super(message);
+    this.name = 'CliError';
+    this.exitCode = exitCode;
+  }
+}
+
+function log(message) {
+  process.stdout.write(`[azur] ${message}\n`);
+}
+
+function delay(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function displayPath(target) {
+  const relative = path.relative(process.cwd(), target);
+  if (relative === '') return '.';
+  if (!relative.startsWith('..') && !path.isAbsolute(relative)) return relative;
+  return target;
+}
+
+function helpText() {
+  return [
+    '用法：node scripts/build-manifest.mjs [选项]',
+    '',
+    '默认行为：从公开 CDN 拉取 option/ship/skin/new.json，生成 manifest.json 与',
+    'data/ship.json、data/skin.json，校验实际产物，并抽样 8 个图标 URL 做 HEAD 检查。',
+    '',
+    '选项：',
+    '  --check             只检查不写入；现有产物不是最新（或结构无效）时退出码为 1',
+    '  --offline           不访问网络：改用本地数据目录（默认 .research/azur），并跳过 HEAD 抽检',
+    '  --data-dir <dir>    从本地目录读取 option.json、ship.json、skin.json、new.json',
+    '  --out-dir <dir>     输出目录，默认仓库根目录（pages 分支的发布目录）',
+    '  --head-sample <n>   抽样 n 个图标 URL 做 HEAD 检查（默认 8，范围 0–20；0 表示关闭）',
+    '  --no-image-check    等同 --head-sample 0',
+    '  -h, --help          显示本帮助',
+    '',
+    '路径类参数相对当前工作目录解析。--offline 未同时给出 --data-dir 时使用',
+    '<仓库>/.research/azur（研究缓存，未提交到 git）。',
+    '',
+    '退出码：0 成功或已是最新；1 源数据、校验、图片或过期失败；2 命令行用法错误。',
+    '示例：',
+    '  node scripts/build-manifest.mjs',
+    '  node scripts/build-manifest.mjs --check',
+    '  node scripts/build-manifest.mjs --check --offline',
+    '  node scripts/build-manifest.mjs --data-dir .research/azur --out-dir .tmp/azur --check --offline',
+  ].join('\n');
+}
+
+function parseHeadSample(raw) {
+  if (typeof raw !== 'string' || !/^\d+$/.test(raw)) {
+    throw new CliError(`--head-sample 需要 0–${MAX_HEAD_SAMPLE} 的整数，收到：${raw}`, 2);
+  }
+  const value = Number(raw);
+  if (!Number.isSafeInteger(value) || value < 0 || value > MAX_HEAD_SAMPLE) {
+    throw new CliError(`--head-sample 需在 0–${MAX_HEAD_SAMPLE} 之间，收到：${raw}`, 2);
+  }
+  return value;
+}
+
+function parseArgs(argv) {
+  const opts = {
+    check: false,
+    offline: false,
+    dataDir: null,
+    outDir: DEFAULT_OUT_DIR,
+    headSample: DEFAULT_HEAD_SAMPLE,
+    help: false,
+  };
+
+  for (let i = 0; i < argv.length; i += 1) {
+    const raw = argv[i];
+    let name = raw;
+    let inlineValue = null;
+    if (raw.startsWith('--')) {
+      const eq = raw.indexOf('=');
+      if (eq !== -1) {
+        name = raw.slice(0, eq);
+        inlineValue = raw.slice(eq + 1);
+      }
+    }
+    const rejectValue = () => {
+      if (inlineValue !== null) throw new CliError(`选项 ${name} 不接受参数值`, 2);
+    };
+    const takeValue = () => {
+      if (inlineValue !== null) {
+        if (inlineValue === '') throw new CliError(`选项 ${name} 缺少参数值`, 2);
+        return inlineValue;
+      }
+      const next = argv[i + 1];
+      if (next === undefined || next.startsWith('--')) {
+        throw new CliError(`选项 ${name} 缺少参数值`, 2);
+      }
+      i += 1;
+      return next;
+    };
+
+    switch (name) {
+      case '-h':
+      case '--help':
+        rejectValue();
+        opts.help = true;
+        break;
+      case '--check':
+        rejectValue();
+        opts.check = true;
+        break;
+      case '--offline':
+        rejectValue();
+        opts.offline = true;
+        break;
+      case '--no-image-check':
+        rejectValue();
+        opts.headSample = 0;
+        break;
+      case '--data-dir':
+        opts.dataDir = path.resolve(process.cwd(), takeValue());
+        break;
+      case '--out-dir':
+        opts.outDir = path.resolve(process.cwd(), takeValue());
+        break;
+      case '--head-sample':
+        opts.headSample = parseHeadSample(takeValue());
+        break;
+      default:
+        throw new CliError(`未知参数：${raw}。使用 --help 查看用法。`, 2);
+    }
+  }
+
+  if (opts.offline) {
+    if (!opts.dataDir) opts.dataDir = OFFLINE_DATA_DIR;
+    opts.headSample = 0;
+  }
+  return opts;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 通用校验工具                                                                 */
+/* -------------------------------------------------------------------------- */
+
+function isPlainObject(value) {
+  return value !== null && typeof value === 'object' && !Array.isArray(value);
+}
+
+function isNonEmptyString(value) {
+  return typeof value === 'string' && value.trim().length > 0;
+}
+
+function isI18nText(value) {
+  if (!isPlainObject(value)) return false;
+  const entries = Object.entries(value);
+  return entries.length > 0 && entries.every(([locale, text]) => isNonEmptyString(locale) && isNonEmptyString(text));
+}
+
+function isGameId(value) {
+  return typeof value === 'string' && /^[a-z0-9][a-z0-9-]*$/.test(value);
+}
+
+function stripBom(text) {
+  return text.charCodeAt(0) === 0xfeff ? text.slice(1) : text;
+}
+
+/**
+ * JSON.parse 会静默丢弃同一对象中的重复 key（例如 ship.json 里写了两次 "duwei"）。
+ * 这里在 JSON.parse 成功之后再做一次只关心结构的扫描：同一对象内重复出现的 key
+ * 直接报错，避免源数据条目被悄悄吞掉。所有语义仍由 JSON.parse 与后续校验负责。
+ */
+function assertNoDuplicateKeys(text, label) {
+  let index = 0;
+  const duplicates = [];
+
+  const fail = (reason) => {
+    throw new CliError(`${label} 无法解析以检查重复 key：${reason}`);
+  };
+  const skipWhitespace = () => {
+    while (index < text.length) {
+      const code = text.charCodeAt(index);
+      if (code === 0x20 || code === 0x09 || code === 0x0a || code === 0x0d) index += 1;
+      else break;
+    }
+  };
+  const readString = () => {
+    if (text[index] !== '"') fail('期望字符串');
+    const start = index;
+    index += 1;
+    while (index < text.length) {
+      const char = text[index];
+      if (char === '\\') {
+        index += 2;
+        continue;
+      }
+      if (char === '"') {
+        index += 1;
+        return JSON.parse(text.slice(start, index));
+      }
+      index += 1;
+    }
+    return fail('字符串未闭合');
+  };
+  const readValue = (path) => {
+    skipWhitespace();
+    const char = text[index];
+    if (char === '{') return readObject(path);
+    if (char === '[') return readArray(path);
+    if (char === '"') {
+      readString();
+      return undefined;
+    }
+    const start = index;
+    while (index < text.length && !/[\s,\]}]/.test(text[index])) index += 1;
+    if (index === start) return fail(`缺少值（${path || '$'}）`);
+    return undefined;
+  };
+  const readObject = (path) => {
+    index += 1; // {
+    skipWhitespace();
+    if (text[index] === '}') {
+      index += 1;
+      return undefined;
+    }
+    const seen = new Set();
+    while (index < text.length) {
+      skipWhitespace();
+      const key = readString();
+      const keyPath = path ? `${path}.${key}` : key;
+      if (seen.has(key)) duplicates.push(keyPath);
+      seen.add(key);
+      skipWhitespace();
+      if (text[index] !== ':') fail(`对象成员 ${key} 后缺少冒号`);
+      index += 1;
+      readValue(keyPath);
+      skipWhitespace();
+      if (text[index] === ',') {
+        index += 1;
+        continue;
+      }
+      if (text[index] === '}') {
+        index += 1;
+        return undefined;
+      }
+      return fail(`对象成员 ${key} 之后应为 , 或 }`);
+    }
+    return fail('对象未闭合');
+  };
+  const readArray = (path) => {
+    index += 1; // [
+    skipWhitespace();
+    if (text[index] === ']') {
+      index += 1;
+      return undefined;
+    }
+    let position = 0;
+    while (index < text.length) {
+      readValue(`${path}[${position}]`);
+      skipWhitespace();
+      if (text[index] === ',') {
+        index += 1;
+        position += 1;
+        continue;
+      }
+      if (text[index] === ']') {
+        index += 1;
+        return undefined;
+      }
+      return fail('数组元素之后应为 , 或 ]');
+    }
+    return fail('数组未闭合');
+  };
+
+  skipWhitespace();
+  readValue('');
+  skipWhitespace();
+  if (index !== text.length) fail('JSON 结尾存在多余内容');
+  if (duplicates.length > 0) {
+    const shown = duplicates.slice(0, 10).join('、');
+    const more = duplicates.length > 10 ? ` 等 ${duplicates.length} 处` : '';
+    throw new CliError(`${label} 中存在重复的 JSON key：${shown}${more}`);
+  }
+}
+
+function serialize(value) {
+  return `${JSON.stringify(value, null, 2)}\n`;
+}
+
+function jsonEqual(a, b) {
+  if (a === b) return true;
+  if (Array.isArray(a) && Array.isArray(b)) {
+    return a.length === b.length && a.every((value, index) => jsonEqual(value, b[index]));
+  }
+  if (isPlainObject(a) && isPlainObject(b)) {
+    const aKeys = Object.keys(a);
+    const bKeys = Object.keys(b);
+    if (aKeys.length !== bKeys.length) return false;
+    return aKeys.every((key) => Object.prototype.hasOwnProperty.call(b, key) && jsonEqual(a[key], b[key]));
+  }
+  return false;
+}
+
+function compareCodeUnits(a, b) {
+  if (a < b) return -1;
+  if (a > b) return 1;
+  return 0;
+}
+
+function sampleIds(ids, limit = 5) {
+  const shown = ids.slice(0, limit).join('、');
+  return ids.length > limit ? `${shown} 等` : shown;
+}
+
+function expectObject(value, label) {
+  if (!isPlainObject(value)) throw new CliError(`${label} 必须是 JSON 对象`);
+  return value;
+}
+
+function requireField(object, key, label) {
+  if (!Object.prototype.hasOwnProperty.call(object, key)) {
+    throw new CliError(`${label} 缺少字段 ${key}`);
+  }
+  return object[key];
+}
+
+function readName(value, label) {
+  if (typeof value !== 'string') throw new CliError(`${label} 必须是字符串`);
+  const trimmed = value.trim();
+  if (trimmed.length === 0) throw new CliError(`${label} 不能为空`);
+  if (/[\u0000-\u001f\u007f]/.test(trimmed)) throw new CliError(`${label} 含控制字符`);
+  return trimmed;
+}
+
+const SAFE_KEY_RE = /^[A-Za-z0-9_.-]+$/;
+
+function assertSafeKey(key, label) {
+  if (typeof key !== 'string' || !SAFE_KEY_RE.test(key) || key === '.' || key === '..') {
+    throw new CliError(
+      `${label} ${JSON.stringify(key)} 含不支持的字符；仅允许字母、数字、_、.、-，且不能是 . 或 ..`,
+    );
+  }
+}
+
+function readPainting(value, label) {
+  if (typeof value !== 'string' || !SAFE_KEY_RE.test(value) || value === '.' || value === '..') {
+    throw new CliError(
+      `${label} 必须是安全的文件名（仅允许字母、数字、_、.、-，且不能是 . 或 ..），收到：${JSON.stringify(value)}`,
+    );
+  }
+  return value;
+}
+
+const ICON_PATH_RE = /^\/shipicon\/([A-Za-z0-9_.-]+)\.png$/;
+
+function iconUrl(painting) {
+  return `${ICON_DIR_URL}/${encodeURIComponent(painting)}.png`;
+}
+
+/** 返回合法图标 URL 对应的 painting；不合法返回 null。 */
+function paintingFromIconUrl(value) {
+  if (typeof value !== 'string') return null;
+  let parsed;
+  try {
+    parsed = new URL(value);
+  } catch {
+    return null;
+  }
+  if (parsed.protocol !== 'https:' || parsed.origin !== CDN_ORIGIN) return null;
+  if (parsed.search !== '' || parsed.hash !== '' || parsed.username !== '' || parsed.password !== '') return null;
+  if (parsed.pathname.includes('%')) return null;
+  const match = ICON_PATH_RE.exec(parsed.pathname);
+  if (!match) return null;
+  const painting = match[1];
+  if (painting === '.' || painting === '..') return null;
+  return painting;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 数据源读取                                                                   */
+/* -------------------------------------------------------------------------- */
+
+async function fetchJson(url, label) {
+  let lastError = null;
+  for (let attempt = 1; attempt <= 2; attempt += 1) {
+    try {
+      const response = await fetch(url, {
+        headers: { accept: 'application/json', 'user-agent': USER_AGENT },
+        signal: AbortSignal.timeout(30000),
+      });
+      if (response.ok) {
+        const text = stripBom(await response.text());
+        let parsed;
+        try {
+          parsed = JSON.parse(text);
+        } catch (error) {
+          throw new CliError(`${label} 不是合法 JSON（${url}）：${error.message}`);
+        }
+        assertNoDuplicateKeys(text, label);
+        return parsed;
+      }
+      lastError = new Error(`HTTP ${response.status}`);
+      if (response.status !== 429 && response.status < 500) {
+        throw new CliError(`${label} 获取失败：${url} 返回 HTTP ${response.status}`);
+      }
+    } catch (error) {
+      if (error instanceof CliError) throw error;
+      lastError = error;
+    }
+    if (attempt === 1) await delay(600);
+  }
+  throw new CliError(`${label} 获取失败：${url}（${lastError ? lastError.message : '未知错误'}）`);
+}
+
+async function readLocalJson(file, label) {
+  let text;
+  try {
+    text = await readFile(file, 'utf8');
+  } catch (error) {
+    if (error.code === 'ENOENT') {
+      throw new CliError(
+        `找不到本地数据文件：${file}（${label}）。请检查 --data-dir；--offline 默认使用 ${OFFLINE_DATA_DIR}。`,
+      );
+    }
+    throw new CliError(`读取 ${file} 失败：${error.message}`);
+  }
+  const stripped = stripBom(text);
+  let parsed;
+  try {
+    parsed = JSON.parse(stripped);
+  } catch (error) {
+    throw new CliError(`${file} 不是合法 JSON：${error.message}`);
+  }
+  assertNoDuplicateKeys(stripped, label);
+  return parsed;
+}
+
+async function loadSourceData(opts) {
+  const raw = {};
+  if (opts.dataDir) {
+    for (const name of SOURCE_FILES) {
+      raw[name] = await readLocalJson(path.join(opts.dataDir, `${name}.json`), `${name}.json`);
+    }
+    return { raw, label: `本地目录 ${displayPath(opts.dataDir)}` };
+  }
+  const loaded = await Promise.all(
+    SOURCE_FILES.map(async (name) => {
+      const value = await fetchJson(`${DATA_DIR_URL}/${name}.json`, `${name}.json`);
+      return [name, value];
+    }),
+  );
+  for (const [name, value] of loaded) raw[name] = value;
+  return { raw, label: `CDN ${DATA_DIR_URL}/` };
+}
+
+/* -------------------------------------------------------------------------- */
+/* 源数据 -> 规范条目                                                           */
+/* -------------------------------------------------------------------------- */
+
+/**
+ * option.json 的每个枚举是 [id 或 [id...], 中文名]。
+ * type 目前存在一项多 id（风帆：22/23/24），不能假设 id 总是单个数字。
+ */
+function parseOptions(raw) {
+  const root = expectObject(raw, 'option.json');
+  const maps = {};
+  for (const group of ['type', 'rarity', 'nationality']) {
+    const label = `option.json 的 ${group}`;
+    const entries = root[group];
+    if (!Array.isArray(entries) || entries.length === 0) {
+      throw new CliError(`${label} 必须是非空数组`);
+    }
+    const map = new Map();
+    entries.forEach((entry, index) => {
+      if (!Array.isArray(entry) || entry.length !== 2) {
+        throw new CliError(`${label}[${index}] 必须是 [id 或 [id...], 名称] 二元组`);
+      }
+      const [rawIds, rawName] = entry;
+      const ids = Array.isArray(rawIds) ? rawIds : [rawIds];
+      if (ids.length === 0) throw new CliError(`${label}[${index}] 的 id 列表为空`);
+      const name = readName(rawName, `${label}[${index}] 的名称`);
+      for (const id of ids) {
+        if (
+          (typeof id !== 'number' && typeof id !== 'string') ||
+          (typeof id === 'number' && !Number.isFinite(id)) ||
+          (typeof id === 'string' && id.trim() === '')
+        ) {
+          throw new CliError(`${label}[${index}] 含无效枚举 id：${JSON.stringify(id)}`);
+        }
+        const key = String(id);
+        if (map.has(key)) {
+          throw new CliError(
+            `${label} 的枚举 id ${JSON.stringify(id)} 重复（${JSON.stringify(map.get(key))} / ${JSON.stringify(name)}）`,
+          );
+        }
+        map.set(key, name);
+      }
+    });
+    maps[group] = map;
+  }
+  return maps;
+}
+
+function readOptionName(map, value, group, label) {
+  if (typeof value !== 'number' && typeof value !== 'string') {
+    throw new CliError(`${label} 的 ${group} 必须是数字或字符串枚举 id，收到：${JSON.stringify(value)}`);
+  }
+  const name = map.get(String(value));
+  if (name === undefined) {
+    throw new CliError(`${label} 的 ${group}=${JSON.stringify(value)} 在 option.json 的 ${group} 枚举中不存在`);
+  }
+  return name;
+}
+
+function classifySkin(shipKey, skinKey) {
+  if (skinKey === shipKey) return '默认';
+  if (skinKey.endsWith('_g')) return '改造';
+  if (skinKey.endsWith('_h')) return '誓约';
+  return '换装';
+}
+
+/**
+ * 严格校验源数据并生成规范条目。任何缺失、未知枚举、悬空父级、
+ * 重复换装 key 或 new.json 引用不一致都会直接失败，不静默降级。
+ */
+function buildCatalog(raw) {
+  const options = parseOptions(raw.option);
+  const rawShip = expectObject(raw.ship, 'ship.json');
+  const rawSkin = expectObject(raw.skin, 'skin.json');
+  const rawNew = expectObject(raw.new, 'new.json');
+
+  const shipKeys = Object.keys(rawShip);
+  if (shipKeys.length === 0) throw new CliError('ship.json 没有任何舰船条目');
+  if (Object.keys(rawSkin).length === 0) throw new CliError('skin.json 没有任何换装分组');
+
+  // new.json：cg 不进入索引；ship 是舰船 key 列表；skin 是 换装 key -> 舰船 key 映射。
+  if (!Array.isArray(rawNew.cg)) throw new CliError('new.json 的 cg 必须是数组');
+  rawNew.cg.forEach((value, index) => {
+    if (typeof value !== 'string') throw new CliError(`new.json 的 cg[${index}] 必须是字符串`);
+    let parsed;
+    try {
+      parsed = new URL(value);
+    } catch {
+      throw new CliError(`new.json 的 cg[${index}] 不是合法 URL：${JSON.stringify(value)}`);
+    }
+    if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
+      throw new CliError(`new.json 的 cg[${index}] 必须是 http(s) URL：${JSON.stringify(value)}`);
+    }
+  });
+  if (!Array.isArray(rawNew.ship)) throw new CliError('new.json 的 ship 必须是数组');
+  if (!isPlainObject(rawNew.skin)) throw new CliError('new.json 的 skin 必须是对象');
+
+  const newShipKeys = new Set();
+  for (const shipKey of rawNew.ship) {
+    if (typeof shipKey !== 'string' || !Object.prototype.hasOwnProperty.call(rawShip, shipKey)) {
+      throw new CliError(`new.json 的 ship 引用了不存在的舰船：${JSON.stringify(shipKey)}`);
+    }
+    newShipKeys.add(shipKey);
+  }
+  for (const [skinKey, shipKey] of Object.entries(rawNew.skin)) {
+    if (typeof shipKey !== 'string' || !Object.prototype.hasOwnProperty.call(rawShip, shipKey)) {
+      throw new CliError(
+        `new.json 的 skin[${JSON.stringify(skinKey)}] 指向不存在的舰船：${JSON.stringify(shipKey)}`,
+      );
+    }
+  }
+
+  let trimmedNameCount = 0;
+  const ships = [];
+  for (const shipKey of shipKeys) {
+    assertSafeKey(shipKey, 'ship.json 的舰船 key');
+    const rawEntry = rawShip[shipKey];
+    const label = `ship.json 舰船 ${JSON.stringify(shipKey)}`;
+    const entry = expectObject(rawEntry, label);
+    const rawName = requireField(entry, 'name', label);
+    if (typeof rawName === 'string' && rawName !== rawName.trim()) trimmedNameCount += 1;
+    const name = readName(rawName, `${label}.name`);
+    const painting = readPainting(requireField(entry, 'painting', label), `${label}.painting`);
+    const typeName = readOptionName(
+      options.type,
+      requireField(entry, 'type', label),
+      'type',
+      label,
+    );
+    const rarityName = readOptionName(
+      options.rarity,
+      requireField(entry, 'rarity', label),
+      'rarity',
+      label,
+    );
+    const nationalityName = readOptionName(
+      options.nationality,
+      requireField(entry, 'nationality', label),
+      'nationality',
+      label,
+    );
+    ships.push({
+      id: shipKey,
+      painting,
+      name,
+      typeName,
+      rarityName,
+      nationalityName,
+      isNew: newShipKeys.has(shipKey),
+    });
+  }
+
+  const skins = [];
+  const sourceSkinIds = new Set();
+  const seenSkinKeys = new Map(); // skinKey -> shipKey；用于校验 new.json 的全局映射
+  const seenIds = new Set();
+  const skinTypeCounts = Object.fromEntries(SKIN_TYPES.map((type) => [type, 0]));
+  let nonPrefixedSkinCount = 0;
+
+  for (const ship of ships) {
+    if (!Object.prototype.hasOwnProperty.call(rawSkin, ship.id)) {
+      throw new CliError(`skin.json 缺少舰船 ${JSON.stringify(ship.id)} 的换装分组（无法生成默认换装）`);
+    }
+    const group = rawSkin[ship.id];
+    const groupLabel = `skin.json 分组 ${JSON.stringify(ship.id)}`;
+    expectObject(group, groupLabel);
+    const skinKeys = Object.keys(group);
+    if (skinKeys.length === 0) throw new CliError(`${groupLabel} 为空`);
+    if (!Object.prototype.hasOwnProperty.call(group, ship.id)) {
+      throw new CliError(`${groupLabel} 缺少与舰船同名的默认换装 ${JSON.stringify(ship.id)}`);
+    }
+    for (const skinKey of skinKeys) {
+      assertSafeKey(skinKey, 'skin.json 的换装 key');
+      const rawEntry = group[skinKey];
+      const label = `skin.json 换装 ${JSON.stringify(`${ship.id}:${skinKey}`)}`;
+      const entry = expectObject(rawEntry, label);
+      const rawName = requireField(entry, 'name', label);
+      if (typeof rawName === 'string' && rawName !== rawName.trim()) trimmedNameCount += 1;
+      const name = readName(rawName, `${label}.name`);
+      const painting = readPainting(requireField(entry, 'painting', label), `${label}.painting`);
+
+      const previousGroup = seenSkinKeys.get(skinKey);
+      if (previousGroup !== undefined) {
+        throw new CliError(
+          `skin.json 的换装 key ${JSON.stringify(skinKey)} 在分组 ${JSON.stringify(previousGroup)} 与 ${JSON.stringify(ship.id)} 中重复；new.json 以换装 key 为映射键，无法唯一定位`,
+        );
+      }
+      seenSkinKeys.set(skinKey, ship.id);
+
+      const id = `${ship.id}:${skinKey}`;
+      if (seenIds.has(id)) throw new CliError(`重复的换装 id：${JSON.stringify(id)}`);
+      seenIds.add(id);
+      sourceSkinIds.add(id);
+
+      let isNew = false;
+      if (Object.prototype.hasOwnProperty.call(rawNew.skin, skinKey)) {
+        const declared = rawNew.skin[skinKey];
+        if (declared !== ship.id) {
+          throw new CliError(
+            `new.json 的 skin[${JSON.stringify(skinKey)}] 指向舰船 ${JSON.stringify(declared)}，但该换装实际属于 ${JSON.stringify(ship.id)}`,
+          );
+        }
+        isNew = true;
+      }
+
+      const type = classifySkin(ship.id, skinKey);
+      skinTypeCounts[type] += 1;
+      if (skinKey !== ship.id && !skinKey.startsWith(`${ship.id}_`)) nonPrefixedSkinCount += 1;
+      skins.push({ id, shipId: ship.id, skinKey, painting, name, type, isNew });
+    }
+  }
+
+  for (const groupKey of Object.keys(rawSkin)) {
+    if (!Object.prototype.hasOwnProperty.call(rawShip, groupKey)) {
+      throw new CliError(`skin.json 分组 ${JSON.stringify(groupKey)} 在 ship.json 中不存在（悬空父级）`);
+    }
+  }
+  for (const skinKey of Object.keys(rawNew.skin)) {
+    if (!seenSkinKeys.has(skinKey)) {
+      throw new CliError(`new.json 的 skin[${JSON.stringify(skinKey)}] 引用了不存在的换装`);
+    }
+  }
+
+  if (skins.length !== sourceSkinIds.size) {
+    throw new CliError('内部错误：生成的换装条数与源数据换装 key 数不一致');
+  }
+  if (ships.length !== shipKeys.length) {
+    throw new CliError('内部错误：生成的舰船条数与源数据舰船 key 数不一致');
+  }
+
+  return {
+    ships,
+    skins,
+    sourceShipIds: new Set(shipKeys),
+    sourceSkinIds,
+    stats: {
+      shipCount: ships.length,
+      skinCount: skins.length,
+      itemCount: ships.length + skins.length,
+      skinTypeCounts,
+      newShipCount: ships.filter((ship) => ship.isNew).length,
+      newSkinCount: skins.filter((skin) => skin.isNew).length,
+      nonPrefixedSkinCount,
+      trimmedNameCount,
+    },
+  };
+}
+
+/* -------------------------------------------------------------------------- */
+/* 规范条目 -> Manifest v1                                                      */
+/* -------------------------------------------------------------------------- */
+
+function renderShipItem(ship) {
+  const uri = iconUrl(ship.painting);
+  const attributes = {
+    舰种: ship.typeName,
+    稀有度: ship.rarityName,
+    阵营: ship.nationalityName,
+  };
+  if (ship.isNew) attributes['新增'] = '是';
+  return {
+    id: ship.id,
+    category: 'ship',
+    links: [],
+    name_i18n: { 'zh-CN': ship.name },
+    asset: { type: 'image', uri, thumbnail_uri: uri },
+    attributes,
+  };
+}
+
+function renderSkinItem(skin, ship) {
+  const uri = iconUrl(skin.painting);
+  const attributes = {
+    舰船: ship.name,
+    舰种: ship.typeName,
+    稀有度: ship.rarityName,
+    阵营: ship.nationalityName,
+    换装类型: skin.type,
+  };
+  if (skin.isNew) attributes['新增'] = '是';
+
+  // 默认换装的源名称通常与舰船名相同；相同时显示“默认”以避免“鞍山 · 鞍山”。
+  // 个别默认换装源名称不同（如 死亡主宰 / DEAD MASTER），保留源名称。
+  const displayName =
+    skin.skinKey === ship.id && skin.name === ship.name
+      ? `${ship.name} · 默认`
+      : `${ship.name} · ${skin.name}`;
+
+  return {
+    id: skin.id,
+    category: 'skin',
+    links: [{ category: 'ship', id: ship.id }],
+    name_i18n: { 'zh-CN': displayName },
+    asset: { type: 'image', uri, thumbnail_uri: uri },
+    attributes,
+  };
+}
+
+function manifestWithUpdatedAt(manifestBase, updatedAt) {
+  return {
+    schema_version: manifestBase.schema_version,
+    game_id: manifestBase.game_id,
+    game_name_i18n: manifestBase.game_name_i18n,
+    updated_at: updatedAt,
+    shards: manifestBase.shards,
+  };
+}
+
+function withoutUpdatedAt(manifest) {
+  if (!isPlainObject(manifest)) return manifest;
+  const copy = { ...manifest };
+  delete copy.updated_at;
+  return copy;
+}
+
+function buildBundle(catalog) {
+  const shipsById = new Map(catalog.ships.map((ship) => [ship.id, ship]));
+
+  const shipItems = [...catalog.ships]
+    .sort((a, b) => compareCodeUnits(a.id, b.id))
+    .map(renderShipItem);
+
+  // 换装按父舰船、换装类型（默认→换装→改造→誓约）、id 排序，便于同舰换装相邻展示。
+  const skinItems = [...catalog.skins]
+    .sort(
+      (a, b) =>
+        compareCodeUnits(a.shipId, b.shipId) ||
+        SKIN_TYPE_ORDER[a.type] - SKIN_TYPE_ORDER[b.type] ||
+        compareCodeUnits(a.id, b.id),
+    )
+    .map((skin) => renderSkinItem(skin, shipsById.get(skin.shipId)));
+
+  const shipShard = {
+    schema_version: SCHEMA_VERSION,
+    game_id: GAME_ID,
+    category: SHIP_CATEGORY.key,
+    category_name_i18n: { ...SHIP_CATEGORY.name_i18n },
+    count: shipItems.length,
+    items: shipItems,
+  };
+  const skinShard = {
+    schema_version: SCHEMA_VERSION,
+    game_id: GAME_ID,
+    category: SKIN_CATEGORY.key,
+    category_name_i18n: { ...SKIN_CATEGORY.name_i18n },
+    count: skinItems.length,
+    items: skinItems,
+  };
+  const manifestBase = {
+    schema_version: SCHEMA_VERSION,
+    game_id: GAME_ID,
+    game_name_i18n: { ...GAME_NAME_I18N },
+    shards: [
+      {
+        category: SHIP_CATEGORY.key,
+        category_name_i18n: { ...SHIP_CATEGORY.name_i18n },
+        url: SHIP_CATEGORY.url,
+        count: shipItems.length,
+      },
+      {
+        category: SKIN_CATEGORY.key,
+        category_name_i18n: { ...SKIN_CATEGORY.name_i18n },
+        url: SKIN_CATEGORY.url,
+        count: skinItems.length,
+      },
+    ],
+  };
+
+  const uniqueImageUrls = new Set([...shipItems, ...skinItems].map((item) => item.asset.uri));
+  return {
+    manifestBase,
+    shipShard,
+    skinShard,
+    shipContent: serialize(shipShard),
+    skinContent: serialize(skinShard),
+    sourceShipIds: catalog.sourceShipIds,
+    sourceSkinIds: catalog.sourceSkinIds,
+    stats: { ...catalog.stats, uniqueImageUrlCount: uniqueImageUrls.size },
+  };
+}
+
+function materializeFiles(bundle, updatedAt) {
+  return [
+    { rel: 'data/ship.json', content: bundle.shipContent },
+    { rel: 'data/skin.json', content: bundle.skinContent },
+    { rel: 'manifest.json', content: serialize(manifestWithUpdatedAt(bundle.manifestBase, updatedAt)) },
+  ];
+}
+
+/* -------------------------------------------------------------------------- */
+/* 时间戳                                                                       */
+/* -------------------------------------------------------------------------- */
+
+function getUpdatedAt(manifest) {
+  if (!isPlainObject(manifest)) return null;
+  const ts = manifest.updated_at;
+  if (typeof ts !== 'string') return null;
+  const ms = Date.parse(ts);
+  if (!Number.isFinite(ms)) return null;
+  let canonical;
+  try {
+    canonical = new Date(ms).toISOString();
+  } catch {
+    return null;
+  }
+  return canonical === ts ? { ts, ms } : null;
+}
+
+/** 严格递增：即使内容在同一毫秒内变化，也会得到比旧值新的 updated_at。 */
+function nextTimestamp(previousTs) {
+  const now = Date.now();
+  let ms = now;
+  if (previousTs) {
+    const previous = Date.parse(previousTs);
+    if (Number.isFinite(previous)) ms = Math.max(ms, previous + 1);
+  }
+  return new Date(ms).toISOString();
+}
+
+/* -------------------------------------------------------------------------- */
+/* 文件读写                                                                     */
+/* -------------------------------------------------------------------------- */
+
+async function readTextIfExists(file) {
+  try {
+    return await readFile(file, 'utf8');
+  } catch (error) {
+    if (error.code === 'ENOENT') return null;
+    throw new CliError(`读取 ${file} 失败：${error.message}`);
+  }
+}
+
+async function readOutputTexts(outDir) {
+  const texts = {};
+  for (const rel of OUTPUT_RELS) {
+    texts[rel] = await readTextIfExists(path.join(outDir, ...rel.split('/')));
+  }
+  return texts;
+}
+
+function tryParseJson(text, label) {
+  if (text === null) return { ok: false, error: `${label} 不存在` };
+  try {
+    return { ok: true, value: JSON.parse(stripBom(text)) };
+  } catch (error) {
+    return { ok: false, error: `${label} 不是合法 JSON：${error.message}` };
+  }
+}
+
+function parseOutputTexts(texts) {
+  const manifest = tryParseJson(texts['manifest.json'], 'manifest.json');
+  if (!manifest.ok) throw new CliError(manifest.error);
+  const ship = tryParseJson(texts['data/ship.json'], 'data/ship.json');
+  if (!ship.ok) throw new CliError(ship.error);
+  const skin = tryParseJson(texts['data/skin.json'], 'data/skin.json');
+  if (!skin.ok) throw new CliError(skin.error);
+  return {
+    manifest: manifest.value,
+    shards: { ship: ship.value, skin: skin.value },
+  };
+}
+
+async function writeFiles(outDir, files) {
+  for (const file of files) {
+    const target = path.join(outDir, ...file.rel.split('/'));
+    await mkdir(path.dirname(target), { recursive: true });
+    await writeFile(target, file.content, 'utf8');
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* 实际产物结构校验（独立于生成逻辑，直接检查磁盘上读回的对象）                     */
+/* -------------------------------------------------------------------------- */
+
+function validateBundleShape(parsed) {
+  const errors = [];
+  const add = (message) => {
+    if (errors.length < 60) errors.push(message);
+  };
+  const { manifest, shards } = parsed;
+  if (!isPlainObject(manifest)) {
+    add('manifest.json 顶层必须是 JSON 对象');
+    return errors;
+  }
+  if (manifest.schema_version !== SCHEMA_VERSION) {
+    add(`manifest.json：schema_version 必须为 ${SCHEMA_VERSION}`);
+  }
+  if (!isGameId(manifest.game_id)) add('manifest.json：game_id 必须匹配 ^[a-z0-9][a-z0-9-]*$');
+  if (!isI18nText(manifest.game_name_i18n)) {
+    add('manifest.json：game_name_i18n 必须是至少含一种非空语言的字符串映射');
+  }
+  if (!getUpdatedAt(manifest)) {
+    add('manifest.json：updated_at 必须是形如 2026-01-01T00:00:00.000Z 的 UTC ISO 8601 时间');
+  }
+  if (!Array.isArray(manifest.shards)) {
+    add('manifest.json：shards 必须是数组');
+    return errors;
+  }
+
+  const refs = new Map();
+  manifest.shards.forEach((ref, index) => {
+    const label = `manifest.json 的 shards[${index}]`;
+    if (!isPlainObject(ref)) {
+      add(`${label} 必须是对象`);
+      return;
+    }
+    if (!isNonEmptyString(ref.category)) {
+      add(`${label}.category 必须是非空字符串`);
+      return;
+    }
+    if (refs.has(ref.category)) add(`${label}：分类 ${ref.category} 重复`);
+    refs.set(ref.category, ref);
+    if (!isI18nText(ref.category_name_i18n)) {
+      add(`${label}.category_name_i18n 必须是至少含一种非空语言的字符串映射`);
+    }
+    if (!isNonEmptyString(ref.url)) add(`${label}.url 必须是非空字符串`);
+    if (!Number.isInteger(ref.count) || ref.count < 0) add(`${label}.count 必须是非负整数`);
+  });
+  for (const category of [SHIP_CATEGORY.key, SKIN_CATEGORY.key]) {
+    if (!refs.has(category)) add(`manifest.json：缺少分类 ${category} 的引用`);
+  }
+  for (const category of refs.keys()) {
+    if (category !== SHIP_CATEGORY.key && category !== SKIN_CATEGORY.key) {
+      add(`manifest.json：存在本适配器不支持分类 ${category}`);
+    }
+  }
+
+  const idsByCategory = new Map();
+  const idToCategory = new Map();
+  const linkRefs = [];
+
+  for (const category of [SHIP_CATEGORY.key, SKIN_CATEGORY.key]) {
+    const shard = shards[category];
+    if (!isPlainObject(shard)) {
+      add(`分类 ${category} 的分片缺失或不是 JSON 对象`);
+      continue;
+    }
+    if (shard.schema_version !== SCHEMA_VERSION) {
+      add(`${category} 分片：schema_version 必须为 ${SCHEMA_VERSION}`);
+    }
+    if (shard.game_id !== manifest.game_id) add(`${category} 分片：game_id 与根清单不一致`);
+    if (shard.category !== category) add(`${category} 分片：category 应为 ${JSON.stringify(category)}`);
+    if (!isI18nText(shard.category_name_i18n)) {
+      add(`${category} 分片：category_name_i18n 必须是至少含一种非空语言的字符串映射`);
+    }
+    const ref = refs.get(category);
+    if (ref) {
+      if (ref.count !== shard.count) {
+        add(`manifest.json：分类 ${category} 的 count=${ref.count} 与分片 count=${shard.count} 不一致`);
+      }
+      if (!jsonEqual(ref.category_name_i18n, shard.category_name_i18n)) {
+        add(`分类 ${category}：根清单与分片的 category_name_i18n 不一致`);
+      }
+    }
+    if (!Number.isInteger(shard.count) || shard.count < 0) {
+      add(`${category} 分片：count 必须是非负整数`);
+    }
+    if (!Array.isArray(shard.items)) {
+      add(`${category} 分片：items 必须是数组`);
+      continue;
+    }
+    if (shard.count !== shard.items.length) {
+      add(`${category} 分片：count=${shard.count} 与 items.length=${shard.items.length} 不一致`);
+    }
+
+    const categoryIds = new Set();
+    idsByCategory.set(category, categoryIds);
+    shard.items.forEach((item, index) => {
+      const label = `${category} 分片 items[${index}]`;
+      if (!isPlainObject(item)) {
+        add(`${label} 必须是对象`);
+        return;
+      }
+      if (!isNonEmptyString(item.id)) {
+        add(`${label}.id 必须是非空字符串`);
+      } else {
+        if (!SAFE_KEY_RE.test(item.id) && !/^[A-Za-z0-9_.-]+:[A-Za-z0-9_.-]+$/.test(item.id)) {
+          add(`${label}.id 含不支持的字符：${JSON.stringify(item.id)}`);
+        }
+        if (categoryIds.has(item.id)) add(`${category} 分片：id 重复：${JSON.stringify(item.id)}`);
+        categoryIds.add(item.id);
+        if (idToCategory.has(item.id)) {
+          add(`跨分类 id 重复：${JSON.stringify(item.id)}（${idToCategory.get(item.id)} 与 ${category}）`);
+        } else {
+          idToCategory.set(item.id, category);
+        }
+      }
+      if (item.category !== category) {
+        add(`${label}.category 必须等于 ${JSON.stringify(category)}`);
+      }
+      if (!Array.isArray(item.links)) {
+        add(`${label}.links 必须是数组`);
+      } else {
+        item.links.forEach((link, linkIndex) => {
+          if (!isPlainObject(link) || !isNonEmptyString(link.category) || !isNonEmptyString(link.id)) {
+            add(`${label}.links[${linkIndex}] 必须包含非空 category 与 id`);
+          } else {
+            linkRefs.push({
+              label: `${label}.links[${linkIndex}]`,
+              category: link.category,
+              id: link.id,
+            });
+          }
+        });
+      }
+      if (!isPlainObject(item.name_i18n)) {
+        add(`${label}.name_i18n 必须是对象`);
+      } else {
+        if (!isNonEmptyString(item.name_i18n['zh-CN'])) add(`${label}.name_i18n 缺少非空 zh-CN`);
+        for (const [locale, text] of Object.entries(item.name_i18n)) {
+          if (!isNonEmptyString(locale) || !isNonEmptyString(text)) {
+            add(`${label}.name_i18n[${JSON.stringify(locale)}] 必须是非空字符串`);
+          }
+        }
+      }
+      if (!isPlainObject(item.asset)) {
+        add(`${label}.asset 必须是对象`);
+      } else {
+        if (item.asset.type !== 'image') add(`${label}.asset.type 必须为 "image"`);
+        if (!paintingFromIconUrl(item.asset.uri)) {
+          add(`${label}.asset.uri 不是受支持的 CDN 图标 URL：${JSON.stringify(item.asset.uri)}`);
+        }
+        if (item.asset.thumbnail_uri !== undefined && !paintingFromIconUrl(item.asset.thumbnail_uri)) {
+          add(`${label}.asset.thumbnail_uri 不是受支持的 CDN 图标 URL`);
+        }
+        for (const dimension of ['width', 'height']) {
+          if (
+            item.asset[dimension] !== undefined &&
+            (!Number.isInteger(item.asset[dimension]) || item.asset[dimension] <= 0)
+          ) {
+            add(`${label}.asset.${dimension} 必须是正整数`);
+          }
+        }
+      }
+      if (item.attributes !== undefined) {
+        if (!isPlainObject(item.attributes)) {
+          add(`${label}.attributes 必须是对象`);
+        } else {
+          for (const [key, value] of Object.entries(item.attributes)) {
+            if (!isNonEmptyString(key) || !isNonEmptyString(value)) {
+              add(`${label}.attributes[${JSON.stringify(key)}] 必须是非空字符串`);
+            }
+          }
+        }
+      }
+      if (
+        item.source_url !== undefined &&
+        (typeof item.source_url !== 'string' || !/^https?:\/\//i.test(item.source_url))
+      ) {
+        add(`${label}.source_url 必须是 http(s) URL`);
+      }
+    });
+  }
+
+  // 关联引用检查：在收集完所有分类的 id 后进行。
+  for (const link of linkRefs) {
+    const targetIds = idsByCategory.get(link.category);
+    if (!targetIds) {
+      add(`${link.label} 引用了未知分类 ${JSON.stringify(link.category)}`);
+    } else if (!targetIds.has(link.id)) {
+      add(`${link.label} 的 id=${JSON.stringify(link.id)} 在 ${link.category} 分类中不存在`);
+    }
+  }
+
+  return errors;
+}
+
+function summarizeActual(parsed) {
+  const shipItems = parsed.shards.ship.items;
+  const skinItems = parsed.shards.skin.items;
+  const urls = new Set([...shipItems, ...skinItems].map((item) => item.asset.uri));
+  const ids = new Set([...shipItems, ...skinItems].map((item) => item.id));
+  return {
+    shipCount: shipItems.length,
+    skinCount: skinItems.length,
+    itemCount: shipItems.length + skinItems.length,
+    uniqueIdCount: ids.size,
+    uniqueImageUrlCount: urls.size,
+  };
+}
+
+function compareActualToExpected(actual, expected) {
+  const problems = [];
+  const comparisons = [
+    ['ship', actual.shards.ship, expected.shipShard, expected.sourceShipIds],
+    ['skin', actual.shards.skin, expected.skinShard, expected.sourceSkinIds],
+  ];
+  for (const [category, actualShard, expectedShard, sourceIds] of comparisons) {
+    const actualItems = actualShard.items;
+    const actualIds = new Set(actualItems.map((item) => item.id));
+    const missing = [...sourceIds].filter((id) => !actualIds.has(id));
+    const extra = [...actualIds].filter((id) => !sourceIds.has(id));
+    if (missing.length > 0 || extra.length > 0 || actualItems.length !== sourceIds.size) {
+      problems.push(
+        `${category}：条目与源数据 key 不一致（产物 ${actualItems.length} 条，源数据 ${sourceIds.size} 个 key` +
+          `${missing.length > 0 ? `；缺少 ${sampleIds(missing)}` : ''}` +
+          `${extra.length > 0 ? `；多出 ${sampleIds(extra)}` : ''}）`,
+      );
+    }
+    const expectedById = new Map(expectedShard.items.map((item) => [item.id, item]));
+    const differentIds = [];
+    for (const item of actualItems) {
+      const expectedItem = expectedById.get(item.id);
+      if (!expectedItem || !jsonEqual(item, expectedItem)) differentIds.push(item.id);
+    }
+    if (differentIds.length > 0) {
+      problems.push(
+        `${category}：${differentIds.length} 条内容与当前源数据的生成结果不一致（如 ${sampleIds(differentIds)}）`,
+      );
+    }
+  }
+  if (!jsonEqual(withoutUpdatedAt(actual.manifest), expected.manifestBase)) {
+    problems.push('manifest.json：除 updated_at 外的内容与当前源数据的生成结果不一致');
+  }
+  return problems;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 图片抽样 HEAD 检查（默认 8 个，绝不遍历全部 URL）                             */
+/* -------------------------------------------------------------------------- */
+
+function evenlySpaced(list, count) {
+  if (count <= 0 || list.length === 0) return [];
+  if (count >= list.length) return list.slice();
+  if (count === 1) return [list[Math.floor((list.length - 1) / 2)]];
+  const picked = [];
+  for (let index = 0; index < count; index += 1) {
+    picked.push(list[Math.round((index * (list.length - 1)) / (count - 1))]);
+  }
+  return [...new Set(picked)];
+}
+
+function pickImageSample(parsed, limit) {
+  if (limit <= 0) return [];
+  const urlsOf = (items) => [...new Set(items.map((item) => item.asset.uri))];
+  const shipUrls = urlsOf(parsed.shards.ship.items);
+  const skinUrls = urlsOf(parsed.shards.skin.items);
+  const chosen = [];
+  const take = (urls, count) => {
+    if (count <= 0) return;
+    const available = urls.filter((url) => !chosen.includes(url));
+    for (const url of evenlySpaced(available, Math.min(count, available.length))) {
+      if (!chosen.includes(url)) chosen.push(url);
+    }
+  };
+  take(shipUrls, Math.ceil(limit / 2));
+  take(skinUrls, limit - chosen.length);
+  take(shipUrls, limit - chosen.length);
+  take(skinUrls, limit - chosen.length);
+  return chosen.slice(0, limit);
+}
+
+async function headWithRetry(url) {
+  let lastError = null;
+  for (let attempt = 1; attempt <= 2; attempt += 1) {
+    try {
+      const response = await fetch(url, {
+        method: 'HEAD',
+        redirect: 'follow',
+        headers: { 'user-agent': USER_AGENT },
+        signal: AbortSignal.timeout(20000),
+      });
+      if (response.status === 429 || response.status >= 500) {
+        lastError = new Error(`HTTP ${response.status}`);
+        if (attempt === 1) {
+          await delay(600);
+          continue;
+        }
+      }
+      return response;
+    } catch (error) {
+      lastError = error;
+      if (attempt === 1) await delay(600);
+    }
+  }
+  throw lastError ?? new Error('未知网络错误');
+}
+
+async function runImageHeadCheck(parsed, limit) {
+  const urls = pickImageSample(parsed, limit);
+  if (urls.length === 0) {
+    log('图片抽检：没有可抽样的图标 URL，跳过');
+    return;
+  }
+  log(`图片抽检：对 ${urls.length} 个图标 URL 发送 HEAD（确定性抽样，不做全量校验）`);
+  const results = await Promise.all(
+    urls.map(async (url) => {
+      try {
+        const response = await headWithRetry(url);
+        return {
+          url,
+          status: response.status,
+          contentType: response.headers.get('content-type') ?? '',
+          contentLength: response.headers.get('content-length') ?? '',
+        };
+      } catch (error) {
+        return { url, error: error.message };
+      }
+    }),
+  );
+
+  let failures = 0;
+  for (const result of results) {
+    if (result.error) {
+      failures += 1;
+      process.stderr.write(`  [失败] ${result.url}：${result.error}\n`);
+      continue;
+    }
+    const typeOk = result.contentType === '' || /^image\/png\b/i.test(result.contentType);
+    const lengthOk = result.contentLength === '' || Number(result.contentLength) > 0;
+    const ok = result.status === 200 && typeOk && lengthOk;
+    if (!ok) failures += 1;
+    process.stdout.write(
+      `  [${ok ? '通过' : '失败'}] HTTP ${result.status} ${result.contentType || '无 content-type'} ${result.contentLength || '?'}B ${result.url}\n`,
+    );
+  }
+  if (failures > 0) {
+    throw new CliError(`图片抽检失败：${failures}/${results.length} 个图标 URL 未返回 200 image/png（见上方列表）`);
+  }
+  log(`图片抽检通过：${results.length}/${results.length} 个 URL 返回 HTTP 200 且为 image/png（仅抽样）`);
+}
+
+/* -------------------------------------------------------------------------- */
+/* 生成模式                                                                     */
+/* -------------------------------------------------------------------------- */
+
+function logSourceSummary(catalog) {
+  const types = catalog.stats.skinTypeCounts;
+  log(
+    `源数据：舰船 ${catalog.stats.shipCount} 条、换装 ${catalog.stats.skinCount} 条；` +
+      `换装类型 默认 ${types['默认']} / 换装 ${types['换装']} / 改造 ${types['改造']} / 誓约 ${types['誓约']}；` +
+      `新增标记 舰船 ${catalog.stats.newShipCount} / 换装 ${catalog.stats.newSkinCount}`,
+  );
+}
+
+async function runGenerate(opts, expected) {
+  const outDir = opts.outDir;
+  const existing = await readOutputTexts(outDir);
+
+  const oldManifestParsed = tryParseJson(existing['manifest.json'], 'manifest.json');
+  const oldManifest = oldManifestParsed.ok ? oldManifestParsed.value : null;
+  const oldTimestamp = getUpdatedAt(oldManifest);
+  const oldTs = oldTimestamp ? oldTimestamp.ts : null;
+
+  // 语义变化检测：忽略格式与 updated_at，只看生成内容是否变化。
+  let contentChanged = false;
+  if (!oldManifestParsed.ok || !jsonEqual(withoutUpdatedAt(oldManifest), expected.manifestBase)) {
+    contentChanged = true;
+  }
+  for (const [rel, expectedShard] of [
+    ['data/ship.json', expected.shipShard],
+    ['data/skin.json', expected.skinShard],
+  ]) {
+    const parsed = tryParseJson(existing[rel], rel);
+    if (!parsed.ok || !jsonEqual(parsed.value, expectedShard)) contentChanged = true;
+  }
+
+  // 内容未变时保留现有 updated_at；仅当内容变化（或旧时间戳缺失/非法）时更新时间。
+  const timestampChanged = contentChanged || oldTs === null;
+  const updatedAt = timestampChanged ? nextTimestamp(oldTs) : oldTs;
+  const outputs = materializeFiles(expected, updatedAt);
+
+  const pending = outputs.filter((file) => existing[file.rel] !== file.content);
+  if (pending.length > 0) {
+    await writeFiles(outDir, pending);
+    log(`写入 ${pending.length} 个文件：${pending.map((file) => file.rel).join('、')}`);
+  } else {
+    log('文件内容与生成结果一致，未写入任何文件。');
+  }
+  log(
+    contentChanged
+      ? `生成内容有变化，updated_at 更新为 ${updatedAt}`
+      : `生成内容未变，保留 updated_at=${updatedAt}${timestampChanged ? '（原值缺失或非法，已重新生成）' : ''}`,
+  );
+
+  // 从磁盘读回实际产物，独立校验结构与源数据覆盖。
+  const actualTexts = await readOutputTexts(outDir);
+  for (const file of outputs) {
+    if (actualTexts[file.rel] !== file.content) {
+      throw new CliError(`${file.rel} 写入后内容与预期不一致（可能被其它进程修改）`);
+    }
+  }
+  const actual = parseOutputTexts(actualTexts);
+  const shapeErrors = validateBundleShape(actual);
+  if (shapeErrors.length > 0) {
+    throw new CliError(`生成结果未通过结构自检（脚本缺陷）：\n  - ${shapeErrors.join('\n  - ')}`);
+  }
+  const compareProblems = compareActualToExpected(actual, expected);
+  if (compareProblems.length > 0) {
+    throw new CliError(`生成结果与源数据不一致（脚本缺陷）：\n  - ${compareProblems.join('\n  - ')}`);
+  }
+
+  const summary = summarizeActual(actual);
+  log(
+    `实际产物自检通过：ship ${summary.shipCount} 条、skin ${summary.skinCount} 条，共 ${summary.itemCount} 条 / ` +
+      `${summary.uniqueIdCount} 个唯一 id / ${summary.uniqueImageUrlCount} 个唯一图标 URL；` +
+      'id 唯一、count 与 items.length 一致、URL 全为 CDN 绝对地址、links 引用有效、全部条目与源数据 key 一一对应',
+  );
+  if (opts.headSample > 0) await runImageHeadCheck(actual, opts.headSample);
+  else log('图片抽检：已跳过（--offline / --no-image-check / --head-sample 0）');
+
+  log(`完成：${displayPath(path.join(outDir, 'manifest.json'))}（${expected.stats.itemCount} 条，更新于 ${updatedAt}）`);
+}
+
+/* -------------------------------------------------------------------------- */
+/* 检查模式                                                                     */
+/* -------------------------------------------------------------------------- */
+
+async function runCheck(opts, expected) {
+  const outDir = opts.outDir;
+  const texts = await readOutputTexts(outDir);
+  const missing = OUTPUT_RELS.filter((rel) => texts[rel] === null);
+  if (missing.length > 0) {
+    throw new CliError(
+      `产物不完整，缺少 ${missing.join('、')}；请运行：node scripts/build-manifest.mjs`,
+    );
+  }
+  const actual = parseOutputTexts(texts);
+  const shapeErrors = validateBundleShape(actual);
+  if (shapeErrors.length > 0) {
+    throw new CliError(
+      `现有产物未通过结构校验：\n  - ${shapeErrors.join('\n  - ')}\n请重新生成：node scripts/build-manifest.mjs`,
+    );
+  }
+
+  const summary = summarizeActual(actual);
+  log(
+    `现有产物结构自检通过：ship ${summary.shipCount} 条、skin ${summary.skinCount} 条，共 ${summary.itemCount} 条；` +
+      'id 唯一、count 与 items.length 一致、URL 格式与 links 引用有效',
+  );
+
+  const problems = compareActualToExpected(actual, expected);
+  const staleReasons = [...problems];
+  if (problems.length === 0) {
+    // 语义一致时，进一步要求文件与规范序列化逐字节一致（等价于“再跑一次生成不会写文件”）。
+    const timestamp = getUpdatedAt(actual.manifest);
+    const expectedManifestText = serialize(manifestWithUpdatedAt(expected.manifestBase, timestamp.ts));
+    if (texts['manifest.json'] !== expectedManifestText) {
+      staleReasons.push('manifest.json：文件字节与规范生成结果不一致（可能是格式差异或 updated_at 非规范）');
+    }
+    if (texts['data/ship.json'] !== expected.shipContent) {
+      staleReasons.push('data/ship.json：文件字节与规范生成结果不一致（可能是格式差异）');
+    }
+    if (texts['data/skin.json'] !== expected.skinContent) {
+      staleReasons.push('data/skin.json：文件字节与规范生成结果不一致（可能是格式差异）');
+    }
+  }
+
+  if (staleReasons.length > 0) {
+    throw new CliError(
+      `清单不是最新，需要重新生成：\n  - ${staleReasons.join('\n  - ')}\n运行：node scripts/build-manifest.mjs`,
+    );
+  }
+
+  log('清单已是最新：条目与源数据 key 一一对应，文件与规范生成结果逐字节一致，无需更新。');
+  if (opts.headSample > 0) await runImageHeadCheck(actual, opts.headSample);
+  else log('图片抽检：已跳过（--offline / --no-image-check / --head-sample 0）');
+}
+
+/* -------------------------------------------------------------------------- */
+/* 入口                                                                         */
+/* -------------------------------------------------------------------------- */
+
+async function main() {
+  const opts = parseArgs(process.argv.slice(2));
+  if (opts.help) {
+    process.stdout.write(`${helpText()}\n`);
+    return;
+  }
+
+  log(`模式：${opts.check ? '检查（不写入）' : '生成'}；输出目录 ${displayPath(opts.outDir)}`);
+  const source = await loadSourceData(opts);
+  log(`数据源：${source.label}（option / ship / skin / new）`);
+
+  const catalog = buildCatalog(source.raw);
+  logSourceSummary(catalog);
+  const expected = buildBundle(catalog);
+  log(
+    `生成结果：ship ${expected.stats.shipCount} 条；skin ${expected.stats.skinCount} 条（唯一图标 URL ${expected.stats.uniqueImageUrlCount} 个，` +
+      `非父级前缀换装 key ${expected.stats.nonPrefixedSkinCount} 条，名称首尾空白 trim ${expected.stats.trimmedNameCount} 处）`,
+  );
+
+  if (opts.check) {
+    await runCheck(opts, expected);
+  } else {
+    await runGenerate(opts, expected);
+  }
+}
+
+main().catch((error) => {
+  if (error instanceof CliError) {
+    process.stderr.write(`错误：${error.message}\n`);
+    process.exitCode = error.exitCode;
+  } else {
+    process.stderr.write(`错误：未预期的失败：${error && error.stack ? error.stack : error}\n`);
+    process.exitCode = 1;
+  }
+});

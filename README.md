@@ -33,3 +33,23 @@ TODO
   - [x] JUUs
   - [x] Chat
 - [x] 关于
+
+## 资源清单（pages 分支）
+
+`pages` 分支在根目录发布 Anime Archive Manifest v1：
+
+- `manifest.json`：根清单（`game_id: "azur-lane"`）
+- `data/ship.json`：舰船分片（915 条）
+- `data/skin.json`：换装分片（2,544 条）
+
+清单由 `scripts/build-manifest.mjs` 从公开 CDN 的 `option` / `ship` / `skin` / `new`
+数据生成，条目之间的关联使用 `links` 对象数组（例如换装指向所属舰船
+`{ "category": "ship", "id": "..." }`），不使用旧的 `parent_category` / `parent_id`。
+
+```powershell
+node scripts/build-manifest.mjs
+node scripts/build-manifest.mjs --check
+```
+
+脚本默认把产物写到仓库根目录；`--offline` 可改用本地数据目录，`--no-image-check` 可关闭
+图标 HEAD 抽检。发布时只需提交这三个 JSON 文件与脚本，图片仍直接链接上游 CDN。
