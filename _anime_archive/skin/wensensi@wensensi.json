@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "wensensi@wensensi",
+  "links": [
+    {
+      "category": "ship",
+      "id": "wensensi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "文森斯 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/wensensi.png",
+    "thumbnail_uri": "shipicon/wensensi.png"
+  },
+  "attributes": {
+    "舰船": "文森斯",
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

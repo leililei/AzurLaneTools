@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "huben",
+  "links": [
+    {
+      "category": "skin",
+      "id": "huben@huben"
+    },
+    {
+      "category": "skin",
+      "id": "huben@huben_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "虎贲"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/huben.png",
+    "thumbnail_uri": "shipicon/huben.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "东煌"
+  }
+}

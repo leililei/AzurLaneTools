@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "safuke",
+  "links": [
+    {
+      "category": "skin",
+      "id": "safuke@safuke"
+    },
+    {
+      "category": "skin",
+      "id": "safuke@safuke_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "萨福克"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/safuke.png",
+    "thumbnail_uri": "shipicon/safuke.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "稀有",
+    "阵营": "皇家"
+  }
+}

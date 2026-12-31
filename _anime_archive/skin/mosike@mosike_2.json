@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "mosike@mosike_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "mosike"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "莫斯科 · 待君落子之时"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/mosike_2.png",
+    "thumbnail_uri": "shipicon/mosike_2.png"
+  },
+  "attributes": {
+    "舰船": "莫斯科",
+    "舰种": "重巡",
+    "稀有度": "海上传奇",
+    "阵营": "北方联合",
+    "换装类型": "换装"
+  }
+}

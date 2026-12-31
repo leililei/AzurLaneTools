@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "mabuerheide@mabuerheide_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "mabuerheide"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "马布尔黑德 · 魅惑的缤纷雪夜"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/mabuerheide_3.png",
+    "thumbnail_uri": "shipicon/mabuerheide_3.png"
+  },
+  "attributes": {
+    "舰船": "马布尔黑德",
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

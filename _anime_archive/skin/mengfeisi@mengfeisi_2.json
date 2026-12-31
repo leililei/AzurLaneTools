@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "mengfeisi@mengfeisi_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "mengfeisi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "孟菲斯 · 海风之旅"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/mengfeisi_2.png",
+    "thumbnail_uri": "shipicon/mengfeisi_2.png"
+  },
+  "attributes": {
+    "舰船": "孟菲斯",
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

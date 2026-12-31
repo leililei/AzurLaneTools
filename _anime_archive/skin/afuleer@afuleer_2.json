@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "afuleer@afuleer_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "afuleer"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿芙乐尔 · 囚塔中的曙光公主"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/afuleer_2.png",
+    "thumbnail_uri": "shipicon/afuleer_2.png"
+  },
+  "attributes": {
+    "舰船": "阿芙乐尔",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "北方联合",
+    "换装类型": "换装"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "xianggelila@xianggelila_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "xianggelila"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "香格里拉 · 乐园的收藏家"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xianggelila_2.png",
+    "thumbnail_uri": "shipicon/xianggelila_2.png"
+  },
+  "attributes": {
+    "舰船": "香格里拉",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

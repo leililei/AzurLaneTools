@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "beianpudun@beianpudun",
+  "links": [
+    {
+      "category": "ship",
+      "id": "beianpudun"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "北安普敦 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/beianpudun.png",
+    "thumbnail_uri": "shipicon/beianpudun.png"
+  },
+  "attributes": {
+    "舰船": "北安普敦",
+    "舰种": "重巡",
+    "稀有度": "稀有",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

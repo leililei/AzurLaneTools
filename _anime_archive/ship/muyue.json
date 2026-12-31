@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "muyue",
+  "links": [
+    {
+      "category": "skin",
+      "id": "muyue@muyue"
+    },
+    {
+      "category": "skin",
+      "id": "muyue@muyue_2"
+    },
+    {
+      "category": "skin",
+      "id": "muyue@muyue_3"
+    },
+    {
+      "category": "skin",
+      "id": "muyue@muyue_4"
+    },
+    {
+      "category": "skin",
+      "id": "muyue@muyue_5"
+    },
+    {
+      "category": "skin",
+      "id": "muyue@muyue_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "睦月"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/muyue.png",
+    "thumbnail_uri": "shipicon/muyue.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "普通",
+    "阵营": "重樱"
+  }
+}

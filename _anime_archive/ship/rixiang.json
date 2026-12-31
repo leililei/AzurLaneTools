@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "rixiang",
+  "links": [
+    {
+      "category": "skin",
+      "id": "rixiang@rixiang"
+    },
+    {
+      "category": "skin",
+      "id": "rixiang@rixiang_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "日向"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/rixiang.png",
+    "thumbnail_uri": "shipicon/rixiang.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

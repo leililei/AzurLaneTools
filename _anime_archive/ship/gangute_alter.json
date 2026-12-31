@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "gangute_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "gangute_alter@gangute_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "甘古特·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/gangute_alter.png",
+    "thumbnail_uri": "shipicon/gangute_alter.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "META"
+  }
+}

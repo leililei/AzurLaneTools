@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "mingshi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "mingshi@mingshi"
+    },
+    {
+      "category": "skin",
+      "id": "mingshi@mingshi_2"
+    },
+    {
+      "category": "skin",
+      "id": "mingshi@mingshi_3"
+    },
+    {
+      "category": "skin",
+      "id": "mingshi@mingshi_4"
+    },
+    {
+      "category": "skin",
+      "id": "mingshi@mingshi_5"
+    },
+    {
+      "category": "skin",
+      "id": "mingshi@mingshi_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "明石"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/mingshi.png",
+    "thumbnail_uri": "shipicon/mingshi.png"
+  },
+  "attributes": {
+    "舰种": "维修",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

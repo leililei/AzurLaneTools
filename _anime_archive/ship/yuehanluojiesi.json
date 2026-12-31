@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yuehanluojiesi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yuehanluojiesi@yuehanluojiesi"
+    },
+    {
+      "category": "skin",
+      "id": "yuehanluojiesi@yuehanluojiesi_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "约翰·罗杰斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yuehanluojiesi.png",
+    "thumbnail_uri": "shipicon/yuehanluojiesi.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

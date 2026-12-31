@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xishao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xishao@xishao"
+    },
+    {
+      "category": "skin",
+      "id": "xishao@xishao_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "夕烧"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xishao.png",
+    "thumbnail_uri": "shipicon/xishao.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "闪乱神乐"
+  }
+}

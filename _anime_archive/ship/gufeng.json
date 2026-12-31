@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "gufeng",
+  "links": [
+    {
+      "category": "skin",
+      "id": "gufeng@gufeng"
+    },
+    {
+      "category": "skin",
+      "id": "gufeng@gufeng_2"
+    },
+    {
+      "category": "skin",
+      "id": "gufeng@gufeng_4"
+    },
+    {
+      "category": "skin",
+      "id": "gufeng@gufeng_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "谷风"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/gufeng.png",
+    "thumbnail_uri": "shipicon/gufeng.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

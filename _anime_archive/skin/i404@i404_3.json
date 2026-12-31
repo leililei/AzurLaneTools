@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "i404@i404_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "i404"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伊404 · 绛縢华舞"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/i404_3.png",
+    "thumbnail_uri": "shipicon/i404_3.png"
+  },
+  "attributes": {
+    "舰船": "伊404",
+    "舰种": "潜母",
+    "稀有度": "海上传奇",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

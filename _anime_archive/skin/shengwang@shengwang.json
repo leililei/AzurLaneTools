@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "shengwang@shengwang",
+  "links": [
+    {
+      "category": "ship",
+      "id": "shengwang"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "声望 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/shengwang.png",
+    "thumbnail_uri": "shipicon/shengwang.png"
+  },
+  "attributes": {
+    "舰船": "声望",
+    "舰种": "战巡",
+    "稀有度": "精锐",
+    "阵营": "皇家",
+    "换装类型": "默认"
+  }
+}

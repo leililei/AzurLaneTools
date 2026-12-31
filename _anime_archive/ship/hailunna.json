@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "hailunna",
+  "links": [
+    {
+      "category": "skin",
+      "id": "hailunna@hailunna"
+    },
+    {
+      "category": "skin",
+      "id": "hailunna@hailunna_2"
+    },
+    {
+      "category": "skin",
+      "id": "hailunna@hailunna_3"
+    },
+    {
+      "category": "skin",
+      "id": "hailunna@hailunna_4"
+    },
+    {
+      "category": "skin",
+      "id": "hailunna@hailunna_5"
+    },
+    {
+      "category": "skin",
+      "id": "hailunna@hailunna_g"
+    },
+    {
+      "category": "skin",
+      "id": "hailunna@hailunna_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "海伦娜"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/hailunna.png",
+    "thumbnail_uri": "shipicon/hailunna.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "jumeihuali",
+  "links": [
+    {
+      "category": "skin",
+      "id": "jumeihuali@jumeihuali"
+    },
+    {
+      "category": "skin",
+      "id": "jumeihuali@jumeihuali_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "美莉艾拉 天使空降队/美花莉"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jumeihuali.png",
+    "thumbnail_uri": "shipicon/jumeihuali.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "2.5次元的诱惑"
+  }
+}

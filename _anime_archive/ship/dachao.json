@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "dachao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "dachao@dachao"
+    },
+    {
+      "category": "skin",
+      "id": "dachao@dachao_2"
+    },
+    {
+      "category": "skin",
+      "id": "dachao@dachao_3"
+    },
+    {
+      "category": "skin",
+      "id": "dachao@dachao_4"
+    },
+    {
+      "category": "skin",
+      "id": "dachao@dachao_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "大潮"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/dachao.png",
+    "thumbnail_uri": "shipicon/dachao.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

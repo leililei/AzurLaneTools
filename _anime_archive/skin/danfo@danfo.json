@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "danfo@danfo",
+  "links": [
+    {
+      "category": "ship",
+      "id": "danfo"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "丹佛 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/danfo.png",
+    "thumbnail_uri": "shipicon/danfo.png"
+  },
+  "attributes": {
+    "舰船": "丹佛",
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

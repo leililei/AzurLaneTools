@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "afuleer",
+  "links": [
+    {
+      "category": "skin",
+      "id": "afuleer@afuleer"
+    },
+    {
+      "category": "skin",
+      "id": "afuleer@afuleer_2"
+    },
+    {
+      "category": "skin",
+      "id": "afuleer@afuleer_3"
+    },
+    {
+      "category": "skin",
+      "id": "afuleer@afuleer_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿芙乐尔"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/afuleer.png",
+    "thumbnail_uri": "shipicon/afuleer.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "北方联合"
+  }
+}

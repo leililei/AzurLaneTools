@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "weixi@weixi_4",
+  "links": [
+    {
+      "category": "ship",
+      "id": "weixi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "威悉 · 碧波粼粼的乐园"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/weixi_4.png",
+    "thumbnail_uri": "shipicon/weixi_4.png"
+  },
+  "attributes": {
+    "舰船": "威悉",
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "铁血",
+    "换装类型": "换装"
+  }
+}

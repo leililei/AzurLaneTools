@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "qiabayefu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "qiabayefu@qiabayefu"
+    },
+    {
+      "category": "skin",
+      "id": "qiabayefu@qiabayefu_2"
+    },
+    {
+      "category": "skin",
+      "id": "qiabayefu@qiabayefu_3"
+    },
+    {
+      "category": "skin",
+      "id": "qiabayefu@qiabayefu_4"
+    },
+    {
+      "category": "skin",
+      "id": "qiabayefu@qiabayefu_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "恰巴耶夫"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/qiabayefu.png",
+    "thumbnail_uri": "shipicon/qiabayefu.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "北方联合"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "buqu@buqu_4",
+  "links": [
+    {
+      "category": "ship",
+      "id": "buqu"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "不屈 · 全力以赴的伪装监听！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/buqu_4.png",
+    "thumbnail_uri": "shipicon/buqu_4.png"
+  },
+  "attributes": {
+    "舰船": "不屈",
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "维希教廷",
+    "换装类型": "换装"
+  }
+}

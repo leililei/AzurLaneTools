@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "tiancheng_cv",
+  "links": [
+    {
+      "category": "skin",
+      "id": "tiancheng_cv@tiancheng_cv"
+    },
+    {
+      "category": "skin",
+      "id": "tiancheng_cv@tiancheng_cv_2"
+    },
+    {
+      "category": "skin",
+      "id": "tiancheng_cv@tiancheng_cv_3"
+    },
+    {
+      "category": "skin",
+      "id": "tiancheng_cv@tiancheng_cv_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "天城"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/tiancheng_cv.png",
+    "thumbnail_uri": "shipicon/tiancheng_cv.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "海上传奇",
+    "阵营": "重樱"
+  }
+}

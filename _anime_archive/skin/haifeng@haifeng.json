@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "haifeng@haifeng",
+  "links": [
+    {
+      "category": "ship",
+      "id": "haifeng"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "海风 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/haifeng.png",
+    "thumbnail_uri": "shipicon/haifeng.png"
+  },
+  "attributes": {
+    "舰船": "海风",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

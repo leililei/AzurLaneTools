@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "bailong@bailong_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "bailong"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "白龙 · 快刀女仆？"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/bailong_2.png",
+    "thumbnail_uri": "shipicon/bailong_2.png"
+  },
+  "attributes": {
+    "舰船": "白龙",
+    "舰种": "航母",
+    "稀有度": "决战方案",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

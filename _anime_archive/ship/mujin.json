@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "mujin",
+  "links": [
+    {
+      "category": "skin",
+      "id": "mujin@mujin"
+    },
+    {
+      "category": "skin",
+      "id": "mujin@mujin_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "木津"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/mujin.png",
+    "thumbnail_uri": "shipicon/mujin.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

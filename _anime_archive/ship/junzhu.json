@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "junzhu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "junzhu@junzhu"
+    },
+    {
+      "category": "skin",
+      "id": "junzhu@junzhu_2"
+    },
+    {
+      "category": "skin",
+      "id": "junzhu@junzhu_3"
+    },
+    {
+      "category": "skin",
+      "id": "junzhu@junzhu_4"
+    },
+    {
+      "category": "skin",
+      "id": "junzhu@junzhu_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "君主"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/junzhu.png",
+    "thumbnail_uri": "shipicon/junzhu.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "最高方案",
+    "阵营": "皇家"
+  }
+}

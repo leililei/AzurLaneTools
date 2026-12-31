@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "baiyanjuren",
+  "links": [
+    {
+      "category": "skin",
+      "id": "baiyanjuren@baiyanjuren"
+    },
+    {
+      "category": "skin",
+      "id": "baiyanjuren@baiyanjuren_2"
+    },
+    {
+      "category": "skin",
+      "id": "baiyanjuren@baiyanjuren_3"
+    },
+    {
+      "category": "skin",
+      "id": "baiyanjuren@baiyanjuren_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "百眼巨人"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/baiyanjuren.png",
+    "thumbnail_uri": "shipicon/baiyanjuren.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

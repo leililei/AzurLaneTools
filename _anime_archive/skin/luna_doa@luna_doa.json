@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "luna_doa@luna_doa",
+  "links": [
+    {
+      "category": "ship",
+      "id": "luna_doa"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "露娜 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/luna_doa.png",
+    "thumbnail_uri": "shipicon/luna_doa.png"
+  },
+  "attributes": {
+    "舰船": "露娜",
+    "舰种": "轻航",
+    "稀有度": "超稀有",
+    "阵营": "维纳斯假期",
+    "换装类型": "默认"
+  }
+}

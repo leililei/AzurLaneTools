@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "u47",
+  "links": [
+    {
+      "category": "skin",
+      "id": "u47@u47"
+    },
+    {
+      "category": "skin",
+      "id": "u47@u47_2"
+    },
+    {
+      "category": "skin",
+      "id": "u47@u47_3"
+    },
+    {
+      "category": "skin",
+      "id": "u47@u47_4"
+    },
+    {
+      "category": "skin",
+      "id": "u47@u47_5"
+    },
+    {
+      "category": "skin",
+      "id": "u47@u47_6"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "U-47"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/u47.png",
+    "thumbnail_uri": "shipicon/u47.png"
+  },
+  "attributes": {
+    "舰种": "潜艇",
+    "稀有度": "超稀有",
+    "阵营": "铁血"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "maoyue",
+  "links": [
+    {
+      "category": "skin",
+      "id": "maoyue@maoyue"
+    },
+    {
+      "category": "skin",
+      "id": "maoyue@maoyue_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "卯月"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/maoyue.png",
+    "thumbnail_uri": "shipicon/maoyue.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "普通",
+    "阵营": "重樱"
+  }
+}

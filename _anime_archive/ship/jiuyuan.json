@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "jiuyuan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "jiuyuan@jiuyuan"
+    },
+    {
+      "category": "skin",
+      "id": "jiuyuan@jiuyuan_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "久远"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jiuyuan.png",
+    "thumbnail_uri": "shipicon/jiuyuan.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "传颂之物"
+  }
+}

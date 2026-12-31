@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "naimeizi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "naimeizi@naimeizi"
+    },
+    {
+      "category": "skin",
+      "id": "naimeizi@naimeizi_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "奈美子"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/naimeizi.png",
+    "thumbnail_uri": "shipicon/naimeizi.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "SSSS"
+  }
+}

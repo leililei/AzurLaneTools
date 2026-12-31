@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "taiyuan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "taiyuan@taiyuan"
+    },
+    {
+      "category": "skin",
+      "id": "taiyuan@taiyuan_2"
+    },
+    {
+      "category": "skin",
+      "id": "taiyuan@taiyuan_3"
+    },
+    {
+      "category": "skin",
+      "id": "taiyuan@taiyuan_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "太原"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/taiyuan.png",
+    "thumbnail_uri": "shipicon/taiyuan.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "东煌"
+  }
+}

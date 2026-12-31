@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "shengluyisi@shengluyisi_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "shengluyisi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "圣路易斯 · 春之华"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/shengluyisi_2.png",
+    "thumbnail_uri": "shipicon/shengluyisi_2.png"
+  },
+  "attributes": {
+    "舰船": "圣路易斯",
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

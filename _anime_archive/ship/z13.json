@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "z13",
+  "links": [
+    {
+      "category": "skin",
+      "id": "z13@z13"
+    },
+    {
+      "category": "skin",
+      "id": "z13@z13_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "Z13"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/z13.png",
+    "thumbnail_uri": "shipicon/z13.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "铁血"
+  }
+}

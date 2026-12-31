@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "dujiaoshou",
+  "links": [
+    {
+      "category": "skin",
+      "id": "dujiaoshou@dujiaoshou"
+    },
+    {
+      "category": "skin",
+      "id": "dujiaoshou@dujiaoshou_10"
+    },
+    {
+      "category": "skin",
+      "id": "dujiaoshou@dujiaoshou_11"
+    },
+    {
+      "category": "skin",
+      "id": "dujiaoshou@dujiaoshou_2"
+    },
+    {
+      "category": "skin",
+      "id": "dujiaoshou@dujiaoshou_3"
+    },
+    {
+      "category": "skin",
+      "id": "dujiaoshou@dujiaoshou_4"
+    },
+    {
+      "category": "skin",
+      "id": "dujiaoshou@dujiaoshou_5"
+    },
+    {
+      "category": "skin",
+      "id": "dujiaoshou@dujiaoshou_6"
+    },
+    {
+      "category": "skin",
+      "id": "dujiaoshou@dujiaoshou_7"
+    },
+    {
+      "category": "skin",
+      "id": "dujiaoshou@dujiaoshou_8"
+    },
+    {
+      "category": "skin",
+      "id": "dujiaoshou@dujiaoshou_9"
+    },
+    {
+      "category": "skin",
+      "id": "dujiaoshou@dujiaoshou_g"
+    },
+    {
+      "category": "skin",
+      "id": "dujiaoshou@dujiaoshou_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "独角兽"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/dujiaoshou.png",
+    "thumbnail_uri": "shipicon/dujiaoshou.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

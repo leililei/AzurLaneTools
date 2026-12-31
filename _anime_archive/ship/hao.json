@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "hao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "hao@hao"
+    },
+    {
+      "category": "skin",
+      "id": "hao@hao_2"
+    },
+    {
+      "category": "skin",
+      "id": "hao@hao_4"
+    },
+    {
+      "category": "skin",
+      "id": "hao@hao_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "豪"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/hao.png",
+    "thumbnail_uri": "shipicon/hao.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

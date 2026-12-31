@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "duli@duli_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "duli"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "独立 · 远道而来的转校生"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/duli_2.png",
+    "thumbnail_uri": "shipicon/duli_2.png"
+  },
+  "attributes": {
+    "舰船": "独立",
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

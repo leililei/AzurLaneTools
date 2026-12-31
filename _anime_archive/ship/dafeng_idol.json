@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "dafeng_idol",
+  "links": [
+    {
+      "category": "skin",
+      "id": "dafeng_idol@dafeng_idol"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "大凤(μ兵装)"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/dafeng_idol.png",
+    "thumbnail_uri": "shipicon/dafeng_idol.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

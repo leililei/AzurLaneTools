@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "qianjian",
+  "links": [
+    {
+      "category": "skin",
+      "id": "qianjian@qianjian"
+    },
+    {
+      "category": "skin",
+      "id": "qianjian@qianjian_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "浅间"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/qianjian.png",
+    "thumbnail_uri": "shipicon/qianjian.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

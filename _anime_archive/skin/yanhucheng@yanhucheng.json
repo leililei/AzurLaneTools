@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "yanhucheng@yanhucheng",
+  "links": [
+    {
+      "category": "ship",
+      "id": "yanhucheng"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "盐湖城 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yanhucheng.png",
+    "thumbnail_uri": "shipicon/yanhucheng.png"
+  },
+  "attributes": {
+    "舰船": "盐湖城",
+    "舰种": "重巡",
+    "稀有度": "普通",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

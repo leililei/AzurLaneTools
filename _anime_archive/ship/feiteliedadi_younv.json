@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "feiteliedadi_younv",
+  "links": [
+    {
+      "category": "skin",
+      "id": "feiteliedadi_younv@feiteliedadi_younv"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "小腓特烈"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/feiteliedadi_younv.png",
+    "thumbnail_uri": "shipicon/feiteliedadi_younv.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "铁血"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kuangsan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kuangsan@kuangsan"
+    },
+    {
+      "category": "skin",
+      "id": "kuangsan@kuangsan_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "时崎狂三"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kuangsan.png",
+    "thumbnail_uri": "shipicon/kuangsan.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "Date A Live"
+  }
+}

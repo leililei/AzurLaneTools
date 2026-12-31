@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kulasuo",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kulasuo@kulasuo"
+    },
+    {
+      "category": "skin",
+      "id": "kulasuo@kulasuo_2"
+    },
+    {
+      "category": "skin",
+      "id": "kulasuo@kulasuo_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "库拉索"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kulasuo.png",
+    "thumbnail_uri": "shipicon/kulasuo.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "皇家"
+  }
+}

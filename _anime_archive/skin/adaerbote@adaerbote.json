@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "adaerbote@adaerbote",
+  "links": [
+    {
+      "category": "ship",
+      "id": "adaerbote"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿达尔伯特亲王 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/adaerbote.png",
+    "thumbnail_uri": "shipicon/adaerbote.png"
+  },
+  "attributes": {
+    "舰船": "阿达尔伯特亲王",
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "铁血",
+    "换装类型": "默认"
+  }
+}

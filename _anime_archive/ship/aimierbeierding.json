@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "aimierbeierding",
+  "links": [
+    {
+      "category": "skin",
+      "id": "aimierbeierding@aimierbeierding"
+    },
+    {
+      "category": "skin",
+      "id": "aimierbeierding@aimierbeierding_2"
+    },
+    {
+      "category": "skin",
+      "id": "aimierbeierding@aimierbeierding_3"
+    },
+    {
+      "category": "skin",
+      "id": "aimierbeierding@aimierbeierding_4"
+    },
+    {
+      "category": "skin",
+      "id": "aimierbeierding@aimierbeierding_5"
+    },
+    {
+      "category": "skin",
+      "id": "aimierbeierding@aimierbeierding_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "埃米尔·贝尔汀"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aimierbeierding.png",
+    "thumbnail_uri": "shipicon/aimierbeierding.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "自由鸢尾"
+  }
+}

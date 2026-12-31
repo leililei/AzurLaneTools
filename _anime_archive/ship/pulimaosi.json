@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "pulimaosi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "pulimaosi@pulimaosi"
+    },
+    {
+      "category": "skin",
+      "id": "pulimaosi@pulimaosi_2"
+    },
+    {
+      "category": "skin",
+      "id": "pulimaosi@pulimaosi_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "普利茅斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/pulimaosi.png",
+    "thumbnail_uri": "shipicon/pulimaosi.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "决战方案",
+    "阵营": "皇家"
+  }
+}

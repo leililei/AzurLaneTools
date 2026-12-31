@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "malani",
+  "links": [
+    {
+      "category": "skin",
+      "id": "malani@malani"
+    },
+    {
+      "category": "skin",
+      "id": "malani@malani_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "马拉尼"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/malani.png",
+    "thumbnail_uri": "shipicon/malani.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

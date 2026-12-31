@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "pengsakela",
+  "links": [
+    {
+      "category": "skin",
+      "id": "pengsakela@pengsakela"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "彭萨科拉"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/pengsakela.png",
+    "thumbnail_uri": "shipicon/pengsakela.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "普通",
+    "阵营": "白鹰"
+  }
+}

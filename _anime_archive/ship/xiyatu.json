@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xiyatu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xiyatu@xiyatu"
+    },
+    {
+      "category": "skin",
+      "id": "xiyatu@xiyatu_2"
+    },
+    {
+      "category": "skin",
+      "id": "xiyatu@xiyatu_3"
+    },
+    {
+      "category": "skin",
+      "id": "xiyatu@xiyatu_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "西雅图"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xiyatu.png",
+    "thumbnail_uri": "shipicon/xiyatu.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "最高方案",
+    "阵营": "白鹰"
+  }
+}

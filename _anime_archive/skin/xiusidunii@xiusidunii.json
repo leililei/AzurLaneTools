@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "xiusidunii@xiusidunii",
+  "links": [
+    {
+      "category": "ship",
+      "id": "xiusidunii"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "休斯敦II · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xiusidunii.png",
+    "thumbnail_uri": "shipicon/xiusidunii.png"
+  },
+  "attributes": {
+    "舰船": "休斯敦II",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

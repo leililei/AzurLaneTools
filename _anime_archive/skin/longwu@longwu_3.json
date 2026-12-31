@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "longwu@longwu_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "longwu"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "龙武 · 悠然碧海行"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/longwu_3.png",
+    "thumbnail_uri": "shipicon/longwu_3.png"
+  },
+  "attributes": {
+    "舰船": "龙武",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "东煌",
+    "换装类型": "换装"
+  }
+}

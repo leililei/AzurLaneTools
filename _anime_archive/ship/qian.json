@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "qian",
+  "links": [
+    {
+      "category": "skin",
+      "id": "qian@qian"
+    },
+    {
+      "category": "skin",
+      "id": "qian@qian_2"
+    },
+    {
+      "category": "skin",
+      "id": "qian@qian_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "新条茜"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/qian.png",
+    "thumbnail_uri": "shipicon/qian.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "SSSS"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "aimannuaier@aimannuaier_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "aimannuaier"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "埃曼努埃尔·佩萨格诺 · 后台准备时间"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aimannuaier_2.png",
+    "thumbnail_uri": "shipicon/aimannuaier_2.png"
+  },
+  "attributes": {
+    "舰船": "埃曼努埃尔·佩萨格诺",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "撒丁帝国",
+    "换装类型": "换装"
+  }
+}

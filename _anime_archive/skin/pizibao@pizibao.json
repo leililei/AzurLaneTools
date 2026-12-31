@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "pizibao@pizibao",
+  "links": [
+    {
+      "category": "ship",
+      "id": "pizibao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "匹兹堡 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/pizibao.png",
+    "thumbnail_uri": "shipicon/pizibao.png"
+  },
+  "attributes": {
+    "舰船": "匹兹堡",
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

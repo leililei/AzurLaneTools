@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "ximu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "ximu@ximu"
+    },
+    {
+      "category": "skin",
+      "id": "ximu@ximu_2"
+    },
+    {
+      "category": "skin",
+      "id": "ximu@ximu_3"
+    },
+    {
+      "category": "skin",
+      "id": "ximu@ximu_4"
+    },
+    {
+      "category": "skin",
+      "id": "ximu@ximu_5"
+    },
+    {
+      "category": "skin",
+      "id": "ximu@ximu_6"
+    },
+    {
+      "category": "skin",
+      "id": "ximu@ximu_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "夕暮"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/ximu.png",
+    "thumbnail_uri": "shipicon/ximu.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

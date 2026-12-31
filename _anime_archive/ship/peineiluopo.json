@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "peineiluopo",
+  "links": [
+    {
+      "category": "skin",
+      "id": "peineiluopo@peineiluopo"
+    },
+    {
+      "category": "skin",
+      "id": "peineiluopo@peineiluopo_2"
+    },
+    {
+      "category": "skin",
+      "id": "peineiluopo@peineiluopo_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "佩内洛珀"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/peineiluopo.png",
+    "thumbnail_uri": "shipicon/peineiluopo.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "hdn402_1",
+  "links": [
+    {
+      "category": "skin",
+      "id": "hdn402_1@hdn402_1"
+    },
+    {
+      "category": "skin",
+      "id": "hdn402_1@hdn402_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "翡绿之心"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/hdn402_1.png",
+    "thumbnail_uri": "shipicon/hdn402_1.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "海王星"
+  }
+}

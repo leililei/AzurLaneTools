@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "ankeleiqi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "ankeleiqi@ankeleiqi"
+    },
+    {
+      "category": "skin",
+      "id": "ankeleiqi@ankeleiqi_2"
+    },
+    {
+      "category": "skin",
+      "id": "ankeleiqi@ankeleiqi_3"
+    },
+    {
+      "category": "skin",
+      "id": "ankeleiqi@ankeleiqi_4"
+    },
+    {
+      "category": "skin",
+      "id": "ankeleiqi@ankeleiqi_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "安克雷奇"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/ankeleiqi.png",
+    "thumbnail_uri": "shipicon/ankeleiqi.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "最高方案",
+    "阵营": "白鹰"
+  }
+}

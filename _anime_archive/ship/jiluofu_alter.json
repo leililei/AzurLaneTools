@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "jiluofu_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "jiluofu_alter@jiluofu_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "基洛夫·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jiluofu_alter.png",
+    "thumbnail_uri": "shipicon/jiluofu_alter.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "META"
+  }
+}

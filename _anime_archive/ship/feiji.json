@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "feiji",
+  "links": [
+    {
+      "category": "skin",
+      "id": "feiji@feiji"
+    },
+    {
+      "category": "skin",
+      "id": "feiji@feiji_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "斐济"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/feiji.png",
+    "thumbnail_uri": "shipicon/feiji.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "皇家"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "zhusaipei@zhusaipei",
+  "links": [
+    {
+      "category": "ship",
+      "id": "zhusaipei"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "朱塞佩·加里波第 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/zhusaipei.png",
+    "thumbnail_uri": "shipicon/zhusaipei.png"
+  },
+  "attributes": {
+    "舰船": "朱塞佩·加里波第",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "撒丁帝国",
+    "换装类型": "默认"
+  }
+}

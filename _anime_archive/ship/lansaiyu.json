@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "lansaiyu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "lansaiyu@lansaiyu"
+    },
+    {
+      "category": "skin",
+      "id": "lansaiyu@lansaiyu_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "蓝鳃鱼"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/lansaiyu.png",
+    "thumbnail_uri": "shipicon/lansaiyu.png"
+  },
+  "attributes": {
+    "舰种": "潜艇",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

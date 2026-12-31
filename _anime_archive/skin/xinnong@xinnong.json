@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "xinnong@xinnong",
+  "links": [
+    {
+      "category": "ship",
+      "id": "xinnong"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "信浓 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xinnong.png",
+    "thumbnail_uri": "shipicon/xinnong.png"
+  },
+  "attributes": {
+    "舰船": "信浓",
+    "舰种": "航母",
+    "稀有度": "海上传奇",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

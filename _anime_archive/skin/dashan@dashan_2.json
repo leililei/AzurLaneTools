@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "dashan@dashan_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "dashan"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "大山 · 祈愿的巫女兔"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/dashan_2.png",
+    "thumbnail_uri": "shipicon/dashan_2.png"
+  },
+  "attributes": {
+    "舰船": "大山",
+    "舰种": "战列",
+    "稀有度": "最高方案",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

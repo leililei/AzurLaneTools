@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shengdiyage_younv",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shengdiyage_younv@shengdiyage_younv"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "小圣地亚哥"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/shengdiyage_younv.png",
+    "thumbnail_uri": "shipicon/shengdiyage_younv.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

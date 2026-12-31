@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "fuerban@fuerban_4",
+  "links": [
+    {
+      "category": "ship",
+      "id": "fuerban"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "福尔班 · 香槟盛宴"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/fuerban_4.png",
+    "thumbnail_uri": "shipicon/fuerban_4.png"
+  },
+  "attributes": {
+    "舰船": "福尔班",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "自由鸢尾",
+    "换装类型": "换装"
+  }
+}

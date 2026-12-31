@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xiefeierde_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xiefeierde_alter@xiefeierde_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "谢菲尔德·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xiefeierde_alter.png",
+    "thumbnail_uri": "shipicon/xiefeierde_alter.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "META"
+  }
+}

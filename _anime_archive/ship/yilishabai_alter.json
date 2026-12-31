@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yilishabai_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yilishabai_alter@yilishabai_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伊丽莎白女王·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yilishabai_alter.png",
+    "thumbnail_uri": "shipicon/yilishabai_alter.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "META"
+  }
+}

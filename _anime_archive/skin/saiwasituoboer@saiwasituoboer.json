@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "saiwasituoboer@saiwasituoboer",
+  "links": [
+    {
+      "category": "ship",
+      "id": "saiwasituoboer"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "塞瓦斯托波尔 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/saiwasituoboer.png",
+    "thumbnail_uri": "shipicon/saiwasituoboer.png"
+  },
+  "attributes": {
+    "舰船": "塞瓦斯托波尔",
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "北方联合",
+    "换装类型": "默认"
+  }
+}

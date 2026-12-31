@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "bulisituoer@bulisituoer_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "bulisituoer"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "布里斯托尔 · “头”号调查员"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/bulisituoer_3.png",
+    "thumbnail_uri": "shipicon/bulisituoer_3.png"
+  },
+  "attributes": {
+    "舰船": "布里斯托尔",
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

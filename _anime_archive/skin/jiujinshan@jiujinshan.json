@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "jiujinshan@jiujinshan",
+  "links": [
+    {
+      "category": "ship",
+      "id": "jiujinshan"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "旧金山 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jiujinshan.png",
+    "thumbnail_uri": "shipicon/jiujinshan.png"
+  },
+  "attributes": {
+    "舰船": "旧金山",
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

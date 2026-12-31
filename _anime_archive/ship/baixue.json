@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "baixue",
+  "links": [
+    {
+      "category": "skin",
+      "id": "baixue@baixue"
+    },
+    {
+      "category": "skin",
+      "id": "baixue@baixue_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "白雪"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/baixue.png",
+    "thumbnail_uri": "shipicon/baixue.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

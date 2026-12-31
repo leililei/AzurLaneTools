@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "aerbeituo",
+  "links": [
+    {
+      "category": "skin",
+      "id": "aerbeituo@aerbeituo"
+    },
+    {
+      "category": "skin",
+      "id": "aerbeituo@aerbeituo_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿尔贝托·迪·朱塞诺"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aerbeituo.png",
+    "thumbnail_uri": "shipicon/aerbeituo.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "撒丁帝国"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "dengken",
+  "links": [
+    {
+      "category": "skin",
+      "id": "dengken@dengken"
+    },
+    {
+      "category": "skin",
+      "id": "dengken@dengken_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "邓肯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/dengken.png",
+    "thumbnail_uri": "shipicon/dengken.png"
+  },
+  "attributes": {
+    "舰种": "战巡",
+    "稀有度": "最高方案",
+    "阵营": "皇家"
+  }
+}

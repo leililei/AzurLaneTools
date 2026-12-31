@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "yilisi_doa@yilisi_2_doa",
+  "links": [
+    {
+      "category": "ship",
+      "id": "yilisi_doa"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伊莉丝 · 某位女神的午后"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yilisi_2_doa.png",
+    "thumbnail_uri": "shipicon/yilisi_2_doa.png"
+  },
+  "attributes": {
+    "舰船": "伊莉丝",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "维纳斯假期",
+    "换装类型": "换装"
+  }
+}

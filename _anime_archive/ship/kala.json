@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kala",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kala@kala"
+    },
+    {
+      "category": "skin",
+      "id": "kala@kala_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "卡菈·伊迪亚斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kala.png",
+    "thumbnail_uri": "shipicon/kala.png"
+  },
+  "attributes": {
+    "舰种": "超巡",
+    "稀有度": "超稀有",
+    "阵营": "Atelier Ryza"
+  }
+}

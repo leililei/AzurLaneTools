@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "aila",
+  "links": [
+    {
+      "category": "skin",
+      "id": "aila@aila"
+    },
+    {
+      "category": "skin",
+      "id": "aila@aila_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "艾菈·冯·杜勒"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aila.png",
+    "thumbnail_uri": "shipicon/aila.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "Atelier Yumia"
+  }
+}

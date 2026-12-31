@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "bominghan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "bominghan@bominghan"
+    },
+    {
+      "category": "skin",
+      "id": "bominghan@bominghan_2"
+    },
+    {
+      "category": "skin",
+      "id": "bominghan@bominghan_3"
+    },
+    {
+      "category": "skin",
+      "id": "bominghan@bominghan_4"
+    },
+    {
+      "category": "skin",
+      "id": "bominghan@bominghan_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伯明翰"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/bominghan.png",
+    "thumbnail_uri": "shipicon/bominghan.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "baerdimo_idol",
+  "links": [
+    {
+      "category": "skin",
+      "id": "baerdimo_idol@baerdimo_idol"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "巴尔的摩(μ兵装)"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/baerdimo_idol.png",
+    "thumbnail_uri": "shipicon/baerdimo_idol.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "buqu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "buqu@buqu"
+    },
+    {
+      "category": "skin",
+      "id": "buqu@buqu_2"
+    },
+    {
+      "category": "skin",
+      "id": "buqu@buqu_3"
+    },
+    {
+      "category": "skin",
+      "id": "buqu@buqu_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "不屈"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/buqu.png",
+    "thumbnail_uri": "shipicon/buqu.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "维希教廷"
+  }
+}

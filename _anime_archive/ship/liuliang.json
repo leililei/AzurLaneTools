@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "liuliang",
+  "links": [
+    {
+      "category": "skin",
+      "id": "liuliang@liuliang"
+    },
+    {
+      "category": "skin",
+      "id": "liuliang@liuliang_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "琉·璃昂"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/liuliang.png",
+    "thumbnail_uri": "shipicon/liuliang.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "danmachi"
+  }
+}

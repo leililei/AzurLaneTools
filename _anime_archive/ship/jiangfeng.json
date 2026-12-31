@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "jiangfeng",
+  "links": [
+    {
+      "category": "skin",
+      "id": "jiangfeng@jiangfeng"
+    },
+    {
+      "category": "skin",
+      "id": "jiangfeng@jiangfeng_2"
+    },
+    {
+      "category": "skin",
+      "id": "jiangfeng@jiangfeng_3"
+    },
+    {
+      "category": "skin",
+      "id": "jiangfeng@jiangfeng_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "江风"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jiangfeng.png",
+    "thumbnail_uri": "shipicon/jiangfeng.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "2b",
+  "links": [
+    {
+      "category": "skin",
+      "id": "2b@2b"
+    },
+    {
+      "category": "skin",
+      "id": "2b@2b_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "2B"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/2b.png",
+    "thumbnail_uri": "shipicon/2b.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "NieR Automata"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "jianye@jianye_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "jianye"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "樫野 · 温泉放松时间"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jianye_2.png",
+    "thumbnail_uri": "shipicon/jianye_2.png"
+  },
+  "attributes": {
+    "舰船": "樫野",
+    "舰种": "运输",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

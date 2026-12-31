@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "mali@mali_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "mali"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "玛丽·西莱斯特号 · 幽夜冥神"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/mali_2.png",
+    "thumbnail_uri": "shipicon/mali_2.png"
+  },
+  "attributes": {
+    "舰船": "玛丽·西莱斯特号",
+    "舰种": "风帆",
+    "稀有度": "超稀有",
+    "阵营": "飓风",
+    "换装类型": "换装"
+  }
+}

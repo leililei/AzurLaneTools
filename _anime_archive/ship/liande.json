@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "liande",
+  "links": [
+    {
+      "category": "skin",
+      "id": "liande@liande"
+    },
+    {
+      "category": "skin",
+      "id": "liande@liande_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "利安得"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/liande.png",
+    "thumbnail_uri": "shipicon/liande.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "普通",
+    "阵营": "皇家"
+  }
+}

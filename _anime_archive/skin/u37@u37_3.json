@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "u37@u37_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "u37"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "U-37 · 公路维和组，出击！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/u37_3.png",
+    "thumbnail_uri": "shipicon/u37_3.png"
+  },
+  "attributes": {
+    "舰船": "U-37",
+    "舰种": "潜艇",
+    "稀有度": "超稀有",
+    "阵营": "铁血",
+    "换装类型": "换装"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "i19",
+  "links": [
+    {
+      "category": "skin",
+      "id": "i19@i19"
+    },
+    {
+      "category": "skin",
+      "id": "i19@i19_2"
+    },
+    {
+      "category": "skin",
+      "id": "i19@i19_3"
+    },
+    {
+      "category": "skin",
+      "id": "i19@i19_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伊19"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/i19.png",
+    "thumbnail_uri": "shipicon/i19.png"
+  },
+  "attributes": {
+    "舰种": "潜艇",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

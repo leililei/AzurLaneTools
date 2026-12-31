@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "sipengsi@sipengsi",
+  "links": [
+    {
+      "category": "ship",
+      "id": "sipengsi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "斯彭斯 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/sipengsi.png",
+    "thumbnail_uri": "shipicon/sipengsi.png"
+  },
+  "attributes": {
+    "舰船": "斯彭斯",
+    "舰种": "驱逐",
+    "稀有度": "普通",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

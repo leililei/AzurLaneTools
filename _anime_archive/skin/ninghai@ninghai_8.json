@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "ninghai@ninghai_8",
+  "links": [
+    {
+      "category": "ship",
+      "id": "ninghai"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "宁海 · 慌乱的新春厨房"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/ninghai_8.png",
+    "thumbnail_uri": "shipicon/ninghai_8.png"
+  },
+  "attributes": {
+    "舰船": "宁海",
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "东煌",
+    "换装类型": "换装"
+  }
+}

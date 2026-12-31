@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shancheng",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shancheng@shancheng"
+    },
+    {
+      "category": "skin",
+      "id": "shancheng@shancheng_2"
+    },
+    {
+      "category": "skin",
+      "id": "shancheng@shancheng_3"
+    },
+    {
+      "category": "skin",
+      "id": "shancheng@shancheng_4"
+    },
+    {
+      "category": "skin",
+      "id": "shancheng@shancheng_6"
+    },
+    {
+      "category": "skin",
+      "id": "shancheng@shancheng_7"
+    },
+    {
+      "category": "skin",
+      "id": "shancheng@shancheng_8"
+    },
+    {
+      "category": "skin",
+      "id": "shancheng@shancheng_g"
+    },
+    {
+      "category": "skin",
+      "id": "shancheng@shancheng_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "山城"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/shancheng.png",
+    "thumbnail_uri": "shipicon/shancheng.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

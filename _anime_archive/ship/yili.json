@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yili",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yili@yili"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "衣笠"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yili.png",
+    "thumbnail_uri": "shipicon/yili.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "普通",
+    "阵营": "重樱"
+  }
+}

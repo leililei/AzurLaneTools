@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "wuwei@wuwei_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "wuwei"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "无畏 · 无畏的一投"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/wuwei_2.png",
+    "thumbnail_uri": "shipicon/wuwei_2.png"
+  },
+  "attributes": {
+    "舰船": "无畏",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

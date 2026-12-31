@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "niulunbao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "niulunbao@niulunbao"
+    },
+    {
+      "category": "skin",
+      "id": "niulunbao@niulunbao_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "纽伦堡"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/niulunbao.png",
+    "thumbnail_uri": "shipicon/niulunbao.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "铁血"
+  }
+}

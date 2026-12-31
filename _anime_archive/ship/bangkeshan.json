@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "bangkeshan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "bangkeshan@bangkeshan"
+    },
+    {
+      "category": "skin",
+      "id": "bangkeshan@bangkeshan_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "邦克山"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/bangkeshan.png",
+    "thumbnail_uri": "shipicon/bangkeshan.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "白鹰"
+  }
+}

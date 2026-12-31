@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "jiyi@jiyi_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "jiyi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "纪伊 · 水边的诱惑"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jiyi_2.png",
+    "thumbnail_uri": "shipicon/jiyi_2.png"
+  },
+  "attributes": {
+    "舰船": "纪伊",
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

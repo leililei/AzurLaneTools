@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "abeikelongbi@abeikelongbi_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "abeikelongbi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿贝克隆比 · 坏坏兔的恶作剧！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/abeikelongbi_3.png",
+    "thumbnail_uri": "shipicon/abeikelongbi_3.png"
+  },
+  "attributes": {
+    "舰船": "阿贝克隆比",
+    "舰种": "重炮",
+    "稀有度": "精锐",
+    "阵营": "皇家",
+    "换装类型": "换装"
+  }
+}

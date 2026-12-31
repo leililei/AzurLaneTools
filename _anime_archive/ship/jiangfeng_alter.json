@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "jiangfeng_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "jiangfeng_alter@jiangfeng_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "江风·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jiangfeng_alter.png",
+    "thumbnail_uri": "shipicon/jiangfeng_alter.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "META"
+  }
+}

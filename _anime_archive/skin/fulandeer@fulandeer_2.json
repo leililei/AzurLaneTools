@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "fulandeer@fulandeer_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "fulandeer"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "弗兰德尔 · 愿恕爱怜之罪"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/fulandeer_2.png",
+    "thumbnail_uri": "shipicon/fulandeer_2.png"
+  },
+  "attributes": {
+    "舰船": "弗兰德尔",
+    "舰种": "战列",
+    "稀有度": "最高方案",
+    "阵营": "维希教廷",
+    "换装类型": "换装"
+  }
+}

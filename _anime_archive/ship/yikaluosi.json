@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yikaluosi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yikaluosi@yikaluosi"
+    },
+    {
+      "category": "skin",
+      "id": "yikaluosi@yikaluosi_2"
+    },
+    {
+      "category": "skin",
+      "id": "yikaluosi@yikaluosi_3"
+    },
+    {
+      "category": "skin",
+      "id": "yikaluosi@yikaluosi_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伊卡洛斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yikaluosi.png",
+    "thumbnail_uri": "shipicon/yikaluosi.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

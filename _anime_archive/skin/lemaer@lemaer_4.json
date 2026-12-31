@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "lemaer@lemaer_4",
+  "links": [
+    {
+      "category": "ship",
+      "id": "lemaer"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "勒马尔 · 华丽的宴会登场"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/lemaer_4.png",
+    "thumbnail_uri": "shipicon/lemaer_4.png"
+  },
+  "attributes": {
+    "舰船": "勒马尔",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "维希教廷",
+    "换装类型": "换装"
+  }
+}

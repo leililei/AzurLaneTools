@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "u556_alter@u556_alter",
+  "links": [
+    {
+      "category": "ship",
+      "id": "u556_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "U-556·META · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/u556_alter.png",
+    "thumbnail_uri": "shipicon/u556_alter.png"
+  },
+  "attributes": {
+    "舰船": "U-556·META",
+    "舰种": "潜艇",
+    "稀有度": "超稀有",
+    "阵营": "META",
+    "换装类型": "默认"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "heianjie@heianjie_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "heianjie"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "黑暗界 · 虚幻的幸福"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/heianjie_2.png",
+    "thumbnail_uri": "shipicon/heianjie_2.png"
+  },
+  "attributes": {
+    "舰船": "黑暗界",
+    "舰种": "重炮",
+    "稀有度": "精锐",
+    "阵营": "皇家",
+    "换装类型": "换装"
+  }
+}

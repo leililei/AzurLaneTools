@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "kelifulan_idol@kelifulan_idol",
+  "links": [
+    {
+      "category": "ship",
+      "id": "kelifulan_idol"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "克利夫兰(μ兵装) · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kelifulan_idol.png",
+    "thumbnail_uri": "shipicon/kelifulan_idol.png"
+  },
+  "attributes": {
+    "舰船": "克利夫兰(μ兵装)",
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

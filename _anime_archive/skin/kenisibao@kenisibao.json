@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "kenisibao@kenisibao",
+  "links": [
+    {
+      "category": "ship",
+      "id": "kenisibao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "柯尼斯堡 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kenisibao.png",
+    "thumbnail_uri": "shipicon/kenisibao.png"
+  },
+  "attributes": {
+    "舰船": "柯尼斯堡",
+    "舰种": "轻巡",
+    "稀有度": "普通",
+    "阵营": "铁血",
+    "换装类型": "默认"
+  }
+}

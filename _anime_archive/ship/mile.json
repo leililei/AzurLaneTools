@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "mile",
+  "links": [
+    {
+      "category": "skin",
+      "id": "mile@mile"
+    },
+    {
+      "category": "skin",
+      "id": "mile@mile_2"
+    },
+    {
+      "category": "skin",
+      "id": "mile@mile_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "米勒"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/mile.png",
+    "thumbnail_uri": "shipicon/mile.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

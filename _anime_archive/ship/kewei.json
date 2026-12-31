@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kewei",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kewei@kewei"
+    },
+    {
+      "category": "skin",
+      "id": "kewei@kewei_2"
+    },
+    {
+      "category": "skin",
+      "id": "kewei@kewei_3"
+    },
+    {
+      "category": "skin",
+      "id": "kewei@kewei_4"
+    },
+    {
+      "category": "skin",
+      "id": "kewei@kewei_5"
+    },
+    {
+      "category": "skin",
+      "id": "kewei@kewei_6"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "可畏"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kewei.png",
+    "thumbnail_uri": "shipicon/kewei.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

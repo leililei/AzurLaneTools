@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "weiqita@weiqita",
+  "links": [
+    {
+      "category": "ship",
+      "id": "weiqita"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "威奇塔 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/weiqita.png",
+    "thumbnail_uri": "shipicon/weiqita.png"
+  },
+  "attributes": {
+    "舰船": "威奇塔",
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

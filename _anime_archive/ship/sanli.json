@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "sanli",
+  "links": [
+    {
+      "category": "skin",
+      "id": "sanli@sanli"
+    },
+    {
+      "category": "skin",
+      "id": "sanli@sanli_2"
+    },
+    {
+      "category": "skin",
+      "id": "sanli@sanli_3"
+    },
+    {
+      "category": "skin",
+      "id": "sanli@sanli_4"
+    },
+    {
+      "category": "skin",
+      "id": "sanli@sanli_5"
+    },
+    {
+      "category": "skin",
+      "id": "sanli@sanli_6"
+    },
+    {
+      "category": "skin",
+      "id": "sanli@sanli_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "三笠"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/sanli.png",
+    "thumbnail_uri": "shipicon/sanli.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

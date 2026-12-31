@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "guinu@guinu_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "guinu"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "鬼怒 · Token＆Ghost"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/guinu_3.png",
+    "thumbnail_uri": "shipicon/guinu_3.png"
+  },
+  "attributes": {
+    "舰船": "鬼怒",
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

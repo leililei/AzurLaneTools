@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shiluopujun",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shiluopujun@shiluopujun"
+    },
+    {
+      "category": "skin",
+      "id": "shiluopujun@shiluopujun_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "什罗普郡"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/shiluopujun.png",
+    "thumbnail_uri": "shipicon/shiluopujun.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "稀有",
+    "阵营": "皇家"
+  }
+}

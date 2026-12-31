@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "tulingen@tulingen",
+  "links": [
+    {
+      "category": "ship",
+      "id": "tulingen"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "图林根 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/tulingen.png",
+    "thumbnail_uri": "shipicon/tulingen.png"
+  },
+  "attributes": {
+    "舰船": "图林根",
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "铁血",
+    "换装类型": "默认"
+  }
+}

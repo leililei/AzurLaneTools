@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "kashan@kashan",
+  "links": [
+    {
+      "category": "ship",
+      "id": "kashan"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "喀山 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kashan.png",
+    "thumbnail_uri": "shipicon/kashan.png"
+  },
+  "attributes": {
+    "舰船": "喀山",
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "北方联合",
+    "换装类型": "默认"
+  }
+}

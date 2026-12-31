@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "gangyishawa@gangyishawa",
+  "links": [
+    {
+      "category": "ship",
+      "id": "gangyishawa"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "冈依沙瓦号 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/gangyishawa.png",
+    "thumbnail_uri": "shipicon/gangyishawa.png"
+  },
+  "attributes": {
+    "舰船": "冈依沙瓦号",
+    "舰种": "风帆",
+    "稀有度": "超稀有",
+    "阵营": "飓风",
+    "换装类型": "默认"
+  }
+}

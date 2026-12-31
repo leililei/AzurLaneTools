@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "z26",
+  "links": [
+    {
+      "category": "skin",
+      "id": "z26@z26"
+    },
+    {
+      "category": "skin",
+      "id": "z26@z26_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "Z26"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/z26.png",
+    "thumbnail_uri": "shipicon/z26.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "铁血"
+  }
+}

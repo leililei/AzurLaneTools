@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shaenhuosite",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shaenhuosite@shaenhuosite"
+    },
+    {
+      "category": "skin",
+      "id": "shaenhuosite@shaenhuosite_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "沙恩霍斯特"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/shaenhuosite.png",
+    "thumbnail_uri": "shipicon/shaenhuosite.png"
+  },
+  "attributes": {
+    "舰种": "战巡",
+    "稀有度": "精锐",
+    "阵营": "铁血"
+  }
+}

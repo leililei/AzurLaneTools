@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "changshehao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "changshehao@changshehao"
+    },
+    {
+      "category": "skin",
+      "id": "changshehao@changshehao_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "长蛇号"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/changshehao.png",
+    "thumbnail_uri": "shipicon/changshehao.png"
+  },
+  "attributes": {
+    "舰种": "风帆",
+    "稀有度": "精锐",
+    "阵营": "飓风"
+  }
+}

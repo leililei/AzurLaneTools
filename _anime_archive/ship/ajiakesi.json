@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "ajiakesi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "ajiakesi@ajiakesi"
+    },
+    {
+      "category": "skin",
+      "id": "ajiakesi@ajiakesi_2"
+    },
+    {
+      "category": "skin",
+      "id": "ajiakesi@ajiakesi_3"
+    },
+    {
+      "category": "skin",
+      "id": "ajiakesi@ajiakesi_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿贾克斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/ajiakesi.png",
+    "thumbnail_uri": "shipicon/ajiakesi.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "皇家"
+  }
+}

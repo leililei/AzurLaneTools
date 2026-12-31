@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yuekecheng",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yuekecheng@yuekecheng"
+    },
+    {
+      "category": "skin",
+      "id": "yuekecheng@yuekecheng_2"
+    },
+    {
+      "category": "skin",
+      "id": "yuekecheng@yuekecheng_3"
+    },
+    {
+      "category": "skin",
+      "id": "yuekecheng@yuekecheng_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "约克城"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yuekecheng.png",
+    "thumbnail_uri": "shipicon/yuekecheng.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "leigensibao_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "leigensibao_alter@leigensibao_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "雷根斯堡·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/leigensibao_alter.png",
+    "thumbnail_uri": "shipicon/leigensibao_alter.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "META"
+  }
+}

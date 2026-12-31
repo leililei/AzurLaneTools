@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "salatuojia",
+  "links": [
+    {
+      "category": "skin",
+      "id": "salatuojia@salatuojia"
+    },
+    {
+      "category": "skin",
+      "id": "salatuojia@salatuojia_10"
+    },
+    {
+      "category": "skin",
+      "id": "salatuojia@salatuojia_2"
+    },
+    {
+      "category": "skin",
+      "id": "salatuojia@salatuojia_3"
+    },
+    {
+      "category": "skin",
+      "id": "salatuojia@salatuojia_4"
+    },
+    {
+      "category": "skin",
+      "id": "salatuojia@salatuojia_5"
+    },
+    {
+      "category": "skin",
+      "id": "salatuojia@salatuojia_6"
+    },
+    {
+      "category": "skin",
+      "id": "salatuojia@salatuojia_7"
+    },
+    {
+      "category": "skin",
+      "id": "salatuojia@salatuojia_8"
+    },
+    {
+      "category": "skin",
+      "id": "salatuojia@salatuojia_9"
+    },
+    {
+      "category": "skin",
+      "id": "salatuojia@salatuojia_g"
+    },
+    {
+      "category": "skin",
+      "id": "salatuojia@salatuojia_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "萨拉托加"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/salatuojia.png",
+    "thumbnail_uri": "shipicon/salatuojia.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

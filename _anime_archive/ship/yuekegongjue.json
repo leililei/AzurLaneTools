@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yuekegongjue",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yuekegongjue@yuekegongjue"
+    },
+    {
+      "category": "skin",
+      "id": "yuekegongjue@yuekegongjue_2"
+    },
+    {
+      "category": "skin",
+      "id": "yuekegongjue@yuekegongjue_3"
+    },
+    {
+      "category": "skin",
+      "id": "yuekegongjue@yuekegongjue_4"
+    },
+    {
+      "category": "skin",
+      "id": "yuekegongjue@yuekegongjue_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "约克公爵"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yuekegongjue.png",
+    "thumbnail_uri": "shipicon/yuekegongjue.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

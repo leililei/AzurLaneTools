@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "xia@xia_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "xia"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "霞 · 开学晃悠悠"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xia_3.png",
+    "thumbnail_uri": "shipicon/xia_3.png"
+  },
+  "attributes": {
+    "舰船": "霞",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

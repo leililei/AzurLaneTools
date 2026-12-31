@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "beiyaen@beiyaen",
+  "links": [
+    {
+      "category": "ship",
+      "id": "beiyaen"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "贝亚恩 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/beiyaen.png",
+    "thumbnail_uri": "shipicon/beiyaen.png"
+  },
+  "attributes": {
+    "舰船": "贝亚恩",
+    "舰种": "航母",
+    "稀有度": "精锐",
+    "阵营": "自由鸢尾",
+    "换装类型": "默认"
+  }
+}

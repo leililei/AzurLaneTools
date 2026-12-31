@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "feiniao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "feiniao@feiniao"
+    },
+    {
+      "category": "skin",
+      "id": "feiniao@feiniao_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "飞鸟"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/feiniao.png",
+    "thumbnail_uri": "shipicon/feiniao.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "闪乱神乐"
+  }
+}

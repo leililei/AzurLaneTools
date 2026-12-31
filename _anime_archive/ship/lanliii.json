@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "lanliii",
+  "links": [
+    {
+      "category": "skin",
+      "id": "lanliii@lanliii"
+    },
+    {
+      "category": "skin",
+      "id": "lanliii@lanliii_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "兰利II"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/lanliii.png",
+    "thumbnail_uri": "shipicon/lanliii.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

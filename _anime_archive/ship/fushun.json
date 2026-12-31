@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "fushun",
+  "links": [
+    {
+      "category": "skin",
+      "id": "fushun@fushun"
+    },
+    {
+      "category": "skin",
+      "id": "fushun@fushun_2"
+    },
+    {
+      "category": "skin",
+      "id": "fushun@fushun_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "抚顺"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/fushun.png",
+    "thumbnail_uri": "shipicon/fushun.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "东煌"
+  }
+}

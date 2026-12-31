@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "zhaohe",
+  "links": [
+    {
+      "category": "skin",
+      "id": "zhaohe@zhaohe"
+    },
+    {
+      "category": "skin",
+      "id": "zhaohe@zhaohe_2"
+    },
+    {
+      "category": "skin",
+      "id": "zhaohe@zhaohe_3"
+    },
+    {
+      "category": "skin",
+      "id": "zhaohe@zhaohe_4"
+    },
+    {
+      "category": "skin",
+      "id": "zhaohe@zhaohe_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "肇和"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/zhaohe.png",
+    "thumbnail_uri": "shipicon/zhaohe.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "东煌"
+  }
+}

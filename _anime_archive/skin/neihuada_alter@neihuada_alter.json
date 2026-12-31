@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "neihuada_alter@neihuada_alter",
+  "links": [
+    {
+      "category": "ship",
+      "id": "neihuada_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "内华达·META · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/neihuada_alter.png",
+    "thumbnail_uri": "shipicon/neihuada_alter.png"
+  },
+  "attributes": {
+    "舰船": "内华达·META",
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "META",
+    "换装类型": "默认"
+  }
+}

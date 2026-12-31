@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "wenqinzuojiaobeidi@wenqinzuojiaobeidi_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "wenqinzuojiaobeidi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "文琴佐·焦贝蒂 · “淑女”的邀约"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/wenqinzuojiaobeidi_3.png",
+    "thumbnail_uri": "shipicon/wenqinzuojiaobeidi_3.png"
+  },
+  "attributes": {
+    "舰船": "文琴佐·焦贝蒂",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "撒丁帝国",
+    "换装类型": "换装"
+  }
+}

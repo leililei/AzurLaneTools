@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "z20@z20",
+  "links": [
+    {
+      "category": "ship",
+      "id": "z20"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "Z20 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/z20.png",
+    "thumbnail_uri": "shipicon/z20.png"
+  },
+  "attributes": {
+    "舰船": "Z20",
+    "舰种": "驱逐",
+    "稀有度": "普通",
+    "阵营": "铁血",
+    "换装类型": "默认"
+  }
+}

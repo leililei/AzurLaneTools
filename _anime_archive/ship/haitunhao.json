@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "haitunhao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "haitunhao@haitunhao"
+    },
+    {
+      "category": "skin",
+      "id": "haitunhao@haitunhao_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "海豚号"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/haitunhao.png",
+    "thumbnail_uri": "shipicon/haitunhao.png"
+  },
+  "attributes": {
+    "舰种": "风帆",
+    "稀有度": "精锐",
+    "阵营": "飓风"
+  }
+}

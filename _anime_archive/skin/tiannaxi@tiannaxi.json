@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "tiannaxi@tiannaxi",
+  "links": [
+    {
+      "category": "ship",
+      "id": "tiannaxi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "田纳西 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/tiannaxi.png",
+    "thumbnail_uri": "shipicon/tiannaxi.png"
+  },
+  "attributes": {
+    "舰船": "田纳西",
+    "舰种": "战列",
+    "稀有度": "稀有",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

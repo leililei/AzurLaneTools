@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "bola",
+  "links": [
+    {
+      "category": "skin",
+      "id": "bola@bola"
+    },
+    {
+      "category": "skin",
+      "id": "bola@bola_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "波拉"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/bola.png",
+    "thumbnail_uri": "shipicon/bola.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "撒丁帝国"
+  }
+}

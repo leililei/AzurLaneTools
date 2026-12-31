@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "longfeng@longfeng_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "longfeng"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "龙凤 · 凤舞新年"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/longfeng_2.png",
+    "thumbnail_uri": "shipicon/longfeng_2.png"
+  },
+  "attributes": {
+    "舰船": "龙凤",
+    "舰种": "轻航",
+    "稀有度": "超稀有",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

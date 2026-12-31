@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "aheye",
+  "links": [
+    {
+      "category": "skin",
+      "id": "aheye@aheye"
+    },
+    {
+      "category": "skin",
+      "id": "aheye@aheye_2"
+    },
+    {
+      "category": "skin",
+      "id": "aheye@aheye_3"
+    },
+    {
+      "category": "skin",
+      "id": "aheye@aheye_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿贺野"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aheye.png",
+    "thumbnail_uri": "shipicon/aheye.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

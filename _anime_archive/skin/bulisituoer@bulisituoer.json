@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "bulisituoer@bulisituoer",
+  "links": [
+    {
+      "category": "ship",
+      "id": "bulisituoer"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "布里斯托尔 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/bulisituoer.png",
+    "thumbnail_uri": "shipicon/bulisituoer.png"
+  },
+  "attributes": {
+    "舰船": "布里斯托尔",
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "jialisuoniye",
+  "links": [
+    {
+      "category": "skin",
+      "id": "jialisuoniye@jialisuoniye"
+    },
+    {
+      "category": "skin",
+      "id": "jialisuoniye@jialisuoniye_2"
+    },
+    {
+      "category": "skin",
+      "id": "jialisuoniye@jialisuoniye_3"
+    },
+    {
+      "category": "skin",
+      "id": "jialisuoniye@jialisuoniye_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "拉·加利索尼埃"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jialisuoniye.png",
+    "thumbnail_uri": "shipicon/jialisuoniye.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "维希教廷"
+  }
+}

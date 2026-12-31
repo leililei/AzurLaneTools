@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kasaer",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kasaer@kasaer"
+    },
+    {
+      "category": "skin",
+      "id": "kasaer@kasaer_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "卡萨尔"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kasaer.png",
+    "thumbnail_uri": "shipicon/kasaer.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "维希教廷"
+  }
+}

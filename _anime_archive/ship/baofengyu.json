@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "baofengyu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "baofengyu@baofengyu"
+    },
+    {
+      "category": "skin",
+      "id": "baofengyu@baofengyu_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "暴风雨"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/baofengyu.png",
+    "thumbnail_uri": "shipicon/baofengyu.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "最高方案",
+    "阵营": "自由鸢尾"
+  }
+}

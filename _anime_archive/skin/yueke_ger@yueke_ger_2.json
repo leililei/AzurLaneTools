@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "yueke_ger@yueke_ger_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "yueke_ger"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "约克 · 朱月的破坏者"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yueke_ger_2.png",
+    "thumbnail_uri": "shipicon/yueke_ger_2.png"
+  },
+  "attributes": {
+    "舰船": "约克",
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "铁血",
+    "换装类型": "换装"
+  }
+}

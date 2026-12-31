@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "pasadina",
+  "links": [
+    {
+      "category": "skin",
+      "id": "pasadina@pasadina"
+    },
+    {
+      "category": "skin",
+      "id": "pasadina@pasadina_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "帕萨迪纳"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/pasadina.png",
+    "thumbnail_uri": "shipicon/pasadina.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

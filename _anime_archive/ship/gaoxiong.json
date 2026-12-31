@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "gaoxiong",
+  "links": [
+    {
+      "category": "skin",
+      "id": "gaoxiong@gaoxiong"
+    },
+    {
+      "category": "skin",
+      "id": "gaoxiong@gaoxiong_2"
+    },
+    {
+      "category": "skin",
+      "id": "gaoxiong@gaoxiong_3"
+    },
+    {
+      "category": "skin",
+      "id": "gaoxiong@gaoxiong_4"
+    },
+    {
+      "category": "skin",
+      "id": "gaoxiong@gaoxiong_5"
+    },
+    {
+      "category": "skin",
+      "id": "gaoxiong@gaoxiong_6"
+    },
+    {
+      "category": "skin",
+      "id": "gaoxiong@gaoxiong_7"
+    },
+    {
+      "category": "skin",
+      "id": "gaoxiong@gaoxiong_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "高雄"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/gaoxiong.png",
+    "thumbnail_uri": "shipicon/gaoxiong.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

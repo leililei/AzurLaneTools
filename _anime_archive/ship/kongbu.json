@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kongbu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kongbu@kongbu"
+    },
+    {
+      "category": "skin",
+      "id": "kongbu@kongbu_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "恐怖"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kongbu.png",
+    "thumbnail_uri": "shipicon/kongbu.png"
+  },
+  "attributes": {
+    "舰种": "重炮",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

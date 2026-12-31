@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "aolike@aolike",
+  "links": [
+    {
+      "category": "ship",
+      "id": "aolike"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "奥利克 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aolike.png",
+    "thumbnail_uri": "shipicon/aolike.png"
+  },
+  "attributes": {
+    "舰船": "奥利克",
+    "舰种": "驱逐",
+    "稀有度": "普通",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

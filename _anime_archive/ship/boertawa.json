@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "boertawa",
+  "links": [
+    {
+      "category": "skin",
+      "id": "boertawa@boertawa"
+    },
+    {
+      "category": "skin",
+      "id": "boertawa@boertawa_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "波尔塔瓦"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/boertawa.png",
+    "thumbnail_uri": "shipicon/boertawa.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "北方联合"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "shaenhuosite@shaenhuosite_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "shaenhuosite"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "沙恩霍斯特 · 雪豹与白梅"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/shaenhuosite_2.png",
+    "thumbnail_uri": "shipicon/shaenhuosite_2.png"
+  },
+  "attributes": {
+    "舰船": "沙恩霍斯特",
+    "舰种": "战巡",
+    "稀有度": "精锐",
+    "阵营": "铁血",
+    "换装类型": "换装"
+  }
+}

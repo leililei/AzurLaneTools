@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "jian@jian",
+  "links": [
+    {
+      "category": "ship",
+      "id": "jian"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "济安 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jian.png",
+    "thumbnail_uri": "shipicon/jian.png"
+  },
+  "attributes": {
+    "舰船": "济安",
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "东煌",
+    "换装类型": "默认"
+  }
+}

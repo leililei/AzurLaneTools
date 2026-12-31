@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "luyijiushi@luyijiushi_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "luyijiushi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "路易九世 · 瑰丽的执勤人"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/luyijiushi_3.png",
+    "thumbnail_uri": "shipicon/luyijiushi_3.png"
+  },
+  "attributes": {
+    "舰船": "路易九世",
+    "舰种": "重巡",
+    "稀有度": "最高方案",
+    "阵营": "自由鸢尾",
+    "换装类型": "换装"
+  }
+}

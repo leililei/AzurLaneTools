@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "nina",
+  "links": [
+    {
+      "category": "skin",
+      "id": "nina@nina"
+    },
+    {
+      "category": "skin",
+      "id": "nina@nina_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "妮娜·弗里德"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/nina.png",
+    "thumbnail_uri": "shipicon/nina.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "Atelier Yumia"
+  }
+}

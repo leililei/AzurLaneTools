@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "33@33",
+  "links": [
+    {
+      "category": "ship",
+      "id": "33"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "33 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/33.png",
+    "thumbnail_uri": "shipicon/33.png"
+  },
+  "attributes": {
+    "舰船": "33",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "哔哩哔哩",
+    "换装类型": "默认"
+  }
+}

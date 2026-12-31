@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "qianlai",
+  "links": [
+    {
+      "category": "skin",
+      "id": "qianlai@qianlai"
+    },
+    {
+      "category": "skin",
+      "id": "qianlai@qianlai_2"
+    },
+    {
+      "category": "skin",
+      "id": "qianlai@qianlai_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "飞鸟川千濑"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/qianlai.png",
+    "thumbnail_uri": "shipicon/qianlai.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "SSSS"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "z24",
+  "links": [
+    {
+      "category": "skin",
+      "id": "z24@z24"
+    },
+    {
+      "category": "skin",
+      "id": "z24@z24_2"
+    },
+    {
+      "category": "skin",
+      "id": "z24@z24_3"
+    },
+    {
+      "category": "skin",
+      "id": "z24@z24_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "Z24"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/z24.png",
+    "thumbnail_uri": "shipicon/z24.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "铁血"
+  }
+}

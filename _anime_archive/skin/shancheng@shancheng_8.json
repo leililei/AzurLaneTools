@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "shancheng@shancheng_8",
+  "links": [
+    {
+      "category": "ship",
+      "id": "shancheng"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "山城 · 假日攻势！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/shancheng_8.png",
+    "thumbnail_uri": "shipicon/shancheng_8.png"
+  },
+  "attributes": {
+    "舰船": "山城",
+    "舰种": "战列",
+    "稀有度": "稀有",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "jiagu@jiagu_g",
+  "links": [
+    {
+      "category": "ship",
+      "id": "jiagu"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "加古 · 加古.改"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jiagu_g.png",
+    "thumbnail_uri": "shipicon/jiagu_g.png"
+  },
+  "attributes": {
+    "舰船": "加古",
+    "舰种": "重巡",
+    "稀有度": "普通",
+    "阵营": "重樱",
+    "换装类型": "改造"
+  }
+}

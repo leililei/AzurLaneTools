@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "hdn301@hdn301",
+  "links": [
+    {
+      "category": "ship",
+      "id": "hdn301"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "布兰 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/hdn301.png",
+    "thumbnail_uri": "shipicon/hdn301.png"
+  },
+  "attributes": {
+    "舰船": "布兰",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "海王星",
+    "换装类型": "默认"
+  }
+}

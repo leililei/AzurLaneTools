@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "dahuangfengii@dahuangfengii_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "dahuangfengii"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "大黄蜂II · 驰骋于大海之上！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/dahuangfengii_2.png",
+    "thumbnail_uri": "shipicon/dahuangfengii_2.png"
+  },
+  "attributes": {
+    "舰船": "大黄蜂II",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

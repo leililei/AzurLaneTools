@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "qianlai@qianlai_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "qianlai"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "飞鸟川千濑 · 与你同游的天空"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/qianlai_2.png",
+    "thumbnail_uri": "shipicon/qianlai_2.png"
+  },
+  "attributes": {
+    "舰船": "飞鸟川千濑",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "SSSS",
+    "换装类型": "换装"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "mingyunnvshen@mingyunnvshen_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "mingyunnvshen"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "命运女神 · 晴空下的命运丝线"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/mingyunnvshen_2.png",
+    "thumbnail_uri": "shipicon/mingyunnvshen_2.png"
+  },
+  "attributes": {
+    "舰船": "命运女神",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "皇家",
+    "换装类型": "换装"
+  }
+}

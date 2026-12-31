@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "bensen@bensen",
+  "links": [
+    {
+      "category": "ship",
+      "id": "bensen"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "本森 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/bensen.png",
+    "thumbnail_uri": "shipicon/bensen.png"
+  },
+  "attributes": {
+    "舰船": "本森",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

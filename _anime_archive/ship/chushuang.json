@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "chushuang",
+  "links": [
+    {
+      "category": "skin",
+      "id": "chushuang@chushuang"
+    },
+    {
+      "category": "skin",
+      "id": "chushuang@chushuang_2"
+    },
+    {
+      "category": "skin",
+      "id": "chushuang@chushuang_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "初霜"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/chushuang.png",
+    "thumbnail_uri": "shipicon/chushuang.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "huangjiaxiangshu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "huangjiaxiangshu@huangjiaxiangshu"
+    },
+    {
+      "category": "skin",
+      "id": "huangjiaxiangshu@huangjiaxiangshu_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "皇家橡树"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/huangjiaxiangshu.png",
+    "thumbnail_uri": "shipicon/huangjiaxiangshu.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

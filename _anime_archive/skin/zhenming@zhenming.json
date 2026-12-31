@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "zhenming@zhenming",
+  "links": [
+    {
+      "category": "ship",
+      "id": "zhenming"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "榛名 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/zhenming.png",
+    "thumbnail_uri": "shipicon/zhenming.png"
+  },
+  "attributes": {
+    "舰船": "榛名",
+    "舰种": "战巡",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

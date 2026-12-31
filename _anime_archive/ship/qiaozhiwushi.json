@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "qiaozhiwushi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "qiaozhiwushi@qiaozhiwushi"
+    },
+    {
+      "category": "skin",
+      "id": "qiaozhiwushi@qiaozhiwushi_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "英王乔治五世"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/qiaozhiwushi.png",
+    "thumbnail_uri": "shipicon/qiaozhiwushi.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

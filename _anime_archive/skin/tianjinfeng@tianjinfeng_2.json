@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "tianjinfeng@tianjinfeng_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "tianjinfeng"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "天津风 · 狐仙大人驾到"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/tianjinfeng_2.png",
+    "thumbnail_uri": "shipicon/tianjinfeng_2.png"
+  },
+  "attributes": {
+    "舰船": "天津风",
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

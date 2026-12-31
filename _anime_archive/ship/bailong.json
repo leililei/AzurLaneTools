@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "bailong",
+  "links": [
+    {
+      "category": "skin",
+      "id": "bailong@bailong"
+    },
+    {
+      "category": "skin",
+      "id": "bailong@bailong_2"
+    },
+    {
+      "category": "skin",
+      "id": "bailong@bailong_3"
+    },
+    {
+      "category": "skin",
+      "id": "bailong@bailong_4"
+    },
+    {
+      "category": "skin",
+      "id": "bailong@bailong_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "白龙"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/bailong.png",
+    "thumbnail_uri": "shipicon/bailong.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "决战方案",
+    "阵营": "重樱"
+  }
+}

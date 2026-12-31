@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "zi_shanluan@zi_2_shanluan",
+  "links": [
+    {
+      "category": "ship",
+      "id": "zi_shanluan"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "紫 · 被困公主的忧郁"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/zi_2_shanluan.png",
+    "thumbnail_uri": "shipicon/zi_2_shanluan.png"
+  },
+  "attributes": {
+    "舰船": "紫",
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "闪乱神乐",
+    "换装类型": "换装"
+  }
+}

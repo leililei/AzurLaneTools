@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "duli@duli_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "duli"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "独立 · 海风的Lucky Time"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/duli_3.png",
+    "thumbnail_uri": "shipicon/duli_3.png"
+  },
+  "attributes": {
+    "舰船": "独立",
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

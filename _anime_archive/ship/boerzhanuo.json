@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "boerzhanuo",
+  "links": [
+    {
+      "category": "skin",
+      "id": "boerzhanuo@boerzhanuo"
+    },
+    {
+      "category": "skin",
+      "id": "boerzhanuo@boerzhanuo_2"
+    },
+    {
+      "category": "skin",
+      "id": "boerzhanuo@boerzhanuo_3"
+    },
+    {
+      "category": "skin",
+      "id": "boerzhanuo@boerzhanuo_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "博尔扎诺"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/boerzhanuo.png",
+    "thumbnail_uri": "shipicon/boerzhanuo.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "撒丁帝国"
+  }
+}

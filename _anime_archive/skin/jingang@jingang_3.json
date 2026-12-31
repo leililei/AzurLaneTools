@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "jingang@jingang_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "jingang"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "金刚 · Talent Hospital"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jingang_3.png",
+    "thumbnail_uri": "shipicon/jingang_3.png"
+  },
+  "attributes": {
+    "舰船": "金刚",
+    "舰种": "战巡",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

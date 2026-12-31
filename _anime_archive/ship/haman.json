@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "haman",
+  "links": [
+    {
+      "category": "skin",
+      "id": "haman@haman"
+    },
+    {
+      "category": "skin",
+      "id": "haman@haman_2"
+    },
+    {
+      "category": "skin",
+      "id": "haman@haman_3"
+    },
+    {
+      "category": "skin",
+      "id": "haman@haman_4"
+    },
+    {
+      "category": "skin",
+      "id": "haman@haman_5"
+    },
+    {
+      "category": "skin",
+      "id": "haman@haman_6"
+    },
+    {
+      "category": "skin",
+      "id": "haman@haman_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "哈曼"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/haman.png",
+    "thumbnail_uri": "shipicon/haman.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "白鹰"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "huobi@huobi",
+  "links": [
+    {
+      "category": "ship",
+      "id": "huobi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "霍比 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/huobi.png",
+    "thumbnail_uri": "shipicon/huobi.png"
+  },
+  "attributes": {
+    "舰船": "霍比",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

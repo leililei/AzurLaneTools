@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shuixinghao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shuixinghao@shuixinghao"
+    },
+    {
+      "category": "skin",
+      "id": "shuixinghao@shuixinghao_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "水星号"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/shuixinghao.png",
+    "thumbnail_uri": "shipicon/shuixinghao.png"
+  },
+  "attributes": {
+    "舰种": "风帆",
+    "稀有度": "超稀有",
+    "阵营": "飓风"
+  }
+}

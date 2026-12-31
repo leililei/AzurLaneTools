@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "zhijiage@zhijiage",
+  "links": [
+    {
+      "category": "ship",
+      "id": "zhijiage"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "芝加哥 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/zhijiage.png",
+    "thumbnail_uri": "shipicon/zhijiage.png"
+  },
+  "attributes": {
+    "舰船": "芝加哥",
+    "舰种": "重巡",
+    "稀有度": "稀有",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

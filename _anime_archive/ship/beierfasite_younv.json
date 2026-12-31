@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "beierfasite_younv",
+  "links": [
+    {
+      "category": "skin",
+      "id": "beierfasite_younv@beierfasite_younv"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "小贝法"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/beierfasite_younv.png",
+    "thumbnail_uri": "shipicon/beierfasite_younv.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

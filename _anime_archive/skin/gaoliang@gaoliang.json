@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "gaoliang@gaoliang",
+  "links": [
+    {
+      "category": "ship",
+      "id": "gaoliang"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "高梁 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/gaoliang.png",
+    "thumbnail_uri": "shipicon/gaoliang.png"
+  },
+  "attributes": {
+    "舰船": "高梁",
+    "舰种": "轻巡",
+    "稀有度": "最高方案",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

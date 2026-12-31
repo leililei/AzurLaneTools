@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shengluyisi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shengluyisi@shengluyisi"
+    },
+    {
+      "category": "skin",
+      "id": "shengluyisi@shengluyisi_2"
+    },
+    {
+      "category": "skin",
+      "id": "shengluyisi@shengluyisi_3"
+    },
+    {
+      "category": "skin",
+      "id": "shengluyisi@shengluyisi_4"
+    },
+    {
+      "category": "skin",
+      "id": "shengluyisi@shengluyisi_5"
+    },
+    {
+      "category": "skin",
+      "id": "shengluyisi@shengluyisi_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "圣路易斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/shengluyisi.png",
+    "thumbnail_uri": "shipicon/shengluyisi.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

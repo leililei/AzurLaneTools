@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "texiusi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "texiusi@texiusi"
+    },
+    {
+      "category": "skin",
+      "id": "texiusi@texiusi_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "忒修斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/texiusi.png",
+    "thumbnail_uri": "shipicon/texiusi.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

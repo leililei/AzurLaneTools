@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "junhe@junhe_5",
+  "links": [
+    {
+      "category": "ship",
+      "id": "junhe"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "骏河 · 百花庆云"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/junhe_5.png",
+    "thumbnail_uri": "shipicon/junhe_5.png"
+  },
+  "attributes": {
+    "舰船": "骏河",
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

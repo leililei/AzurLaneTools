@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "aijier",
+  "links": [
+    {
+      "category": "skin",
+      "id": "aijier@aijier"
+    },
+    {
+      "category": "skin",
+      "id": "aijier@aijier_2"
+    },
+    {
+      "category": "skin",
+      "id": "aijier@aijier_3"
+    },
+    {
+      "category": "skin",
+      "id": "aijier@aijier_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "埃吉尔"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aijier.png",
+    "thumbnail_uri": "shipicon/aijier.png"
+  },
+  "attributes": {
+    "舰种": "超巡",
+    "稀有度": "决战方案",
+    "阵营": "铁血"
+  }
+}

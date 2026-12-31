@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "feiying",
+  "links": [
+    {
+      "category": "skin",
+      "id": "feiying@feiying"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "飞鹰"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/feiying.png",
+    "thumbnail_uri": "shipicon/feiying.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

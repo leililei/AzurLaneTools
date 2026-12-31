@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "deyizhi@deyizhi",
+  "links": [
+    {
+      "category": "ship",
+      "id": "deyizhi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "德意志 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/deyizhi.png",
+    "thumbnail_uri": "shipicon/deyizhi.png"
+  },
+  "attributes": {
+    "舰船": "德意志",
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "铁血",
+    "换装类型": "默认"
+  }
+}

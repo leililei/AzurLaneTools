@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "changdao@changdao_5",
+  "links": [
+    {
+      "category": "ship",
+      "id": "changdao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "长岛 · 红包，多多益善！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/changdao_5.png",
+    "thumbnail_uri": "shipicon/changdao_5.png"
+  },
+  "attributes": {
+    "舰船": "长岛",
+    "舰种": "轻航",
+    "稀有度": "稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

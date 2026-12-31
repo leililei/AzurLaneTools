@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "heitaizi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "heitaizi@heitaizi"
+    },
+    {
+      "category": "skin",
+      "id": "heitaizi@heitaizi_2"
+    },
+    {
+      "category": "skin",
+      "id": "heitaizi@heitaizi_3"
+    },
+    {
+      "category": "skin",
+      "id": "heitaizi@heitaizi_4"
+    },
+    {
+      "category": "skin",
+      "id": "heitaizi@heitaizi_5"
+    },
+    {
+      "category": "skin",
+      "id": "heitaizi@heitaizi_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "黑太子"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/heitaizi.png",
+    "thumbnail_uri": "shipicon/heitaizi.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

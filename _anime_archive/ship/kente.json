@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kente",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kente@kente"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "肯特"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kente.png",
+    "thumbnail_uri": "shipicon/kente.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "稀有",
+    "阵营": "皇家"
+  }
+}

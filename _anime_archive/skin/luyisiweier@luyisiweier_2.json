@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "luyisiweier@luyisiweier_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "luyisiweier"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "路易斯维尔 · 梦幻推荐"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/luyisiweier_2.png",
+    "thumbnail_uri": "shipicon/luyisiweier_2.png"
+  },
+  "attributes": {
+    "舰船": "路易斯维尔",
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

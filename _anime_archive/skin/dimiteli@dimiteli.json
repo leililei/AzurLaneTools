@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "dimiteli@dimiteli",
+  "links": [
+    {
+      "category": "ship",
+      "id": "dimiteli"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "迪米特里·顿斯科伊 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/dimiteli.png",
+    "thumbnail_uri": "shipicon/dimiteli.png"
+  },
+  "attributes": {
+    "舰船": "迪米特里·顿斯科伊",
+    "舰种": "轻巡",
+    "稀有度": "最高方案",
+    "阵营": "北方联合",
+    "换装类型": "默认"
+  }
+}

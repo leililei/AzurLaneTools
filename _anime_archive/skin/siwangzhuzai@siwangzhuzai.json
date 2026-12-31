@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "siwangzhuzai@siwangzhuzai",
+  "links": [
+    {
+      "category": "ship",
+      "id": "siwangzhuzai"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "死亡主宰 · DEAD MASTER"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/siwangzhuzai.png",
+    "thumbnail_uri": "shipicon/siwangzhuzai.png"
+  },
+  "attributes": {
+    "舰船": "死亡主宰",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "BLACK★ROCK SHOOTER",
+    "换装类型": "默认"
+  }
+}

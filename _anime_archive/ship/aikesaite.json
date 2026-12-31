@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "aikesaite",
+  "links": [
+    {
+      "category": "skin",
+      "id": "aikesaite@aikesaite"
+    },
+    {
+      "category": "skin",
+      "id": "aikesaite@aikesaite_2"
+    },
+    {
+      "category": "skin",
+      "id": "aikesaite@aikesaite_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "埃克塞特"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aikesaite.png",
+    "thumbnail_uri": "shipicon/aikesaite.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "zhenzhuhao@zhenzhuhao",
+  "links": [
+    {
+      "category": "ship",
+      "id": "zhenzhuhao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "珍珠号 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/zhenzhuhao.png",
+    "thumbnail_uri": "shipicon/zhenzhuhao.png"
+  },
+  "attributes": {
+    "舰船": "珍珠号",
+    "舰种": "风帆",
+    "稀有度": "超稀有",
+    "阵营": "飓风",
+    "换装类型": "默认"
+  }
+}

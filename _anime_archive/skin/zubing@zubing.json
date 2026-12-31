@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "zubing@zubing",
+  "links": [
+    {
+      "category": "ship",
+      "id": "zubing"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "足柄 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/zubing.png",
+    "thumbnail_uri": "shipicon/zubing.png"
+  },
+  "attributes": {
+    "舰船": "足柄",
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

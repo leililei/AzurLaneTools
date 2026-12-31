@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "congmang",
+  "links": [
+    {
+      "category": "skin",
+      "id": "congmang@congmang"
+    },
+    {
+      "category": "skin",
+      "id": "congmang@congmang_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "匆忙"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/congmang.png",
+    "thumbnail_uri": "shipicon/congmang.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "huonululu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "huonululu@huonululu"
+    },
+    {
+      "category": "skin",
+      "id": "huonululu@huonululu_2"
+    },
+    {
+      "category": "skin",
+      "id": "huonululu@huonululu_3"
+    },
+    {
+      "category": "skin",
+      "id": "huonululu@huonululu_4"
+    },
+    {
+      "category": "skin",
+      "id": "huonululu@huonululu_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "火奴鲁鲁"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/huonululu.png",
+    "thumbnail_uri": "shipicon/huonululu.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "白鹰"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shengli_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shengli_alter@shengli_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "胜利·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/shengli_alter.png",
+    "thumbnail_uri": "shipicon/shengli_alter.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "META"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "ekelahema",
+  "links": [
+    {
+      "category": "skin",
+      "id": "ekelahema@ekelahema"
+    },
+    {
+      "category": "skin",
+      "id": "ekelahema@ekelahema_2"
+    },
+    {
+      "category": "skin",
+      "id": "ekelahema@ekelahema_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "俄克拉荷马"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/ekelahema.png",
+    "thumbnail_uri": "shipicon/ekelahema.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "普通",
+    "阵营": "白鹰"
+  }
+}

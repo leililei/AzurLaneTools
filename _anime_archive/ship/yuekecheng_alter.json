@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yuekecheng_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yuekecheng_alter@yuekecheng_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "约克城·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yuekecheng_alter.png",
+    "thumbnail_uri": "shipicon/yuekecheng_alter.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "META"
+  }
+}

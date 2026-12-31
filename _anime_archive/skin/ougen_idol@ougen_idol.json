@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "ougen_idol@ougen_idol",
+  "links": [
+    {
+      "category": "ship",
+      "id": "ougen_idol"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "欧根亲王(μ兵装) · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/ougen_idol.png",
+    "thumbnail_uri": "shipicon/ougen_idol.png"
+  },
+  "attributes": {
+    "舰船": "欧根亲王(μ兵装)",
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "铁血",
+    "换装类型": "默认"
+  }
+}

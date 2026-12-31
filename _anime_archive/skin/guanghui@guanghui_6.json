@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "guanghui@guanghui_6",
+  "links": [
+    {
+      "category": "ship",
+      "id": "guanghui"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "光辉 · 柔光雅乐"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/guanghui_6.png",
+    "thumbnail_uri": "shipicon/guanghui_6.png"
+  },
+  "attributes": {
+    "舰船": "光辉",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "皇家",
+    "换装类型": "换装"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "zhunuo",
+  "links": [
+    {
+      "category": "skin",
+      "id": "zhunuo@zhunuo"
+    },
+    {
+      "category": "skin",
+      "id": "zhunuo@zhunuo_2"
+    },
+    {
+      "category": "skin",
+      "id": "zhunuo@zhunuo_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "朱诺"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/zhunuo.png",
+    "thumbnail_uri": "shipicon/zhunuo.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "白鹰"
+  }
+}

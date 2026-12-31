@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "paidi_doa@paidi_doa",
+  "links": [
+    {
+      "category": "ship",
+      "id": "paidi_doa"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "派蒂 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/paidi_doa.png",
+    "thumbnail_uri": "shipicon/paidi_doa.png"
+  },
+  "attributes": {
+    "舰船": "派蒂",
+    "舰种": "潜艇",
+    "稀有度": "超稀有",
+    "阵营": "维纳斯假期",
+    "换装类型": "默认"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "fuchou",
+  "links": [
+    {
+      "category": "skin",
+      "id": "fuchou@fuchou"
+    },
+    {
+      "category": "skin",
+      "id": "fuchou@fuchou_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "复仇"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/fuchou.png",
+    "thumbnail_uri": "shipicon/fuchou.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

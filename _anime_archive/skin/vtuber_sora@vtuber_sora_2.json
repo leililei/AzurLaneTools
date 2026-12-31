@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "vtuber_sora@vtuber_sora_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "vtuber_sora"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "时乃空 · 晴空之夏"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/vtuber_sora_2.png",
+    "thumbnail_uri": "shipicon/vtuber_sora_2.png"
+  },
+  "attributes": {
+    "舰船": "时乃空",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "hololive",
+    "换装类型": "换装"
+  }
+}

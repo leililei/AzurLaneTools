@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "shenghaxintuo",
+  "links": [
+    {
+      "category": "skin",
+      "id": "shenghaxintuo@shenghaxintuo"
+    },
+    {
+      "category": "skin",
+      "id": "shenghaxintuo@shenghaxintuo_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "圣哈辛托"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/shenghaxintuo.png",
+    "thumbnail_uri": "shipicon/shenghaxintuo.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "hu@hu_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "hu"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "虎 · 临水的辰星"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/hu_2.png",
+    "thumbnail_uri": "shipicon/hu_2.png"
+  },
+  "attributes": {
+    "舰船": "虎",
+    "舰种": "轻巡",
+    "稀有度": "海上传奇",
+    "阵营": "皇家",
+    "换装类型": "换装"
+  }
+}

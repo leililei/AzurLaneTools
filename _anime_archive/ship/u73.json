@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "u73",
+  "links": [
+    {
+      "category": "skin",
+      "id": "u73@u73"
+    },
+    {
+      "category": "skin",
+      "id": "u73@u73_3"
+    },
+    {
+      "category": "skin",
+      "id": "u73@u73_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "U-73"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/u73.png",
+    "thumbnail_uri": "shipicon/u73.png"
+  },
+  "attributes": {
+    "舰种": "潜艇",
+    "稀有度": "精锐",
+    "阵营": "铁血"
+  }
+}

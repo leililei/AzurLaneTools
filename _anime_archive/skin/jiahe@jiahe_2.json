@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "jiahe@jiahe_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "jiahe"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "加贺 · 常夏的杀生石"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jiahe_2.png",
+    "thumbnail_uri": "shipicon/jiahe_2.png"
+  },
+  "attributes": {
+    "舰船": "加贺",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

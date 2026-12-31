@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "weineituo",
+  "links": [
+    {
+      "category": "skin",
+      "id": "weineituo@weineituo"
+    },
+    {
+      "category": "skin",
+      "id": "weineituo@weineituo_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "维托里奥·维内托"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/weineituo.png",
+    "thumbnail_uri": "shipicon/weineituo.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "撒丁帝国"
+  }
+}

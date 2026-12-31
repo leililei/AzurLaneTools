@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "maoyin",
+  "links": [
+    {
+      "category": "skin",
+      "id": "maoyin@maoyin"
+    },
+    {
+      "category": "skin",
+      "id": "maoyin@maoyin_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "猫音"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/maoyin.png",
+    "thumbnail_uri": "shipicon/maoyin.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "传颂之物"
+  }
+}

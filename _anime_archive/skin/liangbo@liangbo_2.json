@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "liangbo@liangbo_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "liangbo"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "凉波 · 舞会前的着装准备"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/liangbo_2.png",
+    "thumbnail_uri": "shipicon/liangbo_2.png"
+  },
+  "attributes": {
+    "舰船": "凉波",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

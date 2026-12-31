@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "mengfeisi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "mengfeisi@mengfeisi"
+    },
+    {
+      "category": "skin",
+      "id": "mengfeisi@mengfeisi_2"
+    },
+    {
+      "category": "skin",
+      "id": "mengfeisi@mengfeisi_3"
+    },
+    {
+      "category": "skin",
+      "id": "mengfeisi@mengfeisi_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "孟菲斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/mengfeisi.png",
+    "thumbnail_uri": "shipicon/mengfeisi.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "白鹰"
+  }
+}

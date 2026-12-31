@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "fulankelin",
+  "links": [
+    {
+      "category": "skin",
+      "id": "fulankelin@fulankelin"
+    },
+    {
+      "category": "skin",
+      "id": "fulankelin@fulankelin_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "富兰克林"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/fulankelin.png",
+    "thumbnail_uri": "shipicon/fulankelin.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "白鹰"
+  }
+}

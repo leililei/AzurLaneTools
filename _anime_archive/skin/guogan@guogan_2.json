@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "guogan@guogan_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "guogan"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "果敢 · 伞下的守护"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/guogan_2.png",
+    "thumbnail_uri": "shipicon/guogan_2.png"
+  },
+  "attributes": {
+    "舰船": "果敢",
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "维希教廷",
+    "换装类型": "换装"
+  }
+}

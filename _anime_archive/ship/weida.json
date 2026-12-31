@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "weida",
+  "links": [
+    {
+      "category": "skin",
+      "id": "weida@weida"
+    },
+    {
+      "category": "skin",
+      "id": "weida@weida_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "维达号"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/weida.png",
+    "thumbnail_uri": "shipicon/weida.png"
+  },
+  "attributes": {
+    "舰种": "风帆",
+    "稀有度": "精锐",
+    "阵营": "飓风"
+  }
+}

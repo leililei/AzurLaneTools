@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "fulandeer@fulandeer",
+  "links": [
+    {
+      "category": "ship",
+      "id": "fulandeer"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "弗兰德尔 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/fulandeer.png",
+    "thumbnail_uri": "shipicon/fulandeer.png"
+  },
+  "attributes": {
+    "舰船": "弗兰德尔",
+    "舰种": "战列",
+    "稀有度": "最高方案",
+    "阵营": "维希教廷",
+    "换装类型": "默认"
+  }
+}

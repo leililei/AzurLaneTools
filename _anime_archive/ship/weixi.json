@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "weixi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "weixi@weixi"
+    },
+    {
+      "category": "skin",
+      "id": "weixi@weixi_2"
+    },
+    {
+      "category": "skin",
+      "id": "weixi@weixi_3"
+    },
+    {
+      "category": "skin",
+      "id": "weixi@weixi_4"
+    },
+    {
+      "category": "skin",
+      "id": "weixi@weixi_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "威悉"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/weixi.png",
+    "thumbnail_uri": "shipicon/weixi.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "铁血"
+  }
+}

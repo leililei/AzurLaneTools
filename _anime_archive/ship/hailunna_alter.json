@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "hailunna_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "hailunna_alter@hailunna_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "海伦娜·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/hailunna_alter.png",
+    "thumbnail_uri": "shipicon/hailunna_alter.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "META"
+  }
+}

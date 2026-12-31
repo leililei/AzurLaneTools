@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "vtuber_mio@vtuber_mio_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "vtuber_mio"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "大神澪 · Summer Vacance"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/vtuber_mio_2.png",
+    "thumbnail_uri": "shipicon/vtuber_mio_2.png"
+  },
+  "attributes": {
+    "舰船": "大神澪",
+    "舰种": "航母",
+    "稀有度": "精锐",
+    "阵营": "hololive",
+    "换装类型": "换装"
+  }
+}

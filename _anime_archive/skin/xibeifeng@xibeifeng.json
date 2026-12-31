@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "xibeifeng@xibeifeng",
+  "links": [
+    {
+      "category": "ship",
+      "id": "xibeifeng"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "西北风 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xibeifeng.png",
+    "thumbnail_uri": "shipicon/xibeifeng.png"
+  },
+  "attributes": {
+    "舰船": "西北风",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "撒丁帝国",
+    "换装类型": "默认"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "ninghai",
+  "links": [
+    {
+      "category": "skin",
+      "id": "ninghai@ninghai"
+    },
+    {
+      "category": "skin",
+      "id": "ninghai@ninghai_2"
+    },
+    {
+      "category": "skin",
+      "id": "ninghai@ninghai_3"
+    },
+    {
+      "category": "skin",
+      "id": "ninghai@ninghai_4"
+    },
+    {
+      "category": "skin",
+      "id": "ninghai@ninghai_5"
+    },
+    {
+      "category": "skin",
+      "id": "ninghai@ninghai_6"
+    },
+    {
+      "category": "skin",
+      "id": "ninghai@ninghai_7"
+    },
+    {
+      "category": "skin",
+      "id": "ninghai@ninghai_8"
+    },
+    {
+      "category": "skin",
+      "id": "ninghai@ninghai_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "宁海"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/ninghai.png",
+    "thumbnail_uri": "shipicon/ninghai.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "东煌"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "wuqi@wuqi_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "wuqi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "吾妻 · 细语春霞"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/wuqi_2.png",
+    "thumbnail_uri": "shipicon/wuqi_2.png"
+  },
+  "attributes": {
+    "舰船": "吾妻",
+    "舰种": "超巡",
+    "稀有度": "决战方案",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

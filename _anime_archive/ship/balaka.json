@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "balaka",
+  "links": [
+    {
+      "category": "skin",
+      "id": "balaka@balaka"
+    },
+    {
+      "category": "skin",
+      "id": "balaka@balaka_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "巴拉卡少校"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/balaka.png",
+    "thumbnail_uri": "shipicon/balaka.png"
+  },
+  "attributes": {
+    "舰种": "潜艇",
+    "稀有度": "超稀有",
+    "阵营": "撒丁帝国"
+  }
+}

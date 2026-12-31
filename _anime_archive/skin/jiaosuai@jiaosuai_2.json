@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "jiaosuai@jiaosuai_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "jiaosuai"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "焦苏埃·卡尔杜齐 · 定格的诗篇"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jiaosuai_2.png",
+    "thumbnail_uri": "shipicon/jiaosuai_2.png"
+  },
+  "attributes": {
+    "舰船": "焦苏埃·卡尔杜齐",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "撒丁帝国",
+    "换装类型": "换装"
+  }
+}

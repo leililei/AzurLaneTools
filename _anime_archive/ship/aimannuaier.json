@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "aimannuaier",
+  "links": [
+    {
+      "category": "skin",
+      "id": "aimannuaier@aimannuaier"
+    },
+    {
+      "category": "skin",
+      "id": "aimannuaier@aimannuaier_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "埃曼努埃尔·佩萨格诺"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aimannuaier.png",
+    "thumbnail_uri": "shipicon/aimannuaier.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "撒丁帝国"
+  }
+}

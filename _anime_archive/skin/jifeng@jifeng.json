@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "jifeng@jifeng",
+  "links": [
+    {
+      "category": "ship",
+      "id": "jifeng"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "矶风 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jifeng.png",
+    "thumbnail_uri": "shipicon/jifeng.png"
+  },
+  "attributes": {
+    "舰船": "矶风",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

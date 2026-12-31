@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "lieren_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "lieren_alter@lieren_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "猎人·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/lieren_alter.png",
+    "thumbnail_uri": "shipicon/lieren_alter.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "META"
+  }
+}

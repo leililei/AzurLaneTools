@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "wuqi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "wuqi@wuqi"
+    },
+    {
+      "category": "skin",
+      "id": "wuqi@wuqi_2"
+    },
+    {
+      "category": "skin",
+      "id": "wuqi@wuqi_3"
+    },
+    {
+      "category": "skin",
+      "id": "wuqi@wuqi_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "吾妻"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/wuqi.png",
+    "thumbnail_uri": "shipicon/wuqi.png"
+  },
+  "attributes": {
+    "舰种": "超巡",
+    "稀有度": "决战方案",
+    "阵营": "重樱"
+  }
+}

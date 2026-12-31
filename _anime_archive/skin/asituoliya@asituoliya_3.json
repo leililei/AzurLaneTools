@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "asituoliya@asituoliya_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "asituoliya"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿斯托利亚 · 清纯系辣妹？"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/asituoliya_3.png",
+    "thumbnail_uri": "shipicon/asituoliya_3.png"
+  },
+  "attributes": {
+    "舰船": "阿斯托利亚",
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

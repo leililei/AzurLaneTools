@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "liekexingdunii",
+  "links": [
+    {
+      "category": "skin",
+      "id": "liekexingdunii@liekexingdunii"
+    },
+    {
+      "category": "skin",
+      "id": "liekexingdunii@liekexingdunii_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "列克星敦II"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/liekexingdunii.png",
+    "thumbnail_uri": "shipicon/liekexingdunii.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "海上传奇",
+    "阵营": "白鹰"
+  }
+}

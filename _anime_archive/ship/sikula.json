@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "sikula",
+  "links": [
+    {
+      "category": "skin",
+      "id": "sikula@sikula"
+    },
+    {
+      "category": "skin",
+      "id": "sikula@sikula_2"
+    },
+    {
+      "category": "skin",
+      "id": "sikula@sikula_3"
+    },
+    {
+      "category": "skin",
+      "id": "sikula@sikula_4"
+    },
+    {
+      "category": "skin",
+      "id": "sikula@sikula_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "斯库拉"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/sikula.png",
+    "thumbnail_uri": "shipicon/sikula.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

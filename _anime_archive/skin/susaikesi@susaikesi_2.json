@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "susaikesi@susaikesi_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "susaikesi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "苏塞克斯 · 艳阳与郁金香"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/susaikesi_2.png",
+    "thumbnail_uri": "shipicon/susaikesi_2.png"
+  },
+  "attributes": {
+    "舰船": "苏塞克斯",
+    "舰种": "重巡",
+    "稀有度": "稀有",
+    "阵营": "皇家",
+    "换装类型": "换装"
+  }
+}

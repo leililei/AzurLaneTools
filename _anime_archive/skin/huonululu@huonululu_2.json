@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "huonululu@huonululu_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "huonululu"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "火奴鲁鲁 · 阳伞下的同桌"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/huonululu_2.png",
+    "thumbnail_uri": "shipicon/huonululu_2.png"
+  },
+  "attributes": {
+    "舰船": "火奴鲁鲁",
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

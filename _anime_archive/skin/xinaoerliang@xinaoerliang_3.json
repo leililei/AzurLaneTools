@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "xinaoerliang@xinaoerliang_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "xinaoerliang"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "新奥尔良 · 深夜的亲密触诊"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xinaoerliang_3.png",
+    "thumbnail_uri": "shipicon/xinaoerliang_3.png"
+  },
+  "attributes": {
+    "舰船": "新奥尔良",
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

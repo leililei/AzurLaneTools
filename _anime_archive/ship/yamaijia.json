@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yamaijia",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yamaijia@yamaijia"
+    },
+    {
+      "category": "skin",
+      "id": "yamaijia@yamaijia_2"
+    },
+    {
+      "category": "skin",
+      "id": "yamaijia@yamaijia_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "牙买加"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yamaijia.png",
+    "thumbnail_uri": "shipicon/yamaijia.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "皇家"
+  }
+}

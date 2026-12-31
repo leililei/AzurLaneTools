@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "sali@sali",
+  "links": [
+    {
+      "category": "ship",
+      "id": "sali"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "萨里 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/sali.png",
+    "thumbnail_uri": "shipicon/sali.png"
+  },
+  "attributes": {
+    "舰船": "萨里",
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "皇家",
+    "换装类型": "默认"
+  }
+}

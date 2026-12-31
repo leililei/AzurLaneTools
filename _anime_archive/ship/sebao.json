@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "sebao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "sebao@sebao"
+    },
+    {
+      "category": "skin",
+      "id": "sebao@sebao_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "瑟堡"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/sebao.png",
+    "thumbnail_uri": "shipicon/sebao.png"
+  },
+  "attributes": {
+    "舰种": "超巡",
+    "稀有度": "超稀有",
+    "阵营": "自由鸢尾"
+  }
+}

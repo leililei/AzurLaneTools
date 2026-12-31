@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "chaijun",
+  "links": [
+    {
+      "category": "skin",
+      "id": "chaijun@chaijun"
+    },
+    {
+      "category": "skin",
+      "id": "chaijun@chaijun_2"
+    },
+    {
+      "category": "skin",
+      "id": "chaijun@chaijun_3"
+    },
+    {
+      "category": "skin",
+      "id": "chaijun@chaijun_4"
+    },
+    {
+      "category": "skin",
+      "id": "chaijun@chaijun_5"
+    },
+    {
+      "category": "skin",
+      "id": "chaijun@chaijun_6"
+    },
+    {
+      "category": "skin",
+      "id": "chaijun@chaijun_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "柴郡"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/chaijun.png",
+    "thumbnail_uri": "shipicon/chaijun.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "最高方案",
+    "阵营": "皇家"
+  }
+}

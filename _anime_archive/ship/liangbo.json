@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "liangbo",
+  "links": [
+    {
+      "category": "skin",
+      "id": "liangbo@liangbo"
+    },
+    {
+      "category": "skin",
+      "id": "liangbo@liangbo_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "凉波"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/liangbo.png",
+    "thumbnail_uri": "shipicon/liangbo.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

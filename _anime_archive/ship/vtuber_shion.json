@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "vtuber_shion",
+  "links": [
+    {
+      "category": "skin",
+      "id": "vtuber_shion@vtuber_shion"
+    },
+    {
+      "category": "skin",
+      "id": "vtuber_shion@vtuber_shion_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "紫咲诗音"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/vtuber_shion.png",
+    "thumbnail_uri": "shipicon/vtuber_shion.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "hololive"
+  }
+}

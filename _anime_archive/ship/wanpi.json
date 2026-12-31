@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "wanpi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "wanpi@wanpi"
+    },
+    {
+      "category": "skin",
+      "id": "wanpi@wanpi_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "顽皮"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/wanpi.png",
+    "thumbnail_uri": "shipicon/wanpi.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "北方联合"
+  }
+}

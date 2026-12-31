@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "i168@i168_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "i168"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伊168 · 祭典之日！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/i168_2.png",
+    "thumbnail_uri": "shipicon/i168_2.png"
+  },
+  "attributes": {
+    "舰船": "伊168",
+    "舰种": "潜艇",
+    "稀有度": "超稀有",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

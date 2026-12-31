@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "chuannei@chuannei_g",
+  "links": [
+    {
+      "category": "ship",
+      "id": "chuannei"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "川内 · 川内.改"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/chuannei_g.png",
+    "thumbnail_uri": "shipicon/chuannei_g.png"
+  },
+  "attributes": {
+    "舰船": "川内",
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "重樱",
+    "换装类型": "改造"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "diguo@diguo_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "diguo"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "帝国 · 醉忘今宵"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/diguo_3.png",
+    "thumbnail_uri": "shipicon/diguo_3.png"
+  },
+  "attributes": {
+    "舰船": "帝国",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "撒丁帝国",
+    "换装类型": "换装"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "z25",
+  "links": [
+    {
+      "category": "skin",
+      "id": "z25@z25"
+    },
+    {
+      "category": "skin",
+      "id": "z25@z25_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "Z25"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/z25.png",
+    "thumbnail_uri": "shipicon/z25.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "铁血"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "haiyinlixi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "haiyinlixi@haiyinlixi"
+    },
+    {
+      "category": "skin",
+      "id": "haiyinlixi@haiyinlixi_2"
+    },
+    {
+      "category": "skin",
+      "id": "haiyinlixi@haiyinlixi_3"
+    },
+    {
+      "category": "skin",
+      "id": "haiyinlixi@haiyinlixi_4"
+    },
+    {
+      "category": "skin",
+      "id": "haiyinlixi@haiyinlixi_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "海因里希亲王"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/haiyinlixi.png",
+    "thumbnail_uri": "shipicon/haiyinlixi.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "铁血"
+  }
+}

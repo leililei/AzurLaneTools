@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "sisinai",
+  "links": [
+    {
+      "category": "skin",
+      "id": "sisinai@sisinai"
+    },
+    {
+      "category": "skin",
+      "id": "sisinai@sisinai_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "四糸乃"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/sisinai.png",
+    "thumbnail_uri": "shipicon/sisinai.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "超稀有",
+    "阵营": "Date A Live"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "guying",
+  "links": [
+    {
+      "category": "skin",
+      "id": "guying@guying"
+    },
+    {
+      "category": "skin",
+      "id": "guying@guying_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "古鹰"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/guying.png",
+    "thumbnail_uri": "shipicon/guying.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "普通",
+    "阵营": "重樱"
+  }
+}

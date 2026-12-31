@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "xiyatu@xiyatu_4",
+  "links": [
+    {
+      "category": "ship",
+      "id": "xiyatu"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "西雅图 · Sunfish Spell！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xiyatu_4.png",
+    "thumbnail_uri": "shipicon/xiyatu_4.png"
+  },
+  "attributes": {
+    "舰船": "西雅图",
+    "舰种": "轻巡",
+    "稀有度": "最高方案",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "aierdeliqi@aierdeliqi_4",
+  "links": [
+    {
+      "category": "ship",
+      "id": "aierdeliqi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "埃尔德里奇 · 正月的牵手"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aierdeliqi_4.png",
+    "thumbnail_uri": "shipicon/aierdeliqi_4.png"
+  },
+  "attributes": {
+    "舰船": "埃尔德里奇",
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "moye",
+  "links": [
+    {
+      "category": "skin",
+      "id": "moye@moye"
+    },
+    {
+      "category": "skin",
+      "id": "moye@moye_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "摩耶"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/moye.png",
+    "thumbnail_uri": "shipicon/moye.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "luoen",
+  "links": [
+    {
+      "category": "skin",
+      "id": "luoen@luoen"
+    },
+    {
+      "category": "skin",
+      "id": "luoen@luoen_2"
+    },
+    {
+      "category": "skin",
+      "id": "luoen@luoen_4"
+    },
+    {
+      "category": "skin",
+      "id": "luoen@luoen_5"
+    },
+    {
+      "category": "skin",
+      "id": "luoen@luoen_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "罗恩"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/luoen.png",
+    "thumbnail_uri": "shipicon/luoen.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "最高方案",
+    "阵营": "铁血"
+  }
+}

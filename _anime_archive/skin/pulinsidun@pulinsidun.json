@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "pulinsidun@pulinsidun",
+  "links": [
+    {
+      "category": "ship",
+      "id": "pulinsidun"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "普林斯顿 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/pulinsidun.png",
+    "thumbnail_uri": "shipicon/pulinsidun.png"
+  },
+  "attributes": {
+    "舰船": "普林斯顿",
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

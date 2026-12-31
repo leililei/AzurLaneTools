@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "hesitiya",
+  "links": [
+    {
+      "category": "skin",
+      "id": "hesitiya@hesitiya"
+    },
+    {
+      "category": "skin",
+      "id": "hesitiya@hesitiya_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "赫斯缇雅"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/hesitiya.png",
+    "thumbnail_uri": "shipicon/hesitiya.png"
+  },
+  "attributes": {
+    "舰种": "维修",
+    "稀有度": "超稀有",
+    "阵营": "danmachi"
+  }
+}

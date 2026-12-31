@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "batuoluomeiao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "batuoluomeiao@batuoluomeiao"
+    },
+    {
+      "category": "skin",
+      "id": "batuoluomeiao@batuoluomeiao_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "巴托洛梅奥·科莱奥尼"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/batuoluomeiao.png",
+    "thumbnail_uri": "shipicon/batuoluomeiao.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "撒丁帝国"
+  }
+}

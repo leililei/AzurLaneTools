@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "daqinghuayu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "daqinghuayu@daqinghuayu"
+    },
+    {
+      "category": "skin",
+      "id": "daqinghuayu@daqinghuayu_3"
+    },
+    {
+      "category": "skin",
+      "id": "daqinghuayu@daqinghuayu_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "大青花鱼"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/daqinghuayu.png",
+    "thumbnail_uri": "shipicon/daqinghuayu.png"
+  },
+  "attributes": {
+    "舰种": "潜艇",
+    "稀有度": "超稀有",
+    "阵营": "白鹰"
+  }
+}

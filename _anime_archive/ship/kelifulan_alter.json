@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kelifulan_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kelifulan_alter@kelifulan_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "克利夫兰·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kelifulan_alter.png",
+    "thumbnail_uri": "shipicon/kelifulan_alter.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "META"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "z28@z28_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "z28"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "Z28 · 新年大杂烩！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/z28_3.png",
+    "thumbnail_uri": "shipicon/z28_3.png"
+  },
+  "attributes": {
+    "舰船": "Z28",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "铁血",
+    "换装类型": "换装"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "suweiailuoxiya",
+  "links": [
+    {
+      "category": "skin",
+      "id": "suweiailuoxiya@suweiailuoxiya"
+    },
+    {
+      "category": "skin",
+      "id": "suweiailuoxiya@suweiailuoxiya_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "苏维埃罗西亚"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/suweiailuoxiya.png",
+    "thumbnail_uri": "shipicon/suweiailuoxiya.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "北方联合"
+  }
+}

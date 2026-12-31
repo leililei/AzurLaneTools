@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "dahuangfeng",
+  "links": [
+    {
+      "category": "skin",
+      "id": "dahuangfeng@dahuangfeng"
+    },
+    {
+      "category": "skin",
+      "id": "dahuangfeng@dahuangfeng_2"
+    },
+    {
+      "category": "skin",
+      "id": "dahuangfeng@dahuangfeng_3"
+    },
+    {
+      "category": "skin",
+      "id": "dahuangfeng@dahuangfeng_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "大黄蜂"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/dahuangfeng.png",
+    "thumbnail_uri": "shipicon/dahuangfeng.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

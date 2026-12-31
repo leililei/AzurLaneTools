@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "daiduo@daiduo",
+  "links": [
+    {
+      "category": "ship",
+      "id": "daiduo"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "黛朵 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/daiduo.png",
+    "thumbnail_uri": "shipicon/daiduo.png"
+  },
+  "attributes": {
+    "舰船": "黛朵",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "皇家",
+    "换装类型": "默认"
+  }
+}

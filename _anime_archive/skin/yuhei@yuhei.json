@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "yuhei@yuhei",
+  "links": [
+    {
+      "category": "ship",
+      "id": "yuhei"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "羽黑 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yuhei.png",
+    "thumbnail_uri": "shipicon/yuhei.png"
+  },
+  "attributes": {
+    "舰船": "羽黑",
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

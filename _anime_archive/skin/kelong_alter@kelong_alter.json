@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "kelong_alter@kelong_alter",
+  "links": [
+    {
+      "category": "ship",
+      "id": "kelong_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "科隆·META · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kelong_alter.png",
+    "thumbnail_uri": "shipicon/kelong_alter.png"
+  },
+  "attributes": {
+    "舰船": "科隆·META",
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "META",
+    "换装类型": "默认"
+  }
+}

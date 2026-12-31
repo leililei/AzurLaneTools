@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "lingbo",
+  "links": [
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_10"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_11"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_13"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_14"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_15"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_16"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_2"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_4"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_5"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_6"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_7"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_8"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_9"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_g"
+    },
+    {
+      "category": "skin",
+      "id": "lingbo@lingbo_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "绫波"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/lingbo.png",
+    "thumbnail_uri": "shipicon/lingbo.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

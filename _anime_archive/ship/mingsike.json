@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "mingsike",
+  "links": [
+    {
+      "category": "skin",
+      "id": "mingsike@mingsike"
+    },
+    {
+      "category": "skin",
+      "id": "mingsike@mingsike_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "明斯克"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/mingsike.png",
+    "thumbnail_uri": "shipicon/mingsike.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "北方联合"
+  }
+}

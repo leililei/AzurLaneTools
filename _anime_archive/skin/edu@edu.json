@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "edu@edu",
+  "links": [
+    {
+      "category": "ship",
+      "id": "edu"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "恶毒 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/edu.png",
+    "thumbnail_uri": "shipicon/edu.png"
+  },
+  "attributes": {
+    "舰船": "恶毒",
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "维希教廷",
+    "换装类型": "默认"
+  }
+}

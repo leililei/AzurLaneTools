@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "lulutiye@lulutiye",
+  "links": [
+    {
+      "category": "ship",
+      "id": "lulutiye"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "露露缇耶 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/lulutiye.png",
+    "thumbnail_uri": "shipicon/lulutiye.png"
+  },
+  "attributes": {
+    "舰船": "露露缇耶",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "传颂之物",
+    "换装类型": "默认"
+  }
+}

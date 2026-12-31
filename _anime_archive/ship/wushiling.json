@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "wushiling",
+  "links": [
+    {
+      "category": "skin",
+      "id": "wushiling@wushiling"
+    },
+    {
+      "category": "skin",
+      "id": "wushiling@wushiling_2"
+    },
+    {
+      "category": "skin",
+      "id": "wushiling@wushiling_3"
+    },
+    {
+      "category": "skin",
+      "id": "wushiling@wushiling_5"
+    },
+    {
+      "category": "skin",
+      "id": "wushiling@wushiling_6"
+    },
+    {
+      "category": "skin",
+      "id": "wushiling@wushiling_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "五十铃"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/wushiling.png",
+    "thumbnail_uri": "shipicon/wushiling.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

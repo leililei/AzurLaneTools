@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kelifulan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kelifulan@kelifulan"
+    },
+    {
+      "category": "skin",
+      "id": "kelifulan@kelifulan_2"
+    },
+    {
+      "category": "skin",
+      "id": "kelifulan@kelifulan_3"
+    },
+    {
+      "category": "skin",
+      "id": "kelifulan@kelifulan_4"
+    },
+    {
+      "category": "skin",
+      "id": "kelifulan@kelifulan_5"
+    },
+    {
+      "category": "skin",
+      "id": "kelifulan@kelifulan_6"
+    },
+    {
+      "category": "skin",
+      "id": "kelifulan@kelifulan_7"
+    },
+    {
+      "category": "skin",
+      "id": "kelifulan@kelifulan_8"
+    },
+    {
+      "category": "skin",
+      "id": "kelifulan@kelifulan_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "克利夫兰"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kelifulan.png",
+    "thumbnail_uri": "shipicon/kelifulan.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

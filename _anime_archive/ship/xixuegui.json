@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xixuegui",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xixuegui@xixuegui"
+    },
+    {
+      "category": "skin",
+      "id": "xixuegui@xixuegui_2"
+    },
+    {
+      "category": "skin",
+      "id": "xixuegui@xixuegui_3"
+    },
+    {
+      "category": "skin",
+      "id": "xixuegui@xixuegui_4"
+    },
+    {
+      "category": "skin",
+      "id": "xixuegui@xixuegui_5"
+    },
+    {
+      "category": "skin",
+      "id": "xixuegui@xixuegui_6"
+    },
+    {
+      "category": "skin",
+      "id": "xixuegui@xixuegui_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "吸血鬼"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xixuegui.png",
+    "thumbnail_uri": "shipicon/xixuegui.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kewei_younv",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kewei_younv@kewei_younv"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "小可畏"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kewei_younv.png",
+    "thumbnail_uri": "shipicon/kewei_younv.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "weiqita@weiqita_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "weiqita"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "威奇塔 · 万圣的支配者？"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/weiqita_3.png",
+    "thumbnail_uri": "shipicon/weiqita_3.png"
+  },
+  "attributes": {
+    "舰船": "威奇塔",
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

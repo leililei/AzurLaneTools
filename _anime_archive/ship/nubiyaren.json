@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "nubiyaren",
+  "links": [
+    {
+      "category": "skin",
+      "id": "nubiyaren@nubiyaren"
+    },
+    {
+      "category": "skin",
+      "id": "nubiyaren@nubiyaren_2"
+    },
+    {
+      "category": "skin",
+      "id": "nubiyaren@nubiyaren_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "努比亚人"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/nubiyaren.png",
+    "thumbnail_uri": "shipicon/nubiyaren.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "jinluhao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "jinluhao@jinluhao"
+    },
+    {
+      "category": "skin",
+      "id": "jinluhao@jinluhao_2"
+    },
+    {
+      "category": "skin",
+      "id": "jinluhao@jinluhao_3"
+    },
+    {
+      "category": "skin",
+      "id": "jinluhao@jinluhao_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "金鹿号"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jinluhao.png",
+    "thumbnail_uri": "shipicon/jinluhao.png"
+  },
+  "attributes": {
+    "舰种": "风帆",
+    "稀有度": "超稀有",
+    "阵营": "飓风"
+  }
+}

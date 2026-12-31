@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "yilishabai@yilishabai_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "yilishabai"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伊丽莎白女王 · A Night At The Stage"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yilishabai_3.png",
+    "thumbnail_uri": "shipicon/yilishabai_3.png"
+  },
+  "attributes": {
+    "舰船": "伊丽莎白女王",
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "皇家",
+    "换装类型": "换装"
+  }
+}

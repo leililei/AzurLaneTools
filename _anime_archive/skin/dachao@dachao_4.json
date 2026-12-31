@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "dachao@dachao_4",
+  "links": [
+    {
+      "category": "ship",
+      "id": "dachao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "大潮 · 新春福至"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/dachao_4.png",
+    "thumbnail_uri": "shipicon/dachao_4.png"
+  },
+  "attributes": {
+    "舰船": "大潮",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

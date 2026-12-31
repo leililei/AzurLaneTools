@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "hdn201",
+  "links": [
+    {
+      "category": "skin",
+      "id": "hdn201@hdn201"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "诺瓦露"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/hdn201.png",
+    "thumbnail_uri": "shipicon/hdn201.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "海王星"
+  }
+}

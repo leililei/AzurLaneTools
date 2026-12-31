@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "luao@luao",
+  "links": [
+    {
+      "category": "ship",
+      "id": "luao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "陆奥 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/luao.png",
+    "thumbnail_uri": "shipicon/luao.png"
+  },
+  "attributes": {
+    "舰船": "陆奥",
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "haerfude@haerfude_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "haerfude"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "哈尔福德 · 血族亲王的限定陪伴日"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/haerfude_2.png",
+    "thumbnail_uri": "shipicon/haerfude_2.png"
+  },
+  "attributes": {
+    "舰船": "哈尔福德",
+    "舰种": "驱逐",
+    "稀有度": "最高方案",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

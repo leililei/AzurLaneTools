@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "ruyue",
+  "links": [
+    {
+      "category": "skin",
+      "id": "ruyue@ruyue"
+    },
+    {
+      "category": "skin",
+      "id": "ruyue@ruyue_2"
+    },
+    {
+      "category": "skin",
+      "id": "ruyue@ruyue_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "如月"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/ruyue.png",
+    "thumbnail_uri": "shipicon/ruyue.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "普通",
+    "阵营": "重樱"
+  }
+}

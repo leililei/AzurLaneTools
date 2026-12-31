@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "haixiao_doa@haixiao_2_doa",
+  "links": [
+    {
+      "category": "ship",
+      "id": "haixiao_doa"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "海咲 · 金色的特别摄影"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/haixiao_2_doa.png",
+    "thumbnail_uri": "shipicon/haixiao_2_doa.png"
+  },
+  "attributes": {
+    "舰船": "海咲",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "维纳斯假期",
+    "换装类型": "换装"
+  }
+}

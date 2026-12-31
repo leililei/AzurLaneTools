@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "sunying",
+  "links": [
+    {
+      "category": "skin",
+      "id": "sunying@sunying"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "隼鹰"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/sunying.png",
+    "thumbnail_uri": "shipicon/sunying.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

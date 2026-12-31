@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "linuo",
+  "links": [
+    {
+      "category": "skin",
+      "id": "linuo@linuo"
+    },
+    {
+      "category": "skin",
+      "id": "linuo@linuo_2"
+    },
+    {
+      "category": "skin",
+      "id": "linuo@linuo_3"
+    },
+    {
+      "category": "skin",
+      "id": "linuo@linuo_4"
+    },
+    {
+      "category": "skin",
+      "id": "linuo@linuo_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "里诺"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/linuo.png",
+    "thumbnail_uri": "shipicon/linuo.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "白鹰"
+  }
+}

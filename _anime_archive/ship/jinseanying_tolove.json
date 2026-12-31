@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "jinseanying_tolove",
+  "links": [
+    {
+      "category": "skin",
+      "id": "jinseanying_tolove@jinseanying_tolove"
+    },
+    {
+      "category": "skin",
+      "id": "jinseanying_tolove@jinseanying_2_tolove"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "金色暗影"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jinseanying_tolove.png",
+    "thumbnail_uri": "shipicon/jinseanying_tolove.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "To LOVE-Ru"
+  }
+}

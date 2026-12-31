@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kuersike",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kuersike@kuersike"
+    },
+    {
+      "category": "skin",
+      "id": "kuersike@kuersike_2"
+    },
+    {
+      "category": "skin",
+      "id": "kuersike@kuersike_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "库尔斯克"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kuersike.png",
+    "thumbnail_uri": "shipicon/kuersike.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "北方联合"
+  }
+}

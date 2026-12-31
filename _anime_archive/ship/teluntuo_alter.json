@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "teluntuo_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "teluntuo_alter@teluntuo_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "特伦托·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/teluntuo_alter.png",
+    "thumbnail_uri": "shipicon/teluntuo_alter.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "META"
+  }
+}

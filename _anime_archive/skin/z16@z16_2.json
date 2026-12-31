@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "z16@z16_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "z16"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "Z16 · 必胜全垒打！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/z16_2.png",
+    "thumbnail_uri": "shipicon/z16_2.png"
+  },
+  "attributes": {
+    "舰船": "Z16",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "铁血",
+    "换装类型": "换装"
+  }
+}

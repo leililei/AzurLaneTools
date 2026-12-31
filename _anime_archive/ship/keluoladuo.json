@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "keluoladuo",
+  "links": [
+    {
+      "category": "skin",
+      "id": "keluoladuo@keluoladuo"
+    },
+    {
+      "category": "skin",
+      "id": "keluoladuo@keluoladuo_2"
+    },
+    {
+      "category": "skin",
+      "id": "keluoladuo@keluoladuo_3"
+    },
+    {
+      "category": "skin",
+      "id": "keluoladuo@keluoladuo_4"
+    },
+    {
+      "category": "skin",
+      "id": "keluoladuo@keluoladuo_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "科罗拉多"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/keluoladuo.png",
+    "thumbnail_uri": "shipicon/keluoladuo.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

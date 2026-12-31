@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "yangyan@yangyan_g",
+  "links": [
+    {
+      "category": "ship",
+      "id": "yangyan"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阳炎 · 阳炎.改"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yangyan_g.png",
+    "thumbnail_uri": "shipicon/yangyan_g.png"
+  },
+  "attributes": {
+    "舰船": "阳炎",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱",
+    "换装类型": "改造"
+  }
+}

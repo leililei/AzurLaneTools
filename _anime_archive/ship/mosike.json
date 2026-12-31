@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "mosike",
+  "links": [
+    {
+      "category": "skin",
+      "id": "mosike@mosike"
+    },
+    {
+      "category": "skin",
+      "id": "mosike@mosike_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "莫斯科"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/mosike.png",
+    "thumbnail_uri": "shipicon/mosike.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "海上传奇",
+    "阵营": "北方联合"
+  }
+}

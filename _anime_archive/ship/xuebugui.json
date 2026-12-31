@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xuebugui",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xuebugui@xuebugui"
+    },
+    {
+      "category": "skin",
+      "id": "xuebugui@xuebugui_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "雪不归"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xuebugui.png",
+    "thumbnail_uri": "shipicon/xuebugui.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "闪乱神乐"
+  }
+}

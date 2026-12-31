@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yongqi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yongqi@yongqi"
+    },
+    {
+      "category": "skin",
+      "id": "yongqi@yongqi_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "勇气"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yongqi.png",
+    "thumbnail_uri": "shipicon/yongqi.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

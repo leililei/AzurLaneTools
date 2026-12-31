@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "makesi@makesi_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "makesi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "马克斯·殷麦曼 · 宝藏与守护之龙"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/makesi_2.png",
+    "thumbnail_uri": "shipicon/makesi_2.png"
+  },
+  "attributes": {
+    "舰船": "马克斯·殷麦曼",
+    "舰种": "航母",
+    "稀有度": "决战方案",
+    "阵营": "铁血",
+    "换装类型": "换装",
+    "新增": "是"
+  }
+}

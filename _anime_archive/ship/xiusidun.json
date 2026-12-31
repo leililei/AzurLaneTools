@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xiusidun",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xiusidun@xiusidun"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "休斯敦"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xiusidun.png",
+    "thumbnail_uri": "shipicon/xiusidun.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

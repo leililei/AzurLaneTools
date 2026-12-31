@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "jiahezhanlie",
+  "links": [
+    {
+      "category": "skin",
+      "id": "jiahezhanlie@jiahezhanlie"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "加贺"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jiahezhanlie.png",
+    "thumbnail_uri": "shipicon/jiahezhanlie.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

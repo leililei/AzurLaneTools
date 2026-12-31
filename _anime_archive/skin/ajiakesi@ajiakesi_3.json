@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "ajiakesi@ajiakesi_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "ajiakesi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿贾克斯 · 节日的“特别奖励”"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/ajiakesi_3.png",
+    "thumbnail_uri": "shipicon/ajiakesi_3.png"
+  },
+  "attributes": {
+    "舰船": "阿贾克斯",
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "皇家",
+    "换装类型": "换装"
+  }
+}

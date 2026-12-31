@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "u2501",
+  "links": [
+    {
+      "category": "skin",
+      "id": "u2501@u2501"
+    },
+    {
+      "category": "skin",
+      "id": "u2501@u2501_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "U-2501"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/u2501.png",
+    "thumbnail_uri": "shipicon/u2501.png"
+  },
+  "attributes": {
+    "舰种": "潜艇",
+    "稀有度": "海上传奇",
+    "阵营": "铁血"
+  }
+}

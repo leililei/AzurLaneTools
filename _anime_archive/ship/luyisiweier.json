@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "luyisiweier",
+  "links": [
+    {
+      "category": "skin",
+      "id": "luyisiweier@luyisiweier"
+    },
+    {
+      "category": "skin",
+      "id": "luyisiweier@luyisiweier_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "路易斯维尔"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/luyisiweier.png",
+    "thumbnail_uri": "shipicon/luyisiweier.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

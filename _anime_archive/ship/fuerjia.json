@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "fuerjia",
+  "links": [
+    {
+      "category": "skin",
+      "id": "fuerjia@fuerjia"
+    },
+    {
+      "category": "skin",
+      "id": "fuerjia@fuerjia_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伏尔加"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/fuerjia.png",
+    "thumbnail_uri": "shipicon/fuerjia.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "北方联合"
+  }
+}

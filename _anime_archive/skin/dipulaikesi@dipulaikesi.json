@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "dipulaikesi@dipulaikesi",
+  "links": [
+    {
+      "category": "ship",
+      "id": "dipulaikesi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "迪普莱克斯 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/dipulaikesi.png",
+    "thumbnail_uri": "shipicon/dipulaikesi.png"
+  },
+  "attributes": {
+    "舰船": "迪普莱克斯",
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "维希教廷",
+    "换装类型": "默认"
+  }
+}

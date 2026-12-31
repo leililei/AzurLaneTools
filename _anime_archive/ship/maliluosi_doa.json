@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "maliluosi_doa",
+  "links": [
+    {
+      "category": "skin",
+      "id": "maliluosi_doa@maliluosi_doa"
+    },
+    {
+      "category": "skin",
+      "id": "maliluosi_doa@maliluosi_2_doa"
+    },
+    {
+      "category": "skin",
+      "id": "maliluosi_doa@maliluosi_3_doa"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "玛莉萝丝"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/maliluosi_doa.png",
+    "thumbnail_uri": "shipicon/maliluosi_doa.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "维纳斯假期"
+  }
+}

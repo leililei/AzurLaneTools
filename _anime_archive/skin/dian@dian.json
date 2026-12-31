@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "dian@dian",
+  "links": [
+    {
+      "category": "ship",
+      "id": "dian"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "电 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/dian.png",
+    "thumbnail_uri": "shipicon/dian.png"
+  },
+  "attributes": {
+    "舰船": "电",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "siwanshi@siwanshi_4",
+  "links": [
+    {
+      "category": "ship",
+      "id": "siwanshi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "四万十 · 优哉游哉的龙神大人"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/siwanshi_4.png",
+    "thumbnail_uri": "shipicon/siwanshi_4.png"
+  },
+  "attributes": {
+    "舰船": "四万十",
+    "舰种": "轻巡",
+    "稀有度": "最高方案",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

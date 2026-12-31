@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "youming@youming_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "youming"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "有明 · 四季团圆"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/youming_2.png",
+    "thumbnail_uri": "shipicon/youming_2.png"
+  },
+  "attributes": {
+    "舰船": "有明",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

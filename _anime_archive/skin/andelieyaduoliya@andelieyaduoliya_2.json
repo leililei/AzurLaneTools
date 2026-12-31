@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "andelieyaduoliya@andelieyaduoliya_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "andelieyaduoliya"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "安德烈亚·多利亚 · 安心舒适之旅"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/andelieyaduoliya_2.png",
+    "thumbnail_uri": "shipicon/andelieyaduoliya_2.png"
+  },
+  "attributes": {
+    "舰船": "安德烈亚·多利亚",
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "撒丁帝国",
+    "换装类型": "换装"
+  }
+}

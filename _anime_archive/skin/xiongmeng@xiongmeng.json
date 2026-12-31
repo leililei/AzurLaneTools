@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "xiongmeng@xiongmeng",
+  "links": [
+    {
+      "category": "ship",
+      "id": "xiongmeng"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "凶猛 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xiongmeng.png",
+    "thumbnail_uri": "shipicon/xiongmeng.png"
+  },
+  "attributes": {
+    "舰船": "凶猛",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "北方联合",
+    "换装类型": "默认"
+  }
+}

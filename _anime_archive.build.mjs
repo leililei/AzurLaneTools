@@ -8,8 +8,8 @@
  *   _anime_archive.manifest.json
  *   _anime_archive/ship/_index.json
  *   _anime_archive/skin/_index.json
- *   ship/{encodeURIComponent(id)}.json
- *   skin/{encodeURIComponent(id)}.json
+ *   _anime_archive/ship/{id}.json
+ *   _anime_archive/skin/{id}.json
  *
  * 图标只使用已确认可用的 {CDN}/shipicon/{painting}.png，不打包、不代理图片。
  * 仅依赖 Node 18+ 内置模块与全局 fetch。
@@ -26,12 +26,12 @@ const OFFLINE_DATA_DIR = path.join(REPO_ROOT, '.research', 'azur');
 
 const CDN_ORIGIN = 'https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev';
 const DATA_DIR_URL = `${CDN_ORIGIN}/data`;
-const ICON_DIR_URL = `${CDN_ORIGIN}/shipicon`;
+const ASSET_BASE_URI = `${CDN_ORIGIN}/`;
 const SOURCE_FILES = ['option', 'ship', 'skin', 'new'];
 const METADATA_REL = '_anime_archive.manifest.json';
 const SHARD_DIR = '_anime_archive';
 const SHARD_REL = (category) => `${SHARD_DIR}/${category}/_index.json`;
-const ITEM_REL = (category, id) => `${category}/${id}.json`;
+const ITEM_REL = (category, id) => `${SHARD_DIR}/${category}/${id}.json`;
 const ITEM_ID_RE = /^[A-Za-z0-9_.@-]+$/;
 const ITEM_CATEGORIES = ['ship', 'skin'];
 
@@ -42,12 +42,10 @@ const SUPPORTED_LOCALES = ['zh-CN'];
 const SHIP_CATEGORY = {
   key: 'ship',
   name_i18n: { 'zh-CN': '舰船', 'en-US': 'Ships' },
-  uri: SHARD_REL('ship'),
 };
 const SKIN_CATEGORY = {
   key: 'skin',
   name_i18n: { 'zh-CN': '换装', 'en-US': 'Skins' },
-  uri: SHARD_REL('skin'),
 };
 const SKIN_TYPE_ORDER = { 默认: 0, 换装: 1, 改造: 2, 誓约: 3 };
 const SKIN_TYPES = Object.keys(SKIN_TYPE_ORDER);
@@ -407,29 +405,24 @@ function readPainting(value, label) {
   return value;
 }
 
-const ICON_PATH_RE = /^\/shipicon\/([A-Za-z0-9_.-]+)\.png$/;
+const ICON_PATH_RE = /^shipicon\/([A-Za-z0-9_.-]+)\.png$/;
 
-function iconUrl(painting) {
-  return `${ICON_DIR_URL}/${encodeURIComponent(painting)}.png`;
+function iconUri(painting) {
+  return `shipicon/${encodeURIComponent(painting)}.png`;
 }
 
-/** 返回合法图标 URL 对应的 painting；不合法返回 null。 */
-function paintingFromIconUrl(value) {
+/** 返回合法相对图标 URI 对应的 painting；不合法返回 null。 */
+function paintingFromIconUri(value) {
   if (typeof value !== 'string') return null;
-  let parsed;
-  try {
-    parsed = new URL(value);
-  } catch {
-    return null;
-  }
-  if (parsed.protocol !== 'https:' || parsed.origin !== CDN_ORIGIN) return null;
-  if (parsed.search !== '' || parsed.hash !== '' || parsed.username !== '' || parsed.password !== '') return null;
-  if (parsed.pathname.includes('%')) return null;
-  const match = ICON_PATH_RE.exec(parsed.pathname);
+  const match = ICON_PATH_RE.exec(value);
   if (!match) return null;
   const painting = match[1];
   if (painting === '.' || painting === '..') return null;
   return painting;
+}
+
+function resolveAssetUrl(uri) {
+  return new URL(uri, ASSET_BASE_URI).href;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -763,7 +756,7 @@ function buildCatalog(raw) {
 /* -------------------------------------------------------------------------- */
 
 function renderShipItem(ship) {
-  const uri = iconUrl(ship.painting);
+  const uri = iconUri(ship.painting);
   const attributes = {
     舰种: ship.typeName,
     稀有度: ship.rarityName,
@@ -783,7 +776,7 @@ function renderShipItem(ship) {
 }
 
 function renderSkinItem(skin, ship) {
-  const uri = iconUrl(skin.painting);
+  const uri = iconUri(skin.painting);
   const attributes = {
     舰船: ship.name,
     舰种: ship.typeName,
@@ -892,18 +885,16 @@ function buildBundle(catalog) {
     game_id: GAME_ID,
     game_name_i18n: { ...GAME_NAME_I18N },
     locales: [...SUPPORTED_LOCALES],
-    base_uri: './',
+    base_uri: ASSET_BASE_URI,
     shards: [
       {
         category: SHIP_CATEGORY.key,
         category_name_i18n: { ...SHIP_CATEGORY.name_i18n },
-        uri: SHIP_CATEGORY.uri,
         count: shipItems.length,
       },
       {
         category: SKIN_CATEGORY.key,
         category_name_i18n: { ...SKIN_CATEGORY.name_i18n },
-        uri: SKIN_CATEGORY.uri,
         count: skinItems.length,
       },
     ],
@@ -1030,7 +1021,7 @@ async function findStaleItemFiles(outDir, bundle) {
   const expected = new Set(bundle.itemDetails.keys());
   const stale = [];
   for (const category of ITEM_CATEGORIES) {
-    const dir = path.join(outDir, category);
+    const dir = path.join(outDir, SHARD_DIR, category);
     let entries;
     try {
       entries = await readdir(dir, { withFileTypes: true });
@@ -1040,7 +1031,8 @@ async function findStaleItemFiles(outDir, bundle) {
     }
     for (const entry of entries) {
       if (!entry.isFile() || !entry.name.endsWith('.json')) continue;
-      const rel = `${category}/${entry.name}`;
+      if (entry.name === '_index.json') continue;
+      const rel = `${SHARD_DIR}/${category}/${entry.name}`;
       if (!expected.has(rel)) stale.push(rel);
     }
   }
@@ -1106,14 +1098,11 @@ function validateBundleShape(parsed) {
     if (refs.has(ref.category)) add(`${label}：分类 ${ref.category} 重复`);
     refs.set(ref.category, ref);
     if (!isI18nText(ref.category_name_i18n)) add(`${label}.category_name_i18n 必须是至少含一种非空语言的字符串映射`);
-    if (!isNonEmptyString(ref.uri)) add(`${label}.uri 必须是非空字符串`);
     if (!Number.isInteger(ref.count) || ref.count < 0) add(`${label}.count 必须是非负整数`);
   });
   for (const category of ITEM_CATEGORIES) {
     if (!refs.has(category)) add(`${METADATA_REL}：缺少分类 ${category} 的引用`);
-    else if (refs.get(category).uri !== SHARD_REL(category)) {
-      add(`${METADATA_REL}：分类 ${category} 的 uri 应为 ${JSON.stringify(SHARD_REL(category))}`);
-    }
+    else if (refs.get(category).uri !== undefined) add(`${METADATA_REL}：分类 ${category} 不应再写 uri 字段`);
   }
   for (const category of refs.keys()) {
     if (!ITEM_CATEGORIES.includes(category)) add(`${METADATA_REL}：存在本适配器不支持分类 ${category}`);
@@ -1161,8 +1150,8 @@ function validateBundleShape(parsed) {
       }
       if (item.category !== category) add(`${where}.category 必须等于 ${JSON.stringify(category)}`);
       if (!isI18nText(item.name_i18n)) add(`${where}.name_i18n 必须是至少含一种非空语言的字符串映射`);
-      if (!isNonEmptyString(item.thumbnail_uri) || !paintingFromIconUrl(item.thumbnail_uri)) {
-        add(`${where}.thumbnail_uri 不是受支持的 CDN 图标 URL`);
+      if (!isNonEmptyString(item.thumbnail_uri) || !paintingFromIconUri(item.thumbnail_uri)) {
+        add(`${where}.thumbnail_uri 不是受支持的相对图标 URI`);
       }
       if (item.attributes !== undefined) {
         if (!isPlainObject(item.attributes)) add(`${where}.attributes 必须是对象`);
@@ -1208,8 +1197,8 @@ function validateBundleShape(parsed) {
       if (!isPlainObject(item.asset)) add(`${where}：asset 必须是对象`);
       else {
         if (item.asset.type !== 'image') add(`${where}：asset.type 必须为 "image"`);
-        if (!paintingFromIconUrl(item.asset.uri)) add(`${where}：asset.uri 不是受支持的 CDN 图标 URL`);
-        if (item.asset.thumbnail_uri !== undefined && !paintingFromIconUrl(item.asset.thumbnail_uri)) add(`${where}：asset.thumbnail_uri 不是受支持的 CDN 图标 URL`);
+        if (!paintingFromIconUri(item.asset.uri)) add(`${where}：asset.uri 不是受支持的相对图标 URI`);
+        if (item.asset.thumbnail_uri !== undefined && !paintingFromIconUri(item.asset.thumbnail_uri)) add(`${where}：asset.thumbnail_uri 不是受支持的相对图标 URI`);
         for (const dimension of ['width', 'height']) {
           if (item.asset[dimension] !== undefined && (!Number.isInteger(item.asset[dimension]) || item.asset[dimension] <= 0)) {
             add(`${where}：asset.${dimension} 必须是正整数`);
@@ -1310,7 +1299,7 @@ function evenlySpaced(list, count) {
 
 function pickImageSample(parsed, limit) {
   if (limit <= 0) return [];
-  const urlsOf = (items) => [...new Set([...items.values()].map((item) => item.asset.uri))];
+  const urlsOf = (items) => [...new Set([...items.values()].map((item) => resolveAssetUrl(item.asset.uri)))];
   const shipUrls = urlsOf(parsed.items.ship);
   const skinUrls = urlsOf(parsed.items.skin);
   const chosen = [];
@@ -1483,7 +1472,7 @@ async function runGenerate(opts, expected) {
   log(
     `实际产物自检通过：ship ${summary.shipCount} 条、skin ${summary.skinCount} 条，共 ${summary.itemCount} 条 / ` +
       `${summary.uniqueIdCount} 个唯一 id / ${summary.uniqueImageUrlCount} 个唯一图标 URL；` +
-      'id 唯一、count 与 items.length 一致、URL 全为 CDN 绝对地址、links 引用有效、全部条目与源数据 key 一一对应',
+      'id 唯一、count 与 items.length 一致、图片 URI 相对 base_uri、links 引用有效、全部条目与源数据 key 一一对应',
   );
   if (opts.headSample > 0) await runImageHeadCheck(actual, opts.headSample);
   else log('图片抽检：已跳过（--offline / --no-image-check / --head-sample 0）');

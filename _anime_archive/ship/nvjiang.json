@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "nvjiang",
+  "links": [
+    {
+      "category": "skin",
+      "id": "nvjiang@nvjiang"
+    },
+    {
+      "category": "skin",
+      "id": "nvjiang@nvjiang_2"
+    },
+    {
+      "category": "skin",
+      "id": "nvjiang@nvjiang_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "女将"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/nvjiang.png",
+    "thumbnail_uri": "shipicon/nvjiang.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "皇家"
+  }
+}

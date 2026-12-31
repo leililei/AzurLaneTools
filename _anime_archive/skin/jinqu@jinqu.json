@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "jinqu@jinqu",
+  "links": [
+    {
+      "category": "ship",
+      "id": "jinqu"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "进取 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jinqu.png",
+    "thumbnail_uri": "shipicon/jinqu.png"
+  },
+  "attributes": {
+    "舰船": "进取",
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "皇家",
+    "换装类型": "默认"
+  }
+}

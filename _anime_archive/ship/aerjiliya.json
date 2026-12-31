@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "aerjiliya",
+  "links": [
+    {
+      "category": "skin",
+      "id": "aerjiliya@aerjiliya"
+    },
+    {
+      "category": "skin",
+      "id": "aerjiliya@aerjiliya_2"
+    },
+    {
+      "category": "skin",
+      "id": "aerjiliya@aerjiliya_3"
+    },
+    {
+      "category": "skin",
+      "id": "aerjiliya@aerjiliya_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿尔及利亚"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aerjiliya.png",
+    "thumbnail_uri": "shipicon/aerjiliya.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "维希教廷"
+  }
+}

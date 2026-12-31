@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "lafeier@lafeier",
+  "links": [
+    {
+      "category": "ship",
+      "id": "lafeier"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "拉斐尔 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/lafeier.png",
+    "thumbnail_uri": "shipicon/lafeier.png"
+  },
+  "attributes": {
+    "舰船": "拉斐尔",
+    "舰种": "战列",
+    "稀有度": "海上传奇",
+    "阵营": "撒丁帝国",
+    "换装类型": "默认"
+  }
+}

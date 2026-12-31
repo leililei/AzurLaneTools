@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "jiahe",
+  "links": [
+    {
+      "category": "skin",
+      "id": "jiahe@jiahe"
+    },
+    {
+      "category": "skin",
+      "id": "jiahe@jiahe_2"
+    },
+    {
+      "category": "skin",
+      "id": "jiahe@jiahe_3"
+    },
+    {
+      "category": "skin",
+      "id": "jiahe@jiahe_4"
+    },
+    {
+      "category": "skin",
+      "id": "jiahe@jiahe_5"
+    },
+    {
+      "category": "skin",
+      "id": "jiahe@jiahe_6"
+    },
+    {
+      "category": "skin",
+      "id": "jiahe@jiahe_7"
+    },
+    {
+      "category": "skin",
+      "id": "jiahe@jiahe_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "加贺"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jiahe.png",
+    "thumbnail_uri": "shipicon/jiahe.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

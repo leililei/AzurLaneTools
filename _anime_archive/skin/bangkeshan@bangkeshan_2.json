@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "bangkeshan@bangkeshan_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "bangkeshan"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "邦克山 · 纵情假日"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/bangkeshan_2.png",
+    "thumbnail_uri": "shipicon/bangkeshan_2.png"
+  },
+  "attributes": {
+    "舰船": "邦克山",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

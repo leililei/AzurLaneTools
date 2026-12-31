@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "yunxian@yunxian",
+  "links": [
+    {
+      "category": "ship",
+      "id": "yunxian"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "云仙 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yunxian.png",
+    "thumbnail_uri": "shipicon/yunxian.png"
+  },
+  "attributes": {
+    "舰船": "云仙",
+    "舰种": "重巡",
+    "稀有度": "海上传奇",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

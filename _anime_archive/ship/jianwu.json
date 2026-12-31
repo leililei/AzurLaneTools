@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "jianwu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "jianwu@jianwu"
+    },
+    {
+      "category": "skin",
+      "id": "jianwu@jianwu_2"
+    },
+    {
+      "category": "skin",
+      "id": "jianwu@jianwu_3"
+    },
+    {
+      "category": "skin",
+      "id": "jianwu@jianwu_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "建武"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jianwu.png",
+    "thumbnail_uri": "shipicon/jianwu.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "超稀有",
+    "阵营": "东煌"
+  }
+}

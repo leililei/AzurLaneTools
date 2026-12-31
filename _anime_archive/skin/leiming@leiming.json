@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "leiming@leiming",
+  "links": [
+    {
+      "category": "ship",
+      "id": "leiming"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "雷鸣 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/leiming.png",
+    "thumbnail_uri": "shipicon/leiming.png"
+  },
+  "attributes": {
+    "舰船": "雷鸣",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "北方联合",
+    "换装类型": "默认"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "lei",
+  "links": [
+    {
+      "category": "skin",
+      "id": "lei@lei"
+    },
+    {
+      "category": "skin",
+      "id": "lei@lei_2"
+    },
+    {
+      "category": "skin",
+      "id": "lei@lei_3"
+    },
+    {
+      "category": "skin",
+      "id": "lei@lei_4"
+    },
+    {
+      "category": "skin",
+      "id": "lei@lei_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "雷"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/lei.png",
+    "thumbnail_uri": "shipicon/lei.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

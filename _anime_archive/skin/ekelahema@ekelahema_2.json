@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "ekelahema@ekelahema_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "ekelahema"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "俄克拉荷马 · 炸裂变身大作战！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/ekelahema_2.png",
+    "thumbnail_uri": "shipicon/ekelahema_2.png"
+  },
+  "attributes": {
+    "舰船": "俄克拉荷马",
+    "舰种": "战列",
+    "稀有度": "普通",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

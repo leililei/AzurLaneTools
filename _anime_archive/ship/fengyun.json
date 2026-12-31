@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "fengyun",
+  "links": [
+    {
+      "category": "skin",
+      "id": "fengyun@fengyun"
+    },
+    {
+      "category": "skin",
+      "id": "fengyun@fengyun_2"
+    },
+    {
+      "category": "skin",
+      "id": "fengyun@fengyun_3"
+    },
+    {
+      "category": "skin",
+      "id": "fengyun@fengyun_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "风云"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/fengyun.png",
+    "thumbnail_uri": "shipicon/fengyun.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "重樱"
+  }
+}

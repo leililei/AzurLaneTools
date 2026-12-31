@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "abuluqi@abuluqi",
+  "links": [
+    {
+      "category": "ship",
+      "id": "abuluqi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿布鲁齐公爵 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/abuluqi.png",
+    "thumbnail_uri": "shipicon/abuluqi.png"
+  },
+  "attributes": {
+    "舰船": "阿布鲁齐公爵",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "撒丁帝国",
+    "换装类型": "默认"
+  }
+}

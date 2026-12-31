@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "wudao@wudao",
+  "links": [
+    {
+      "category": "ship",
+      "id": "wudao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "雾岛 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/wudao.png",
+    "thumbnail_uri": "shipicon/wudao.png"
+  },
+  "attributes": {
+    "舰船": "雾岛",
+    "舰种": "战巡",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

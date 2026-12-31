@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "yamei@yamei_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "yamei"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "双海亚美 · 大太鼓、夏之华"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yamei_2.png",
+    "thumbnail_uri": "shipicon/yamei_2.png"
+  },
+  "attributes": {
+    "舰船": "双海亚美",
+    "舰种": "潜艇",
+    "稀有度": "精锐",
+    "阵营": "偶像大师",
+    "换装类型": "换装"
+  }
+}

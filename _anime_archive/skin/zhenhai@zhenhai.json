@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "zhenhai@zhenhai",
+  "links": [
+    {
+      "category": "ship",
+      "id": "zhenhai"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "镇海 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/zhenhai.png",
+    "thumbnail_uri": "shipicon/zhenhai.png"
+  },
+  "attributes": {
+    "舰船": "镇海",
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "东煌",
+    "换装类型": "默认"
+  }
+}

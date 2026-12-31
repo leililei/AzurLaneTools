@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "rexin",
+  "links": [
+    {
+      "category": "skin",
+      "id": "rexin@rexin"
+    },
+    {
+      "category": "skin",
+      "id": "rexin@rexin_2"
+    },
+    {
+      "category": "skin",
+      "id": "rexin@rexin_3"
+    },
+    {
+      "category": "skin",
+      "id": "rexin@rexin_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "热心"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/rexin.png",
+    "thumbnail_uri": "shipicon/rexin.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "皇家"
+  }
+}

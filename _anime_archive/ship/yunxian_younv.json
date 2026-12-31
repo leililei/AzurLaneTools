@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yunxian_younv",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yunxian_younv@yunxian_younv"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "小云仙"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yunxian_younv.png",
+    "thumbnail_uri": "shipicon/yunxian_younv.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

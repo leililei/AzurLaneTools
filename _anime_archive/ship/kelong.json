@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kelong",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kelong@kelong"
+    },
+    {
+      "category": "skin",
+      "id": "kelong@kelong_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "科隆"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kelong.png",
+    "thumbnail_uri": "shipicon/kelong.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "普通",
+    "阵营": "铁血"
+  }
+}

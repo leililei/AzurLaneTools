@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "gongzhu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "gongzhu@gongzhu"
+    },
+    {
+      "category": "skin",
+      "id": "gongzhu@gongzhu_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "公主"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/gongzhu.png",
+    "thumbnail_uri": "shipicon/gongzhu.png"
+  },
+  "attributes": {
+    "舰种": "运输",
+    "稀有度": "超稀有",
+    "阵营": "SSSS"
+  }
+}

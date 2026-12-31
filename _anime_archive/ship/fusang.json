@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "fusang",
+  "links": [
+    {
+      "category": "skin",
+      "id": "fusang@fusang"
+    },
+    {
+      "category": "skin",
+      "id": "fusang@fusang_2"
+    },
+    {
+      "category": "skin",
+      "id": "fusang@fusang_3"
+    },
+    {
+      "category": "skin",
+      "id": "fusang@fusang_g"
+    },
+    {
+      "category": "skin",
+      "id": "fusang@fusang_h"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "扶桑"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/fusang.png",
+    "thumbnail_uri": "shipicon/fusang.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

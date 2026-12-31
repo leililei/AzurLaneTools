@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "saili",
+  "links": [
+    {
+      "category": "skin",
+      "id": "saili@saili"
+    },
+    {
+      "category": "skin",
+      "id": "saili@saili_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "赛莉·古劳斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/saili.png",
+    "thumbnail_uri": "shipicon/saili.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "精锐",
+    "阵营": "Atelier Ryza"
+  }
+}

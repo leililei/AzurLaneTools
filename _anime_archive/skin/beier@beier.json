@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "beier@beier",
+  "links": [
+    {
+      "category": "ship",
+      "id": "beier"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "贝尔 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/beier.png",
+    "thumbnail_uri": "shipicon/beier.png"
+  },
+  "attributes": {
+    "舰船": "贝尔",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

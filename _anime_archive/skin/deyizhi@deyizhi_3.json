@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "deyizhi@deyizhi_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "deyizhi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "德意志 · 艳阳下的“福利”时间"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/deyizhi_3.png",
+    "thumbnail_uri": "shipicon/deyizhi_3.png"
+  },
+  "attributes": {
+    "舰船": "德意志",
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "铁血",
+    "换装类型": "换装"
+  }
+}

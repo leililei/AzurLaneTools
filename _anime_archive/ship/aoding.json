@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "aoding",
+  "links": [
+    {
+      "category": "skin",
+      "id": "aoding@aoding"
+    },
+    {
+      "category": "skin",
+      "id": "aoding@aoding_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "奥丁"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aoding.png",
+    "thumbnail_uri": "shipicon/aoding.png"
+  },
+  "attributes": {
+    "舰种": "战巡",
+    "稀有度": "最高方案",
+    "阵营": "铁血"
+  }
+}

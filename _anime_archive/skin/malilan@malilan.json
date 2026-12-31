@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "malilan@malilan",
+  "links": [
+    {
+      "category": "ship",
+      "id": "malilan"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "马里兰 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/malilan.png",
+    "thumbnail_uri": "shipicon/malilan.png"
+  },
+  "attributes": {
+    "舰船": "马里兰",
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

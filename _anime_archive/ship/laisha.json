@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "laisha",
+  "links": [
+    {
+      "category": "skin",
+      "id": "laisha@laisha"
+    },
+    {
+      "category": "skin",
+      "id": "laisha@laisha_2"
+    },
+    {
+      "category": "skin",
+      "id": "laisha@laisha_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "莱莎琳·斯托特"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/laisha.png",
+    "thumbnail_uri": "shipicon/laisha.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "Atelier Ryza"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "telinida",
+  "links": [
+    {
+      "category": "skin",
+      "id": "telinida@telinida"
+    },
+    {
+      "category": "skin",
+      "id": "telinida@telinida_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "特立尼达"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/telinida.png",
+    "thumbnail_uri": "shipicon/telinida.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

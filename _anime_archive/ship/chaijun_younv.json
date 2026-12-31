@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "chaijun_younv",
+  "links": [
+    {
+      "category": "skin",
+      "id": "chaijun_younv@chaijun_younv"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "小柴郡"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/chaijun_younv.png",
+    "thumbnail_uri": "shipicon/chaijun_younv.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "皇家"
+  }
+}

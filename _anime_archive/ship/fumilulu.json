@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "fumilulu",
+  "links": [
+    {
+      "category": "skin",
+      "id": "fumilulu@fumilulu"
+    },
+    {
+      "category": "skin",
+      "id": "fumilulu@fumilulu_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "芙米露露"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/fumilulu.png",
+    "thumbnail_uri": "shipicon/fumilulu.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "精锐",
+    "阵营": "传颂之物"
+  }
+}

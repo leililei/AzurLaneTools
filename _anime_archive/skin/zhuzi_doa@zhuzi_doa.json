@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "zhuzi_doa@zhuzi_doa",
+  "links": [
+    {
+      "category": "ship",
+      "id": "zhuzi_doa"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "筑紫 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/zhuzi_doa.png",
+    "thumbnail_uri": "shipicon/zhuzi_doa.png"
+  },
+  "attributes": {
+    "舰船": "筑紫",
+    "舰种": "驱逐",
+    "稀有度": "超稀有",
+    "阵营": "维纳斯假期",
+    "换装类型": "默认"
+  }
+}

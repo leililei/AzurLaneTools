@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "bominghan@bominghan_4",
+  "links": [
+    {
+      "category": "ship",
+      "id": "bominghan"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伯明翰 · 瑞雪丰年"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/bominghan_4.png",
+    "thumbnail_uri": "shipicon/bominghan_4.png"
+  },
+  "attributes": {
+    "舰船": "伯明翰",
+    "舰种": "轻巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

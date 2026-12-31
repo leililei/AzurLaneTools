@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "bolisi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "bolisi@bolisi"
+    },
+    {
+      "category": "skin",
+      "id": "bolisi@bolisi_2"
+    },
+    {
+      "category": "skin",
+      "id": "bolisi@bolisi_3"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "印第安纳波利斯"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/bolisi.png",
+    "thumbnail_uri": "shipicon/bolisi.png"
+  },
+  "attributes": {
+    "舰种": "重巡",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

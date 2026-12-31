@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "guangrong_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "guangrong_alter@guangrong_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "光荣·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/guangrong_alter.png",
+    "thumbnail_uri": "shipicon/guangrong_alter.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "META"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yuekechengii",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yuekechengii@yuekechengii"
+    },
+    {
+      "category": "skin",
+      "id": "yuekechengii@yuekechengii_2"
+    },
+    {
+      "category": "skin",
+      "id": "yuekechengii@yuekechengii_3"
+    },
+    {
+      "category": "skin",
+      "id": "yuekechengii@yuekechengii_4"
+    },
+    {
+      "category": "skin",
+      "id": "yuekechengii@yuekechengii_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "约克城II"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yuekechengii.png",
+    "thumbnail_uri": "shipicon/yuekechengii.png"
+  },
+  "attributes": {
+    "舰种": "航母",
+    "稀有度": "海上传奇",
+    "阵营": "白鹰"
+  }
+}

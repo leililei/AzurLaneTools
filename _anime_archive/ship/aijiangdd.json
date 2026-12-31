@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "aijiangdd",
+  "links": [
+    {
+      "category": "skin",
+      "id": "aijiangdd@aijiangdd"
+    },
+    {
+      "category": "skin",
+      "id": "aijiangdd@aijiangdd_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "绊爱"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aijiangdd.png",
+    "thumbnail_uri": "shipicon/aijiangdd.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "KizunaAI"
+  }
+}

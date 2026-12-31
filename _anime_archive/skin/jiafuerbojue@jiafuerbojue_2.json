@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "jiafuerbojue@jiafuerbojue_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "jiafuerbojue"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "加富尔伯爵 · 激战的盛夏海滩"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/jiafuerbojue_2.png",
+    "thumbnail_uri": "shipicon/jiafuerbojue_2.png"
+  },
+  "attributes": {
+    "舰船": "加富尔伯爵",
+    "舰种": "战列",
+    "稀有度": "稀有",
+    "阵营": "撒丁帝国",
+    "换装类型": "换装"
+  }
+}

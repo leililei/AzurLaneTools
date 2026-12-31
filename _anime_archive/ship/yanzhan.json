@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yanzhan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yanzhan@yanzhan"
+    },
+    {
+      "category": "skin",
+      "id": "yanzhan@yanzhan_2"
+    },
+    {
+      "category": "skin",
+      "id": "yanzhan@yanzhan_3"
+    },
+    {
+      "category": "skin",
+      "id": "yanzhan@yanzhan_4"
+    },
+    {
+      "category": "skin",
+      "id": "yanzhan@yanzhan_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "厌战"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yanzhan.png",
+    "thumbnail_uri": "shipicon/yanzhan.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "超稀有",
+    "阵营": "皇家"
+  }
+}

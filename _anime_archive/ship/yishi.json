@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "yishi",
+  "links": [
+    {
+      "category": "skin",
+      "id": "yishi@yishi"
+    },
+    {
+      "category": "skin",
+      "id": "yishi@yishi_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伊势"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yishi.png",
+    "thumbnail_uri": "shipicon/yishi.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

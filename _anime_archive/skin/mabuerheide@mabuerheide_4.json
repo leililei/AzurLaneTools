@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "mabuerheide@mabuerheide_4",
+  "links": [
+    {
+      "category": "ship",
+      "id": "mabuerheide"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "马布尔黑德 · 29.5日的赏月时间"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/mabuerheide_4.png",
+    "thumbnail_uri": "shipicon/mabuerheide_4.png"
+  },
+  "attributes": {
+    "舰船": "马布尔黑德",
+    "舰种": "轻巡",
+    "稀有度": "稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

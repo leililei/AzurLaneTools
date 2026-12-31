@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "ximu@ximu_3",
+  "links": [
+    {
+      "category": "ship",
+      "id": "ximu"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "夕暮 · 夕暮春华"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/ximu_3.png",
+    "thumbnail_uri": "shipicon/ximu_3.png"
+  },
+  "attributes": {
+    "舰船": "夕暮",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

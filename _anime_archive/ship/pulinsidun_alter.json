@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "pulinsidun_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "pulinsidun_alter@pulinsidun_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "普林斯顿·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/pulinsidun_alter.png",
+    "thumbnail_uri": "shipicon/pulinsidun_alter.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "META"
+  }
+}

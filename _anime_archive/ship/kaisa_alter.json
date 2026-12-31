@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "kaisa_alter",
+  "links": [
+    {
+      "category": "skin",
+      "id": "kaisa_alter@kaisa_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "朱利奥·凯撒·META"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kaisa_alter.png",
+    "thumbnail_uri": "shipicon/kaisa_alter.png"
+  },
+  "attributes": {
+    "舰种": "战列",
+    "稀有度": "精锐",
+    "阵营": "META"
+  }
+}

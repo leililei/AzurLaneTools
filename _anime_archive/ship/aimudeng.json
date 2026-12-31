@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "aimudeng",
+  "links": [
+    {
+      "category": "skin",
+      "id": "aimudeng@aimudeng"
+    },
+    {
+      "category": "skin",
+      "id": "aimudeng@aimudeng_2"
+    },
+    {
+      "category": "skin",
+      "id": "aimudeng@aimudeng_3"
+    },
+    {
+      "category": "skin",
+      "id": "aimudeng@aimudeng_4"
+    },
+    {
+      "category": "skin",
+      "id": "aimudeng@aimudeng_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "埃姆登"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aimudeng.png",
+    "thumbnail_uri": "shipicon/aimudeng.png"
+  },
+  "attributes": {
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "铁血"
+  }
+}

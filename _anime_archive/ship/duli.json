@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "duli",
+  "links": [
+    {
+      "category": "skin",
+      "id": "duli@duli"
+    },
+    {
+      "category": "skin",
+      "id": "duli@duli_2"
+    },
+    {
+      "category": "skin",
+      "id": "duli@duli_3"
+    },
+    {
+      "category": "skin",
+      "id": "duli@duli_5"
+    },
+    {
+      "category": "skin",
+      "id": "duli@duli_6"
+    },
+    {
+      "category": "skin",
+      "id": "duli@duli_7"
+    },
+    {
+      "category": "skin",
+      "id": "duli@duli_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "独立"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/duli.png",
+    "thumbnail_uri": "shipicon/duli.png"
+  },
+  "attributes": {
+    "舰种": "轻航",
+    "稀有度": "精锐",
+    "阵营": "白鹰"
+  }
+}

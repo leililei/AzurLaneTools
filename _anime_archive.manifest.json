@@ -8,8 +8,8 @@
   "locales": [
     "zh-CN"
   ],
-  "base_uri": "./",
-  "updated_at": "2026-12-31T02:50:21.580Z",
+  "base_uri": "https://pub-85b4b8af407244bc8f1502127fc530c3.r2.dev/",
+  "updated_at": "2026-12-31T03:07:46.161Z",
   "shards": [
     {
       "category": "ship",
@@ -17,7 +17,6 @@
         "zh-CN": "舰船",
         "en-US": "Ships"
       },
-      "uri": "_anime_archive/ship/_index.json",
       "count": 915
     },
     {
@@ -26,7 +25,6 @@
         "zh-CN": "换装",
         "en-US": "Skins"
       },
-      "uri": "_anime_archive/skin/_index.json",
       "count": 2544
     }
   ]

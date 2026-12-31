@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "yunlong@yunlong",
+  "links": [
+    {
+      "category": "ship",
+      "id": "yunlong"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "云龙 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/yunlong.png",
+    "thumbnail_uri": "shipicon/yunlong.png"
+  },
+  "attributes": {
+    "舰船": "云龙",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

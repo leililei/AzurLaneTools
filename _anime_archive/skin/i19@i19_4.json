@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "i19@i19_4",
+  "links": [
+    {
+      "category": "ship",
+      "id": "i19"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伊19 · 粉红甜心兔"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/i19_4.png",
+    "thumbnail_uri": "shipicon/i19_4.png"
+  },
+  "attributes": {
+    "舰船": "伊19",
+    "舰种": "潜艇",
+    "稀有度": "超稀有",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

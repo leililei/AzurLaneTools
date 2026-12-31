@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "benningdun@benningdun",
+  "links": [
+    {
+      "category": "ship",
+      "id": "benningdun"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "本宁顿 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/benningdun.png",
+    "thumbnail_uri": "shipicon/benningdun.png"
+  },
+  "attributes": {
+    "舰船": "本宁顿",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

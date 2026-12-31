@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "xiao@xiao",
+  "links": [
+    {
+      "category": "ship",
+      "id": "xiao"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "晓 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xiao.png",
+    "thumbnail_uri": "shipicon/xiao.png"
+  },
+  "attributes": {
+    "舰船": "晓",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

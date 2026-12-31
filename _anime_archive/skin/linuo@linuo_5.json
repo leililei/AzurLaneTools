@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "linuo@linuo_5",
+  "links": [
+    {
+      "category": "ship",
+      "id": "linuo"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "里诺 · 闪耀东煌之春"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/linuo_5.png",
+    "thumbnail_uri": "shipicon/linuo_5.png"
+  },
+  "attributes": {
+    "舰船": "里诺",
+    "舰种": "轻巡",
+    "稀有度": "超稀有",
+    "阵营": "白鹰",
+    "换装类型": "换装"
+  }
+}

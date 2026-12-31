@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "beilaosenlin@beilaosenlin_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "beilaosenlin"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "贝劳森林 · 水色疗愈"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/beilaosenlin_2.png",
+    "thumbnail_uri": "shipicon/beilaosenlin_2.png"
+  },
+  "attributes": {
+    "舰船": "贝劳森林",
+    "舰种": "轻航",
+    "稀有度": "超稀有",
+    "阵营": "自由鸢尾",
+    "换装类型": "换装"
+  }
+}

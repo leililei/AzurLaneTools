@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "ruoye@ruoye",
+  "links": [
+    {
+      "category": "ship",
+      "id": "ruoye"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "若叶 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/ruoye.png",
+    "thumbnail_uri": "shipicon/ruoye.png"
+  },
+  "attributes": {
+    "舰船": "若叶",
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱",
+    "换装类型": "默认"
+  }
+}

@@ -38,9 +38,9 @@ TODO
 
 `pages` 分支在根目录发布 Anime Archive Manifest v1（metadata / shard / item 三级）：
 
-- `_anime_archive.manifest.json`：根元数据（`game_id: "azur-lane"`、`locales`、`base_uri`）
+- `_anime_archive.manifest.json`：根元数据（`game_id: "azur-lane"`、`locales`、`base_uri` 指向 R2 CDN）
 - `_anime_archive/ship/_index.json`、`_anime_archive/skin/_index.json`：分片摘要
-- `ship/{id}.json`、`skin/{id}.json`：逐条完整详情（`ship` 915 条、`skin` 2,544 条）
+- `_anime_archive/ship/{id}.json`、`_anime_archive/skin/{id}.json`：逐条完整详情（`ship` 915 条、`skin` 2,544 条）
 
 清单由 `_anime_archive.build.mjs` 从公开 CDN 的 `option` / `ship` / `skin` / `new`
 数据生成，条目之间的关联使用 `links` 对象数组：舰船列出所属全部换装，换装回指舰船

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "i58",
+  "links": [
+    {
+      "category": "skin",
+      "id": "i58@i58"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "伊58"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/i58.png",
+    "thumbnail_uri": "shipicon/i58.png"
+  },
+  "attributes": {
+    "舰种": "潜艇",
+    "稀有度": "精锐",
+    "阵营": "重樱"
+  }
+}

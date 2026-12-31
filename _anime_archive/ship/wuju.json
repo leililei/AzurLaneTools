@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "wuju",
+  "links": [
+    {
+      "category": "skin",
+      "id": "wuju@wuju"
+    },
+    {
+      "category": "skin",
+      "id": "wuju@wuju_2"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "无惧"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/wuju.png",
+    "thumbnail_uri": "shipicon/wuju.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "自由鸢尾"
+  }
+}

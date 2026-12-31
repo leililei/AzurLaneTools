@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "kubo@kubo",
+  "links": [
+    {
+      "category": "ship",
+      "id": "kubo"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "库珀 · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/kubo.png",
+    "thumbnail_uri": "shipicon/kubo.png"
+  },
+  "attributes": {
+    "舰船": "库珀",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "白鹰",
+    "换装类型": "默认"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "nazhi@nazhi_g",
+  "links": [
+    {
+      "category": "ship",
+      "id": "nazhi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "那智 · 那智.改"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/nazhi_g.png",
+    "thumbnail_uri": "shipicon/nazhi_g.png"
+  },
+  "attributes": {
+    "舰船": "那智",
+    "舰种": "重巡",
+    "稀有度": "稀有",
+    "阵营": "重樱",
+    "换装类型": "改造"
+  }
+}

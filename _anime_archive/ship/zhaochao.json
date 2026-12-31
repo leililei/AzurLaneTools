@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "zhaochao",
+  "links": [
+    {
+      "category": "skin",
+      "id": "zhaochao@zhaochao"
+    },
+    {
+      "category": "skin",
+      "id": "zhaochao@zhaochao_2"
+    },
+    {
+      "category": "skin",
+      "id": "zhaochao@zhaochao_4"
+    },
+    {
+      "category": "skin",
+      "id": "zhaochao@zhaochao_5"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "朝潮"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/zhaochao.png",
+    "thumbnail_uri": "shipicon/zhaochao.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "稀有",
+    "阵营": "重樱"
+  }
+}

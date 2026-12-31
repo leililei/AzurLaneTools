@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "miaofeng@miaofeng_2",
+  "links": [
+    {
+      "category": "ship",
+      "id": "miaofeng"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "妙风 · 忍者的紧急迫降修行！"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/miaofeng_2.png",
+    "thumbnail_uri": "shipicon/miaofeng_2.png"
+  },
+  "attributes": {
+    "舰船": "妙风",
+    "舰种": "驱逐",
+    "稀有度": "精锐",
+    "阵营": "重樱",
+    "换装类型": "换装"
+  }
+}

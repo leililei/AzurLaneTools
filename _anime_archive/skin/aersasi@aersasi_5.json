@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "aersasi@aersasi_5",
+  "links": [
+    {
+      "category": "ship",
+      "id": "aersasi"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "阿尔萨斯 · 受缚的幻梦"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/aersasi_5.png",
+    "thumbnail_uri": "shipicon/aersasi_5.png"
+  },
+  "attributes": {
+    "舰船": "阿尔萨斯",
+    "舰种": "战列",
+    "稀有度": "海上传奇",
+    "阵营": "自由鸢尾",
+    "换装类型": "换装",
+    "新增": "是"
+  }
+}

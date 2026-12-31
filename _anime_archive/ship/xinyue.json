@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xinyue",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xinyue@xinyue"
+    },
+    {
+      "category": "skin",
+      "id": "xinyue@xinyue_g"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "新月"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xinyue.png",
+    "thumbnail_uri": "shipicon/xinyue.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "普通",
+    "阵营": "皇家"
+  }
+}

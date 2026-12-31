@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "lafeiii",
+  "links": [
+    {
+      "category": "skin",
+      "id": "lafeiii@lafeiii"
+    },
+    {
+      "category": "skin",
+      "id": "lafeiii@lafeiii_3"
+    },
+    {
+      "category": "skin",
+      "id": "lafeiii@lafeiii_4"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "拉菲II"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/lafeiii.png",
+    "thumbnail_uri": "shipicon/lafeiii.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "海上传奇",
+    "阵营": "白鹰"
+  }
+}

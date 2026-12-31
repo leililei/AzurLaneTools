@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "ship",
+  "id": "xiaolietuquan",
+  "links": [
+    {
+      "category": "skin",
+      "id": "xiaolietuquan@xiaolietuquan"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "小猎兔犬"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/xiaolietuquan.png",
+    "thumbnail_uri": "shipicon/xiaolietuquan.png"
+  },
+  "attributes": {
+    "舰种": "驱逐",
+    "稀有度": "普通",
+    "阵营": "皇家"
+  }
+}

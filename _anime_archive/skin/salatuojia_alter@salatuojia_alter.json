@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "azur-lane",
+  "category": "skin",
+  "id": "salatuojia_alter@salatuojia_alter",
+  "links": [
+    {
+      "category": "ship",
+      "id": "salatuojia_alter"
+    }
+  ],
+  "name_i18n": {
+    "zh-CN": "萨拉托加·META · 默认"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "shipicon/salatuojia_alter.png",
+    "thumbnail_uri": "shipicon/salatuojia_alter.png"
+  },
+  "attributes": {
+    "舰船": "萨拉托加·META",
+    "舰种": "航母",
+    "稀有度": "超稀有",
+    "阵营": "META",
+    "换装类型": "默认"
+  }
+}
